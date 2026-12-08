@@ -1,0 +1,33 @@
+{
+  "cli": {
+    "version": ">= 16.0.0",
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "base": {
+      "channel": "base",
+      "env": {
+        "EXPO_PUBLIC_ONSET_API_URL": "https://onset-api.shake-on-it.workers.dev",
+        "EXPO_PUBLIC_ONSET_APP_KEY": "Vg33GyvrpCqWMOiuFAmvn-OjixsJ7hoh"
+      }
+    },
+    "development": {
+      "extends": "base",
+      "developmentClient": true,
+      "distribution": "internal",
+      "channel": "development"
+    },
+    "production": {
+      "extends": "base",
+      "autoIncrement": true,
+      "channel": "production"
+    }
+  },
+  "submit": {
+    "production": {
+      "ios": {
+        "ascAppId": "6830845592"
+      }
+    }
+  }
+}

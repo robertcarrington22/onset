@@ -1,0 +1,957 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Onset Prototype</title>
+<!-- Same font request as index.html. Optional: without a network the stacks below take over and nothing breaks. -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Source+Sans+3:wght@400;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --bg:#F5F3EE; --paper:#FCFBF8; --ink:#182126; --ink-2:#3A454C; --muted:#5A656C; --line:#DDD9D0;
+  --accent:#0E6E7E; --on-accent:#FFFFFF; --accent-soft:#DCECEC;
+  --warm:#7D5110; --warm-soft:#F3E8D3;
+  --sys:#A03A2C; --sys-soft:#F7DFDA;
+  --shadow:0 18px 50px rgba(24,33,38,.14);
+  --serif:"Fraunces","Iowan Old Style",Georgia,serif;
+  --sans:"Source Sans 3","Source Sans Pro",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#101517; --paper:#171D20; --ink:#E7EAEA; --ink-2:#C4CCCF; --muted:#97A3A9; --line:#2B3438;
+    --accent:#5FBCCB; --on-accent:#0B2328; --accent-soft:#163338;
+    --warm:#E0A44A; --warm-soft:#33270F;
+    --sys:#E58B7D; --sys-soft:#3B1E19;
+    --shadow:0 18px 50px rgba(0,0,0,.5);
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#101517; --paper:#171D20; --ink:#E7EAEA; --ink-2:#C4CCCF; --muted:#97A3A9; --line:#2B3438;
+  --accent:#5FBCCB; --on-accent:#0B2328; --accent-soft:#163338;
+  --warm:#E0A44A; --warm-soft:#33270F;
+  --sys:#E58B7D; --sys-soft:#3B1E19;
+  --shadow:0 18px 50px rgba(0,0,0,.5);
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.5;-webkit-text-size-adjust:100%}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0;padding:0;text-align:left}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+h1{font-family:var(--serif);font-weight:600;font-size:1.82rem;line-height:1.16;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h1:focus{outline:none}
+.lab+h1{margin-top:.3rem}
+h1+.stat{margin-top:.5rem}
+h2{font-family:var(--serif);font-weight:600;font-size:1.25rem;line-height:1.2;margin:0;text-wrap:balance}
+p{margin:.7rem 0}
+.lede{color:var(--ink-2);margin:.7rem 0 0}
+.muted{color:var(--muted)}
+.small{font-size:.92rem}
+.lab{font-family:var(--mono);font-size:.7rem;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin:0}
+
+/* Stage: the phone sits alone on a phone, and beside a map on a desktop. */
+.stage{height:100%;display:flex;justify-content:center}
+.device{position:relative;width:100%;max-width:480px;height:100dvh;overflow:hidden;background:var(--bg);display:flex;flex-direction:column}
+.map{display:none}
+.protobar{display:flex;justify-content:space-between;align-items:center;padding:.1rem 1rem;min-height:30px;font-family:var(--mono);font-size:.68rem;letter-spacing:.05em;color:var(--muted);border-bottom:1px solid var(--line);flex:none}
+.protobar button{color:var(--accent);font-family:var(--mono);font-size:.68rem;padding:.3rem 0}
+@media (min-width:860px){
+  body{background:var(--line)}
+  .stage{align-items:center;gap:2.2rem;padding:1.2rem}
+  .device{width:400px;max-width:400px;height:min(860px,calc(100dvh - 2.4rem));border-radius:30px;box-shadow:var(--shadow);border:1px solid var(--line)}
+  .protobar{display:none}
+  .map{display:block;width:290px;height:min(860px,calc(100dvh - 2.4rem));overflow-y:auto;font-size:.92rem;padding-right:.5rem}
+  .mapnote{display:block}
+}
+.map h2{font-size:1.1rem}
+.mapgroup{margin:.9rem 0 .2rem}
+.map a,.maplink{display:block;width:100%;padding:.22rem 0;color:var(--ink-2);text-decoration:none;font-size:.92rem}
+.maplink:hover{color:var(--accent)}
+.maplink[aria-current="true"]{color:var(--accent);font-weight:600}
+.mapctl{display:flex;flex-wrap:wrap;gap:.35rem;margin:.5rem 0}
+.mapctl button{font-size:.8rem;padding:.25rem .6rem;border:1px solid var(--muted);border-radius:999px;color:var(--ink-2)}
+.mapctl button[aria-pressed="true"]{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+.mapnote{background:var(--paper);border-radius:10px;padding:.65rem .8rem;margin:.7rem 0;font-size:.88rem;color:var(--ink-2)}
+#sheetmap .mapnote{display:block}
+
+/* Screen scaffold */
+#view{flex:1;min-height:0;display:flex;flex-direction:column}
+.scr{flex:1;min-height:0;display:flex;flex-direction:column}
+.top{flex:none;display:flex;align-items:center;gap:.6rem;min-height:52px;padding:.4rem 1rem 0}
+.top .sp{flex:1}
+.iconbtn{width:44px;height:44px;display:grid;place-items:center;border-radius:12px;color:var(--ink-2);margin-left:-.5rem}
+.iconbtn.r{margin:0 -.5rem 0 0}
+.body{flex:1;min-height:0;overflow-y:auto;padding:.5rem 1.15rem 1.2rem;-webkit-overflow-scrolling:touch}
+.foot{flex:none;padding:.5rem 1.15rem calc(.8rem + env(safe-area-inset-bottom));display:grid;gap:.5rem;background:var(--bg)}
+.foot.withtabs{padding-bottom:.6rem}
+.hint{text-align:center;color:var(--ink-2);margin:0;min-height:1.5em}
+.hint.sm{font-size:.92rem;color:var(--muted);min-height:0;margin-top:-.2rem}
+.hold{font-family:var(--serif);font-weight:600;font-size:1.3rem;color:var(--ink);text-align:center;margin:0}
+.curve{display:block;width:100%;height:24px;flex:1}
+.curve path{fill:none;stroke-width:2.5;stroke-linecap:round}
+.curve .t{stroke:var(--line)}
+.curve .f{stroke:var(--accent)}
+
+/* Buttons */
+.btn{display:flex;align-items:center;justify-content:center;gap:.5rem;width:100%;min-height:56px;padding:.7rem 1rem;border-radius:14px;font-weight:600;font-size:1.05rem;text-align:center}
+.btn.pri{background:var(--accent);color:var(--on-accent)}
+.btn.sec{background:var(--paper);border:1px solid var(--line);color:var(--ink)}
+.btn.quiet{min-height:46px;color:var(--ink-2);font-weight:400;font-size:1rem}
+.btn:disabled{opacity:.45;cursor:default}
+.btn:active:not(:disabled){transform:translateY(1px)}
+.tworow{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
+.tworow .btn{min-height:48px;font-size:.98rem;font-weight:400}
+.link{color:var(--accent);text-decoration:underline;text-underline-offset:3px;min-height:44px;display:inline-flex;align-items:center}
+
+/* Choices */
+.opts{display:grid;gap:.5rem;margin:1rem 0}
+.opt{display:flex;align-items:center;gap:.7rem;width:100%;min-height:58px;padding:.65rem .9rem;background:var(--paper);border:1px solid var(--line);border-radius:12px}
+.opt .tx{flex:1;min-width:0}
+.opt .tx b{font-weight:600;display:block}
+.opt .tx span{display:block;font-size:.92rem;color:var(--muted)}
+.opt .ck{width:22px;height:22px;flex:none;border-radius:50%;border:1.5px solid var(--muted);display:grid;place-items:center;color:transparent}
+.opt[aria-pressed="true"]{border-color:var(--accent);background:var(--accent-soft)}
+.opt[aria-pressed="true"] .ck{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem;margin:.7rem 0}
+.chip{min-height:44px;padding:.4rem .85rem;border-radius:999px;border:1px solid var(--line);background:var(--paper);color:var(--ink)}
+.chip[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);font-weight:600}
+.scale{display:grid;grid-template-columns:repeat(5,1fr);gap:.4rem;margin:.5rem 0 .3rem}
+.scale button{min-height:52px;border-radius:10px;border:1px solid var(--line);background:var(--paper);text-align:center;font-family:var(--serif);font-size:1.15rem;font-variant-numeric:tabular-nums}
+.scale button[aria-pressed="true"]{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+.ends{display:flex;justify-content:space-between;font-size:.86rem;color:var(--muted)}
+.sit{display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding:.55rem 0;border-bottom:1px solid var(--line)}
+.sit .nm{flex:1;min-width:0}
+.tri{display:flex;flex:none;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.tri button{min-height:44px;min-width:50px;padding:0 .4rem;font-size:.86rem;text-align:center;background:var(--paper);border-left:1px solid var(--line)}
+.tri button:first-child{border-left:0}
+.tri button[aria-pressed="true"]{background:var(--accent);color:var(--on-accent);font-weight:600}
+.field{width:100%;min-height:52px;padding:.7rem .85rem;border-radius:12px;border:1px solid var(--line);background:var(--paper);resize:vertical}
+.fl{display:block;font-weight:600;margin:1rem 0 .35rem}
+
+/* Lists and blocks */
+.rows{margin:.9rem 0 0;padding:0;list-style:none;border-top:1px solid var(--line)}
+.rows>li{border-bottom:1px solid var(--line)}
+.row{display:flex;gap:.8rem;align-items:center;width:100%;min-height:60px;padding:.65rem 0}
+.row .n{font-family:var(--serif);font-size:1.1rem;color:var(--muted);width:1.2rem;flex:none;font-variant-numeric:tabular-nums}
+.row .tx{flex:1;min-width:0}
+.row .tx b{display:block;font-weight:600}
+.row .tx span{display:block;font-size:.92rem;color:var(--muted)}
+.row .chev{color:var(--muted);flex:none}
+.real{background:var(--warm-soft);border-radius:14px;padding:.85rem .95rem;margin:1.1rem 0 0}
+.real .lab{color:var(--warm)}
+.real h2{margin:.25rem 0 .1rem}
+.real .btn{min-height:48px;margin-top:.6rem;background:var(--paper);color:var(--ink);border:1px solid var(--line);font-size:1rem}
+.block{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:.85rem .95rem;margin:.9rem 0}
+.block.sys{background:var(--sys-soft);border-color:transparent}
+.block.sys .lab{color:var(--sys)}
+.said{font-family:var(--serif);font-size:1.15rem;line-height:1.3;margin:.25rem 0 0}
+.lines{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:1rem}
+.lines li{font-family:var(--serif);font-size:1.32rem;line-height:1.28}
+.big{font-family:var(--serif);font-weight:600;font-size:2.5rem;line-height:1;font-variant-numeric:tabular-nums}
+.stat{display:flex;align-items:baseline;gap:.7rem;padding:.75rem 0;border-bottom:1px solid var(--line)}
+.stat .tx{flex:1}
+.keep{margin:.7rem 0 0;padding:0;list-style:none}
+.keep li{padding:.6rem 0;border-bottom:1px solid var(--line)}
+.keep q{quotes:none;font-family:var(--serif);font-size:1.1rem;line-height:1.3;display:block}
+.tag{display:inline-block;font-size:.8rem;padding:.05rem .45rem;border-radius:6px;background:var(--accent-soft);color:var(--ink);white-space:nowrap}
+.tag.w{background:var(--warm-soft)}
+.tag.o{background:transparent;border:1px solid var(--line);color:var(--muted)}
+.moves{display:flex;gap:.2rem;flex:none}
+.moves button{width:44px;height:44px;display:grid;place-items:center;border:1px solid var(--line);border-radius:10px;background:var(--paper);text-align:center}
+.moves button:disabled{opacity:.35}
+.lock{background:#0d1214;color:#eef1f1;border-radius:14px;padding:.7rem .85rem;margin:.8rem 0 0;font-size:.95rem}
+.lock small{display:block;opacity:.75}
+
+/* Listening: nothing here moves in response to sound. */
+.listen{display:grid;justify-items:center;gap:.8rem;padding:1.4rem 0 .4rem}
+.orbit{position:relative;width:104px;height:104px;border-radius:50%;border:2px solid var(--accent)}
+.orbit i{position:absolute;inset:-1px;display:block}
+.orbit i::after{content:"";position:absolute;top:-6px;left:calc(50% - 5px);width:10px;height:10px;border-radius:50%;background:var(--accent)}
+@media (prefers-reduced-motion:no-preference){
+  :root:not([data-motion="reduce"]) .orbit i{animation:orbit 16s linear infinite}
+  @keyframes orbit{to{transform:rotate(360deg)}}
+  :root:not([data-motion="reduce"]) .fade{animation:fade .16s ease-out}
+  @keyframes fade{from{opacity:0}to{opacity:1}}
+  :root:not([data-motion="reduce"]) .sheet{animation:rise .2s ease-out}
+  @keyframes rise{from{transform:translateY(16px);opacity:.4}to{transform:none;opacity:1}}
+}
+.spoken{font-family:var(--serif);font-size:1.32rem;line-height:1.3;margin:.3rem 0 0}
+.who{font-family:var(--mono);font-size:.7rem;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin:1rem 0 0}
+.dots{display:inline-flex;gap:.3rem;height:1.5em;align-items:center}
+.dots i{width:7px;height:7px;border-radius:50%;background:var(--muted)}
+
+/* Talk */
+.msgs{display:grid;gap:.75rem;padding-top:.3rem}
+.msg{font-family:var(--serif);font-size:1.15rem;line-height:1.32;max-width:92%}
+.you{justify-self:end;text-align:right;max-width:92%;font-size:.92rem;color:var(--muted)}
+.you .heard{color:var(--ink-2);display:block;font-size:1rem}
+
+/* Tabs */
+.tabs{flex:none;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);background:var(--bg);padding-bottom:env(safe-area-inset-bottom)}
+.tabs button{display:grid;justify-items:center;gap:.05rem;min-height:56px;padding:.4rem 0 .35rem;color:var(--muted);font-size:.8rem;text-align:center}
+.tabs button[aria-current="page"]{color:var(--accent);font-weight:600}
+
+/* Sheets and toast */
+.scrim{position:absolute;inset:0;background:rgba(10,14,16,.42);display:flex;align-items:flex-end;z-index:5}
+.sheet{width:100%;max-height:88%;overflow-y:auto;background:var(--bg);border-radius:20px 20px 0 0;padding:1.1rem 1.15rem calc(1rem + env(safe-area-inset-bottom))}
+#toast{position:absolute;left:1rem;right:1rem;bottom:6rem;z-index:6;display:none;background:var(--ink);color:var(--bg);padding:.65rem .9rem;border-radius:10px;font-size:.95rem}
+#toast.on{display:block}
+
+/* Chart */
+.chart{margin:.4rem 0 .2rem}
+.chart svg{display:block;width:100%;height:auto;overflow:visible}
+.chart .grid{stroke:var(--line);stroke-width:1}
+.chart .ln{fill:none;stroke:var(--accent);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.chart .pt{fill:var(--accent);stroke:var(--bg);stroke-width:2}
+.chart .ax{fill:var(--muted);font-family:var(--sans);font-size:11px}
+.chart .hit{fill:transparent;cursor:pointer}
+.chart .cur{stroke:var(--muted);stroke-width:1;stroke-dasharray:2 3}
+.readout{font-size:.9rem;color:var(--ink-2);min-height:1.5em;margin:.1rem 0 0}
+details{margin:.5rem 0}
+summary{cursor:pointer;color:var(--accent);min-height:44px;display:flex;align-items:center}
+table{border-collapse:collapse;width:100%;font-size:.92rem}
+th,td{text-align:left;padding:.3rem 0;border-bottom:1px solid var(--line);font-weight:400}
+th{color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (forced-colors:active){.btn.pri,.opt[aria-pressed="true"]{border:2px solid ButtonText}}
+</style>
+</head>
+<body>
+<div class="stage">
+  <aside class="map" aria-label="Prototype map" id="map"></aside>
+  <div class="device" id="device">
+    <div class="protobar"><span>Onset prototype. Sample data. No mic.</span><button type="button" data-act="openmap">Map</button></div>
+    <main id="view"></main>
+    <div id="tabs"></div>
+    <div id="sheets"></div>
+    <div id="toast" role="status" aria-live="polite"></div>
+  </div>
+</div>
+<script>
+(function(){
+"use strict";
+
+/* ---------- state ---------- */
+const fresh = () => ({
+  word:"stutter", pick:{}, note:"You've come back before. Five minutes is still five minutes.",
+  cue:"pour my coffee", place:"the kitchen table", days:"4", notes:"Sometimes",
+  real:23, pred:15, better:10, backs:3, weekDays:2, practiced:false, reported:false, returned:false,
+  keep:[
+    {q:"She typed it and moved on.", d:"Oct 28"},
+    {q:"The pharmacist didn't react when I took a while.", d:"Oct 14"},
+    {q:"I told Sam. He said okay and kept talking.", d:"Sep 30"}
+  ],
+  ladder:[
+    {id:"interview",t:"Ask a question in front of a room",s:"Not yet",av:true},
+    {id:"tell",t:"Tell someone before I need to",s:"Tried once",av:true},
+    {id:"cold",t:"Call a business with no script",s:"Not yet",av:true},
+    {id:"meet",t:"Introduce myself in a meeting",s:"Not yet",av:false},
+    {id:"script",t:"Call the pharmacy with a script",s:"Tried 2 times",av:false},
+    {id:"name",t:"Give my real name when ordering",s:"This week",av:true,now:true},
+    {id:"ask",t:"Ask a stranger a question in a store",s:"Tried 3 times",av:false},
+    {id:"usual",t:"Order what I actually want",s:"Regular",av:false},
+    {id:"hi",t:"Say hello first to a neighbor",s:"Regular",av:false}
+  ],
+  rung:"name", voiceOff:false, offRecord:false, theme:"", motion:""
+});
+let st = fresh();
+let cur = "fr-1", trail = [], timers = [];
+const $ = (s,r=document)=>r.querySelector(s);
+const clearTimers=()=>{timers.forEach(clearTimeout);timers=[]};
+const later=(f,ms)=>{const t=setTimeout(f,ms);timers.push(t);return t};
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const W=()=>st.word==="none"?"your speech":st.word;
+
+/* ---------- small parts ---------- */
+const I={
+ back:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>',
+ x:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>',
+ gear:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg>',
+ chev:'<svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>',
+ ck:'<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l5 5L19 7"/></svg>',
+ up:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 15l7-7 7 7"/></svg>',
+ dn:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg>',
+ today:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 18c6 0 6-11 18-12"/><path d="M3 21h18"/></svg>',
+ ladder:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M8 3v18M16 3v18M8 7h8M8 12h8M8 17h8"/></svg>',
+ talk:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-4 4v-4H4z"/></svg>',
+ prog:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M5 20v-5M12 20V9M19 20V4"/></svg>'
+};
+const top=(o={})=>`<div class="top">
+  ${o.back===false?"":`<button type="button" class="iconbtn" data-act="${o.close?"closeflow":"back"}" aria-label="${o.close?"Close":"Back"}">${o.close?I.x:I.back}</button>`}
+  ${o.step!=null?curve(o.step):'<span class="sp"></span>'}
+  ${o.right||""}
+</div>`;
+const curve=p=>`<svg class="curve" viewBox="0 0 300 24" preserveAspectRatio="none" role="img" aria-label="${Math.round(p)} percent of the way through"><path class="t" d="M2 21C90 21 118 20 158 12S250 4 298 3" pathLength="100"/><path class="f" d="M2 21C90 21 118 20 158 12S250 4 298 3" pathLength="100" stroke-dasharray="${p} 100"/></svg>`;
+const scr=(top_,body,foot,cls="")=>`<div class="scr ${cls}">${top_||""}<div class="body" id="scroll">${body}</div>${foot?`<div class="foot">${foot}</div>`:""}</div>`;
+const H=t=>`<h1 tabindex="-1">${t}</h1>`;
+const btn=(t,a="",k="pri")=>`<button type="button" class="btn ${k}" ${a}>${t}</button>`;
+const opt=(g,v,t,sub,multi)=>`<button type="button" class="opt" data-pick="${g}" data-v="${esc(v)}" ${multi?"data-multi":""} aria-pressed="${on(g,v)}"><span class="tx"><b>${t}</b>${sub?`<span>${sub}</span>`:""}</span><span class="ck">${I.ck}</span></button>`;
+const chip=(g,v,t,multi)=>`<button type="button" class="chip" data-pick="${g}" data-v="${esc(v)}" ${multi?"data-multi":""} aria-pressed="${on(g,v)}">${t}</button>`;
+const on=(g,v)=>{const p=st.pick[g];return Array.isArray(p)?p.includes(v):p===v};
+const scale=(g,lo,hi)=>`<div class="scale" role="group">${[0,1,2,3,4,5,6,7,8,9].map(n=>`<button type="button" data-pick="${g}" data-v="${n}" aria-pressed="${on(g,String(n))}" aria-label="${n}">${n}</button>`).join("")}</div><div class="ends"><span>${lo}</span><span>${hi}</span></div>`;
+const needs=g=>`data-needs="${g}" ${g.split(",").every(x=>st.pick[x]!=null&&st.pick[x].length!==0)?"":"disabled"}`;
+const orbit=()=>`<div class="listen"><div class="orbit" aria-hidden="true"><i></i></div></div>`;
+
+/* ---------- the turn machine: used by the call rehearsal and by Talk ----------
+   listening -> (Done) -> held if the sentence stopped partway -> (Done) -> thinking -> speaking -> idle
+   thinking or speaking -> (I wasn't finished) -> listening, reply thrown away, same turn continues.
+   Nothing but a tap changes these states, except the partner finishing its own reply. */
+const CALL={
+  name:"Ana",
+  Patient:["Thanks for calling Riverside Pharmacy, this is Ana. How can I help you?","Of course. Can I get your name and date of birth?","Thanks, Daniel. It's ready now. We're open until eight tonight.","You're welcome. Have a good one."],
+  Ordinary:["Riverside Pharmacy, this is Ana. How can I help?","Sure. Name and date of birth?","Okay, got it. It's ready. Open till eight.","Thanks. Bye."],
+  Brisk:["Riverside Pharmacy.","Name and date of birth.","Sorry, say the name again?","Okay. It's ready. Bye."]
+};
+const TALK=["What's going on today?","That sounds like a long one. What was the best part of it?","Huh. How did that start?","Fair enough. What happens next?"];
+const newT=(replies,partwayAt)=>({replies,partwayAt,i:0,pending:null,phase:"idle",held:false,joined:false,typing:false,heard:[]});
+let T=null, listener="Patient";
+const lines=()=>T.kind==="talk"?TALK:CALL[listener];
+function startListening(){T.phase="listening";T.held=false;render(true)}
+function tapDone(){
+  if(T.phase==="listening"&&!T.held&&!T.joined&&T.i+1===T.partwayAt){T.held=true;render(true);say("Still listening.");return}
+  sendTurn();
+}
+function sendTurn(){
+  T.phase="thinking";T.held=false;T.joined=false;T.pending=T.i+1;render(true);
+  later(()=>{T.phase="speaking";render(true);
+    later(endSpeak,st.voiceOff?400:3200)},1100);
+}
+function endSpeak(){
+  T.i=T.pending;T.pending=null;
+  if(T.kind==="call"&&T.i>=lines().length-1){T.phase="over"}else{T.phase="idle"}
+  render(true);
+}
+function notFinished(){clearTimers();T.pending=null;T.phase="listening";T.joined=true;T.held=false;render(true);say("Reply stopped. Still listening.")}
+function skipVoice(){clearTimers();endSpeak()}
+function turnFoot(){
+  const p=T.phase;
+  if(p==="idle")return (T.typing
+    ?`<form data-act="typed"><input class="field" aria-label="Type your turn" placeholder="Type it here" id="typed"></form>${btn("Send",'data-act="typed"')}${btn("Use the microphone",'data-act="typetoggle"',"quiet")}`
+    :`${btn("Talk",'data-act="talk"')}${btn("Type instead",'data-act="typetoggle"',"quiet")}`);
+  if(p==="listening"){
+    if(T.held)return `<p class="hold">Still listening.</p>${btn("Done",'data-act="done"')}<p class="hint sm">Tap Done again if that was everything.</p>`;
+    return `${T.joined?'<p class="hold">Still listening.</p>':'<p class="hint">Tap Done when you\'re done.</p>'}${btn("Done",'data-act="done"')}${btn("Let this one go",'data-act="letgo"',"quiet")}`;
+  }
+  if(p==="thinking")return `${btn("I wasn't finished",'data-act="notfinished"',"sec")}`;
+  if(p==="speaking")return `${btn("I wasn't finished",'data-act="notfinished"',"sec")}${btn("Skip the voice",'data-act="skip"',"quiet")}`;
+  return btn("That's the call",'data-go="rate"');
+}
+function say(t){const r=$("#toast-sr");if(r)r.textContent=t}
+
+/* ---------- screens ---------- */
+const S={};
+const firstTotal=8; const fr=n=>top({back:n>1,step:n/firstTotal*100});
+
+S["fr-1"]=()=>scr(top({back:false}),`
+  <div style="padding-top:2.2rem">
+  <svg width="52" height="24" viewBox="0 0 52 24" aria-hidden="true"><path d="M2 21C18 21 20 20 26 13S38 4 50 3" fill="none" stroke="var(--accent)" stroke-width="3" stroke-linecap="round"/></svg>
+  <p class="lab" style="margin-top:.5rem">Onset</p>
+  ${H("Practice that fits in a real week.")}
+  <p class="lede">Therapy gives you the tools. Keeping them going on your own is a different job. Onset gives you a few minutes of practice, real things to try out in the world, and an easy way back when life gets in the way.</p>
+  <p class="muted">You won't need to say anything out loud during setup.</p>
+  <details><summary>What this isn't</summary><p class="small">It isn't therapy and it doesn't replace a speech-language pathologist. It doesn't promise fluent speech, and it doesn't grade how you talk.</p></details>
+  </div>`,btn("Set it up",'data-go="fr-2"')+`<p class="hint sm">About three minutes.</p>`);
+
+S["fr-2"]=()=>scr(fr(2),`${H("What do you call it?")}<p class="lede">I'll use your word.</p>
+  <div class="opts">${opt("word","stutter","Stutter")}${opt("word","stammer","Stammer")}${opt("word","none","I'd rather not name it")}</div>`,
+  btn("Next",'data-go="fr-3" '+needs("word")));
+
+S["fr-3"]=()=>scr(fr(3),`${H("What have you done so far?")}<p class="lede">This changes the words I use and how often I check in. Pick any that apply.</p>
+  <div class="opts">
+  ${opt("bg","hollins","An intensive program","Hollins, Kassel, Camperdown, others",1)}
+  ${opt("bg","mcguire","McGuire Programme",null,1)}
+  ${opt("bg","slp","Speech therapy with an SLP",null,1)}
+  ${opt("bg","act","Avoidance reduction or acceptance work",null,1)}
+  ${opt("bg","none","Nothing formal yet",null,1)}
+  </div>
+  <p class="fl">When did the most recent one end?</p>
+  <div class="chips">${chip("since","3","Under 3 months")}${chip("since","12","3 to 12 months")}${chip("since","y","Over a year")}</div>`,
+  btn("Next",'data-go="fr-4" '+needs("bg")));
+
+const vb=()=>st.word==="stammer"?"stammer":"stutter";
+const situations=()=>["Saying my name","Ordering what I want","Phone calls","Asking a stranger something","Speaking up in a meeting","Introducing myself","Telling someone I "+vb(),"Being in front of a room"];
+S["fr-4"]=()=>scr(fr(4),`${H("Which of these do you get out of?")}
+  <p class="lede"><b>Avoid</b> means you'd change your plans, your words, or your order to skip it. Many people do. Nobody sees this but you.</p>
+  <div style="margin-top:.6rem">${situations().map((s,i)=>`<div class="sit"><span class="nm">${s}</span><div class="tri" role="group" aria-label="${s}">${["Fine","Hard","Avoid"].map(l=>`<button type="button" data-pick="sit${i}" data-v="${l}" aria-pressed="${on("sit"+i,l)}">${l}</button>`).join("")}</div></div>`).join("")}</div>`,
+  btn("Next",'data-go="fr-5"')+`<p class="hint sm">Leave any blank. This becomes your ladder, and you can move anything.</p>`);
+
+S["fr-5"]=()=>scr(fr(5),`${H("What would you like to say more of?")}<p class="lede">In your words. This is what we're working toward, and I'll show it back to you at check-ins.</p>
+  <textarea class="field" data-bind="goal" rows="3" aria-label="What you'd like to say more of" style="margin-top:1rem">${esc(st.goal||"My real name, without thinking about it first.")}</textarea>
+  <div class="chips">${["Order what I want","Make phone calls","Speak up at work","Stop planning around words"].map(c=>chip("goalchips",c,c,1)).join("")}</div>`,
+  btn("Next",'data-go="fr-6"'));
+
+S["fr-6"]=()=>scr(fr(6),`${H("When will you practice?")}<p class="lede">People keep this up when it hangs off something they already do. Five minutes.</p>
+  <label class="fl" for="cue">After I</label><input id="cue" class="field" data-bind="cue" value="${esc(st.cue)}">
+  <label class="fl" for="place">At</label><input id="place" class="field" data-bind="place" value="${esc(st.place)}">
+  <p class="fl">How many days a week?</p>
+  <div class="chips">${["3","4","5"].map(d=>`<button type="button" class="chip" data-pick="days" data-v="${d}" aria-pressed="${(st.pick.days||st.days)===d}">${d} days</button>`).join("")}</div>
+  <p class="small muted">Any days count. If Tuesday goes wrong, the week is still fine.</p>
+  <div class="lock"><small>Reminder at 7:40. This is all your lock screen shows.</small>Coffee, then five minutes.</div>`,
+  btn("Next",'data-go="fr-7"'));
+
+S["fr-7"]=()=>scr(fr(7),`${H("It will slip at some point.")}
+  <p class="lede">About 7 in 10 people report some relapse after treatment. It doesn't mean the work didn't count. It's easier to plan for while things are going well.</p>
+  <label class="fl" for="note">What will you want to hear on a bad week?</label>
+  <textarea id="note" class="field" data-bind="note" rows="3">${esc(st.note)}</textarea>
+  <p class="fl">When you go quiet, I should</p>
+  <div class="opts">${opt("quiet","less","Remind you less, then stop","Most people pick this")}${opt("quiet","same","Keep reminding you the same")}${opt("quiet","off","Leave you alone right away")}</div>`,
+  btn("Next",'data-go="fr-8" '+needs("quiet")));
+
+S["fr-8"]=()=>scr(fr(8),`${H("About the microphone.")}
+  <ul class="rows">
+   <li><div class="row"><span class="tx"><b>It listens when you tap, and stops when you tap.</b><span>Silence never stops it. A long pause never ends your turn.</span></span></div></li>
+   <li><div class="row"><span class="tx"><b>Your audio isn't kept.</b><span>It's turned into text, then deleted. Onset keeps the words and their timing.</span></span></div></li>
+   <li><div class="row"><span class="tx"><b>Your words go to an AI service.</b><span>That's how replies and notes get written. Your audio doesn't go with them. Details are in Settings.</span></span></div></li>
+   <li><div class="row"><span class="tx"><b>Talk is never reviewed.</b><span>Nothing from Talk goes into your pattern or your notes.</span></span></div></li>
+   <li><div class="row"><span class="tx"><b>You can erase everything.</b><span>One button in Settings. It's gone.</span></span></div></li>
+  </ul>`,btn("Allow the microphone",'data-act="firstdone"')+btn("Not now, I'll start without it",'data-act="firstdone"',"quiet"));
+
+const gear=`<button type="button" class="iconbtn r" data-go="settings" aria-label="Settings">${I.gear}</button>`;
+S["today-first"]=()=>scr(top({back:false,right:gear}),`
+  <p class="lab">Day one</p>${H("Your first session is three minutes.")}
+  <ul class="rows">
+   <li><div class="row"><span class="n">1</span><span class="tx"><b>Read a short passage</b><span>About a minute</span></span></div></li>
+   <li><div class="row"><span class="n">2</span><span class="tx"><b>Talk about last weekend</b><span>Thirty seconds or so. Stop whenever.</span></span></div></li>
+   <li><div class="row"><span class="n">3</span><span class="tx"><b>Say your full name</b></span></div></li>
+  </ul>
+  <p class="muted">There are no notes after this one. I'll need about a week before I can say anything useful about how it goes for you.</p>`,
+  btn("Start",'data-go="baseline"')+`<div class="tworow">${btn("Can't talk here",'data-go="nv-1"',"sec")}${btn("Later",'data-go="today"',"sec")}</div>`);
+
+S["baseline"]=()=>{const m=st.baseRec;return scr(top({close:1,step:45}),`
+  <p class="lab">Read this at your own pace</p>
+  <p class="spoken">Every Tuesday, Peter drives down past the old garden to pick up bread, coffee, and whatever Karen forgot. Most days it takes an hour. The shop is small, and the owner, Judy, talks to everybody.</p>
+  ${m?orbit():""}`,
+  m?`<p class="hint">Tap Done when you're done.</p>${btn("Done",'data-go="baseline-done"')}`:btn("Talk",'data-act="baserec"'));};
+S["baseline-done"]=()=>{st.baseRec=false;return scr(top({back:false,step:100}),`<div style="padding-top:2rem">${H("That's it for today.")}<p class="lede">Thanks. Nothing to look at yet, and nothing to do. See you at the coffee.</p></div>`,btn("Done",'data-go="today"'));};
+
+function todayBody(){
+  const r=st.reported;
+  return `<div class="real" ${r?'style="background:var(--accent-soft)"':""}><p class="lab">This week's real thing</p>
+    <h2>Give your real name at the coffee counter</h2>
+    ${r?`<p class="small" style="margin:.2rem 0 0">Done. It's in your notes.</p>`:`<p class="small muted" style="margin:.2rem 0 0">Thursday, after the train</p>${btn("Report back",'data-go="rp-1"')}`}
+  </div>`;
+}
+S["today"]=()=>{
+ if(st.practiced)return S["today-done"]();
+ return scr(top({back:false,right:gear}).replace('<span class="sp"></span>','<span class="sp lab">Tuesday</span>'),`
+  ${H(st.returned?"Two minutes today.":"Coffee, then five minutes.")}
+  ${st.returned?`<p class="lede">Your first three sessions back are short. It grows on its own, or stays short if you want.</p>`:""}
+  <ul class="rows">
+   <li><button type="button" class="row" data-sheet="why"><span class="n">1</span><span class="tx"><b>Warm up</b><span>Four lines with your d and k starts</span></span>${I.chev}</button></li>
+   ${st.returned?"":`<li><button type="button" class="row" data-sheet="why"><span class="n">2</span><span class="tx"><b>Call the pharmacy</b><span>Rehearsal with a listener who waits</span></span>${I.chev}</button></li>`}
+  </ul>
+  ${todayBody()}
+  <p class="muted small" style="margin-top:.9rem">${st.weekDays===1?"One day":st.weekDays===2?"Two days":"Three days"} so far this week.</p>
+  <div class="tworow" style="grid-template-columns:auto auto;justify-content:space-between"><button type="button" class="link" data-sheet="why">Why this plan?</button><button type="button" class="link" data-go="soon">Something coming up?</button></div>`,
+  btn("Start",'data-go="warm"')+`<div class="tworow">${btn("Can't talk here",'data-go="nv-1"',"sec")}${btn("Rough day",'data-sheet="rough"',"sec")}</div>`,"withtabs");
+};
+S["today-done"]=()=>scr(top({back:false,right:gear}).replace('<span class="sp"></span>','<span class="sp lab">Tuesday</span>'),`
+  <div style="padding-top:1.2rem">${H("That's today.")}<p class="lede">More later beats more now. See you at the coffee.</p></div>
+  ${todayBody()}
+  <p class="muted small" style="margin-top:.9rem">${st.weekDays===2?"Two days":st.weekDays===3?"Three days":"Four days"} so far this week.</p>
+  <button type="button" class="link" data-go="soon">Something coming up?</button>`,"","withtabs");
+
+/* ----- session ----- */
+S["warm"]=()=>{const m=st.warmRec;return scr(top({close:1,step:18}),`
+  <p class="lab">Warm up</p>
+  <ol class="lines" style="padding-left:0">
+   <li>Could you check if my card went through?</li>
+   <li>Dinner's at seven, if that still works.</li>
+   <li>Can I get a dark roast to go?</li>
+   <li>Daniel, with one L.</li>
+  </ol>
+  <p class="muted small" style="margin-top:1rem">Say them to one person in your head. Use your targets if you want to.</p>
+  ${m?orbit():""}`,
+  m?`<p class="hint">Tap Done when you're done.</p>${btn("Done",`data-go="${st.returned?"close":"callstart"}"`)}${btn("Let this one go",'data-act="warmstop"',"quiet")}`
+   :`${btn("Talk",'data-act="warmrec"')}${st.returned?"":btn("Skip to the call",'data-go="callstart"',"quiet")}`);};
+
+S["short"]=()=>{const m=st.warmRec;return scr(top({close:1,step:50}),`
+  <p class="lab">One minute</p>${H("One line. Say it twice.")}
+  <p class="spoken" style="margin-top:1.1rem">Daniel, with one L.</p>
+  <p class="muted small">However it comes out, you're done after that.</p>${m?orbit():""}`,
+  m?`<p class="hint">Tap Done when you're done.</p>${btn("Done",'data-act="finishsession"')}`:btn("Talk",'data-act="warmrec"'));};
+
+S["soon"]=()=>{const m=st.warmRec;return scr(top({close:1}),`
+  <p class="lab">Two minutes before</p>${H("What's coming up?")}
+  <div class="chips">${["A phone call","Saying my name","A meeting","Something else"].map(c=>chip("soon",c,c)).join("")}</div>
+  <p class="fl">Your first line</p><input class="field" data-bind="soonLine" aria-label="Your first line" value="${esc(st.soonLine||"Hi, this is Daniel, calling about my refill.")}">
+  <p class="lede"><b>It counts if you say it.</b> Say the line out loud a couple of times, then go.</p>${m?orbit():""}`,
+  m?`<p class="hint">Tap Done when you're done.</p>${btn("Done",'data-act="soondone"')}`:btn("Talk",'data-act="warmrec"')+btn("I can't say it out loud here",'data-act="soondone"',"quiet"));};
+
+S["callstart"]=()=>scr(top({close:1,step:38}),`
+  <p class="lab">Rehearsal</p>${H("Call the pharmacy.")}
+  <p class="lede">Find out if your refill is ready. Ana will need your name and date of birth.</p>
+  <p class="fl">Who picks up?</p>
+  <div class="opts" style="margin-top:.2rem">
+   ${["Patient","Ordinary","Brisk"].map((l,i)=>`<button type="button" class="opt" data-act="listener" data-v="${l}" aria-pressed="${listener===l}"><span class="tx"><b>${l}</b><span>${["Warm, unhurried replies","Like most people on a normal day","Short replies. May ask you to repeat something."][i]}</span></span><span class="ck">${I.ck}</span></button>`).join("")}
+  </div>
+  <p class="small muted">Whoever picks up, nobody speaks until your turn is over.</p>`,
+  `<button type="button" class="link" data-act="voicetoggle" style="justify-content:center">${st.voiceOff?"Voice is off. Words only.":"Voice is on. Tap for words only."}</button>`+btn("Start the call",'data-act="callgo"'));
+
+S["call"]=()=>{const p=T.phase,L=lines();
+  const shown=(p==="speaking"&&T.pending!=null)?L[T.pending]:L[T.i];
+  return scr(top({close:1,step:38+(T.i/(L.length-1))*38}),`
+   <p class="lab">Riverside Pharmacy</p>
+   <p class="who">Ana</p>
+   ${p==="thinking"?'<p class="spoken"><span class="dots" role="img" aria-label="Ana is replying"><i></i><i></i><i></i></span></p>':`<p class="spoken" ${p==="speaking"?'aria-live="polite"':""}>${shown}</p>`}
+   ${p==="listening"?orbit():""}
+   ${p==="over"?'<p class="muted" style="margin-top:1rem">Call finished.</p>':""}`,turnFoot());};
+
+S["rate"]=()=>scr(top({back:false,step:84}),`${H("How was that, to you?")}
+  <p class="lede">Your read comes first.</p>
+  <p class="fl">Did you say what you meant to say?</p>
+  <div class="opts" style="margin-top:.2rem">${opt("said","yes","Yes")}${opt("said","most","Mostly")}${opt("said","swap","I changed or skipped a word")}</div>
+  <p class="fl">Did it still sound like you?</p>
+  <div class="chips">${chip("self","yes","Yes")}${chip("self","part","Partly")}${chip("self","no","Not really")}</div>`,
+  btn("That's my read",'data-act="afterrate" '+needs("said,self")));
+
+S["review"]=()=>scr(top({back:false,step:92}),`${H("One thing.")}
+  <p class="spoken" style="margin-top:.8rem">You gave your full name when Ana asked, and you kept “date of birth” as it was. That's the part of a call you told me you tend to reword.</p>
+  <p class="lede">Tomorrow's lines stay on d and k at the start of a sentence.</p>
+  <button type="button" class="link" data-go="review-detail">See what I noticed</button>
+  <p class="small muted">These notes come less often as the weeks go on. You can ask for them any time.</p>`,
+  btn("Finish",'data-go="close"'));
+
+S["review-quiet"]=()=>scr(top({back:false,step:92}),`<div style="padding-top:1.5rem">${H("No notes today.")}
+  <p class="lede">Your read is the one that counts. Notes come every few sessions now, because you'll keep more if you judge it yourself.</p>
+  <button type="button" class="link" data-go="review">Show me anyway</button></div>`,btn("Finish",'data-go="close"'));
+
+S["review-rough"]=()=>scr(top({back:false,step:92}),`<div style="padding-top:1.5rem">${H("Sounds like that one was hard.")}
+  <p class="lede">You don't need my notes on top of it. They'll be here if you want them later.</p>
+  <button type="button" class="link" data-go="review-detail">See them anyway</button></div>`,btn("Finish",'data-go="close"'));
+
+S["review-detail"]=()=>scr(top({}),`${H("What I noticed.")}
+  <p class="lede">These are guesses from words and timing. I can't feel tension, and I can't tell if you swapped a word. You're the better judge, so correct me.</p>
+  <div class="block"><p class="said">A long pause before “Daniel”</p>
+   <p class="small muted" style="margin:.1rem 0 .5rem">Probably a block. Could have been thinking.</p>
+   <div class="chips" style="margin:0">${chip("c1","b","It was a block")}${chip("c1","t","I was thinking")}${chip("c1","n","Not sure")}</div></div>
+  <div class="block"><p class="said">“date” held a little longer</p>
+   <p class="small muted" style="margin:.1rem 0 .5rem">At the start of a phrase, like last week.</p>
+   <div class="chips" style="margin:0">${chip("c2","r","Sounds right")}${chip("c2","w","That's wrong")}</div></div>
+  <details><summary>What I heard</summary>
+   <p>It's Daniel Reyes. May ninth, ninety five.</p>
+   <button type="button" class="link" data-go="state-misread">That's not what I said</button></details>`,btn("Back to notes",'data-act="back"',"sec"));
+
+S["close"]=()=>{return scr(top({back:false,step:100}),`<div style="padding-top:1.5rem">${H("That's it for today.")}
+  <p class="lede">More later beats more now.</p>
+  <div class="real"><p class="lab">Still to come</p><h2>Give your real name at the coffee counter</h2><p class="small muted" style="margin:.2rem 0 0">Thursday, after the train</p></div></div>`,
+  btn("Done",'data-act="finishsession"'));};
+
+/* ----- no voice ----- */
+S["nv-1"]=()=>scr(top({close:1,step:33}),`<p class="lab">No-voice session</p>${H("Mouth these. No sound.")}
+  <p class="lede">Feel where the first sound starts.</p>
+  <ul class="lines"><li>Could you check if my card went through?</li><li>Daniel, with one L.</li><li>Can I get a dark roast to go?</li></ul>`,
+  btn("Next",'data-go="nv-2"'));
+S["nv-2"]=()=>scr(top({step:66}),`<p class="lab">Run it through</p>${H("Picture Thursday at the counter.")}
+  <p class="lede">They ask for a name. Go through it in your head, start to end, with the words you mean to say.</p>
+  <p class="block small muted">This keeps the habit going. It doesn't replace saying it out loud, and that's fine for today.</p>`,btn("Next",'data-go="nv-3"'));
+S["nv-3"]=()=>scr(top({step:100}),`<p class="lab">From your notes</p>${H("Read this once.")}
+  <p class="spoken" style="margin-top:1rem">“${esc(st.keep[0].q)}”</p><p class="muted small">You wrote this on ${st.keep[0].d}.</p>`,
+  btn("Done. That counts.",'data-act="finishsession"'));
+
+/* ----- ladder ----- */
+S["ladder"]=()=>scr(top({back:false,right:`<button type="button" class="link" data-go="ladder-edit">Move</button>`}),`
+  ${H("Your ladder.")}<p class="lede">Hardest at the top. I'll mix these out of order on purpose, because that holds up better than one step at a time. Pick any rung, any time.</p>
+  <ul class="rows">${st.ladder.map(r=>`<li><button type="button" class="row" data-act="rung" data-v="${r.id}"><span class="tx"><b>${r.t}</b><span>${r.s}${r.av?" · I avoid this":""}</span></span>${r.now?'<span class="tag w">Now</span>':""}${I.chev}</button></li>`).join("")}</ul>
+  <button type="button" class="link" data-toast="In the real app this opens a blank rung to name.">Add my own</button>`,"","withtabs");
+
+S["ladder-empty"]=()=>scr(top({back:false}),`<div style="padding-top:1rem">${H("Nothing on your ladder yet.")}
+  <p class="lede">Pick a few things you'd like to say more often, or that you get out of. Order doesn't matter yet.</p>
+  <div class="chips">${["Ordering what I want","Phone calls","Saying my name","Speaking up at work"].map(c=>chip("seed",c,c,1)).join("")}</div></div>`,
+  btn("Add these",'data-act="fillladder" '+needs("seed"))+btn("Write my own",'data-toast="In the real app this opens a blank rung to name."',"quiet"),"withtabs");
+
+S["ladder-edit"]=()=>scr(top({}),`${H("Move anything.")}<p class="lede">Your order wins. I'll work with it.</p>
+  <ul class="rows">${st.ladder.map((r,i)=>`<li><div class="row"><span class="tx"><b>${r.t}</b></span><span class="moves"><button type="button" data-act="mv" data-v="${i},-1" aria-label="Move ${esc(r.t)} up" ${i===0?"disabled":""}>${I.up}</button><button type="button" data-act="mv" data-v="${i},1" aria-label="Move ${esc(r.t)} down" ${i===st.ladder.length-1?"disabled":""}>${I.dn}</button></span></div></li>`).join("")}</ul>`,
+  btn("Done",'data-act="back"'));
+
+S["rung"]=()=>{const r=st.ladder.find(x=>x.id===st.rung)||st.ladder[5];return scr(top({}),`
+  <p class="lab">${r.s}</p>${H(r.t+".")}
+  ${r.id==="name"?`<p class="lede">You said you usually give another name at the counter because it's easier. That's common, and it's why this one's on here.</p>
+   <ul class="keep"><li><q>She typed it and moved on.</q><span class="small muted">Oct 28, coffee counter</span></li></ul>`
+   :`<p class="lede">Nothing here yet. Set it up when you want it.</p>`}`,
+  btn("Set this up",'data-go="ch-1"')+btn("Rehearse it first",'data-go="callstart"',"sec"));};
+
+/* ----- challenge ----- */
+S["ch-1"]=()=>scr(top({step:25}),`${H("What's the real thing?")}<p class="lede">Small and specific beats big and vague.</p>
+  <label class="fl" for="ch-what">What I'll do</label><textarea id="ch-what" class="field" rows="2" data-bind="chWhat">${esc(st.chWhat||"When they ask for a name, say Daniel.")}</textarea>
+  <label class="fl" for="ch-where">Where</label><input id="ch-where" class="field" data-bind="chWhere" value="${esc(st.chWhere||"The coffee counter near work")}">
+  <label class="fl" for="ch-when">After I</label><input id="ch-when" class="field" data-bind="chWhen" value="${esc(st.chWhen||"get off the train on Thursday")}">`,
+  btn("Next",'data-go="ch-2"'));
+S["ch-2"]=()=>scr(top({step:50}),`${H("What do you expect the other person to do?")}
+  <p class="lede">Not how you'll feel. What will actually happen?</p>
+  <div class="opts">${opt("pr","They'll ask me to repeat it","They'll ask me to repeat it")}${opt("pr","They'll finish it for me","They'll finish it for me")}${opt("pr","They'll look impatient","They'll look impatient")}${opt("pr","They'll laugh or stare","They'll laugh or stare")}${opt("pr","The line behind me will get annoyed","The line behind me will get annoyed")}</div>
+  <label class="fl" for="pr-own">Or in your words</label><input id="pr-own" class="field" data-bind="prOwn" value="${esc(st.prOwn||"")}">
+  <p class="fl">How sure are you?</p><div class="chips">${chip("sure","Probably not","Probably not")}${chip("sure","Could go either way","Either way")}${chip("sure","Almost certain","Almost certain")}</div>`,
+  btn("Next",'data-go="ch-3" '+needs("sure")));
+S["ch-3"]=()=>scr(top({step:75}),`${H("How do you want to say it?")}<p class="lede">All of these count.</p>
+  <div class="opts">${opt("how","targets","With my targets","Full breath, gentle onset, whatever you use")}${opt("how","open","Stuttering on purpose","Easy and out in the open")}${opt("how","whatever","However it comes out")}${opt("how","tell","Tell them first","“I ${vb()}, so it may take me a moment.”")}</div>`,
+  btn("Next",'data-go="ch-4" '+needs("how")));
+S["ch-4"]=()=>{st.pred_=st.prOwn||st.pick.pr||"They'll ask me to repeat it";return scr(top({step:100}),`${H("It's set.")}
+  <div class="block"><p class="lab">After I ${esc(st.chWhen||"get off the train on Thursday")}</p><p class="said">${esc(st.chWhat||"When they ask for a name, say Daniel.")}</p></div>
+  <p class="lede"><b>This counts if you say it.</b> How it comes out doesn't change that.</p>
+  <p class="muted small">I'll ask how it went on Thursday afternoon. Your prediction stays here until then.</p>`,
+  btn("Done",'data-act="settoday"')+btn("Rehearse it first",'data-go="callstart"',"quiet"));};
+
+/* ----- report back ----- */
+const pred=()=>st.pred_||"They'll ask me to repeat it, and the line behind me will get annoyed.";
+S["rp-1"]=()=>scr(top({close:1,step:20}),`<p class="lab">Thursday, coffee counter</p>${H("Did you go?")}
+  <div class="opts">${opt("went","yes","Yes")}${opt("went","part","I started, then changed it")}${opt("went","no","Not this time")}</div>`,
+  btn("Next",'data-act="rp1" '+needs("went")));
+S["rp-2"]=()=>scr(top({step:45}),`<p class="lab">You expected</p><p class="said">${esc(pred())}</p>
+  <p style="margin-top:1.2rem"></p>${H("What happened?")}
+  <div class="opts">${opt("hap","no","That didn't happen")}${opt("hap","some","Some of it happened")}${opt("hap","fine","It happened, and I handled it")}${opt("hap","hard","It happened, and it was hard")}</div>`,
+  btn("Next",'data-act="rp2" '+needs("hap")));
+S["rp-3"]=()=>scr(top({step:70}),`${H("Did you say what you meant to say?")}
+  <p class="lede">I can't see this part. Only you know.</p>
+  <div class="opts">${opt("meant","yes","Yes, the words I meant")}${opt("meant","swap","I changed a word")}${opt("meant","other","Someone else said it for me")}</div>`,
+  btn("Next",'data-go="rp-4" '+needs("meant")));
+S["rp-4"]=()=>scr(top({step:90}),`${H("Anything worth keeping?")}<p class="lede">One line, for a day when you need it.</p>
+  <textarea class="field" rows="3" data-bind="keepNew" aria-label="One line to keep" style="margin-top:1rem">${esc(st.keepNew||"She asked me to spell it. I spelled it. That was all.")}</textarea>`,
+  btn("Keep it",'data-act="rpdone"')+btn("Nothing today",'data-act="rpdone-skip"',"quiet"));
+S["rp-done"]=()=>scr(top({back:false,step:100}),`<div style="padding-top:.6rem">${H("Logged.")}
+  <div class="block"><p class="lab">You expected</p><p class="said">${esc(pred())}</p>
+  <p class="lab" style="margin-top:.7rem">What happened</p><p class="said">${({no:"It didn't happen.",some:"Some of it happened.",fine:"It happened, and you handled it.",hard:"It happened, and it was hard."})[st.pick.hap]||"It didn't happen."}</p></div>
+  <p class="lede">${st.better} of the ${st.pred} you've predicted went better than you expected.</p>
+  <p class="fl">What next?</p>
+  <div class="opts" style="margin-top:.2rem">${opt("nx","same","Same thing, different place","Works better than repeating the same counter")}${opt("nx","new","Something else on the ladder")}${opt("nx","later","Decide at check-in")}</div></div>`,
+  btn("Done",'data-act="rpexit" '+needs("nx")));
+S["rp-hard"]=()=>scr(top({back:false}),`<div style="padding-top:.6rem">${H("That sounds hard.")}
+  <p class="lede">You went, and it counts.</p>
+  <p class="fl">What happened?</p>
+  <div class="opts" style="margin-top:.2rem">${opt("hd","block","I got stuck for a long time")}${opt("hd","unkind","Someone was unkind")}${opt("hd","else","Something else")}</div>
+  ${st.pick.hd==="unkind"?'<p class="spoken">That\'s on them.</p>':""}
+  </div>`,btn("Talk about it",'data-go="talk"',"sec")+btn("Leave it here",'data-act="hardexit"'));
+S["rp-no"]=()=>scr(top({step:50}),`${H("What got in the way?")}<p class="lede">This is useful to know. It goes in the plan, not on a record.</p>
+  <div class="opts">${opt("nw","nochance","The chance never came up")}${opt("nw","backed","I backed out")}${opt("nw","forgot","I forgot")}${opt("nw","private","Rather not say")}</div>`,
+  btn("Next",'data-go="rp-no2" '+needs("nw")));
+S["rp-no2"]=()=>scr(top({step:80}),`${H(st.pick.nw==="backed"?"Backing out tells me the step was the wrong size.":"Okay. What now?")}
+  <div class="opts">${opt("nn","small","Make it smaller","Say your name to the barista you already know")}${opt("nn","again","Same thing, another day")}${opt("nn","rehearse","Rehearse it first")}${opt("nn","drop","Drop it for now")}</div>`,
+  btn("Done",'data-act="noexit" '+needs("nn")));
+
+/* ----- talk ----- */
+S["talk"]=()=>{ if(!T||T.kind!=="talk"){T=newT(TALK,2);T.kind="talk"}
+  const p=T.phase,seq=[];
+  for(let i=0;i<=T.i;i++){seq.push(`<p class="msg">${TALK[i]}</p>`);if(i<T.i)seq.push(`<details class="you"><summary style="justify-content:flex-end;min-height:32px">You</summary><span class="heard">${esc(T.heard[i]||["It's been a long week, honestly.","Work, mostly.","It's a whole story."][i%3])}</span></details>`)}
+  if(p==="speaking"&&T.pending!=null)seq.push(`<details class="you"><summary style="justify-content:flex-end;min-height:32px">You</summary></details><p class="msg" aria-live="polite">${TALK[T.pending]}</p>`);
+  if(p==="thinking")seq.push('<p class="msg"><span class="dots" role="img" aria-label="Replying"><i></i><i></i><i></i></span></p>');
+  return scr(top({back:false,right:`<button type="button" class="link" data-act="voicetoggle">${st.voiceOff?"Words only":"Voice on"}</button>`}),`
+   <p class="lab">Talk. No notes, nothing reviewed.</p>
+   <div class="msgs" style="margin-top:.8rem">${seq.join("")}</div>${p==="listening"?orbit():""}`,turnFoot(),"withtabs");};
+
+/* ----- progress ----- */
+const WK=["Aug 24","Aug 31","Sep 7","Sep 14","Sep 21","Sep 28","Oct 5","Oct 12","Oct 19","Oct 26","Nov 2"];
+const HB=[7,6,6,5,6,4,5,4,3,4,3], SV=[4,4,3,3,5,4,4,3,3,4,3];
+function chart(id,vals,title){
+  const w=300,h=92,l=16,r=10,t=8,b=20,x=i=>l+i*(w-l-r)/(vals.length-1),y=v=>t+(9-v)*(h-t-b)/9;
+  const d=vals.map((v,i)=>(i?"L":"M")+x(i).toFixed(1)+" "+y(v).toFixed(1)).join(" ");
+  const hits=vals.map((v,i)=>`<rect class="hit" x="${(x(i)-14).toFixed(1)}" y="0" width="28" height="${h}" data-chart="${id}" data-i="${i}" tabindex="0" role="img" aria-label="Week of ${WK[i]}: ${v}"></rect>`).join("");
+  const last=vals.length-1;
+  return `<div class="chart"><svg viewBox="0 0 ${w} ${h}" role="img" aria-label="${title}. From ${vals[0]} in the week of ${WK[0]} to ${vals[last]} in the week of ${WK[last]}.">
+   <line class="grid" x1="${l}" x2="${w-r}" y1="${y(0)}" y2="${y(0)}"/><line class="grid" x1="${l}" x2="${w-r}" y1="${y(9)}" y2="${y(9)}"/>
+   <text class="ax" x="0" y="${y(9)+4}">9</text><text class="ax" x="0" y="${y(0)+4}">0</text>
+   <text class="ax" x="${l}" y="${h-4}">${WK[0]}</text><text class="ax" x="${w-r}" y="${h-4}" text-anchor="end">${WK[last]}</text>
+   <path class="ln" d="${d}"/><circle class="pt" cx="${x(last)}" cy="${y(vals[last])}" r="5"/>
+   <line id="cur-${id}" class="cur" x1="0" x2="0" y1="${t}" y2="${h-b}" visibility="hidden"/>${hits}</svg>
+   <p class="readout" id="read-${id}">Last week: ${vals[last]}</p></div>`;
+}
+S["progress"]=()=>scr(top({back:false,right:gear}),`
+  ${H("What you've done.")}
+  <div class="stat"><span class="big">${st.real}</span><span class="tx">real things tried since August</span></div>
+  <div class="stat"><span class="big">${st.better}<span class="muted" style="font-size:1.1rem"> of ${st.pred}</span></span><span class="tx">went better than you predicted</span></div>
+  <div class="stat"><span class="big">${st.backs}</span><span class="tx">times you came back after a gap</span></div>
+  <h2 style="margin-top:1.5rem">Things that turned out different</h2>
+  <ul class="keep">${st.keep.map(k=>`<li><q>${esc(k.q)}</q><span class="small muted">${k.d}</span></li>`).join("")}</ul>
+  <h2 style="margin-top:1.5rem">How much you held back</h2>
+  <p class="small muted" style="margin:.2rem 0">Your own weekly number. It moves around, and that's normal.</p>
+  ${chart("hb",HB,"How much you held back, weekly, 0 to 9")}
+  <details><summary>How your ${W()} felt, week by week</summary>
+   ${chart("sv",SV,"How much you stuttered, weekly, 0 to 9")}
+   <table><thead><tr><th>Week of</th><th class="num">Held back</th><th class="num">${W()==="your speech"?"Speech":W()[0].toUpperCase()+W().slice(1)}</th></tr></thead><tbody>${WK.map((w,i)=>`<tr><td>${w}</td><td class="num">${HB[i]}</td><td class="num">${SV[i]}</td></tr>`).join("")}</tbody></table>
+  </details>
+  <ul class="rows" style="margin-top:.8rem"><li><button type="button" class="row" data-go="pattern"><span class="tx"><b>How it tends to go for you</b><span>Where it shows up, as best I can tell</span></span>${I.chev}</button></li>
+  <li><button type="button" class="row" data-go="slp"><span class="tx"><b>A page for your SLP</b><span>One page you choose to share</span></span>${I.chev}</button></li></ul>`,"","withtabs");
+
+S["pattern"]=()=>scr(top({}),`${H("How it tends to go for you.")}
+  <p class="lede">Built from your sessions and what you tell me. Tell me if something's off.</p>
+  <div class="block"><p class="said">Phone calls and giving your name are harder than sessions alone.</p><div class="chips">${chip("p1","y","Sounds right")}${chip("p1","n","Not really")}</div></div>
+  <div class="block"><p class="said">It shows up most at the start of a sentence, on d and k words.</p><div class="chips">${chip("p2","y","Sounds right")}${chip("p2","n","Not really")}</div></div>
+  <div class="block"><p class="said">You've told me you change words at counters, and less so with people you know.</p><div class="chips">${chip("p3","y","Sounds right")}${chip("p3","n","Not really")}</div></div>
+  <h2 style="margin-top:1.3rem">What I can't see</h2>
+  <p class="muted">Tension. Words you swapped before they came out. How a conversation felt. Those only come from you.</p>`,"");
+
+S["pattern-early"]=()=>scr(top({}),`<div style="padding-top:1rem">${H("Too early to say.")}
+  <p class="lede">I've heard you four times. Around ten sessions from now I'll have something honest to show you. Guessing sooner would mostly be noise.</p></div>`,"");
+
+S["slp"]=()=>scr(top({}),`${H("A page for your SLP.")}<p class="lede">Nothing goes anywhere unless you send it. Check what's included.</p>
+  <div class="opts">${opt("slp","rungs","Ladder and what you've tried",null,1)}${opt("slp","nums","Your weekly numbers",null,1)}${opt("slp","pat","Your pattern",null,1)}${opt("slp","keep","Lines you kept",null,1)}</div>`,
+  btn("Make the page",'data-toast="In the real app this opens the share sheet with a one-page PDF."'));
+
+/* ----- check-in ----- */
+S["ci-1"]=()=>scr(top({close:1,step:20}),`<p class="lab">Sunday check-in</p>${H("Your week.")}
+  <div class="stat"><span class="big">3</span><span class="tx">days practiced. You said 4.</span></div>
+  <div class="stat"><span class="big">1</span><span class="tx">real thing. You said 1.</span></div>
+  <p class="lede">Was 4 the right number for this week?</p>
+  <div class="opts">${opt("rn","keep","Keep it at 4")}${opt("rn","lower","Try 3 for a while")}${opt("rn","odd","It was an odd week")}</div>`,
+  btn("Next",'data-go="ci-2" '+needs("rn")));
+S["ci-2"]=()=>scr(top({step:45}),`${H("Two numbers.")}
+  <p class="fl">How much did you hold back from saying things?</p>${scale("hb","0 not at all","9 a lot")}
+  <p class="fl" style="margin-top:1.3rem">How much did you ${st.word==="none"?"get stuck":st.word}, overall?</p>${scale("sv","0 not at all","9 as severe as it gets")}`,
+  btn("Next",'data-go="ci-3" '+needs("hb,sv")));
+S["ci-3"]=()=>scr(top({step:65}),`${H("Was there anything you didn't say?")}
+  <p class="lede">I can't hear what didn't get said.</p>
+  <div class="chips">${["A word I changed","A call I put off","A question I kept to myself","Something I let someone else say"].map(c=>chip("held",c,c,1)).join("")}</div>
+  <textarea class="field" rows="2" data-bind="heldNote" aria-label="Anything else" placeholder="Anything else. Optional."></textarea>`,btn("Next",'data-go="ci-4"'));
+S["ci-4"]=()=>{const hb=+(st.pick.hb??3);const sug=hb>=7?"ease":"stretch";return scr(top({step:82}),`${H("Next week.")}
+  <p class="lede">${sug==="stretch"?"Your last few real things went better than you predicted, so I'd push a little. Your call.":"It sounds like a heavy week. I'd keep it lighter, and keep one real thing on. Your call."}</p>
+  <div class="opts">
+   ${opt("pl","stretch","Stretch"+(sug==="stretch"?" (my pick)":""),"A real phone call, no script")}
+   ${opt("pl","hold","Hold","Same days, same size, a different place")}
+   ${opt("pl","ease","Ease"+(sug==="ease"?" (my pick)":""),"Shorter sessions and an easier rung for a week")}
+  </div>`,btn("Next",'data-go="ci-5" '+needs("pl")));};
+S["ci-5"]=()=>scr(top({step:100}),`${H("Send Sam a line?")}
+  <p class="lede">Only you send this, and only if you want to. Sam never sees numbers.</p>
+  <textarea class="field" rows="3" data-bind="samLine" aria-label="Your line to Sam" style="margin-top:1rem">${esc(st.samLine||"3 days this week, and I gave my real name at the counter. Next: a real phone call.")}</textarea>`,
+  btn("Share",'data-toast="In the real app this opens your phone\'s share sheet." data-go="ci-done"')+btn("Not this week",'data-go="ci-done"',"quiet"));
+S["ci-done"]=()=>scr(top({back:false}),`<div style="padding-top:1.5rem">${H("That's the week.")}
+  <p class="lede">Your plan for next week is ready. See you at the coffee.</p>
+  <p class="muted small">You could move check-ins to every two weeks once you've had a steady stretch. It stays weekly for now.</p></div>`,btn("Done",'data-act="home"'));
+
+/* ----- return ----- */
+S["ret-0"]=()=>scr("",`<div style="padding-top:5rem"><p class="lab">Sunday, 9:12 a.m.</p>
+  <div class="lock"><small>Onset</small>Your check-in's ready, whether or not there's anything in it.</div>
+  <p class="muted small" style="margin-top:1rem">Sample: day 12, a week after the last session. This message never counts days and never says the person has been away.</p></div>`,btn("Open it",'data-go="ret-1"'));
+S["ret-1"]=()=>scr(top({back:false}),`<div style="padding-top:1.6rem">${H("Hi, Daniel.")}
+  <p class="lede">Your ladder and your notes are as you left them. There's nothing to catch up on.</p></div>`,
+  btn("Tell me how it's been",'data-go="ret-2"')+btn("Go straight to two minutes",'data-act="retstart"',"sec"));
+S["ret-2"]=()=>scr(top({}),`${H("What's been going on?")}
+  <div class="opts">${opt("why","busy","Life got busy")}${opt("why","fine","I felt fine and didn't need it")}${opt("why","hard","Speech got harder")}${opt("why","avoid","I was avoiding this")}${opt("why","skip","Rather not say")}</div>`,
+  btn("Next",'data-go="ret-3" '+needs("why")));
+const retSay={
+ busy:["Makes sense.","Practice is the first thing a full week pushes out. We'll keep it small until there's room."],
+ fine:["That's good to hear.","It's also how practice usually stops, for almost everyone. We'll keep it small so it stays easy to keep."],
+ hard:["That happens.","It moves up and down for nearly everyone who does this, and it isn't back to the start. If you want, we can do a two-week tune-up."],
+ avoid:["Thanks for saying so.","Coming back to something you were avoiding is the same skill as everything else on your ladder."],
+ skip:["Okay.","No need to say."]
+};
+S["ret-3"]=()=>{const r=retSay[st.pick.why]||retSay.skip;return scr(top({}),`${H(r[0])}<p class="lede">${r[1]}</p>
+  <div class="block" style="margin-top:1.3rem"><p class="lab">You wrote this for today</p><p class="said">${esc(st.note)}</p></div>
+  ${st.pick.why==="hard"?`<p class="fl">Want the tune-up?</p><div class="opts" style="margin-top:.2rem">${opt("tune","y","Yes, two weeks of short daily sessions")}${opt("tune","n","No, regular plan")}</div>`:""}`,
+  btn("Next",'data-go="ret-4"'));};
+S["ret-4"]=()=>scr(top({}),`${H("Here's what I changed.")}
+  <ul class="rows">
+   <li><div class="row"><span class="tx"><b>Your next three sessions are two minutes</b><span>They grow back on their own, or stay short if you want.</span></span></div></li>
+   <li><div class="row"><span class="tx"><b>The coffee counter is still yours</b><span>It waits until you want it. No due date.</span></span></div></li>
+   <li><div class="row"><span class="tx"><b>Nothing else moved</b><span>Your ladder is exactly where you left it.</span></span></div></li>
+   <li><div class="row"><span class="tx"><b>This counts as your check-in</b><span>And it's the ${["","first","second","third","fourth","fifth","sixth"][st.backs+1]||"latest"} time you've come back.</span></span></div></li>
+  </ul>`,btn("Start two minutes",'data-act="retstart"')+btn("Not today",'data-act="retlater"',"quiet"));
+
+/* ----- settings ----- */
+S["settings"]=()=>scr(top({}),`${H("Settings.")}
+  <p class="fl">Notes after practice</p>
+  <div class="chips">${["Often","Sometimes","Only when I ask"].map(n=>`<button type="button" class="chip" data-act="notes" data-v="${n}" aria-pressed="${st.notes===n}">${n}</button>`).join("")}</div>
+  <div class="opts"><button type="button" class="opt" data-act="offrecord" aria-pressed="${st.offRecord}"><span class="tx"><b>Off the record</b><span>Practice with no review. Nothing goes into your pattern.</span></span><span class="ck">${I.ck}</span></button></div>
+  <ul class="rows">
+   <li><button type="button" class="row" data-go="fr-6"><span class="tx"><b>Your practice agreement</b><span>After I ${esc(st.cue)}, ${(st.pick.days||st.days)} days a week</span></span>${I.chev}</button></li>
+   <li><button type="button" class="row" data-toast="This edits what your lock screen says, the time, and quiet hours."><span class="tx"><b>Reminders</b><span>7:40. “Coffee, then five minutes.”</span></span>${I.chev}</button></li>
+   <li><button type="button" class="row" data-toast="Change or remove your person here."><span class="tx"><b>Your person</b><span>Sam. A line a week, sent by you.</span></span>${I.chev}</button></li>
+   <li><button type="button" class="row" data-go="data"><span class="tx"><b>What's stored</b><span>And how to erase it</span></span>${I.chev}</button></li>
+  </ul>
+  <p class="fl">Appearance</p><div class="chips">${[["","Match phone"],["light","Light"],["dark","Dark"]].map(([v,l])=>`<button type="button" class="chip" data-act="theme" data-v="${v}" aria-pressed="${st.theme===v}">${l}</button>`).join("")}</div>
+  <p class="fl">Motion</p><div class="chips">${[["","Match phone"],["reduce","Reduced"]].map(([v,l])=>`<button type="button" class="chip" data-act="motion" data-v="${v}" aria-pressed="${st.motion===v}">${l}</button>`).join("")}</div>`,"");
+S["data"]=()=>scr(top({}),`${H("What's stored.")}
+  <ul class="rows">
+   <li><div class="row"><span class="tx"><b>Audio</b><span>Not kept. Turned into text, then deleted.</span></span></div></li>
+   <li><div class="row"><span class="tx"><b>Who else sees your words</b><span>The text goes to Anthropic's Claude to write replies and notes. Nobody else.</span></span></div></li>
+   <li><div class="row"><span class="tx"><b>Practice words and timing</b><span>Kept, so I can learn your pattern. Never from Talk or off-the-record practice.</span></span></div></li>
+   <li><div class="row"><span class="tx"><b>Your notes, ladder, and numbers</b><span>Kept until you erase them.</span></span></div></li>
+   <li><div class="row"><span class="tx"><b>Ads and data sales</b><span>None, ever.</span></span></div></li>
+  </ul>`,btn("Download my data",'data-toast="In the real app this saves a file you can read."',"sec")+btn("Erase everything",'data-sheet="erase"',"quiet"));
+
+/* ----- edge states ----- */
+S["state-mic"]=()=>scr(top({close:1}),`<div style="padding-top:1rem"><div class="block sys"><p class="lab">Microphone</p><p style="margin:.2rem 0 0">The microphone is off for Onset.</p></div>
+  ${H("You can still practice today.")}
+  <p class="lede">Turn it on in your phone's settings, under Onset. Or do a no-voice session. It counts the same.</p></div>`,
+  btn("No-voice session",'data-go="nv-1"')+btn("How to turn it on",'data-toast="Opens the phone\'s settings for this app."',"sec"));
+S["state-nohear"]=()=>scr(top({close:1}),`<div style="padding-top:1rem">${H("I couldn't turn that one into words.")}
+  <p class="lede">That's a limit of the software, not anything about how you spoke. You still did the practice, so it counts.</p></div>`,
+  btn("Keep going",'data-go="rate"')+btn("Try that part again",'data-go="callstart"',"sec"));
+S["state-offline"]=()=>scr(top({close:1}),`<div style="padding-top:1rem"><div class="block sys"><p class="lab">No connection</p><p style="margin:.2rem 0 0">I can't reach the service right now.</p></div>
+  ${H("Your practice still counts.")}
+  <p class="lede">Lines and no-voice sessions work without a connection. Rehearsals need one. Anything you did will sync later.</p></div>`,
+  btn("Do the lines",'data-go="warm"')+btn("Try again",'data-toast="Still offline."',"sec"));
+S["state-misread"]=()=>scr(top({}),`${H("Sorry. Here's what the software got.")}
+  <p class="lede">It often gets long pauses and repeated sounds wrong. That's the software.</p>
+  <div class="block"><p class="lab">What I heard</p><p style="margin:.2rem 0 0">It's <span class="muted">(couldn't make this part out)</span> Reyes. May ninth, ninety five.</p></div>
+  <label class="fl" for="fixit">What you said (optional)</label><input id="fixit" class="field" value="It's Daniel Reyes, May ninth, ninety-five.">
+  <p class="small muted">I'll ignore this turn when I learn your pattern.</p>`,btn("Save",'data-act="back"'));
+S["progress-empty"]=()=>scr(top({back:false,right:gear}),`<div style="padding-top:1rem">${H("Nothing here yet.")}<p class="lede">This fills up with things you try out in the world, not with scores.</p></div>
+  <div class="real"><p class="lab">A place to start</p><h2>Say hello first to a neighbor</h2>${btn("Set it up",'data-go="ch-1"')}</div>`,"","withtabs");
+
+/* ----- sheets ----- */
+const SH={};
+SH.why=()=>`<h2>Why this plan</h2>
+  <p>Phone calls and your name are the hardest places on your ladder right now, and the last real call went better than you predicted.</p>
+  <p>The lines use d and k at the start of a sentence, because that's where it's been showing up in your sessions.</p>
+  <div class="opts"><button type="button" class="btn sec" data-act="swap">Swap the call for something else</button><button type="button" class="btn sec" data-act="shorten">Make it two minutes</button></div>
+  ${btn("Keep it",'data-close')}`;
+SH.rough=()=>`<h2>Rough day?</h2><p>Pick what fits. None of these go on any record as a bad day.</p>
+  <div class="opts">
+   <button type="button" class="btn sec" data-close data-go="short">One minute, out loud</button>
+   <button type="button" class="btn sec" data-close data-go="nv-1">No-voice session</button>
+   <button type="button" class="btn sec" data-close data-go="talk">Talk, no notes</button>
+   <button type="button" class="btn sec" data-close data-toast="Okay. See you tomorrow.">Nothing today</button>
+  </div>`;
+SH.erase=()=>`<h2>Erase everything?</h2><p>Your ladder, notes, numbers, and pattern will be gone from Onset, and I can't bring them back.</p>
+  <div class="opts"><button type="button" class="btn sec" data-close data-toast="In the real app this erases everything.">Erase everything</button></div>${btn("Keep my data",'data-close')}`;
+
+/* ---------- map ---------- */
+const MAP=[
+ ["First run",[["fr-1","Welcome"],["fr-2","Your word"],["fr-3","Background"],["fr-4","Situations"],["fr-5","Your goal"],["fr-6","Practice agreement"],["fr-7","When it slips"],["fr-8","Microphone trust"],["today-first","Day one"]]],
+ ["Today",[["today","Today's plan"],["today-done","Finished for today"],["soon","Something coming up"],["short","One minute (rough day)"]]],
+ ["Practice",[["warm","Warm up"],["callstart","Rehearsal setup"],["held","Still listening (demo)"],["unfinished","I wasn't finished (demo)"],["longblock","A long block (demo)"],["rate","Your read"],["review","Review: one thing"],["review-detail","What I noticed"],["review-quiet","No notes today"],["review-rough","After a rough one"],["nv-1","No-voice session"]]],
+ ["Real world",[["ladder","Ladder"],["ladder-edit","Reorder ladder"],["ladder-empty","Empty ladder"],["ch-1","Set a real thing"],["rp-1","Report back"],["rp-no","Not this time"],["rp-hard","It was hard"]]],
+ ["Progress",[["progress","Progress"],["pattern","Your pattern"],["pattern-early","Too early to say"],["progress-empty","Empty progress"],["slp","Page for an SLP"]]],
+ ["Accountability",[["ci-1","Sunday check-in"],["ret-0","Day 12 message"],["ret-1","Back after a gap"]]],
+ ["Talk",[["talk","Talk"]]],
+ ["When things go wrong",[["state-mic","Mic blocked"],["state-nohear","Couldn't hear"],["state-misread","Misread transcript"],["state-offline","No connection"]]],
+ ["Settings",[["settings","Settings"],["data","What's stored"]]]
+];
+const NOTES={
+ "fr-4":"Avoid is the column that matters. Audio can't see it, so this is the first and best source.",
+ "fr-7":"The relapse conversation happens on a good day, and the person writes the line the app will show them later.",
+ "today":"The headline is the person's own cue. There's no streak, no ring, no count of what's left.",
+ warm:"Nothing during recording reacts to sound. No waveform, no timer, no live transcript.",
+ callstart:"Brisk changes what the listener says after a turn. No listener ever speaks during one.",
+ call:"Nothing here reacts to sound or silence, so a 40-second block looks like this and nothing else. Turn 2 is scripted to stop partway so you can see Still listening. During any reply, try I wasn't finished.",
+ rate:"The person rates first. That's the self-evaluation training the maintenance work points to.",
+ "review-detail":"Every guess can be corrected, and corrections teach the profile.",
+ "ch-2":"The prediction is about the listener, because exposure learning comes from the gap between what was predicted and what happened. There's no reassurance on this screen, on purpose.",
+ "rp-2":"The person sees their prediction in their own words before answering.",
+ "ci-1":"This is the one place plain numbers appear. Said, done, then a question.",
+ "ret-1":"No day count, no 'we missed you', no backlog.",
+ progress:"Counts only go up. The self-rating sits below what the person did.",
+ talk:"Turn 2 here is also scripted to stop partway. Talk never reviews anything and doesn't count as practice."
+};
+function renderMap(el){
+ el.innerHTML=`<h2>Onset prototype</h2><p class="small muted" style="margin:.3rem 0">Sample person: Daniel, 14 weeks after an intensive. No microphone is used.</p>
+  <div class="mapctl" aria-label="Appearance">${[["","Auto"],["light","Light"],["dark","Dark"]].map(([v,l])=>`<button type="button" data-act="theme" data-v="${v}" aria-pressed="${st.theme===v}">${l}</button>`).join("")}<button type="button" data-act="motion" data-v="${st.motion==="reduce"?"":"reduce"}" aria-pressed="${st.motion==="reduce"}">Reduced motion</button><button type="button" data-act="restart">Restart</button></div>
+  <div class="mapnote" id="mapnote">${NOTES[cur]||"Use the screens, or jump from this list."}</div>
+  ${MAP.map(([g,items])=>`<p class="lab mapgroup">${g}</p>${items.map(([id,l])=>`<button type="button" class="maplink" data-jump="${id}" aria-current="${cur===id}">${l}</button>`).join("")}`).join("")}`;
+}
+
+/* ---------- render ---------- */
+const TABROOTS={today:"today",ladder:"ladder",talk:"talk",progress:"progress"};
+const TAB_OF={today:"today","today-done":"today",ladder:"ladder",talk:"talk",progress:"progress","progress-empty":"progress"};
+function render(keepScroll){
+ const y=keepScroll&&$("#scroll")?$("#scroll").scrollTop:0;
+ const view=$("#view");
+ view.innerHTML=(S[cur]||S.today)();
+ if(!keepScroll)view.firstElementChild.classList.add("fade");
+ const scroll=$("#scroll");if(scroll)scroll.scrollTop=y;
+ const tab=(cur==="talk"&&T&&T.phase!=="idle")?null:TAB_OF[cur]; /* a stray thumb on a tab must not end someone's turn */
+ $("#tabs").innerHTML=tab?`<nav class="tabs" aria-label="Main">${[["today","Today",I.today],["ladder","Ladder",I.ladder],["talk","Talk",I.talk],["progress","Progress",I.prog]].map(([id,l,ic])=>`<button type="button" data-tab="${id}" ${tab===id?'aria-current="page"':""}>${ic}<span>${l}</span></button>`).join("")}</nav>`:"";
+ renderMap($("#map"));
+ const live=$("#toast-sr");if(!live){const d=document.createElement("div");d.id="toast-sr";d.className="sr";d.setAttribute("aria-live","polite");$("#device").appendChild(d)}
+ if(!keepScroll){const h=view.querySelector("h1");if(h)h.focus({preventScroll:true})}
+ const m=$("#sheetmap");if(m)renderMap(m);
+}
+function settleTurn(){if(T&&T.pending!=null){T.i=T.pending;T.pending=null}if(T&&["thinking","speaking"].includes(T.phase))T.phase="idle"}
+function go(id,push=true){clearTimers();settleTurn();if(push&&cur!==id)trail.push(cur);cur=id;if(id==="call"&&(!T||T.kind!=="call")){T=newT(CALL,2);T.kind="call"}render()}
+function back(){clearTimers();cur=trail.pop()||"today";render()}
+function jump(id){closeSheet();clearTimers();st.baseRec=false;st.warmRec=false;
+ if(id==="held"){startDemo(1);return}
+ if(id==="unfinished"){startDemo(0);T.phase="speaking";T.pending=1;cur="call";render();later(endSpeak,6000);return}
+ if(id==="longblock"){startDemo(0);T.phase="listening";cur="call";render();return}
+ if(id==="today"||id==="today-done"){st.practiced=id==="today-done"}
+ if(id==="talk"){T=null}
+ trail=[];go(id,false)}
+function startDemo(turn){listener="Patient";T=newT(CALL,2);T.kind="call";T.i=turn;if(turn===1){T.phase="listening";T.held=true}trail=[];cur="call";render()}
+function openSheet(k){closeSheet();const prev=document.activeElement;$("#sheets").innerHTML=`<div class="scrim" data-scrim><div class="sheet" role="dialog" aria-modal="true" aria-label="${k}" tabindex="-1">${SH[k]()}</div></div>`;const s=$(".sheet");s.focus();s._prev=prev;$("#sheets")._prev=prev}
+function closeSheet(){const r=$("#sheets");if(r.firstChild){r.innerHTML="";if(r._prev&&document.contains(r._prev))r._prev.focus()}$("#sheetmap")&&$("#sheetmap").closest(".scrim").remove()}
+function toast(t){const e=$("#toast");e.textContent=t;e.classList.add("on");setTimeout(()=>e.classList.remove("on"),2600)}
+function applyTheme(){const r=document.documentElement;st.theme?r.setAttribute("data-theme",st.theme):r.removeAttribute("data-theme");st.motion?r.setAttribute("data-motion",st.motion):r.removeAttribute("data-motion")}
+
+const ACT={
+ back,
+ closeflow(){clearTimers();trail=[];go(st.setupDone===false?"fr-1":"today",false)},
+ home(){trail=[];go("today",false)},
+ openmap(){const h=`<div class="scrim" data-scrim><div class="sheet" id="sheetmap" role="dialog" aria-modal="true" aria-label="Prototype map" tabindex="-1"></div></div>`;$("#sheets").innerHTML=h;renderMap($("#sheetmap"));$("#sheetmap").focus()},
+ firstdone(){st.pick={...st.pick};trail=[];go("today-first",false)},
+ baserec(){st.baseRec=true;render(true)},
+ warmrec(){st.warmRec=true;render(true)},
+ warmstop(){st.warmRec=false;render(true)},
+ listener(el){listener=el.dataset.v;render(true)},
+ voicetoggle(){st.voiceOff=!st.voiceOff;render(true)},
+ callgo(){T=newT(CALL,2);T.kind="call";go("call")},
+ talk(){startListening()},
+ done(){tapDone()},
+ letgo(){T.phase="idle";T.joined=false;T.held=false;render(true);toast("Let go. Nothing was kept.")},
+ notfinished(){notFinished()},
+ skip(){skipVoice()},
+ typetoggle(){T.typing=!T.typing;render(true);const i=$("#typed");if(i)i.focus()},
+ typed(){const i=$("#typed");if(i&&i.value.trim()){T.heard[T.i]=i.value.trim();T.typing=false;sendTurn()}else if(i){i.focus()}},
+ afterrate(){const rough=st.pick.self==="no"||st.pick.said==="swap";go(st.notes==="Only when I ask"?"review-quiet":rough?"review-rough":"review")},
+ finishsession(){if(!st.practiced){st.practiced=true;st.weekDays+=1}st.pick={...st.pick,said:undefined,self:undefined};st.warmRec=false;trail=[];go("today",false)},
+ fillladder(){trail=[];go("ladder",false)},
+ rung(el){st.rung=el.dataset.v;go("rung")},
+ mv(el){const [i,d]=el.dataset.v.split(",").map(Number);const a=st.ladder;[a[i],a[i+d]]=[a[i+d],a[i]];render(true)},
+ settoday(){st.reported=false;trail=[];go("today",false)},
+ rp1(){go(st.pick.went==="no"?"rp-no":"rp-2")},
+ rp2(){if(st.pick.hap==="hard"){st.real+=1;st.pred+=1;go("rp-hard")}else{go("rp-3")}},
+ rpdone(){const k=(st.keepNew||"She asked me to spell it. I spelled it. That was all.").trim();if(k)st.keep.unshift({q:k,d:"Today"});settle()},
+ "rpdone-skip"(){settle()},
+ rpexit(){st.reported=true;trail=[];go("today",false)},
+ hardexit(){st.reported=true;trail=[];go("today",false)},
+ noexit(){trail=[];go("today",false);toast("Okay. It's in the plan.")},
+ retstart(){st.returned=true;st.backs+=1;trail=[];st.practiced=false;go("warm")},
+ soondone(){st.warmRec=false;trail=[];go("today",false);toast("Go say it. I'll ask later.")},
+ retlater(){st.returned=true;st.backs+=1;trail=[];go("today",false)},
+ swap(){closeSheet();toast("Swapped for a 60-second talk about your weekend.")},
+ shorten(){closeSheet();toast("Two minutes today.")},
+ notes(el){st.notes=el.dataset.v;render(true)},
+ offrecord(){st.offRecord=!st.offRecord;render(true)},
+ theme(el){st.theme=el.dataset.v;applyTheme();render(true)},
+ motion(el){st.motion=el.dataset.v;applyTheme();render(true)},
+ restart(){st=fresh();T=null;listener="Patient";trail=[];applyTheme();go("fr-1",false)}
+};
+function settle(){st.real+=1;st.pred+=1;if(["no","some","fine"].includes(st.pick.hap))st.better+=1;go("rp-done")}
+
+document.addEventListener("click",e=>{
+ const el=e.target.closest("[data-pick],[data-act],[data-go],[data-tab],[data-jump],[data-sheet],[data-toast],[data-close],[data-chart],[data-scrim]");
+ if(!el)return;
+ if(el.matches("[data-chart]")){readout(el);return}
+ if(el.matches("[data-scrim]")){if(e.target===el)closeSheet();return}
+ if(el.dataset.toast)toast(el.dataset.toast);
+ if(el.hasAttribute("data-close"))closeSheet();
+ if(el.dataset.pick){pick(el);return}
+ if(el.dataset.jump){jump(el.dataset.jump);return}
+ if(el.dataset.tab){trail=[];if(el.dataset.tab==="talk"&&(!T||T.kind!=="talk"))T=null;go(el.dataset.tab,false);return}
+ if(el.dataset.sheet){openSheet(el.dataset.sheet);return}
+ if(el.dataset.act){e.preventDefault();ACT[el.dataset.act](el);return}
+ if(el.dataset.go)go(el.dataset.go);
+});
+function pick(el){
+ const g=el.dataset.pick,v=el.dataset.v,multi=el.hasAttribute("data-multi");
+ if(g==="word")st.word=v;
+ if(g==="days")st.days=v;
+ if(multi){const a=Array.isArray(st.pick[g])?st.pick[g]:[];st.pick[g]=a.includes(v)?a.filter(x=>x!==v):[...a,v]}
+ else st.pick[g]=(st.pick[g]===v&&!["word","hb","sv","days"].includes(g))?undefined:v;
+ document.querySelectorAll(`[data-pick="${g}"]`).forEach(b=>b.setAttribute("aria-pressed",on(g,b.dataset.v)));
+ document.querySelectorAll("[data-needs]").forEach(b=>{b.disabled=!b.dataset.needs.split(",").every(x=>st.pick[x]!=null&&st.pick[x].length!==0)});
+ if(g==="hd")render(true);
+}
+function readout(el){const id=el.dataset.chart,i=+el.dataset.i,v=(id==="hb"?HB:SV)[i];$("#read-"+id).textContent=`Week of ${WK[i]}: ${v}`;const c=$("#cur-"+id),x=+el.getAttribute("x")+14;c.setAttribute("x1",x);c.setAttribute("x2",x);c.setAttribute("visibility","visible")}
+document.addEventListener("pointerover",e=>{const el=e.target.closest&&e.target.closest("[data-chart]");if(el)readout(el)});
+document.addEventListener("focusin",e=>{const el=e.target.closest&&e.target.closest("[data-chart]");if(el)readout(el)});
+document.addEventListener("input",e=>{const k=e.target.dataset&&e.target.dataset.bind;if(k)st[k]=e.target.value});
+document.addEventListener("submit",e=>{e.preventDefault();ACT.typed()});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closeSheet()});
+window.__onset={go,jump,get st(){return st},get T(){return T},get cur(){return cur}};
+render();
+})();
+</script>
+</body>
+</html>

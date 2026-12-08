@@ -1,0 +1,15 @@
+import fs from "node:fs";
+const dir = import.meta.dirname;
+const all = JSON.parse(fs.readFileSync(dir + "/corpus-results.json", "utf8"));
+const srt = (x) => x.filter((v) => v != null).sort((a, b) => a - b);
+const fl = all.fluent, tr = all.trail;
+console.log("fluent break durations", srt(fl.flatMap((r) => r.phrases.flatMap((p) => p.breaks.map((b) => b.duration)))).join(" "));
+console.log("fluent pitch semitones", srt(fl.flatMap((r) => r.phrases.flatMap((p) => p.pitch_breaks.map((b) => b.semitones)))).join(" "));
+console.log("fluent contact_db", srt(fl.flatMap((r) => r.phrases.map((p) => p.onset?.kind !== "voiced" ? p.onset?.contact_db : null))).join(" "));
+console.log("nuclei per phrase", srt(fl.flatMap((r) => r.phrases.map((p) => p.contour?.nuclei))).join(" "));
+const last = (r) => r.phrases.at(-1);
+console.log("fluent last-phrase final drop", srt(fl.map((r) => last(r)?.contour?.final_drop_db)).join(" "));
+console.log("trail last-phrase final drop", srt(tr.map((r) => last(r)?.contour?.final_drop_db)).join(" "));
+console.log("trail nuclei", srt(tr.map((r) => last(r)?.contour?.nuclei)).join(" "));
+console.log("fluent fall", srt(fl.map((r) => last(r)?.offset?.fall_ms)).join(" "));
+console.log("trail fall", srt(tr.map((r) => last(r)?.offset?.fall_ms)).join(" "));

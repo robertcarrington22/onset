@@ -1,0 +1,14 @@
+// The hosted half of Onset. The phone measures sound itself, so this only
+// turns audio into words, words into a voice, and talks to Claude.
+// Deploy with: npx wrangler deploy
+{
+  "name": "onset-api",
+  "main": "src/index.mjs",
+  "compatibility_date": "2026-10-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "ai": { "binding": "AI" },
+  "ratelimits": [
+    { "name": "LIMIT", "namespace_id": "1001", "simple": { "limit": 60, "period": 60 } }
+  ],
+  "observability": { "enabled": true, "head_sampling_rate": 1 }
+}

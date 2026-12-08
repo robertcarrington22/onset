@@ -1,0 +1,86 @@
+// The hosted side: listening, the voice, and Claude, all behind one Worker that
+// stores nothing. The Anthropic key is a secret on that Worker, not in this app.
+import { File, Paths } from "expo-file-system";
+import { fetch } from "expo/fetch";
+import { deviceId } from "@/store";
+import type { Analysis, Coach, Snapshot, Word } from "./analysis";
+
+const BASE = process.env.EXPO_PUBLIC_ONSET_API_URL ?? "";
+const KEY = process.env.EXPO_PUBLIC_ONSET_APP_KEY ?? "";
+
+export type Message = { role: "user" | "assistant"; content: string };
+export type ChatEvent = { type: string; text?: string; error?: string };
+
+const headers = (type: string) => ({
+  "Content-Type": type,
+  "x-onset-key": KEY,
+  "x-onset-device": deviceId(),
+});
+
+export async function readRecording(uri: string): Promise<Uint8Array> {
+  return new Uint8Array(await new File(uri).arrayBuffer());
+}
+
+export function removeFile(uri: string) {
+  try {
+    new File(uri).delete();
+  } catch {
+    // the system clears its temporary folder anyway
+  }
+}
+
+export function saveVoice(bytes: Uint8Array): string {
+  const file = new File(Paths.cache, `voice-${Date.now()}-${Math.random().toString(36).slice(2)}.mp3`);
+  file.write(bytes);
+  return file.uri;
+}
+
+export async function transcribe(wav: Uint8Array): Promise<{ text: string; words: Word[] }> {
+  const r = await fetch(`${BASE}/api/transcribe`, { method: "POST", headers: headers("audio/wav"), body: wav as unknown as BodyInit });
+  if (!r.ok) throw new Error(`transcribe ${r.status}`);
+  return (await r.json()) as { text: string; words: Word[] };
+}
+
+export async function speak(text: string, voice: string, signal: AbortSignal): Promise<Uint8Array> {
+  const r = await fetch(`${BASE}/api/speak`, {
+    method: "POST",
+    headers: headers("application/json"),
+    body: JSON.stringify({ text, voice }),
+    signal,
+  });
+  if (!r.ok) throw new Error(`speak ${r.status}`);
+  return new Uint8Array(await r.arrayBuffer());
+}
+
+export async function* chat(messages: Message[], final: boolean, signal: AbortSignal): AsyncGenerator<ChatEvent> {
+  const r = await fetch(`${BASE}/api/chat`, {
+    method: "POST",
+    headers: headers("application/json"),
+    body: JSON.stringify({ messages, final }),
+    signal,
+  });
+  if (!r.ok || !r.body) throw new Error(`chat ${r.status}`);
+  const reader = r.body.getReader();
+  const decoder = new TextDecoder();
+  let buffer = "";
+  for (;;) {
+    const { done, value } = await reader.read();
+    if (done) return;
+    buffer += decoder.decode(value, { stream: true });
+    for (let i = buffer.indexOf("\n"); i >= 0; i = buffer.indexOf("\n")) {
+      const line = buffer.slice(0, i).trim();
+      buffer = buffer.slice(i + 1);
+      if (line) yield JSON.parse(line) as ChatEvent;
+    }
+  }
+}
+
+export async function coach(body: { analysis: Analysis; snapshot: Snapshot; transcript: string }): Promise<Coach> {
+  const r = await fetch(`${BASE}/api/coach`, {
+    method: "POST",
+    headers: headers("application/json"),
+    body: JSON.stringify(body),
+  });
+  if (!r.ok) throw new Error(`coach ${r.status}`);
+  return (await r.json()) as Coach;
+}

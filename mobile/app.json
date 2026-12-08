@@ -1,0 +1,56 @@
+{
+  "expo": {
+    "name": "Onset",
+    "slug": "onset",
+    "scheme": "onset",
+    "version": "1.2.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "backgroundColor": "#F5F3EE",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.robertcarrington.onset",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "Onset listens when you tap Talk, so you can practice out loud and have a conversation. Recording stops when you tap Done, and Onset doesn't keep recordings.",
+        "ITSAppUsesNonExemptEncryption": false,
+        "NSCameraUsageDescription": "Onset uses the front camera only in Practice, and only if you turn it on. It reads face movement to catch blocks the microphone can't hear. No video is kept or sent."
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      "expo-sqlite",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 200,
+          "backgroundColor": "#F5F3EE",
+          "dark": {
+            "image": "./assets/splash-icon-dark.png",
+            "backgroundColor": "#101517"
+          }
+        }
+      ],
+      "expo-notifications",
+      "@react-native-community/datetimepicker"
+    ],
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "3cec2270-c532-471c-abb4-161a988bd8c7"
+      }
+    },
+    "owner": "robertcarrington",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/3cec2270-c532-471c-abb4-161a988bd8c7"
+    }
+  }
+}

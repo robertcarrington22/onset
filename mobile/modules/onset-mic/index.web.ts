@@ -1,0 +1,13 @@
+// The browser build exists to check screens. It has no microphone, so a turn
+// comes back with the sample transcript in src/engine/api.web.ts.
+export type Permission = "granted" | "denied" | "undetermined";
+
+export default {
+  permission: async (): Promise<Permission> => "granted",
+  requestPermission: async () => true,
+  start: async () => "sample://turn",
+  stop: async (): Promise<string | null> => "sample://turn",
+  cancel: async () => {},
+  play: async (_uri: string) => true,
+  stopPlaying: async () => {},
+};
