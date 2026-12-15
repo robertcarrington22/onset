@@ -42,6 +42,12 @@ export const TRACKS: Track[] = [
     value: (s) => s.totals?.onPurpose ?? 0,
   },
   {
+    key: "rehearsals",
+    unit: plural("conversation rehearsed", "conversations rehearsed"),
+    steps: [1, 3, 10, 25, 50, 100],
+    value: (s) => s.rehearsals ?? 0,
+  },
+  {
     key: "real",
     unit: plural("real thing tried", "real things tried"),
     steps: [1, 3, 5, 10, 20, 40],

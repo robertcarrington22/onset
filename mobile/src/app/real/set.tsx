@@ -33,7 +33,7 @@ export default function SetReal() {
   const predicted = own.trim() || picked;
   const back = () => (step > 1 ? setStep(step - 1) : router.back());
 
-  const set = () => {
+  const save = () => {
     update({
       real: {
         rungId: rungId ?? null,
@@ -46,7 +46,6 @@ export default function SetReal() {
         setOn: dayKey(),
       },
     });
-    router.dismissTo("/today");
   };
 
   if (step === 1) {
@@ -95,7 +94,13 @@ export default function SetReal() {
   }
 
   return (
-    <Screen top={<Top back onBack={back} step={100} />} foot={<Btn title="Done" onPress={set} />}>
+    <Screen top={<Top back onBack={back} step={100} />} foot={
+        <>
+          <Btn title="Done" onPress={() => { save(); router.dismissTo("/today"); }} />
+          <Btn title="Rehearse it first" kind="secondary" onPress={() => { save(); router.dismissTo("/today"); router.push("/rehearse"); }} />
+        </>
+      }
+    >
       <H>It's set.</H>
       <Block>
         <Lab>After I {when}</Lab>

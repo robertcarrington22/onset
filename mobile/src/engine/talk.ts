@@ -6,15 +6,17 @@ import OnsetMic from "../../modules/onset-mic";
 import { getState } from "@/store";
 import type { Word } from "./analysis";
 import { chat, type Message } from "./api";
-import { hear, micReady } from "./listen";
-import { createSentenceSplitter, createSpeaker } from "./voice";
+import { drop, micReady, stopMic, understand } from "./listen";
+import type { SceneAsk } from "./scene";
+import { createSentenceSplitter, createSpeaker, speakAll } from "./voice";
 
 export type Phase = "idle" | "listening" | "hearing" | "thinking" | "speaking";
 
 export const OPENER = "Hey. What's going on today?";
 
 const NOTHING_HEARD = "I didn't get any words from that one. Tap Talk to try again, or type it.";
-const NOT_HEARD = "I couldn't turn that one into words. That's a limit of the software, not anything about how you spoke.";
+const NOT_SENT = "I can't reach the service right now. What you said is still here, so you can send it again without saying it again.";
+const YOU_FIRST = "I can't reach the service right now. You can say the first line.";
 const NO_REPLY = "I can't reach the service right now. Your words are still here.";
 
 // A turn that is still open: said so far, but not yet answered for good.
@@ -30,10 +32,24 @@ function joinWords(before: Word[], after: Word[]): Word[] {
   return [...before, ...after.map((w) => ({ ...w, start: w.start + shift, end: w.end + shift }))];
 }
 
-export function useTalk() {
-  const speaker = useMemo(createSpeaker, []);
+export type TalkOptions = {
+  scene?: SceneAsk; // who the partner plays, in a rehearsal
+  opener?: string | null; // null lets the partner find its own first line
+  voice?: () => string;
+};
+
+export function useTalk({ scene, opener = OPENER, voice }: TalkOptions = {}) {
+  const speaker = useMemo(() => createSpeaker(voice), []);
+  const first = (): Message[] => (opener ? [{ role: "assistant", content: opener }] : []);
   const [phase, setPhase] = useState<Phase>("idle");
-  const [turns, setTurns] = useState<Message[]>([{ role: "assistant", content: OPENER }]);
+  const [turns, setTurns] = useState<Message[]>(first);
+  const [unsent, setUnsent] = useState(false); // something waiting to be sent again
+  const takes = useRef<string[]>([]); // recordings whose words aren't back yet, in order
+  const dropTakes = () => {
+    takes.current.forEach(drop);
+    takes.current = [];
+    setUnsent(false);
+  };
   const [held, setHeld] = useState(false); // listening again on a turn already under way
   const [askedAboutDone, setAskedAboutDone] = useState(false); // "tap Done again" shows once
   const [note, setNote] = useState<string | null>(null);
@@ -55,6 +71,7 @@ export function useTalk() {
       stream.current?.abort();
       speaker.cancel();
       void OnsetMic.cancel();
+      takes.current.forEach(drop);
     },
     [speaker],
   );
@@ -75,14 +92,15 @@ export function useTalk() {
 
   // Sends the open turn. `final` means the person has said it is complete, so
   // the partner has to answer what is there. Otherwise it may hold its reply.
-  const converse = async (final: boolean) => {
-    const turn = open.current;
+  const converse = async (final: boolean, opening = false) => {
+    const turn = open.current ?? (opening ? { text: "", words: [], base: 0, asked: true } : null);
     if (!turn) return;
     setNote(null);
+    setUnsent(false);
     setHeld(false);
     setPhase("thinking");
 
-    const history: Message[] = [...turnsRef.current.slice(0, turn.base), { role: "user", content: turn.text }];
+    const history: Message[] = opening ? [] : [...turnsRef.current.slice(0, turn.base), { role: "user", content: turn.text }];
     const spoken = getState().voiceOn;
 
     const current: Reply = {
@@ -107,7 +125,7 @@ export function useTalk() {
     stream.current = aborter;
     let text = "";
     try {
-      for await (const event of chat(history, final, aborter.signal)) {
+      for await (const event of chat(history, final, aborter.signal, scene)) {
         if (current.over) return;
         if (event.type === "wait") {
           // The sentence stopped partway. Nothing is shown and nothing is said.
@@ -135,15 +153,16 @@ export function useTalk() {
       if (aborter.signal.aborted) return;
       speaker.cancel();
       current.over = true;
-      open.current = null;
       showTurns(history); // their words stay on screen even if the reply didn't come
-      setNote(NO_REPLY);
+      setNote(opening ? YOU_FIRST : NO_REPLY);
+      // The turn stays open, so it can go again, or take in more before it does.
+      setUnsent(!opening);
       setPhase("idle");
     }
   };
 
   // What the person just said joins any turn still open.
-  const take = (text: string, words: Word[], final: boolean) => {
+  const joinIn = (text: string, words: Word[]) => {
     const content = text.trim();
     const turn = open.current;
     if (turn) {
@@ -154,6 +173,11 @@ export function useTalk() {
     } else if (content) {
       open.current = { text: content, words, base: turnsRef.current.length, asked: false };
     }
+  };
+
+  const takeIn = (text: string, words: Word[], final: boolean) => {
+    const turn = open.current;
+    joinIn(text, words);
     if (joinOnly.current) {
       joinOnly.current = false;
       return;
@@ -167,20 +191,52 @@ export function useTalk() {
     void converse(final || Boolean(turn?.asked));
   };
 
+  // Every recording is kept until its words come back, so a dropped connection
+  // never costs someone what they said. Earlier pieces go first and join up.
+  const listenBack = async () => {
+    setNote(null);
+    setUnsent(false);
+    setPhase("hearing");
+    while (takes.current.length) {
+      const uri = takes.current[0];
+      let heard;
+      try {
+        heard = await understand(uri, false);
+      } catch {
+        if (takes.current[0] !== uri) return;
+        if (joinOnly.current) {
+          joinOnly.current = false; // the mic is open again, so this piece goes with the next Done
+          return;
+        }
+        setNote(NOT_SENT);
+        setUnsent(true);
+        setPhase("idle");
+        return;
+      }
+      if (takes.current[0] !== uri) return; // let go in the meantime
+      takes.current.shift();
+      drop(uri);
+      if (takes.current.length) joinIn(heard.text, heard.words);
+      else takeIn(heard.text, heard.words, false);
+    }
+  };
+
+  // Whatever didn't get through: the recording, or the words that got no reply.
+  const resend = () => {
+    if (takes.current.length) return void listenBack();
+    setUnsent(false);
+    void converse(true);
+  };
+
   const done = async () => {
     setPhase("hearing");
     if (held) setAskedAboutDone(true);
     await pending.current;
     const job = (async () => {
-      try {
-        const heard = await hear(false);
-        take(heard?.text ?? "", heard?.words ?? [], false);
-      } catch {
-        joinOnly.current = false;
-        setNote(NOT_HEARD);
-        if (open.current) void converse(true);
-        else setPhase("idle");
-      }
+      const uri = await stopMic().catch(() => null);
+      if (uri) takes.current.push(uri);
+      if (takes.current.length) await listenBack();
+      else takeIn("", [], false);
     })();
     pending.current = job.finally(() => {
       pending.current = null;
@@ -190,6 +246,7 @@ export function useTalk() {
   // Let this one go: the turn is thrown away, unsaid and unreviewed.
   const letGo = () => {
     void OnsetMic.cancel();
+    dropTakes();
     open.current = null;
     setHeld(false);
     setPhase("idle");
@@ -224,7 +281,10 @@ export function useTalk() {
     else setPhase("thinking");
   };
 
-  const send = (typed: string) => take(typed, [], true);
+  const send = (typed: string) => {
+    dropTakes();
+    takeIn(typed, [], true);
+  };
 
   // A clean page: nothing kept, nothing still talking.
   const reset = () => {
@@ -232,6 +292,7 @@ export function useTalk() {
     stream.current?.abort();
     speaker.cancel();
     void OnsetMic.cancel();
+    dropTakes();
     open.current = null;
     reply.current = null;
     pending.current = null;
@@ -239,9 +300,29 @@ export function useTalk() {
     setHeld(false);
     setNote(null);
     setAskedAboutDone(false);
-    showTurns([{ role: "assistant", content: OPENER }]);
+    showTurns(first());
     setPhase("idle");
   };
 
-  return { phase, turns, held, askedAboutDone, note, start: () => startListening(), done, letGo, notFinished, skipVoice, send, reset };
+  // The partner's first words out loud. In a scene with no written opener it
+  // writes one, and if it can't be reached the person goes first.
+  const begin = () => {
+    if (!opener) return void converse(true, true);
+    if (!getState().voiceOn) return;
+    setPhase("speaking");
+    const current: Reply = {
+      streamed: true,
+      muted: false,
+      over: false,
+      finish() {
+        if (current.over) return;
+        current.over = true;
+        setPhase("idle");
+      },
+    };
+    reply.current = current;
+    speakAll(speaker, opener, current.finish);
+  };
+
+  return { phase, turns, held, askedAboutDone, note, unsent, resend, begin, start: () => startListening(), done, letGo, notFinished, skipVoice, send, reset };
 }

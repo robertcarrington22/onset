@@ -8,7 +8,12 @@
   "compatibility_flags": ["nodejs_compat"],
   "ai": { "binding": "AI" },
   "ratelimits": [
-    { "name": "LIMIT", "namespace_id": "1001", "simple": { "limit": 60, "period": 60 } }
+    { "name": "LIMIT", "namespace_id": "1001", "simple": { "limit": 60, "period": 60 } },
+    { "name": "LIMIT_ADDRESS", "namespace_id": "1002", "simple": { "limit": 90, "period": 60 } }
   ],
+  // The daily allowance, in the units set out in src/meter.mjs.
+  "vars": { "DAY_PER_ADDRESS": "1500", "DAY_TOTAL": "12000" },
+  "durable_objects": { "bindings": [{ "name": "METER", "class_name": "Meter" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Meter"] }],
   "observability": { "enabled": true, "head_sampling_rate": 1 }
 }

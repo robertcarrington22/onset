@@ -27,6 +27,7 @@ import { alignWords, analyzeTurn } from "./analyze.mjs";
 import { joinAcoustic, withSound } from "./targets.mjs";
 import { updateProfile, profileSnapshot } from "./profile.mjs";
 import { loadProfile, saveProfile } from "./profile-store.mjs";
+import { cleanScene } from "./scenes.mjs";
 import { MODEL, sanitize, streamChat, coach, makeLines, MOCK_COACH } from "./partner.mjs";
 import { cleanLinesRequest } from "./lines.mjs";
 
@@ -157,7 +158,7 @@ const server = http.createServer(async (req, res) => {
       const body = await readBody(req);
       if (!body.analysis?.summary) return json(res, 400, { error: "Missing analysis." });
       const snapshot = body.snapshot ?? profileSnapshot(await loadProfile(profileId(body)));
-      const advice = client ? await coach(client, { analysis: body.analysis, snapshot, transcript: body.transcript }) : MOCK_COACH;
+      const advice = client ? await coach(client, { analysis: body.analysis, snapshot, transcript: body.transcript, session: body.session }) : MOCK_COACH;
       return json(res, 200, advice);
     } catch (err) {
       if (err instanceof Anthropic.APIError) return json(res, 502, { error: `Claude error ${err.status}: ${err.message}` });
@@ -226,7 +227,8 @@ const server = http.createServer(async (req, res) => {
     } catch {
       return json(res, 400, { error: "Bad request." });
     }
-    const messages = sanitize(body.messages);
+    const scene = cleanScene(body.scene);
+    const messages = sanitize(body.messages, scene);
     if (!messages.length) return json(res, 400, { error: "No user message." });
 
     const gone = new AbortController();
@@ -240,7 +242,7 @@ const server = http.createServer(async (req, res) => {
       if (!res.writableEnded) res.write(JSON.stringify(event) + "\n");
     };
     try {
-      if (client) await streamChat(client, messages, Boolean(body.final), send, gone.signal);
+      if (client) await streamChat(client, messages, Boolean(body.final), send, gone.signal, scene);
       else mockChat(messages, send);
     } catch (err) {
       if (gone.signal.aborted) return res.end();

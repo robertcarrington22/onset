@@ -6,6 +6,7 @@ import { snapshot } from "@/engine/analysis";
 import { ERROR_LABEL } from "@/labels";
 import { best, earned, nextUp } from "@/milestones";
 import { dayKey, daysThisWeek, weekStart } from "@/plan";
+import { meantIt } from "@/reads";
 import { hitsBetter, tried } from "@/report-math";
 import { update, useStore, type CardKey, type State } from "@/store";
 import { space, text, useTokens } from "@/theme";
@@ -153,6 +154,21 @@ function Real({ s }: { s: State }) {
   );
 }
 
+function SaidIt({ s }: { s: State }) {
+  const { asked, meant, waiting } = meantIt(s);
+  if (!asked && !waiting.length) return <Card title="Saying what you meant"><Empty>Fills in from your own answers at the end of a session.</Empty></Card>;
+  return (
+    <Card title="Saying what you meant">
+      {asked ? (
+        <HeroRow>
+          <Hero big={`${meant} of ${asked}`} label="times you said exactly what you meant, last four weeks" />
+        </HeroRow>
+      ) : null}
+      {waiting.length ? <Muted style={{ marginTop: 8 }}>Coming back in your sessions, with the word in: {waiting.slice(-4).map((c) => c.word).join(", ")}.</Muted> : null}
+    </Card>
+  );
+}
+
 function HeldBack({ s }: { s: State }) {
   const weeks = s.checkIns;
   if (weeks.length < 2) return <Card title="How much you held back"><Empty>Fills in after two weekly check-ins.</Empty></Card>;
@@ -203,6 +219,7 @@ const SHOW: Record<CardKey, (p: { s: State }) => ReactNode> = {
   targets: Targets,
   done: Done,
   real: Real,
+  said: SaidIt,
   heldBack: HeldBack,
   sounds: Sounds,
   kept: Kept,
@@ -213,7 +230,7 @@ export default function Progress() {
   const t = useTokens();
   const s = useStore((x) => x);
   const [editing, setEditing] = useState(false);
-  const chosen = s.cards ?? ["week", "milestones", "targets", "done", "real", "heldBack"];
+  const chosen = s.cards ?? ["week", "milestones", "targets", "done", "real", "said", "heldBack"];
   const shown = CARDS.filter((c) => chosen.includes(c.key));
   const top = <Top right={<GearButton onPress={() => router.push("/settings")} />} />;
 

@@ -15,7 +15,7 @@ import { useTokens } from "@/theme";
 
 SplashScreen.preventAutoHideAsync();
 
-const TASKS = ["practice", "short", "quiet", "soon", "checkin", "real/set", "real/report"];
+const TASKS = ["practice", "short", "quiet", "soon", "rehearse", "checkin", "real/set", "real/report"];
 
 export default function Layout() {
   const [loaded] = useFonts({

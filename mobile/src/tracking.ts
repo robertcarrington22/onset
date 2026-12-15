@@ -7,10 +7,19 @@ import type { AfterKey, CardKey, DayLog, State, Totals } from "@/store";
 
 const KEEP_DAYS = 180;
 
+// Which counting the gentle share uses. Days counted another way aren't
+// comparable, so the chart leaves them out. Raise it whenever what counts as a
+// start, or as gentle, changes. From Dec 10 to 15, 2026 starts inside a phrase
+// were counted too (2), which pulled the share down by itself.
+const METER = 1;
+const meterOf = (d: DayLog) => d.meter ?? (d.day >= "2026-12-10" ? 2 : 1);
+const comparable = (d: DayLog) => meterOf(d) === METER;
+
 export function logTurn(log: DayLog[], analysis: Analysis | null, day = dayKey()): DayLog[] {
   const out = log.filter((d) => d.day !== day);
   const row: DayLog = log.find((d) => d.day === day) ?? { day, lines: 0, checked: 0, gentle: 0, hard: 0, errors: {} };
-  const next: DayLog = { ...row, errors: { ...row.errors }, lines: row.lines + 1 };
+  const old = row.lines > 0 && !comparable(row) ? { checked: 0, gentle: 0, hard: 0, errors: {} } : {};
+  const next: DayLog = { ...row, ...old, errors: { ...(old.errors ?? row.errors) }, lines: row.lines + 1, meter: METER };
   const onsets = analysis?.targets?.onsets;
   if (onsets) {
     next.checked += onsets.checked;
@@ -41,6 +50,7 @@ export const CARDS: { key: CardKey; title: string; sub: string }[] = [
   { key: "targets", title: "Your targets", sub: "How many starts were gentle, and what showed up most" },
   { key: "done", title: "What you've done", sub: "Days practiced and lines said out loud" },
   { key: "real", title: "Real things", sub: "What you tried out in the world" },
+  { key: "said", title: "Saying what you meant", sub: "Your own answers, and words you've taken back" },
   { key: "heldBack", title: "How much you held back", sub: "Your weekly check-in number" },
   { key: "sounds", title: "Sounds to aim at", sub: "The starts that come up most in Practice" },
   { key: "kept", title: "Things that turned out different", sub: "Lines you kept from real things" },
@@ -48,7 +58,7 @@ export const CARDS: { key: CardKey; title: string; sub: string }[] = [
 
 export function targetsThisWeek(log: DayLog[]) {
   const from = dayKey(weekStart());
-  const week = log.filter((d) => d.day >= from);
+  const week = log.filter((d) => d.day >= from && comparable(d));
   const errors: Record<string, number> = {};
   for (const d of week) for (const [k, n] of Object.entries(d.errors)) errors[k] = (errors[k] ?? 0) + n;
   const top = Object.entries(errors).sort((a, b) => b[1] - a[1])[0] ?? null;
@@ -62,7 +72,7 @@ export function targetsThisWeek(log: DayLog[]) {
 // The last few Practice days where starts could be judged, oldest first.
 export function gentleDays(log: DayLog[], n = 8) {
   return log
-    .filter((d) => d.checked > 0)
+    .filter((d) => d.checked > 0 && comparable(d))
     .slice(-n)
     .map((d) => ({ day: d.day, gentle: d.gentle, checked: d.checked, share: d.gentle / d.checked }));
 }

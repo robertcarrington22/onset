@@ -160,6 +160,7 @@ export default function Train() {
       </Group>
 
       <Group title="Out in the world" foot="Real situations, hardest at the top. One a week is plenty.">
+        <Row title="Rehearse a conversation" sub="Your partner plays the other person" onPress={() => router.push("/rehearse")} />
         <Row
           title="Your situations"
           sub={s.real ? `This week: ${s.real.what}` : next ? `Next up: ${next.title}` : `${s.ladder.length} on your list`}

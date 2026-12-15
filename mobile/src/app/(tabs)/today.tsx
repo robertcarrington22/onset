@@ -23,7 +23,10 @@ export default function Today() {
       <Lab color={t.warm}>This week's real thing</Lab>
       <H2 style={{ marginTop: 6 }}>{s.real.what}</H2>
       {s.real.when.trim() ? <Muted style={{ marginTop: 2 }}>After I {s.real.when.trim()}</Muted> : null}
-      <Btn title="Report back" kind="secondary" style={{ marginTop: space.md }} onPress={() => router.push("/real/report")} />
+      <View style={{ flexDirection: "row", gap: space.sm, marginTop: space.md }}>
+        <Btn title="Rehearse it" kind="secondary" style={{ flex: 1 }} onPress={() => router.push("/rehearse")} />
+        <Btn title="Report back" kind="secondary" style={{ flex: 1 }} onPress={() => router.push("/real/report")} />
+      </View>
     </Block>
   ) : suggested ? (
     <Block tone="warm">

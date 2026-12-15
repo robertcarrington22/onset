@@ -1,6 +1,7 @@
 // Canned answers so every screen can be checked in a browser. The phone build
 // never loads this file.
-import type { Analysis, Coach, Snapshot, Word } from "./analysis";
+import type { Analysis, Coach, SessionSummary, Snapshot, Word } from "./analysis";
+import type { SceneAsk } from "./scene";
 
 export type Message = { role: "user" | "assistant"; content: string };
 export type ChatEvent = { type: string; text?: string; error?: string };
@@ -16,8 +17,10 @@ export const readRecording = async (_uri: string) => new Uint8Array(0);
 export const removeFile = (_uri: string) => {};
 export const saveVoice = (_bytes: Uint8Array) => "sample://voice";
 
+// `localStorage.offline = 1` in the browser shows what a dropped connection does.
 export async function transcribe(_wav: Uint8Array): Promise<{ text: string; words: Word[] }> {
   await later(600);
+  if (globalThis.localStorage?.getItem("offline")) throw new Error("Network request failed");
   const words = SAMPLE.map(([text, start, end]) => ({ text, start, end }));
   return { text: words.map((w) => w.text).join(" "), words };
 }
@@ -27,15 +30,16 @@ export async function speak(_text: string, _voice: string, _signal: AbortSignal)
   return new Uint8Array(0);
 }
 
-export async function* chat(_messages: Message[], _final: boolean, _signal: AbortSignal): AsyncGenerator<ChatEvent> {
+export async function* chat(messages: Message[], _final: boolean, _signal: AbortSignal, scene?: SceneAsk): AsyncGenerator<ChatEvent> {
   await later(700);
-  for (const text of ["Huh. ", "How did ", "that start?"]) {
+  const reply = !scene ? ["Huh. ", "How did ", "that start?"] : messages.length ? ["Sure. ", "What's the name on it?"] : ["Come on in. ", "What's up?"];
+  for (const text of reply) {
     await later(150);
     yield { type: "delta", text };
   }
 }
 
-export async function coach(_body: { analysis: Analysis; snapshot: Snapshot; transcript: string }): Promise<Coach> {
+export async function coach(_body: { analysis: Analysis; snapshot: Snapshot; transcript: string; session?: SessionSummary }): Promise<Coach> {
   await later(600);
   return {
     noticed: "You said the whole line as it was written, and your longest stop was before \"check\".",

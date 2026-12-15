@@ -44,7 +44,7 @@ export type Speaker = {
   cancel(): void;
 };
 
-export function createSpeaker(): Speaker {
+export function createSpeaker(as?: () => string): Speaker {
   let run = 0; // bumps on cancel, so anything still in flight knows it is stale
   let queue: Promise<void> = Promise.resolve();
   let aborter = new AbortController();
@@ -59,7 +59,7 @@ export function createSpeaker(): Speaker {
     },
     push(sentence) {
       const mine = run;
-      const voice = getState().voice;
+      const voice = as?.() ?? getState().voice;
       // A sentence that can't be voiced is still on screen, so it is skipped.
       const audio = speak(sentence, voice, aborter.signal).then(saveVoice).catch(() => null);
       queue = queue.then(async () => {

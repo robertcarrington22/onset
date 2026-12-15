@@ -4,9 +4,10 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import OnsetMic from "../../modules/onset-mic";
 import { getState, update } from "@/store";
 import { addTurn, logTurn, shows } from "@/tracking";
+import type { FaceRows } from "../../modules/onset-face";
 import { judge, learnFace, learnFrom, type Analysis } from "./analysis";
 import { cancelFace, faceWanted, startFace, stopFace } from "./face";
-import { hear, micReady } from "./listen";
+import { drop, micReady, stopMic, understand, type Heard } from "./listen";
 import { swaps, type Swap } from "./script";
 import { createSpeaker, speakAll } from "./voice";
 
@@ -16,13 +17,23 @@ export type PracticePhase = "ready" | "listening" | "thinking" | "heard" | "nowo
 function describe(err: unknown): string {
   const m = err instanceof Error ? err.message : String(err);
   if (/transcribe 401/.test(m)) return "The service didn't accept the app's key.";
-  if (/transcribe 429/.test(m)) return "Too many tries in a minute. Wait a moment.";
+  if (/transcribe 429/.test(m)) return "The service is busy. Wait a minute, then send it again.";
+  if (/transcribe 413/.test(m)) return "That one is too long for the service. It takes up to ten minutes.";
   if (/transcribe 5\d\d/.test(m)) return "The service had a problem with that recording.";
   if (/network|fetch|internet|offline|timed out/i.test(m)) return "The phone couldn't reach the service.";
   return m.slice(0, 120);
 }
 
-export type Result = { line: string | null; text: string; analysis: Analysis | null; swaps: Swap[]; stretching: boolean };
+// `due` is whether this line gets a note, by how often they asked for one.
+export type Result = { line: string | null; text: string; analysis: Analysis | null; swaps: Swap[]; stretching: boolean; due: boolean };
+
+// A turn that has been recorded but not yet understood.
+type Take = { uri: string; line: string | null; stretching: boolean; measure: boolean; face: FaceRows | null };
+
+const noteDue = (n: number) => {
+  const every = getState().noteEvery ?? 1;
+  return every > 0 && n % every === 0;
+};
 
 export function usePractice() {
   const speaker = useMemo(createSpeaker, []);
@@ -31,7 +42,16 @@ export function usePractice() {
   const [results, setResults] = useState<Result[]>([]);
   const [watching, setWatching] = useState(false);
   const [problem, setProblem] = useState("");
+  const [playing, setPlaying] = useState(false);
   const alive = useRef(true);
+  const turns = useRef(0);
+  // The recording stays on the phone until they move on: for sending again if
+  // the connection dropped, and for hearing their own line back. Then it's gone.
+  const take = useRef<Take | null>(null);
+  const dropTake = () => {
+    drop(take.current?.uri);
+    take.current = null;
+  };
   // The camera starts after the mic and may still be starting when Done is
   // tapped, so the turn holds on to the start and settles it before stopping.
   const camera = useRef<Promise<boolean> | null>(null);
@@ -49,6 +69,7 @@ export function usePractice() {
       alive.current = false;
       speaker.cancel();
       void OnsetMic.cancel();
+      dropTake();
       const pending = camera.current;
       camera.current = null;
       cancelFace();
@@ -58,6 +79,8 @@ export function usePractice() {
 
   const start = async () => {
     speaker.cancel();
+    setPlaying(false);
+    dropTake();
     setResult(null);
     setPhase("listening");
     try {
@@ -83,21 +106,37 @@ export function usePractice() {
     camera.current = null;
     setWatching(false);
     const face = starting && (await starting) ? await stopFace() : null;
+    const uri = await stopMic().catch(() => null);
+    if (!alive.current) return drop(uri);
+    if (!uri) {
+      setPhase("nowords");
+      return;
+    }
+    take.current = { uri, line, stretching, measure, face };
+    await work();
+  };
+
+  const work = async () => {
+    const mine = take.current;
+    if (!mine) return;
+    const { line, stretching, measure, face } = mine;
+    setPhase("thinking");
     // Only a failure to get the words back is a connection problem. If the
     // words come back and the measuring trips, the turn still counts and
     // shows what was heard, just without the analysis.
-    let heard: Awaited<ReturnType<typeof hear>>;
+    let heard: Heard;
     try {
-      heard = await hear(measure);
+      heard = await understand(mine.uri, measure);
     } catch (err) {
-      if (alive.current) {
+      if (alive.current && take.current === mine) {
         setProblem(describe(err));
         setPhase("offline");
       }
       return;
     }
-    if (!alive.current) return;
-    if (!heard?.words.length) {
+    if (!alive.current || take.current !== mine) return;
+    if (!heard.words.length) {
+      dropTake();
       setPhase("nowords");
       return;
     }
@@ -119,12 +158,14 @@ export function usePractice() {
       totals: addTurn(s.totals, analysis, line ? (s.lineLength ?? null) : null, stretching),
       ...learned,
     }));
-    const next: Result = { line, text: said.text, analysis, swaps: line ? swaps(line, said.words) : [], stretching };
+    turns.current += 1;
+    const due = noteDue(turns.current);
+    const next: Result = { line, text: said.text, analysis, swaps: line ? swaps(line, said.words) : [], stretching, due };
     setResult(next);
     setResults((r) => [...r, next]);
     setPhase("heard");
     const say = analysis?.targets?.say;
-    if (say && getState().voiceOn && shows(getState(), "say")) speakAll(speaker, say, () => {});
+    if (say && due && getState().voiceOn && shows(getState(), "say")) speakAll(speaker, say, () => {});
   };
 
   const letGo = () => {
@@ -135,8 +176,27 @@ export function usePractice() {
 
   const again = () => {
     speaker.cancel();
+    setPlaying(false);
+    dropTake();
     setPhase("ready");
   };
 
-  return { phase, result, results, watching, problem, start, done, letGo, again };
+  // Their own line, played back to them. Tapping again stops it.
+  const playBack = async () => {
+    const uri = take.current?.uri;
+    if (!uri) return;
+    speaker.cancel();
+    if (playing) {
+      setPlaying(false);
+      return;
+    }
+    setPlaying(true);
+    await OnsetMic.play(uri).catch(() => false);
+    if (alive.current) setPlaying(false);
+  };
+
+  // A note they asked for on a line that wasn't due one.
+  const showNow = () => setResult((r) => (r ? { ...r, due: true } : r));
+
+  return { phase, result, results, watching, playing, problem, start, done, letGo, again, resend: work, playBack, showNow };
 }

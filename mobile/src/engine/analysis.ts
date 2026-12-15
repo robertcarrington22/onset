@@ -91,6 +91,9 @@ export type Coach = {
   caution: string;
 };
 
+// The whole session for the closing note, so it isn't only about the hardest line.
+export type SessionSummary = { lines: number; clear: number; again: number; gentle: number; starts: number; found: Record<string, number>; changed: string[]; kept: string[] };
+
 export type Profile = Record<string, unknown>;
 
 export const emptyProfile = (): Profile => blankProfile();

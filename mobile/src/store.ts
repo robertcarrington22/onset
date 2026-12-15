@@ -36,10 +36,22 @@ export type CheckIn = { on: string; heldBack: number; rating: number; days: numb
 
 // One row per day with Practice in it. Lines counts every line said out loud;
 // the onset and target counts come only from turns on the record.
-export type DayLog = { day: string; lines: number; checked: number; gentle: number; hard: number; errors: Record<string, number> };
+// `meter` is which version of the onset measure counted them (tracking.ts).
+export type DayLog = { day: string; lines: number; checked: number; gentle: number; hard: number; errors: Record<string, number>; meter?: number };
+
+// Their own read at the end of a session or a rehearsal. The app can't hear a
+// word that was swapped or left out, so this is the only record of it.
+export type Read = { on: string; from: "practice" | "rehearsal"; meant: "yes" | "most" | "swap"; self?: "yes" | "part" | "no" };
+
+// A line whose word they told us they changed. It comes back in a later session
+// until they've said it with the word in it.
+export type Changed = { line: string; word: string; on: string };
+
+// How often Practice says what it heard: every line, every third, or at the end.
+export type NoteEvery = 1 | 3 | 0;
 
 // What the Progress tab shows, chosen by the person. Order is fixed.
-export type CardKey = "week" | "milestones" | "targets" | "done" | "real" | "heldBack" | "sounds" | "kept";
+export type CardKey = "week" | "milestones" | "targets" | "done" | "real" | "said" | "heldBack" | "sounds" | "kept";
 
 // Lifetime effort counts. They only go up, and none of them count fluency.
 export type Totals = { lines: number; gentle: number; onPurpose: number; lengths: number[] };
@@ -52,6 +64,7 @@ export type AfterKey = "say" | "marked" | "labels" | "tip";
 export type MyLine = { id: string; text: string; on: string };
 
 export type State = {
+  schema: number; // bumped when saved data needs bringing up to date, in load()
   setupDone: boolean;
   word: "stutter" | "stammer" | "none" | "";
   background: string[];
@@ -94,13 +107,23 @@ export type State = {
   madeLines: Record<string, string[]>; // lines Claude wrote for a set of sounds at a length, not yet said
   madeUsed: string[]; // the last written lines they said, so new ones don't repeat them
   hardSounds: string[]; // starting sounds they marked as hard for them
+  reads: Read[];
+  changed: Changed[];
+  noteEvery: NoteEvery;
+  fadeOffered: boolean; // the one offer to hear less often has been made
+  rehearsals: number; // rehearsed conversations finished
   reduceMotion: boolean;
   appearance: "" | "light" | "dark";
 };
 
 const KEY = "onset.state";
+const COPY = "onset.state.copy"; // yesterday's document, or the last good one
+const COPY_DAY = "onset.state.copy.day";
+const BROKEN = "onset.state.broken"; // a document that couldn't be read, kept for a fix
+const SCHEMA = 2;
 
 const blank = (): State => ({
+  schema: SCHEMA,
   setupDone: false,
   word: "",
   background: [],
@@ -134,7 +157,7 @@ const blank = (): State => ({
   totals: { lines: 0, gentle: 0, onPurpose: 0, lengths: [0, 0, 0, 0, 0] },
   milestonesSeen: [],
   sessionLines: 8,
-  cards: ["week", "milestones", "targets", "done", "real", "heldBack"],
+  cards: ["week", "milestones", "targets", "done", "real", "said", "heldBack"],
   hideAfter: [],
   faceCalib: null,
   myLines: [],
@@ -143,18 +166,67 @@ const blank = (): State => ({
   madeLines: {},
   madeUsed: [],
   hardSounds: [],
+  reads: [],
+  changed: [],
+  noteEvery: 1,
+  fadeOffered: false,
+  rehearsals: 0,
   reduceMotion: false,
   appearance: "",
 });
 
-function load(): State {
+const peek = (key: string) => {
   try {
-    const saved = readValue(KEY);
-    if (saved) return { ...blank(), ...(JSON.parse(saved) as Partial<State>) };
+    return readValue(key);
   } catch {
-    // an unreadable document starts over rather than stopping the app
+    return null;
   }
-  return blank();
+};
+const keep = (key: string, value: string) => {
+  try {
+    writeValue(key, value);
+  } catch {
+    // a copy that can't be written must never stop the app
+  }
+};
+
+// A saved document brought up to date, or null when it isn't one.
+function read(text: string | null): State | null {
+  if (!text) return null;
+  try {
+    const saved = JSON.parse(text) as Partial<State> | null;
+    if (!saved || typeof saved !== "object" || Array.isArray(saved)) return null;
+    const s: State = { ...blank(), ...saved };
+    // A list that came back as something else would break every screen that maps it.
+    const fresh = blank();
+    for (const k of Object.keys(fresh) as (keyof State)[]) {
+      if (Array.isArray(fresh[k]) && !Array.isArray(s[k])) Object.assign(s, { [k]: fresh[k] });
+    }
+    if ((saved.schema ?? 1) < 2 && !s.cards.includes("said")) s.cards = [...s.cards, "said"];
+    s.schema = SCHEMA;
+    return s;
+  } catch {
+    return null;
+  }
+}
+
+const today = () => new Date().toDateString();
+
+// The day's first good read is copied aside, so a document that gets damaged
+// later costs a day at most. One that can't be read is set aside, never written
+// over, and the copy takes its place.
+function load(): State {
+  const text = peek(KEY);
+  const now = read(text);
+  if (now) {
+    if (now.setupDone && peek(COPY_DAY) !== today()) {
+      keep(COPY, text!);
+      keep(COPY_DAY, today());
+    }
+    return now;
+  }
+  if (text) keep(BROKEN, text);
+  return read(peek(COPY)) ?? blank();
 }
 
 let state = load();
@@ -170,9 +242,35 @@ export function update(change: Partial<State> | ((s: State) => Partial<State>)) 
 }
 
 export function eraseEverything() {
-  removeValue(KEY);
+  for (const key of [KEY, COPY, COPY_DAY, BROKEN]) removeValue(key);
   state = blank();
   listeners.forEach((l) => l());
+}
+
+// Everything worth moving to another phone, as text. The id that counts
+// requests stays behind, so each phone has its own.
+export function copyOut(): string {
+  const { profile, deviceId: _id, madeLines: _made, ...rest } = state;
+  return JSON.stringify({ ...rest, pattern: profile });
+}
+
+// Brings a saved copy back. False when the text isn't one of ours, and then
+// nothing on the phone has changed.
+export function copyIn(text: string): boolean {
+  let raw: Record<string, unknown>;
+  try {
+    raw = JSON.parse(text.slice(text.indexOf("{"), text.lastIndexOf("}") + 1));
+  } catch {
+    return false;
+  }
+  if (!raw || raw.setupDone !== true || !Array.isArray(raw.sessions) || !Array.isArray(raw.ladder)) return false;
+  const { pattern, ...rest } = raw;
+  const next = read(JSON.stringify({ ...rest, ...(pattern && typeof pattern === "object" ? { profile: pattern } : {}) }));
+  if (!next) return false;
+  state = { ...next, deviceId: state.deviceId };
+  writeValue(KEY, JSON.stringify(state));
+  listeners.forEach((l) => l());
+  return true;
 }
 
 const subscribe = (l: () => void) => {

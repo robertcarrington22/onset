@@ -3,7 +3,8 @@
 import { File, Paths } from "expo-file-system";
 import { fetch } from "expo/fetch";
 import { deviceId } from "@/store";
-import type { Analysis, Coach, Snapshot, Word } from "./analysis";
+import type { Analysis, Coach, SessionSummary, Snapshot, Word } from "./analysis";
+import type { SceneAsk } from "./scene";
 
 const BASE = process.env.EXPO_PUBLIC_ONSET_API_URL ?? "";
 const KEY = process.env.EXPO_PUBLIC_ONSET_APP_KEY ?? "";
@@ -35,10 +36,34 @@ export function saveVoice(bytes: Uint8Array): string {
   return file.uri;
 }
 
+// Long enough for several minutes of audio on a slow connection. Without it a
+// dead connection would leave someone on "Listening back" for good.
+const PATIENCE = 60_000;
+
+async function sendAudio(wav: Uint8Array): Promise<{ text: string; words: Word[] }> {
+  const aborter = new AbortController();
+  const timer = setTimeout(() => aborter.abort(), PATIENCE);
+  try {
+    const r = await fetch(`${BASE}/api/transcribe`, { method: "POST", headers: headers("audio/wav"), body: wav as unknown as BodyInit, signal: aborter.signal });
+    if (!r.ok) throw new Error(`transcribe ${r.status}`);
+    return (await r.json()) as { text: string; words: Word[] };
+  } catch (err) {
+    throw aborter.signal.aborted ? new Error("transcribe timed out") : err;
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+// One quiet second try for a dropped connection or a hiccup on the service.
+// A refusal (a 4xx) would only be refused again.
 export async function transcribe(wav: Uint8Array): Promise<{ text: string; words: Word[] }> {
-  const r = await fetch(`${BASE}/api/transcribe`, { method: "POST", headers: headers("audio/wav"), body: wav as unknown as BodyInit });
-  if (!r.ok) throw new Error(`transcribe ${r.status}`);
-  return (await r.json()) as { text: string; words: Word[] };
+  try {
+    return await sendAudio(wav);
+  } catch (err) {
+    if (/transcribe (4\d\d|timed)/.test(String(err))) throw err;
+    await new Promise((done) => setTimeout(done, 900));
+    return sendAudio(wav);
+  }
 }
 
 export async function speak(text: string, voice: string, signal: AbortSignal): Promise<Uint8Array> {
@@ -52,11 +77,11 @@ export async function speak(text: string, voice: string, signal: AbortSignal): P
   return new Uint8Array(await r.arrayBuffer());
 }
 
-export async function* chat(messages: Message[], final: boolean, signal: AbortSignal): AsyncGenerator<ChatEvent> {
+export async function* chat(messages: Message[], final: boolean, signal: AbortSignal, scene?: SceneAsk): AsyncGenerator<ChatEvent> {
   const r = await fetch(`${BASE}/api/chat`, {
     method: "POST",
     headers: headers("application/json"),
-    body: JSON.stringify({ messages, final }),
+    body: JSON.stringify({ messages, final, scene }),
     signal,
   });
   if (!r.ok || !r.body) throw new Error(`chat ${r.status}`);
@@ -82,7 +107,7 @@ export async function makeLines(body: { sounds: string[]; length: number; count:
   return ((await r.json()) as { lines?: string[] }).lines ?? [];
 }
 
-export async function coach(body: { analysis: Analysis; snapshot: Snapshot; transcript: string }): Promise<Coach> {
+export async function coach(body: { analysis: Analysis; snapshot: Snapshot; transcript: string; session?: SessionSummary }): Promise<Coach> {
   const r = await fetch(`${BASE}/api/coach`, {
     method: "POST",
     headers: headers("application/json"),

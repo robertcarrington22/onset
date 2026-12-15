@@ -32,7 +32,10 @@ export default function Soon() {
             />
           </>
         ) : (
-          <Btn title="Done" kind="secondary" onPress={() => router.back()} />
+          <>
+            <Btn title="Rehearse it" onPress={() => router.replace("/rehearse")} />
+            <Btn title="Done" kind="quiet" onPress={() => router.back()} />
+          </>
         )
       }
     >

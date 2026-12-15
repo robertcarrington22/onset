@@ -1,15 +1,16 @@
 import { useLocalSearchParams, useRouter } from "expo-router";
 import { useEffect, useRef, useState } from "react";
 import { Linking, Text, View } from "react-native";
-import type { Analysis, Coach } from "@/engine/analysis";
+import type { Analysis, Coach, SessionSummary } from "@/engine/analysis";
 import { snapshot } from "@/engine/analysis";
 import { coach } from "@/engine/api";
 import { usePractice, type Result } from "@/engine/practice";
 import { ERROR_LABEL, EVENT_LABEL, TRY_THIS } from "@/labels";
 import { clampLength, DEFAULT_LENGTH, LENGTHS } from "@/lines";
-import { hotSounds, todaysLines, withMine } from "@/plan";
+import { dayKey, hotSounds, todaysLines, withMine } from "@/plan";
 import { markSaid, topUp } from "@/made-lines";
 import { planFor } from "@/engine/analysis";
+import { markChanged, saveRead, unmarkChanged, waitingFor, withChanged } from "@/reads";
 import { countSession } from "@/reminders";
 import { Goal, Hero, HeroRow, Mark } from "@/charts";
 import { closest, fresh, topEach, type Milestone } from "@/milestones";
@@ -50,17 +51,39 @@ function Findings({ analysis }: { analysis: Analysis }) {
     counts[label] = (counts[label] ?? 0) + 1;
   }
   const gentle = analysis.targets?.onsets.gentle ?? 0;
+  const starts = analysis.targets?.onsets.checked ?? 0;
   return (
     <Chips>
       {Object.entries(counts).map(([label, n]) => (
         <Chip key={label} tone="target" title={n > 1 ? `${n} ${label}s` : label} />
       ))}
-      {gentle > 0 ? <Chip on title={gentle > 1 ? `${gentle} gentle onsets` : "gentle onset"} /> : null}
+      {gentle > 0 ? <Chip on title={starts > 1 ? `${gentle} of ${starts} starts eased in` : "eased in"} /> : null}
     </Chips>
   );
 }
 
 const firstFinding = (a: Analysis) => a.targets?.errors[0]?.type ?? a.events[0]?.type ?? null;
+
+// The whole session in a few numbers and words, for the closing note. A line
+// with nothing on it is "clear", and saying one again counts as "again".
+function summary(results: Result[], kept: string[], changed: string[]): SessionSummary {
+  const found: Record<string, number> = {};
+  const seen = new Set<string>();
+  const out = { lines: results.length, clear: 0, again: 0, gentle: 0, starts: 0, found, changed, kept };
+  for (const r of results) {
+    if (r.line && seen.has(r.line)) out.again += 1;
+    if (r.line) seen.add(r.line);
+    if (!r.analysis) continue;
+    const here = [...r.analysis.events, ...(r.analysis.targets?.errors ?? [])];
+    if (!here.length) out.clear += 1;
+    for (const e of here) found[e.type] = (found[e.type] ?? 0) + 1;
+    out.gentle += r.analysis.targets?.onsets.gentle ?? 0;
+    out.starts += r.analysis.targets?.onsets.checked ?? 0;
+  }
+  return out;
+}
+
+const FADE_AFTER = 10; // days practiced before the one offer to hear less often
 
 const findings = (r: Result) => (r.analysis ? r.analysis.events.length + (r.analysis.targets?.errors.length ?? 0) : -1);
 
@@ -75,20 +98,24 @@ export default function Practice() {
     const st = getState();
     if (params.say) return [params.say];
     if (params.mine === "1" && st.myLines?.length) return st.myLines.slice(0, 16).map((l) => l.text);
-    return withMine(st, todaysLines(st));
+    return withMine(st, withChanged(st, todaysLines(st)));
   });
   const length = s.lineLength ?? DEFAULT_LENGTH;
   // The plan's technique, offered while practicing the plan's sounds.
   const plan = planFor(s.profile, s.hardSounds ?? []);
   const tip = plan && (s.focus ?? []).some((x) => plan.sounds.includes(x)) ? plan : null;
   const run = usePractice();
+  const kept = useRef<string[]>([]); // words said this time that were changed before
+  const changed = useRef<string[]>([]); // words they told us they changed today
+  // Lines here because their word was changed on an earlier day.
+  const [cameBack] = useState(() => new Map((getState().changed ?? []).filter((c) => c.on < dayKey()).map((c) => [c.line, c.word])));
 
   const [index, setIndex] = useState(0);
   const [free, setFree] = useState(params.free === "1");
   const [stretching, setStretching] = useState(false);
   const [stage, setStage] = useState<"run" | "read" | "one" | "close">("run");
-  const [said, setSaid] = useState("");
-  const [self, setSelf] = useState("");
+  const [said, setSaid] = useState<"" | "yes" | "most" | "swap">("");
+  const [self, setSelf] = useState<"" | "yes" | "part" | "no">("");
   const [note, setNote] = useState<Coach | null>(null);
   const [noteFailed, setNoteFailed] = useState(false);
   const [swapAnswer, setSwapAnswer] = useState("");
@@ -98,6 +125,7 @@ export default function Practice() {
   const [won, setWon] = useState<Milestone[]>([]);
 
   const line = free ? null : lines[index] ?? null;
+  const waiting = waitingFor(s, line);
   const lastLine = index >= lines.length - 1;
   const step = free ? undefined : ((index + 1) / lines.length) * 80;
   const quit = () => router.back();
@@ -155,7 +183,35 @@ export default function Practice() {
     };
   }, []);
 
+  // A line that came back is settled once it's been said as written. Moving on
+  // without answering about a swap leaves it waiting.
+  const settle = () => {
+    const back = line ? cameBack.get(line) : undefined;
+    if (!line || !(waiting || back) || !run.result || run.phase !== "heard") return;
+    if (run.result.swaps.length && swapAnswer !== "no") return;
+    changed.current = changed.current.filter((w) => w !== (back ?? waiting?.word));
+    if (back) kept.current = [...kept.current, back];
+    cameBack.delete(line);
+    unmarkChanged(line);
+  };
+
+  const sayAgain = () => {
+    setSwapAnswer("");
+    run.again();
+  };
+
+  const answerSwap = (word: string, yes: boolean) => {
+    setSwapAnswer(yes ? "yes" : "no");
+    if (!line) return;
+    changed.current = changed.current.filter((w) => w !== word);
+    if (yes) {
+      changed.current = [...changed.current, word];
+      markChanged(line, word);
+    } else unmarkChanged(line);
+  };
+
   const nextLine = () => {
+    settle();
     if (line && !free) markSaid(line);
     setSwapAnswer("");
     if (free || lastLine) return wrapUp();
@@ -172,7 +228,7 @@ export default function Practice() {
     if (asked.current || !pool[0]?.analysis) return;
     asked.current = true;
     const best = pool[0];
-    coach({ analysis: best.analysis!, snapshot: snapshot(getState().profile), transcript: best.text })
+    coach({ analysis: best.analysis!, snapshot: snapshot(getState().profile), transcript: best.text, session: summary(run.results, kept.current, changed.current) })
       .then((c) => {
         setNote(c);
         update({ tomorrowLines: c.drill.lines.slice(0, 4) });
@@ -191,6 +247,11 @@ export default function Practice() {
     if (now.length) update((x) => ({ milestonesSeen: [...(x.milestonesSeen ?? []), ...now.map((m) => m.id)] }));
   };
 
+  // Their answers are the only record of a word that was swapped or left out.
+  const keepRead = () => {
+    if (said) saveRead({ from: "practice", meant: said, self: self || undefined });
+  };
+
   const toClose = () => {
     count();
     setStage("close");
@@ -203,6 +264,7 @@ export default function Practice() {
 
   // Four more lines of the same length, after the last one. Never asked for, only offered.
   const fourMore = () => {
+    settle();
     const said = lines.slice(0, index + 1);
     setLines([...lines, ...todaysLines(getState(), 4, length, said)]);
     setSwapAnswer("");
@@ -214,7 +276,7 @@ export default function Practice() {
     return (
       <Screen
         top={<Top step={84} />}
-        foot={<Btn title="That's my read" disabled={!said || !self} onPress={() => (self === "no" ? toClose() : setStage("one"))} />}
+        foot={<Btn title="That's my read" disabled={!said || !self} onPress={() => { keepRead(); if (self === "no") toClose(); else setStage("one"); }} />}
       >
         <H>How was that, to you?</H>
         <Lede>Your read comes first.</Lede>
@@ -259,6 +321,7 @@ export default function Practice() {
     );
     const onPurpose = run.results.filter((r) => r.stretching).length;
     const next = closest(s);
+    const offerFade = (s.noteEvery ?? 1) === 1 && !s.fadeOffered && new Set(s.sessions).size >= FADE_AFTER && self !== "no";
     return (
       <Screen top={<Top step={100} />} foot={<Btn title="Done" onPress={finish} />}>
         <View style={{ paddingTop: 18 }}>
@@ -286,6 +349,16 @@ export default function Practice() {
               <Goal title={next.title} value={next.value} step={next.step} from={next.from} />
             </Block>
           ) : null}
+          {offerFade ? (
+            <Block>
+              <H2>Want to hear from me less?</H2>
+              <Muted style={{ marginTop: 4 }}>You've practiced {new Set(s.sessions).size} days. Hearing notes less often leaves more of the noticing to you. You can change this in Settings.</Muted>
+              <Chips>
+                <Chip title="Every third line" onPress={() => update({ noteEvery: 3, fadeOffered: true })} />
+                <Chip title="Keep every line" onPress={() => update({ fadeOffered: true })} />
+              </Chips>
+            </Block>
+          ) : null}
           {s.real ? (
             <Block tone="warm">
               <Lab color={t.warm}>Still to come</Lab>
@@ -299,7 +372,7 @@ export default function Practice() {
   }
 
   const lineOnScreen = line ? <Spoken style={{ marginTop: 10 }}>{line}</Spoken> : <Spoken style={{ marginTop: 10 }}>Say anything, for as long as you like.</Spoken>;
-  const label = <Lab>{free ? "Practice" : `Line ${index + 1} of ${lines.length}`}</Lab>;
+  const label = free ? "Practice" : `Line ${index + 1} of ${lines.length}`;
 
   if (run.phase === "listening") {
     return (
@@ -313,7 +386,7 @@ export default function Practice() {
           </>
         }
       >
-        {label}
+        <Lab>{label}</Lab>
         {lineOnScreen}
         {run.watching ? <Muted style={{ marginTop: 10 }}>Camera on. Keep your face in view.</Muted> : null}
         <Orbit />
@@ -324,7 +397,7 @@ export default function Practice() {
   if (run.phase === "thinking") {
     return (
       <Screen top={top}>
-        {label}
+        <Lab>{label}</Lab>
         {lineOnScreen}
         <Dots label="Listening back" />
       </Screen>
@@ -379,8 +452,8 @@ export default function Practice() {
         top={top}
         foot={
           <>
-            <Btn title="Try again" onPress={run.again} />
-            <Btn title="No-voice session" kind="secondary" onPress={() => router.replace("/quiet")} />
+            <Btn title="Send it again" onPress={run.resend} />
+            <Btn title={free || lastLine ? "Finish without it" : "Skip to the next line"} kind="secondary" onPress={nextLine} />
           </>
         }
       >
@@ -390,35 +463,40 @@ export default function Practice() {
           {run.problem ? <Text selectable style={[text.small, { color: t.muted, marginTop: 6 }]}>{run.problem}</Text> : null}
         </Block>
         <View style={{ marginTop: space.lg }}>
-          <H>Your practice still counts.</H>
-          <Lede>That recording wasn't kept, so that line is gone. You can say it again when you're back online.</Lede>
+          <H>I still have that one.</H>
+          <Lede>Your recording is on this phone, so you won't need to say it again. Send it when you're back online, or move on. The practice counts either way.</Lede>
         </View>
       </Screen>
     );
   }
 
   if (run.phase === "heard" && run.result) {
-    const { analysis, swaps } = run.result;
+    const { analysis, swaps, due } = run.result;
     const finding = analysis ? firstFinding(analysis) : null;
-    const swap = swaps[0];
+    const swap = swaps.find((x) => x.planned.split(" ").length <= 3); // longer is another sentence, not a swap
     const hidden = (s.hideAfter ?? []).length;
     return (
       <Screen
         top={top}
         foot={
           <>
-            <Btn title="Try it again" kind="secondary" onPress={run.again} />
+            <Btn title="Try it again" kind="secondary" onPress={sayAgain} />
             <Btn title={free || lastLine ? "Finish" : "Next line"} onPress={nextLine} />
-            {free ? null : lastLine ? <Btn title="Four more lines" kind="quiet" onPress={fourMore} /> : <Btn title="That's enough" kind="quiet" onPress={wrapUp} />}
+            {free ? null : lastLine ? <Btn title="Four more lines" kind="quiet" onPress={fourMore} /> : <Btn title="That's enough" kind="quiet" onPress={() => { settle(); wrapUp(); }} />}
           </>
         }
       >
-        <Lab>What I heard</Lab>
-        {analysis?.targets?.say && shows(s, "say") ? <Spoken style={{ marginTop: 10 }}>{analysis.targets.say}</Spoken> : null}
+        <Lab>{due ? "What I heard" : label}</Lab>
+        {due && analysis?.targets?.say && shows(s, "say") ? <Spoken style={{ marginTop: 10 }}>{analysis.targets.say}</Spoken> : null}
+        {!due ? <Spoken style={{ marginTop: 10 }}>How did that one feel?</Spoken> : null}
         <Block>
-          {analysis && shows(s, "marked") ? <Marked analysis={analysis} /> : <Text selectable style={[text.body, { color: t.ink }]}>{run.result.text}</Text>}
+          {due && analysis && shows(s, "marked") ? <Marked analysis={analysis} /> : <Text selectable style={[text.body, { color: t.ink }]}>{run.result.text}</Text>}
         </Block>
-        {!analysis ? <Muted style={{ marginTop: 8 }}>Off the record. Nothing was measured.</Muted> : shows(s, "labels") ? <Findings analysis={analysis} /> : null}
+        <View style={{ flexDirection: "row", gap: space.lg, marginTop: 4 }}>
+          <LinkText title={run.playing ? "Stop" : "Hear yourself"} onPress={() => void run.playBack()} />
+          {!due && analysis ? <LinkText title="Tell me what you heard" onPress={run.showNow} /> : null}
+        </View>
+        {!analysis ? <Muted style={{ marginTop: 8 }}>{s.offRecord ? "Off the record. Nothing was measured." : "I couldn't measure that one. It still counts."}</Muted> : due && shows(s, "labels") ? <Findings analysis={analysis} /> : null}
         {analysis?.faceCheck && typeof analysis.faceCheck.seen === "number" && analysis.faceCheck.seen < 0.6 ? (
           <Muted style={{ marginTop: 8 }}>
             {analysis.faceCheck.seen === 0
@@ -426,13 +504,13 @@ export default function Practice() {
               : "The camera lost your face for part of that one, so it may not have caught everything. Prop the phone up facing you."}
           </Muted>
         ) : null}
-        {finding && shows(s, "tip") ? (
+        {due && finding && shows(s, "tip") ? (
           <Block tone="accent">
             <Lab color={t.accent}>Try this</Lab>
             <Text style={[text.body, { color: t.ink, marginTop: 4 }]}>{TRY_THIS[finding]}</Text>
           </Block>
         ) : null}
-        {analysis && hidden >= 4 && !shows(s, "say") && !shows(s, "marked") && !shows(s, "labels") && !shows(s, "tip") ? <Muted style={{ marginTop: 8 }}>Feedback is off in Settings. Your lines still count.</Muted> : null}
+        {due && analysis && hidden >= 4 && !shows(s, "say") && !shows(s, "marked") && !shows(s, "labels") && !shows(s, "tip") ? <Muted style={{ marginTop: 8 }}>Feedback is off in Settings. Your lines still count.</Muted> : null}
         {swap ? (
           <Block>
             <Said>I may have misheard.</Said>
@@ -440,9 +518,10 @@ export default function Practice() {
               The line said "{swap.planned}" and I got "{swap.said}". Did you change it?
             </Text>
             <Chips>
-              <Chip title="I changed it" on={swapAnswer === "yes"} onPress={() => setSwapAnswer("yes")} />
-              <Chip title="You misheard" on={swapAnswer === "no"} onPress={() => setSwapAnswer("no")} />
+              <Chip title="I changed it" on={swapAnswer === "yes"} onPress={() => answerSwap(swap.planned, true)} />
+              <Chip title="You misheard" on={swapAnswer === "no"} onPress={() => answerSwap(swap.planned, false)} />
             </Chips>
+            {swapAnswer === "yes" ? <Muted style={{ marginTop: 8 }}>Okay. This line will come back another day, with "{swap.planned}" in it.</Muted> : null}
           </Block>
         ) : null}
       </Screen>
@@ -459,8 +538,9 @@ export default function Practice() {
         </>
       }
     >
-      {label}
+      <Lab>{label}</Lab>
       {lineOnScreen}
+      {line && cameBack.has(line) ? <Muted style={{ marginTop: 10 }}>You changed "{cameBack.get(line)}" in this one before, so it's back.</Muted> : null}
       {free || own || mineHere ? null : <LinkText title="Different line" onPress={swapLine} />}
       <Muted style={{ marginTop: 10 }}>{tip ? `If you want, try ${tip.name}. ${tip.how}` : "Use your targets if you want to."}</Muted>
       {s.faceOn && !s.offRecord && !run.results.length ? <Muted style={{ marginTop: 4 }}>Prop the phone up so the camera can see your face.</Muted> : null}

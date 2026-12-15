@@ -1,10 +1,10 @@
 import DateTimePicker from "@react-native-community/datetimepicker";
 import { useRouter } from "expo-router";
 import { useState } from "react";
-import { Platform, StyleSheet, Text, View } from "react-native";
+import { Platform, Pressable, StyleSheet, Text, View } from "react-native";
 import { reminderFrom } from "@/plan";
 import { askForReminders, layOutReminders } from "@/reminders";
-import { update, useStore, type AfterKey } from "@/store";
+import { update, useStore, type AfterKey, type NoteEvery } from "@/store";
 import { AFTER } from "@/tracking";
 import { faceAllowed, faceSupported } from "@/engine/face";
 import { createSpeaker, speakAll } from "@/engine/voice";
@@ -70,7 +70,10 @@ export default function Settings() {
 
   return (
     <Screen top={<Top back />}>
-      <H>Settings.</H>
+      {/* Press and hold opens the recorder used to tune the detector. It isn't part of the app. */}
+      <Pressable accessible={false} delayLongPress={1200} onLongPress={() => router.push("/lab")}>
+        <H>Settings.</H>
+      </Pressable>
 
       <Group title="Practice" foot="Sounds, session length and your own lines are on the Practice tab.">
         {faceSupported() ? (
@@ -84,7 +87,16 @@ export default function Settings() {
         <Toggle title="Off the record" sub="Practice with no review. Nothing goes into your pattern." on={s.offRecord} onChange={(offRecord) => update({ offRecord })} />
       </Group>
 
-      <Group title="After each line, show">
+      <Group title="Notes" foot="The end of a session always has one note on the whole thing.">
+        <Segmented
+          label="Tell me what you heard"
+          options={[["1", "Every line"], ["3", "Every third"], ["0", "At the end"]] as const}
+          value={String(s.noteEvery ?? 1) as "1" | "3" | "0"}
+          onChange={(v) => update({ noteEvery: Number(v) as NoteEvery })}
+        />
+      </Group>
+
+      <Group title="When there's a note, show">
         {AFTER.map((a) => (
           <Toggle key={a.key} title={a.title} sub={a.sub} on={!(s.hideAfter ?? []).includes(a.key)} onChange={(on) => hide(a.key, !on)} />
         ))}
@@ -162,7 +174,7 @@ export default function Settings() {
       </Group>
 
       <Group title="Your data">
-        <Row title="What's stored" sub="And how to erase it" onPress={() => router.push("/stored")} />
+        <Row title="What's stored" sub="Keep a copy, bring one back, or erase it" onPress={() => router.push("/stored")} />
       </Group>
       <View style={{ height: space.lg }} />
     </Screen>

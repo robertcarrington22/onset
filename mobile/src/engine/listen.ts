@@ -17,16 +17,19 @@ export async function micReady(): Promise<boolean> {
 
 const nextFrame = () => new Promise((done) => setTimeout(done, 30));
 
-export async function hear(measure: boolean): Promise<Heard | null> {
-  const uri = await OnsetMic.stop();
-  if (!uri) return null;
-  try {
-    const bytes = await readRecording(uri);
-    const { text, words } = await transcribe(bytes);
-    if (!measure || !words.length) return { text, words, acoustic: null };
-    await nextFrame(); // lets the Thinking state draw before the measuring starts
-    return { text, words, acoustic: analyze(samplesFrom(bytes)) };
-  } finally {
-    removeFile(uri);
-  }
+// Ends the recording and hands over the file. Whoever takes it has to drop it.
+export const stopMic = (): Promise<string | null> => OnsetMic.stop();
+
+export const drop = (uri: string | null | undefined) => {
+  if (uri) removeFile(uri);
+};
+
+// Reads a recording without using it up, so a turn that couldn't reach the
+// service can be sent again without being said again.
+export async function understand(uri: string, measure: boolean): Promise<Heard> {
+  const bytes = await readRecording(uri);
+  const { text, words } = await transcribe(bytes);
+  if (!measure || !words.length) return { text, words, acoustic: null };
+  await nextFrame(); // lets the Thinking state draw before the measuring starts
+  return { text, words, acoustic: analyze(samplesFrom(bytes)) };
 }

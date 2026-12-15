@@ -93,6 +93,7 @@ export default function Setup() {
         foot={
           <>
             <Btn title="Set it up" onPress={() => setStep(2)} />
+            <Btn title="I have a saved copy" kind="quiet" onPress={() => router.push("/restore")} />
             <Muted style={{ textAlign: "center" }}>About three minutes.</Muted>
           </>
         }

@@ -23,4 +23,12 @@ node rep-score.mjs
 
 The repetition edits vary each repeat in pitch, length, and level, because exact copies would flatter the detector. Sound repetition has to be read from `rep-score.mjs`. `corpus-score.mjs` uses stand-in words, so its repetition column is not meaningful.
 
-The next dataset should be labeled recordings: real hard and gentle onsets made on demand by someone trained at Hollins. Add them as a new set in `corpus_eval.py`, then tune `LIMITS` in `server/targets.mjs`.
+## Real recordings
+
+The numbers above all come from synthetic speech. The app has a recorder for the real thing: in Settings, press and hold the word "Settings" for a second. Record ten of each kind, then share the file to this computer and put it in `eval/real/`, which git ignores.
+
+```bash
+node eval/real-score.mjs
+```
+
+It prints what each kind of take was called and the numbers behind it. Set `LIMITS` in `server/targets.mjs` and `FACE` in `server/face.mjs` from those, and keep `server/fluent.test.mjs` passing.

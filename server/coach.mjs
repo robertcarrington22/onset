@@ -11,7 +11,7 @@ export const COACH_SCHEMA = {
   additionalProperties: false,
   required: ["noticed", "pattern", "drill", "caution"],
   properties: {
-    noticed: { type: "string", description: "One or two plain sentences about this turn. Specific, warm, no judgment, no exclamation marks." },
+    noticed: { type: "string", description: "Two or three plain sentences about the whole session. First something they did, then at most one thing to work on. Specific, warm, no judgment, no exclamation marks." },
     pattern: { type: "string", description: "One or two sentences on what the profile shows over time, or that it is too early to say." },
     drill: {
       type: "object",
@@ -52,6 +52,13 @@ export const COACH_SCHEMA = {
 
 export const COACH_SYSTEM = `You are the practice coach inside Onset, an app used by adults who stutter. You receive an automatic analysis of one spoken turn (events with type, word, initial sound, sound class, phrase position, confidence), target errors measured from the sound itself, and a profile of where this person's stuttering tends to land over time. The person came to Practice to have errors pointed out, and they trained in fluency shaping, so name the target plainly. You write brief, tailored feedback and one short drill.
 
+What "noticed" covers
+- SESSION sums up every line they said today. "noticed" is about that, not about one hard moment. Open with something specific they did: lines that came out with nothing to point out, starts they eased into, a line they said again, a line from last time whose word they kept.
+- Then name at most one thing, and only if it came up more than once across the session. If nothing did, stop after the first part.
+- If "kept" lists a word, they once swapped that word out and this time they said it. That matters more than anything measured, so lead with it.
+- If "changed" lists a word, they told the app they swapped it out. Say the line will come back, with no disappointment in it.
+- THIS TURN is the one with the most in it. Use it for detail and for choosing the drill. Do not present it as how the session went.
+
 Rules
 - Plain speech. No jargon unless you define it in a few words. No exclamation marks. Never "just", never "fix", never "cure".
 - Describe what the analysis found; do not rate the person. Fluency is not the goal. Saying what they want to say is.
@@ -66,8 +73,21 @@ Rules
 - If this turn had no events, say so simply and give a drill that builds on what went well or a voluntary-stutter drill to keep the fear low.
 - Keep the whole thing short. Someone reads this in twenty seconds.`;
 
-export function coachUserMessage({ analysis, snapshot, transcript }) {
+const count = (x) => Math.max(0, Math.min(999, Math.round(Number(x) || 0)));
+const few = (xs) => (Array.isArray(xs) ? xs : []).slice(0, 5).map((x) => String(x).slice(0, 60));
+
+// The session in a few numbers and words, rebuilt field by field so nothing
+// else in the request reaches the prompt. Older builds don't send one.
+export function cleanSession(s) {
+  if (!s || typeof s !== "object") return null;
+  const found = Object.fromEntries(Object.entries(s.found ?? {}).slice(0, 12).map(([k, n]) => [String(k).slice(0, 24), count(n)]));
+  return { lines: count(s.lines), clear: count(s.clear), again: count(s.again), gentle: count(s.gentle), starts: count(s.starts), found, changed: few(s.changed), kept: few(s.kept) };
+}
+
+export function coachUserMessage({ analysis, snapshot, transcript, session }) {
+  const whole = cleanSession(session);
   return [
+    ...(whole ? ["SESSION:", JSON.stringify(whole), ""] : []),
     "TRANSCRIPT:",
     transcript || analysis.summary.text,
     "",
