@@ -125,3 +125,13 @@ test("with no usable sound the words keep Whisper's times", () => {
   assert.equal(alignWords(words, { quality: { ok: false }, phrases: [stretch(1, 2, 2)] }), words);
   assert.equal(alignWords(words, sound([])), words);
 });
+
+test("a phrase said again is a repetition, marked where it went on", () => {
+  const w = (text, start) => ({ text, start, end: start + 0.2 });
+  const out = analyzeTurn({ words: [w("I", 0), w("want", 0.3), w("I", 0.6), w("want", 0.9), w("to", 1.2), w("go.", 1.5)] });
+  const e = out.events.find((x) => x.type === "word_repetition");
+  assert.ok(e);
+  assert.equal(e.phrase, "I want");
+  assert.equal(e.index, 2);
+  assert.equal(e.times, 2);
+});

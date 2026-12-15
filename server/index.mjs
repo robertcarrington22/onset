@@ -27,7 +27,8 @@ import { alignWords, analyzeTurn } from "./analyze.mjs";
 import { joinAcoustic, withSound } from "./targets.mjs";
 import { updateProfile, profileSnapshot } from "./profile.mjs";
 import { loadProfile, saveProfile } from "./profile-store.mjs";
-import { MODEL, sanitize, streamChat, coach, MOCK_COACH } from "./partner.mjs";
+import { MODEL, sanitize, streamChat, coach, makeLines, MOCK_COACH } from "./partner.mjs";
+import { cleanLinesRequest } from "./lines.mjs";
 
 const PORT = 8788;
 
@@ -162,6 +163,17 @@ const server = http.createServer(async (req, res) => {
       if (err instanceof Anthropic.APIError) return json(res, 502, { error: `Claude error ${err.status}: ${err.message}` });
       console.error(err);
       return json(res, 500, { error: err.message || "Coach failed." });
+    }
+  }
+
+  if (req.method === "POST" && req.url === "/api/lines") {
+    try {
+      const wanted = cleanLinesRequest(await readBody(req));
+      if (!wanted) return json(res, 400, { error: "Pick at least one sound." });
+      return json(res, 200, client ? await makeLines(client, wanted) : { lines: [] });
+    } catch (err) {
+      console.error(err);
+      return json(res, 502, { error: "Couldn't write lines." });
     }
   }
 

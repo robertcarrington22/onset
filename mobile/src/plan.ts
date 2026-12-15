@@ -1,7 +1,8 @@
 // The plan is ordinary code, so an SLP can read it and a model can't quietly
 // invent a hard week. Claude only writes the words. See design/UX-SPEC.md, section 6.
 import { initialSound, snapshot } from "@/engine/analysis";
-import { BANKS, DEFAULT_LENGTH, fits, type Length } from "@/lines";
+import { BANKS, DEFAULT_LENGTH, fits, SOUND_GROUPS, type Length } from "@/lines";
+import { madeFor } from "@/made-lines";
 import type { Report, Rung, Standing, State } from "@/store";
 
 
@@ -44,23 +45,55 @@ export function hotSounds(s: State): string[] {
   return snapshot(s.profile).hotSounds.slice(0, 2).map((h) => h.key);
 }
 
-const UNITS = ["single words", "short phrases", "lines", "long sentences", "short passages"];
+const UNITS = ["single words", "short phrases", "lines", "long sentences", "short paragraphs"];
 
 const COUNT = ["", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine", "Ten", "Eleven", "Twelve", "Thirteen", "Fourteen", "Fifteen", "Sixteen"];
+
+const listed = (items: string[]) => (items.length < 2 ? items.join("") : `${items.slice(0, -1).join(", ")} and ${items[items.length - 1]}`);
+
+// "plosives and s": whole groups by name, odd sounds by themselves.
+export function focusLabel(focus: string[]) {
+  const on = new Set(focus);
+  const parts: string[] = [];
+  for (const g of SOUND_GROUPS) {
+    const picked = g.sounds.filter((x) => on.has(x));
+    if (!picked.length) continue;
+    if (picked.length === g.sounds.length) parts.push(g.name.toLowerCase());
+    else parts.push(...picked);
+  }
+  return listed(parts);
+}
 
 export function warmUpLabel(s: State) {
   const hot = hotSounds(s);
   const unit = UNITS[s.lineLength ?? DEFAULT_LENGTH];
   const n = COUNT[s.sessionLines ?? 8] ?? String(s.sessionLines);
-  if (hot.length === 2) return `${n} ${unit} with your ${hot[0]} and ${hot[1]} starts`;
-  if (hot.length === 1) return `${n} ${unit} with your ${hot[0]} starts`;
-  return `${n} everyday ${unit}`;
+  const mine = mixesMine(s) ? `, ${Math.min(2, s.myLines.length) === 1 ? "one" : "two"} of them yours` : "";
+  if (s.focus?.length) return `${n} ${unit} on ${focusLabel(s.focus)}${mine}`;
+  if (hot.length === 2) return `${n} ${unit} with your ${hot[0]} and ${hot[1]} starts${mine}`;
+  if (hot.length === 1) return `${n} ${unit} with your ${hot[0]} starts${mine}`;
+  return `${n} everyday ${unit}${mine}`;
+}
+
+const mixesMine = (s: State) => s.mixMine !== false && (s.myLines ?? []).length > 0 && (s.sessionLines ?? 8) >= 4;
+
+// Up to two of their own lines close out a planned session, rotating by day, so
+// practice ends on words they actually say. They aren't fitted to the line
+// length: their line is their line.
+export function withMine(s: State, lines: string[]): string[] {
+  if (!mixesMine(s)) return lines;
+  const mine = s.myLines.map((l) => l.text).filter((l) => !lines.includes(l));
+  if (!mine.length) return lines;
+  const seed = (new Date().getDate() + s.sessions.length) % mine.length;
+  const pick = [...mine.slice(seed), ...mine.slice(0, seed)].slice(0, 2);
+  return [...lines.slice(0, lines.length - pick.length), ...pick];
 }
 
 // Claude's lines from the last session when they fit the chosen length, then
 // lines of that length that open on this person's hot sounds, then a rotation
 // through the bank by date. Lines in `skip` were already said this session.
 export function todaysLines(s: State, count = s.sessionLines ?? 8, length: Length = s.lineLength ?? DEFAULT_LENGTH, skip: string[] = []): string[] {
+  if (s.focus?.length) return focusedLines(s, count, length, skip);
   const bank = BANKS[length];
   const out = s.tomorrowLines.filter((l) => fits(l, length) && !skip.includes(l)).slice(0, count);
   const seed = new Date().getDate() + s.sessions.length;
@@ -72,6 +105,28 @@ export function todaysLines(s: State, count = s.sessionLines ?? 8, length: Lengt
     if (!out.includes(line) && !skip.includes(line)) out.push(line);
   }
   return out;
+}
+
+// With sounds chosen: lines that open on one of them, in the day's rotation,
+// then lines where they come up most often, then the rest so a session is
+// never short. Claude's suggestions only make it in if they fit the focus.
+function focusedLines(s: State, count: number, length: Length, skip: string[]): string[] {
+  const focus = new Set(s.focus);
+  const bank = BANKS[length];
+  const seed = new Date().getDate() + s.sessions.length;
+  const rotated = [...bank.slice(seed % bank.length), ...bank.slice(0, seed % bank.length)];
+  // Lines written for exactly these sounds come first; the bank fills in.
+  const pool = [...madeFor(s, length), ...s.tomorrowLines.filter((l) => fits(l, length)), ...rotated].filter((l, i, all) => all.indexOf(l) === i && !skip.includes(l));
+  const share = (line: string) => {
+    const words = line.split(/\s+/).filter(Boolean);
+    return words.filter((w) => focus.has(initialSound(w))).length / words.length;
+  };
+  const opens = pool.filter((l) => focus.has(initialSound(l.split(/\s+/)[0])));
+  const inside = pool
+    .filter((l) => !opens.includes(l) && share(l) > 0)
+    .sort((a, b) => share(b) - share(a));
+  const rest = pool.filter((l) => !opens.includes(l) && !inside.includes(l));
+  return [...opens, ...inside, ...rest].slice(0, count);
 }
 
 const RANK: Record<Standing, number> = { Avoid: 0, Hard: 1, Fine: 2 };

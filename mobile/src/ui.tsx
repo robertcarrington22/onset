@@ -5,8 +5,10 @@ import { SymbolView } from "expo-symbols";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import {
   AccessibilityInfo,
+  Alert,
   Animated,
   Easing,
+  KeyboardAvoidingView,
   Modal,
   Platform,
   Pressable,
@@ -38,11 +40,11 @@ const pickFeel = () => {
   if (IOS) void Haptics.selectionAsync().catch(() => {});
 };
 
-export type IconName = "today" | "ladder" | "talk" | "progress" | "settings" | "close" | "chevron" | "back" | "up" | "down" | "check";
+export type IconName = "today" | "practice" | "talk" | "progress" | "settings" | "close" | "chevron" | "back" | "up" | "down" | "check";
 
 const SF: Record<IconName, SFSymbol> = {
   today: "sunrise",
-  ladder: "stairs",
+  practice: "waveform",
   talk: "bubble.left.and.bubble.right",
   progress: "chart.bar",
   settings: "gearshape",
@@ -65,7 +67,7 @@ function Drawn({ name, color, size: s }: { name: IconName; color: string; size: 
   const line = { stroke: color, strokeWidth: 1.8, strokeLinecap: "round" as const, strokeLinejoin: "round" as const, fill: "none" };
   const paths: Record<IconName, string[]> = {
     today: ["M3 18c6 0 6-11 18-12", "M3 21h18"],
-    ladder: ["M8 3v18M16 3v18M8 7h8M8 12h8M8 17h8"],
+    practice: ["M4 10v4M8 7v10M12 4v16M16 7v10M20 10v4"],
     talk: ["M4 5h16v11H10l-4 4v-4H4z"],
     progress: ["M5 20v-5M12 20V9M19 20V4"],
     settings: ["M4 7h10M18 7h2M4 17h2M10 17h10"],
@@ -126,12 +128,12 @@ export function Lab({ children, color, style }: { children: ReactNode; color?: s
 
 export function Spoken({ children, style }: { children: ReactNode; style?: StyleProp<TextStyle> }) {
   const t = useTokens();
-  return <Text style={[text.spoken, { color: t.ink }, style]}>{children}</Text>;
+  return <Text selectable style={[text.spoken, { color: t.ink }, style]}>{children}</Text>;
 }
 
 export function Said({ children, style }: { children: ReactNode; style?: StyleProp<TextStyle> }) {
   const t = useTokens();
-  return <Text style={[text.said, { color: t.ink }, style]}>{children}</Text>;
+  return <Text selectable style={[text.said, { color: t.ink }, style]}>{children}</Text>;
 }
 
 export function Field(props: TextInputProps & { label?: string }) {
@@ -151,6 +153,7 @@ export function Field(props: TextInputProps & { label?: string }) {
             borderColor: t.line,
             borderWidth: 1,
             borderRadius: radius.button,
+            borderCurve: "continuous",
             paddingHorizontal: 14,
             paddingVertical: 11,
             minHeight: size.target + 4,
@@ -196,6 +199,7 @@ export function Btn({
         {
           minHeight: primary ? size.primary : quiet ? size.quiet : size.secondary,
           borderRadius: radius.button,
+          borderCurve: "continuous",
           alignItems: "center",
           justifyContent: "center",
           paddingHorizontal: 16,
@@ -239,6 +243,7 @@ export function Opt({ title, sub, on, onPress }: { title: string; sub?: string; 
         paddingHorizontal: 14,
         paddingVertical: 10,
         borderRadius: radius.button,
+        borderCurve: "continuous",
         borderWidth: on ? 2 : 1,
         borderColor: on ? t.accent : t.line,
         backgroundColor: on ? t.accentSoft : t.paper,
@@ -418,7 +423,7 @@ export function Row({
     <>
       {n !== undefined ? (
         <View style={{ width: 28, height: 28, borderRadius: 14, backgroundColor: t.accentSoft, alignItems: "center", justifyContent: "center" }}>
-          <Text style={[text.small, strongFace, { color: t.accent }]}>{n}</Text>
+          <Text style={[text.small, strongFace, { color: t.accent, fontVariant: ["tabular-nums"] }]}>{n}</Text>
         </View>
       ) : null}
       <View style={{ flex: 1 }}>
@@ -452,7 +457,7 @@ export function Block({ children, tone, style }: { children: ReactNode; tone?: "
   return (
     <View
       style={[
-        { backgroundColor: background, borderRadius: radius.block, padding: space.md, marginTop: space.md, borderWidth: tone ? 0 : 1, borderColor: t.line },
+        { backgroundColor: background, borderRadius: radius.block, borderCurve: "continuous", padding: space.md, marginTop: space.md, borderWidth: tone ? 0 : 1, borderColor: t.line },
         style,
       ]}
     >
@@ -465,7 +470,7 @@ export function Stat({ big, label }: { big: string; label: string }) {
   const t = useTokens();
   return (
     <View style={{ flexDirection: "row", alignItems: "center", gap: space.md, paddingVertical: 8 }} accessible accessibilityLabel={`${big} ${label}`}>
-      <Text style={[text.heading, { color: t.accent, minWidth: 44 }]}>{big}</Text>
+      <Text style={[text.heading, { color: t.accent, minWidth: 44, fontVariant: ["tabular-nums"] }]}>{big}</Text>
       <Text style={[text.body, { color: t.ink2, flex: 1 }]}>{label}</Text>
     </View>
   );
@@ -545,19 +550,20 @@ export function Screen({
   const t = useTokens();
   const inset = useSafeAreaInsets();
   return (
-    <View style={{ flex: 1, backgroundColor: t.bg, paddingTop: inset.top }}>
+    <KeyboardAvoidingView behavior={IOS ? "padding" : undefined} style={{ flex: 1, backgroundColor: t.bg, paddingTop: inset.top }}>
       <View style={{ paddingHorizontal: space.gutter }}>{top}</View>
       <ScrollView
         style={{ flex: 1 }}
         contentContainerStyle={{ paddingHorizontal: space.gutter, paddingTop: 6, paddingBottom: space.lg }}
         keyboardShouldPersistTaps="handled"
+        keyboardDismissMode="interactive"
       >
         {children}
       </ScrollView>
       {foot ? (
         <View style={{ paddingHorizontal: space.gutter, paddingTop: 8, paddingBottom: Math.max(inset.bottom, 12), gap: space.sm }}>{foot}</View>
       ) : null}
-    </View>
+    </KeyboardAvoidingView>
   );
 }
 
@@ -620,6 +626,7 @@ export function Sheet({ visible, onClose, children }: { visible: boolean; onClos
           backgroundColor: t.bg,
           borderTopLeftRadius: 18,
           borderTopRightRadius: 18,
+          borderCurve: "continuous",
           padding: space.gutter,
           paddingBottom: Math.max(inset.bottom, space.lg),
         }}
@@ -627,5 +634,143 @@ export function Sheet({ visible, onClose, children }: { visible: boolean; onClos
         {children}
       </View>
     </Modal>
+  );
+}
+
+// A grouped section, the way iOS Settings sets out its lists: a small label,
+// rows on one rounded card, and a footnote under it when a choice needs one.
+export function Group({ title, foot, children }: { title?: string; foot?: string; children: ReactNode }) {
+  const t = useTokens();
+  return (
+    <View style={{ marginTop: space.lg }}>
+      {title ? <Lab style={{ marginBottom: 6, marginLeft: 4 }}>{title}</Lab> : null}
+      <View style={{ backgroundColor: t.paper, borderRadius: radius.block, borderCurve: "continuous", borderWidth: StyleSheet.hairlineWidth, borderColor: t.line, paddingHorizontal: space.md, overflow: "hidden" }}>
+        {/* The last row's divider tucks under the card's edge. */}
+        <View style={{ marginBottom: -StyleSheet.hairlineWidth }}>{children}</View>
+      </View>
+      {foot ? <Text style={[text.small, { color: t.muted, marginTop: 6, marginHorizontal: 4 }]}>{foot}</Text> : null}
+    </View>
+  );
+}
+
+// Two to four choices in one control, like iOS's segmented control.
+export function Segmented<T extends string>({
+  label,
+  options,
+  value,
+  onChange,
+}: {
+  label: string;
+  options: readonly (readonly [T, string])[];
+  value: T;
+  onChange: (v: T) => void;
+}) {
+  const t = useTokens();
+  return (
+    <View style={{ paddingVertical: 10, borderBottomWidth: StyleSheet.hairlineWidth, borderBottomColor: t.line }}>
+      <Text style={[text.strong, { color: t.ink, marginBottom: 8 }]}>{label}</Text>
+      <View accessibilityRole="radiogroup" accessibilityLabel={label} style={{ flexDirection: "row", backgroundColor: t.line, borderRadius: 10, borderCurve: "continuous", padding: 2 }}>
+        {options.map(([v, name]) => {
+          const on = v === value;
+          return (
+            <Pressable
+              key={v}
+              accessibilityRole="radio"
+              accessibilityState={{ checked: on }}
+              accessibilityLabel={name}
+              onPress={() => {
+                if (on) return;
+                pickFeel();
+                onChange(v);
+              }}
+              style={{
+                flex: 1,
+                minHeight: 34,
+                borderRadius: 8,
+                borderCurve: "continuous",
+                alignItems: "center",
+                justifyContent: "center",
+                backgroundColor: on ? t.paper : "transparent",
+                boxShadow: on ? "0 1px 3px rgba(0, 0, 0, 0.12)" : undefined,
+              }}
+            >
+              <Text numberOfLines={1} style={[text.small, on ? strongFace : null, { color: on ? t.ink : t.ink2 }]}>
+                {name}
+              </Text>
+            </Pressable>
+          );
+        })}
+      </View>
+    </View>
+  );
+}
+
+// A yes or no before something that can't be undone, in the phone's own alert,
+// with the risky choice in red.
+export function confirm(title: string, message: string, yes: string): Promise<boolean> {
+  if (Platform.OS === "web") return Promise.resolve(typeof window !== "undefined" && window.confirm(`${title}
+
+${message}`));
+  return new Promise((done) =>
+    Alert.alert(title, message, [
+      { text: "Cancel", style: "cancel", onPress: () => done(false) },
+      { text: yes, style: "destructive", onPress: () => done(true) },
+    ]),
+  );
+}
+
+// A row with the phone's own kind of minus and plus on the right.
+export function Count({
+  title,
+  sub,
+  value,
+  onLess,
+  onMore,
+  lessOff,
+  moreOff,
+  less = "Fewer",
+  more = "More",
+}: {
+  title: string;
+  sub: string;
+  value?: string;
+  onLess: () => void;
+  onMore: () => void;
+  lessOff: boolean;
+  moreOff: boolean;
+  less?: string;
+  more?: string;
+}) {
+  const t = useTokens();
+  const side = (sign: string, label: string, onPress: () => void, off: boolean) => (
+    <Pressable
+      accessibilityRole="button"
+      accessibilityLabel={label}
+      accessibilityState={{ disabled: off }}
+      disabled={off}
+      onPress={onPress}
+      hitSlop={6}
+      style={({ pressed }) => ({ width: 44, height: 34, alignItems: "center", justifyContent: "center", opacity: off ? 0.35 : pressed ? 0.6 : 1 })}
+    >
+      <Text style={[text.strong, { color: t.ink, fontSize: 22 }]}>{sign}</Text>
+    </Pressable>
+  );
+  return (
+    <View style={{ flexDirection: "row", alignItems: "center", gap: 12, minHeight: 60, paddingVertical: 10, borderBottomWidth: StyleSheet.hairlineWidth, borderBottomColor: t.line }}>
+      <View style={{ flex: 1 }}>
+        <Text style={[text.strong, { color: t.ink }]}>{title}</Text>
+        <Text style={[text.small, { color: t.muted }]}>{sub}</Text>
+      </View>
+      {value !== undefined ? (
+        <Text accessibilityLiveRegion="polite" style={[text.strong, { color: t.ink, minWidth: 22, textAlign: "center", fontVariant: ["tabular-nums"] }]}>
+          {value}
+        </Text>
+      ) : null}
+      <View style={{ flexDirection: "row", alignItems: "center", backgroundColor: t.line, borderRadius: 9, borderCurve: "continuous" }}>
+        {side("−", less, onLess, lessOff)}
+        <View style={{ width: StyleSheet.hairlineWidth, height: 18, backgroundColor: t.muted }} />
+        {side("+", more, onMore, moreOff)}
+      </View>
+    </View>
   );
 }

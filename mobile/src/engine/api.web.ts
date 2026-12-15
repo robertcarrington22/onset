@@ -51,3 +51,13 @@ export async function coach(_body: { analysis: Analysis; snapshot: Snapshot; tra
     caution: "",
   };
 }
+
+// The browser stands in for the writer with bank lines of any length that pass
+// the same check, last first, so a written line is easy to tell from the rotation.
+export async function makeLines(body: { sounds: string[]; length: number; count: number; avoid: string[] }): Promise<string[]> {
+  await later(900);
+  const { BANKS } = await import("@/lines");
+  const { keepGood } = await import("./shared/lines.mjs");
+  const all = Object.values(BANKS).flat().reverse();
+  return (keepGood(all, { sounds: body.sounds, length: body.length, avoid: body.avoid }) as string[]).slice(0, body.count);
+}

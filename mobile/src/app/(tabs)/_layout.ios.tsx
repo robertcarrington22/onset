@@ -17,7 +17,7 @@ export default function TabsLayout() {
   return (
     <NativeTabs tintColor={t.accent} minimizeBehavior="never" hidden={hidden}>
       {tab("today", "Today", "sunrise", "sunrise.fill")}
-      {tab("ladder", "Ladder", "stairs")}
+      {tab("train", "Practice", "waveform")}
       {tab("talk", "Talk", "bubble.left.and.bubble.right", "bubble.left.and.bubble.right.fill")}
       {tab("progress", "Progress", "chart.bar", "chart.bar.fill")}
     </NativeTabs>

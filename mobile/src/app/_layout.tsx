@@ -15,6 +15,8 @@ import { useTokens } from "@/theme";
 
 SplashScreen.preventAutoHideAsync();
 
+const TASKS = ["practice", "short", "quiet", "soon", "checkin", "real/set", "real/report"];
+
 export default function Layout() {
   const [loaded] = useFonts({
     Fraunces_600SemiBold,
@@ -42,7 +44,12 @@ export default function Layout() {
   return (
     <SafeAreaProvider>
       <StatusBar style="auto" />
-      <Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: t.bg } }} />
+      <Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: t.bg } }}>
+        {/* Tasks you finish come up from the bottom; places you browse push in. */}
+        {TASKS.map((name) => (
+          <Stack.Screen key={name} name={name} options={{ presentation: "fullScreenModal", gestureEnabled: false }} />
+        ))}
+      </Stack>
     </SafeAreaProvider>
   );
 }

@@ -1,5 +1,5 @@
 import { useLocalSearchParams, useRouter } from "expo-router";
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Linking, Text, View } from "react-native";
 import type { Analysis, Coach } from "@/engine/analysis";
 import { snapshot } from "@/engine/analysis";
@@ -7,7 +7,10 @@ import { coach } from "@/engine/api";
 import { usePractice, type Result } from "@/engine/practice";
 import { ERROR_LABEL, EVENT_LABEL, TRY_THIS } from "@/labels";
 import { clampLength, DEFAULT_LENGTH, LENGTHS } from "@/lines";
-import { hotSounds, sessionPatch, todaysLines } from "@/plan";
+import { hotSounds, todaysLines, withMine } from "@/plan";
+import { markSaid, topUp } from "@/made-lines";
+import { planFor } from "@/engine/analysis";
+import { countSession } from "@/reminders";
 import { Goal, Hero, HeroRow, Mark } from "@/charts";
 import { closest, fresh, topEach, type Milestone } from "@/milestones";
 import { getState, update, useStore } from "@/store";
@@ -23,7 +26,7 @@ function Marked({ analysis }: { analysis: Analysis }) {
   for (const e of analysis.events) marked.add(e.index);
   for (const e of analysis.targets?.errors ?? []) if (e.index !== null) marked.add(e.index);
   return (
-    <Text style={[text.body, { color: t.ink }]}>
+    <Text selectable style={[text.body, { color: t.ink }]}>
       {analysis.wordInfo.map((w, i) => (
         <Text key={w.index}>
           {i > 0 ? " " : ""}
@@ -39,7 +42,7 @@ function Findings({ analysis }: { analysis: Analysis }) {
   // A block the camera was sure of is just a block. Without the camera, a silence
   // could be a pause to think, so it stays probable.
   for (const e of analysis.events) {
-    const label = e.type === "block" && e.sure ? "block" : EVENT_LABEL[e.type];
+    const label = e.type === "block" && e.sure ? "block" : e.type === "word_repetition" && e.phrase ? "phrase repetition" : EVENT_LABEL[e.type];
     counts[label] = (counts[label] ?? 0) + 1;
   }
   for (const e of analysis.targets?.errors ?? []) {
@@ -64,10 +67,20 @@ const findings = (r: Result) => (r.analysis ? r.analysis.events.length + (r.anal
 export default function Practice() {
   const router = useRouter();
   const t = useTokens();
-  const params = useLocalSearchParams<{ free?: string }>();
+  const params = useLocalSearchParams<{ free?: string; mine?: string; say?: string }>();
+  // Their own words: every saved line, or the one line from "Something coming up?".
+  const own = params.mine === "1" || Boolean(params.say);
   const s = useStore((x) => x);
-  const [lines, setLines] = useState(() => todaysLines(getState()));
+  const [lines, setLines] = useState(() => {
+    const st = getState();
+    if (params.say) return [params.say];
+    if (params.mine === "1" && st.myLines?.length) return st.myLines.slice(0, 16).map((l) => l.text);
+    return withMine(st, todaysLines(st));
+  });
   const length = s.lineLength ?? DEFAULT_LENGTH;
+  // The plan's technique, offered while practicing the plan's sounds.
+  const plan = planFor(s.profile, s.hardSounds ?? []);
+  const tip = plan && (s.focus ?? []).some((x) => plan.sounds.includes(x)) ? plan : null;
   const run = usePractice();
 
   const [index, setIndex] = useState(0);
@@ -95,11 +108,55 @@ export default function Practice() {
   const setLength = (n: number) => {
     const next = clampLength(n);
     update({ lineLength: next });
+    void topUp(next);
     const said = lines.slice(0, index);
-    setLines([...said, ...todaysLines(getState(), lines.length - index, next, said)]);
+    // Their own lines still to come stay; they aren't fitted to a length.
+    const mine = new Set((getState().myLines ?? []).map((l) => l.text));
+    const ahead = lines.slice(index).filter((l) => mine.has(l));
+    setLines([...said, ...todaysLines(getState(), lines.length - index - ahead.length, next, said), ...ahead]);
   };
 
+  // One line swapped for another of the same length, before it's said.
+  const mineHere = Boolean(line && (s.myLines ?? []).some((l) => l.text === line));
+  // Lines passed over stay out, so tapping again walks forward instead of
+  // flipping between two. Once every line has been passed over, it starts again.
+  const passed = useRef<string[]>([]);
+  const swapLine = () => {
+    if (!line) return;
+    passed.current = [...passed.current, line];
+    let [fresh] = todaysLines(getState(), 1, length, [...lines, ...passed.current]);
+    if (!fresh) {
+      passed.current = [line];
+      [fresh] = todaysLines(getState(), 1, length, [...lines, line]);
+    }
+    if (fresh) setLines(lines.map((l, i) => (i === index ? fresh : l)));
+  };
+
+  // Written lines that arrive after the session opened replace the bank lines
+  // still ahead. The line on screen never changes under them.
+  const at = useRef(index);
+  at.current = index;
+  useEffect(() => {
+    if (own || params.free === "1" || !getState().focus?.length) return;
+    let live = true;
+    void topUp().then(() => {
+      if (!live) return;
+      setLines((cur) => {
+        const kept = cur.slice(0, at.current + 1);
+        const mine = new Set((getState().myLines ?? []).map((l) => l.text));
+        const ahead = cur.slice(at.current + 1);
+        const ownAhead = ahead.filter((l) => mine.has(l));
+        const fresh = todaysLines(getState(), ahead.length - ownAhead.length, getState().lineLength ?? DEFAULT_LENGTH, kept);
+        return fresh.length === ahead.length - ownAhead.length ? [...kept, ...fresh, ...ownAhead] : cur;
+      });
+    });
+    return () => {
+      live = false;
+    };
+  }, []);
+
   const nextLine = () => {
+    if (line && !free) markSaid(line);
     setSwapAnswer("");
     if (free || lastLine) return wrapUp();
     setIndex(index + 1);
@@ -128,7 +185,7 @@ export default function Practice() {
   const count = () => {
     if (patched.current) return;
     patched.current = true;
-    update(sessionPatch);
+    countSession();
     const now = fresh(getState());
     setWon(now);
     if (now.length) update((x) => ({ milestonesSeen: [...(x.milestonesSeen ?? []), ...now.map((m) => m.id)] }));
@@ -330,6 +387,7 @@ export default function Practice() {
         <Block tone="sys">
           <Lab color={t.sys}>No connection</Lab>
           <Text style={[text.body, { color: t.ink, marginTop: 4 }]}>I can't reach the service right now.</Text>
+          {run.problem ? <Text selectable style={[text.small, { color: t.muted, marginTop: 6 }]}>{run.problem}</Text> : null}
         </Block>
         <View style={{ marginTop: space.lg }}>
           <H>Your practice still counts.</H>
@@ -358,9 +416,16 @@ export default function Practice() {
         <Lab>What I heard</Lab>
         {analysis?.targets?.say && shows(s, "say") ? <Spoken style={{ marginTop: 10 }}>{analysis.targets.say}</Spoken> : null}
         <Block>
-          {analysis && shows(s, "marked") ? <Marked analysis={analysis} /> : <Text style={[text.body, { color: t.ink }]}>{run.result.text}</Text>}
+          {analysis && shows(s, "marked") ? <Marked analysis={analysis} /> : <Text selectable style={[text.body, { color: t.ink }]}>{run.result.text}</Text>}
         </Block>
         {!analysis ? <Muted style={{ marginTop: 8 }}>Off the record. Nothing was measured.</Muted> : shows(s, "labels") ? <Findings analysis={analysis} /> : null}
+        {analysis?.faceCheck && typeof analysis.faceCheck.seen === "number" && analysis.faceCheck.seen < 0.6 ? (
+          <Muted style={{ marginTop: 8 }}>
+            {analysis.faceCheck.seen === 0
+              ? "The camera couldn't see your face on that one, so only the mic was listening. Prop the phone up facing you."
+              : "The camera lost your face for part of that one, so it may not have caught everything. Prop the phone up facing you."}
+          </Muted>
+        ) : null}
         {finding && shows(s, "tip") ? (
           <Block tone="accent">
             <Lab color={t.accent}>Try this</Lab>
@@ -396,12 +461,13 @@ export default function Practice() {
     >
       {label}
       {lineOnScreen}
-      <Muted style={{ marginTop: 10 }}>Use your targets if you want to.</Muted>
+      {free || own || mineHere ? null : <LinkText title="Different line" onPress={swapLine} />}
+      <Muted style={{ marginTop: 10 }}>{tip ? `If you want, try ${tip.name}. ${tip.how}` : "Use your targets if you want to."}</Muted>
       {s.faceOn && !s.offRecord && !run.results.length ? <Muted style={{ marginTop: 4 }}>Prop the phone up so the camera can see your face.</Muted> : null}
       <Chips>
         <Chip title="I'm stretching on purpose" on={stretching} onPress={() => setStretching(!stretching)} />
       </Chips>
-      {free ? null : <Stepper label="Line length" names={LENGTHS.map((l) => l.name)} value={length} less="Shorter" more="Longer" onChange={setLength} />}
+      {free || own ? null : <Stepper label="Line length" names={LENGTHS.map((l) => l.name)} value={length} less="Shorter" more="Longer" onChange={setLength} />}
       {run.results.length ? <LinkText title="That's enough" onPress={wrapUp} /> : null}
     </Screen>
   );

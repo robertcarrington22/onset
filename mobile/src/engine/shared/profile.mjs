@@ -34,6 +34,7 @@ export function emptyProfile() {
     byPosition: { "phrase-initial": { exposures: 0, events: 0 }, mid: { exposures: 0, events: 0 } },
     byTarget: {}, // error type → { exposures: phrases measured, events }
     hardOnsetBySound: {}, // opening sound → { exposures: onsets judged, events }
+    lifetime: {}, // sound → { words, events }, never decayed: the long record
     emaEventsPer100: null,
     recent: [], // last 30 turn summaries
   };
@@ -51,6 +52,7 @@ export function updateProfile(profile, analysis) {
   // Profiles saved before target tracking have neither bucket.
   p.byTarget ??= {};
   p.hardOnsetBySound ??= {};
+  p.lifetime ??= {};
   const { events, wordInfo, summary } = analysis;
   if (!wordInfo.length) return p;
 
@@ -63,6 +65,8 @@ export function updateProfile(profile, analysis) {
     if (w.sound) {
       p.bySound[w.sound] ??= { exposures: 0, events: 0 };
       p.bySound[w.sound].exposures += 1;
+      p.lifetime[w.sound] ??= { words: 0, events: 0 };
+      p.lifetime[w.sound].words += 1;
     }
     p.byClass[w.cls] ??= { exposures: 0, events: 0 };
     p.byClass[w.cls].exposures += 1;
@@ -74,6 +78,8 @@ export function updateProfile(profile, analysis) {
     if (e.sound) {
       p.bySound[e.sound] ??= { exposures: 0, events: 0 };
       p.bySound[e.sound].events += wgt;
+      p.lifetime[e.sound] ??= { words: 0, events: 0 };
+      p.lifetime[e.sound].events += wgt;
     }
     p.byClass[e.cls] ??= { exposures: 0, events: 0 };
     p.byClass[e.cls].events += wgt;
@@ -141,4 +147,22 @@ export function profileSnapshot(profile) {
     targets: rank(profile.byTarget).filter((t) => t.rate > 0).slice(0, 4),
     hardOnsetSounds: rank(profile.hardOnsetBySound).filter((t) => t.rate > 0).slice(0, 4),
   };
+}
+
+// Every sound heard so far, for the record screen. `now` is the recent rate,
+// which fades as weeks pass; `words` and `events` are lifetime totals, which
+// don't. A sound with fewer than MIN_EXPOSURES recent words has no rate yet.
+export function soundRecord(profile) {
+  const life = profile.lifetime ?? {};
+  const keys = new Set([...Object.keys(life), ...Object.keys(profile.bySound ?? {})]);
+  return [...keys].map((key) => {
+    const recent = profile.bySound?.[key];
+    const enough = recent && recent.exposures >= MIN_EXPOSURES;
+    return {
+      key,
+      words: Math.round(life[key]?.words ?? recent?.exposures ?? 0),
+      events: Math.round((life[key]?.events ?? recent?.events ?? 0) * 10) / 10,
+      now: enough ? recent.events / recent.exposures : null,
+    };
+  });
 }

@@ -5,6 +5,7 @@
 import { createReplyGate, WAIT_TOKEN } from "./reply.mjs";
 import { createSentenceFilter } from "./copy-rules.mjs";
 import { COACH_SCHEMA, COACH_SYSTEM, coachUserMessage } from "./coach.mjs";
+import { LINES_SCHEMA, LINES_SYSTEM, keepGood, linesUserMessage } from "./lines.mjs";
 
 export const MODEL = "claude-opus-5-5";
 // If the model declines a request, the API retries it on its recommended fallback.
@@ -133,4 +134,28 @@ export async function coach(client, { analysis, snapshot, transcript }) {
   if (response.stop_reason === "refusal") throw new Error("The coach declined this request.");
   const text = response.content.find((b) => b.type === "text")?.text ?? "";
   return JSON.parse(text);
+}
+
+// Practice lines for chosen sounds. It asks for a few extra, since any line
+// that misses the sounds or the length is dropped rather than patched.
+export async function makeLines(client, req) {
+  const ask = Math.min(20, req.count + 4);
+  const response = await client.beta.messages.create({
+    model: MODEL,
+    max_tokens: 4000,
+    betas: [FALLBACK_BETA],
+    fallbacks: "default",
+    system: [{ type: "text", text: LINES_SYSTEM, cache_control: { type: "ephemeral" } }],
+    output_config: { format: { type: "json_schema", schema: LINES_SCHEMA }, effort: "low" },
+    messages: [{ role: "user", content: linesUserMessage({ ...req, count: ask }) }],
+  });
+  if (response.stop_reason === "refusal") return { lines: [] };
+  const text = response.content.find((b) => b.type === "text")?.text ?? "";
+  let raw = [];
+  try {
+    raw = JSON.parse(text).lines;
+  } catch {
+    raw = [];
+  }
+  return { lines: keepGood(raw, req).slice(0, req.count), asked: ask, got: Array.isArray(raw) ? raw.length : 0 };
 }

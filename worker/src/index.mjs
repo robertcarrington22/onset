@@ -4,6 +4,7 @@
 //   POST /api/speak      { text, voice? }      ->  mp3 for one sentence
 //   POST /api/transcribe wav                   ->  { text, words }
 //   POST /api/coach      { analysis, snapshot, transcript }  ->  review and drill
+//   POST /api/lines      { sounds, length, count, avoid?, situations? }  ->  { lines }
 //   GET  /api/health
 //
 // Nothing here is stored. Audio passes through to transcription and is gone,
@@ -11,14 +12,15 @@
 // so nothing about how a Talk turn sounded is calculated anywhere.
 
 import Anthropic from "@anthropic-ai/sdk";
-import { MODEL, sanitize, streamChat, coach } from "../../server/partner.mjs";
+import { MODEL, sanitize, streamChat, coach, makeLines } from "../../server/partner.mjs";
+import { cleanLinesRequest } from "../../server/lines.mjs";
 
 const EARS = "@cf/openai/whisper-large-v3-turbo";
 const MOUTH = "@cf/deepgram/aura-2-en";
 const VOICES = ["luna", "thalia", "orion", "arcas"];
 const DEFAULT_VOICE = "luna";
 // Biases Whisper toward keeping fillers and repeats. See server/stt_worker.py.
-const PROMPT = "Um, so, uh, I was, I was thinking, like, hmm, maybe we we could, could go.";
+const PROMPT = "Um, so, uh, I-I was, I was thinking, like, hmm, m-m-maybe we we could, c-could go.";
 
 const json = (status, body) =>
   new Response(JSON.stringify(body), { status, headers: { "Content-Type": "application/json" } });
@@ -100,6 +102,13 @@ export default {
         const body = await request.json();
         if (!body.analysis?.summary) return json(400, { error: "Missing analysis." });
         return json(200, await coach(client, body));
+      }
+      if (pathname === "/api/lines") {
+        const raw = await request.text();
+        if (raw.length > 32_000) return json(413, { error: "Too much." });
+        const wanted = cleanLinesRequest(JSON.parse(raw));
+        if (!wanted) return json(400, { error: "Pick at least one sound." });
+        return json(200, await makeLines(client, wanted));
       }
     } catch (err) {
       console.error(err);

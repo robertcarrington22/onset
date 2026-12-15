@@ -1,7 +1,8 @@
 import { useRouter } from "expo-router";
 import { useMemo, useState } from "react";
-import { sessionPatch, todaysLines } from "@/plan";
-import { getState, update } from "@/store";
+import { todaysLines } from "@/plan";
+import { countSession } from "@/reminders";
+import { getState } from "@/store";
 import { Block, Btn, H, Lab, Lede, Muted, Row, Screen, Spoken, Top } from "@/ui";
 
 export default function Quiet() {
@@ -13,7 +14,7 @@ export default function Quiet() {
   const hasReadStep = Boolean(kept || s.badWeekNote);
 
   const finish = () => {
-    update(sessionPatch);
+    countSession();
     router.back();
   };
 

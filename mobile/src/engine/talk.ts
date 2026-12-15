@@ -226,5 +226,22 @@ export function useTalk() {
 
   const send = (typed: string) => take(typed, [], true);
 
-  return { phase, turns, held, askedAboutDone, note, start: () => startListening(), done, letGo, notFinished, skipVoice, send };
+  // A clean page: nothing kept, nothing still talking.
+  const reset = () => {
+    if (reply.current) reply.current.over = true;
+    stream.current?.abort();
+    speaker.cancel();
+    void OnsetMic.cancel();
+    open.current = null;
+    reply.current = null;
+    pending.current = null;
+    joinOnly.current = false;
+    setHeld(false);
+    setNote(null);
+    setAskedAboutDone(false);
+    showTurns([{ role: "assistant", content: OPENER }]);
+    setPhase("idle");
+  };
+
+  return { phase, turns, held, askedAboutDone, note, start: () => startListening(), done, letGo, notFinished, skipVoice, send, reset };
 }

@@ -4,7 +4,8 @@ import "./polyfill";
 import { alignWords, analyzeTurn, initialSound as soundOf } from "./shared/analyze.mjs";
 import { joinAcoustic, withSound } from "./shared/targets.mjs";
 import { learnFace as learnFaceFrom } from "./shared/face.mjs";
-import { emptyProfile as blankProfile, profileSnapshot, updateProfile } from "./shared/profile.mjs";
+import { emptyProfile as blankProfile, profileSnapshot, soundRecord as recordOf, updateProfile } from "./shared/profile.mjs";
+import { practicePlan } from "./shared/advice.mjs";
 
 export type Word = { text: string; start: number; end: number; prob?: number };
 
@@ -19,11 +20,15 @@ export type StutterEvent = {
   gap?: number;
   duration?: number;
   times?: number;
+  phrase?: string; // a few words said again, for a phrase repetition
   source?: "sound" | "face";
   seen?: boolean; // the camera saw a held, pressed or tense face here
   sure?: boolean; // the camera was sure enough to call it a block plainly
   pressed?: boolean;
   tense?: boolean;
+  eyes?: boolean; // eyes shut and held
+  tremor?: boolean; // lips or jaw shook
+  away?: boolean; // head or eyes turned away
   loose?: boolean; // the camera saw a loose face, so it was likelier a pause
   face?: FaceStats; // what the camera read in this stretch
 };
@@ -46,6 +51,7 @@ export type Targets = {
   onsets: { gentle: number; hard: number; between: number; checked: number };
   phrases: number;
   skipped: string | null;
+  pace?: { sps: number | null; phrases: { start: number; end: number; sps: number }[] }; // syllables a second
   say: string;
 };
 
@@ -61,7 +67,7 @@ export type Analysis = {
     byType: Record<string, number>;
   };
   targets?: Targets;
-  faceCheck?: { stretches: FaceStretch[]; calibrated: boolean }; // only when the camera was on
+  faceCheck?: { stretches: FaceStretch[]; calibrated: boolean; seen?: number }; // only when the camera was on; seen is the share of speaking time the face was in view
 };
 
 export type Ranked = { key: string; rate: number; exposures: number };
@@ -92,6 +98,14 @@ export const emptyProfile = (): Profile => blankProfile();
 export const snapshot = (profile: Profile): Snapshot => profileSnapshot(profile);
 
 export const initialSound = (word: string): string => soundOf(word).sound;
+
+// Every starting sound heard so far: lifetime words and events, and the recent rate.
+export type SoundRow = { key: string; words: number; events: number; now: number | null };
+export const soundRecord = (profile: Profile): SoundRow[] => recordOf(profile);
+
+// Which sounds to work on and one technique to try, from the record and their marks.
+export type Plan = { sounds: string[]; technique: string; name: string; how: string; why: string; because: string };
+export const planFor = (profile: Profile, marked: string[]): Plan | null => practicePlan(profileSnapshot(profile), marked);
 
 export const learnFrom = (profile: Profile, analysis: Analysis): Profile => updateProfile(profile, analysis);
 

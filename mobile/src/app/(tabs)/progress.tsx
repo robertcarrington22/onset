@@ -141,7 +141,7 @@ function Done({ s }: { s: State }) {
 function Real({ s }: { s: State }) {
   const n = tried(s.reports);
   const { better, predicted } = hitsBetter(s.reports);
-  if (!n && !predicted) return <Card title="Real things"><Empty>Fills in when you try something from your ladder.</Empty></Card>;
+  if (!n && !predicted) return <Card title="Real things"><Empty>Fills in when you try one of your situations out in the world.</Empty></Card>;
   return (
     <Card title="Real things">
       <HeroRow>

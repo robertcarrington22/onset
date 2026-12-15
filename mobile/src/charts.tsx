@@ -12,7 +12,7 @@ export function Hero({ big, label }: { big: string; label: string }) {
   const t = useTokens();
   return (
     <View accessible accessibilityLabel={`${big} ${label}`} style={{ flex: 1 }}>
-      <Text style={[text.heading, { color: t.ink, fontSize: 34, lineHeight: 40 }]}>{big}</Text>
+      <Text style={[text.heading, { color: t.ink, fontSize: 34, lineHeight: 40, fontVariant: ["tabular-nums"] }]}>{big}</Text>
       <Text style={[text.small, { color: t.ink2 }]}>{label}</Text>
     </View>
   );

@@ -13,6 +13,7 @@ export const ERROR_LABEL: Record<string, string> = {
   trail_off: "trailing off",
   cut_off: "cut-off ending",
   voicing_break: "voicing break",
+  rushed: "rushed pace",
 };
 
 // One next step for the finding that came first.
@@ -23,6 +24,7 @@ export const TRY_THIS: Record<string, string> = {
   trail_off: "Carry your voice through to the last word.",
   cut_off: "Let the last sound fade out instead of stopping it.",
   voicing_break: "Keep your voice moving from one word into the next.",
+  rushed: "Give each syllable its full length, most of all right after a word that got stuck.",
   block: "Go back to the start of that word and ease into its first sound.",
   prolongation: "If you held that on purpose, turn on \"I'm stretching on purpose\" and go again.",
   sound_repetition: "Stretch the first sound of that word a little instead of repeating it.",

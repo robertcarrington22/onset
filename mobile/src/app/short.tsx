@@ -1,7 +1,8 @@
 import { useRouter } from "expo-router";
 import { useMemo } from "react";
-import { sessionPatch, todaysLines } from "@/plan";
-import { getState, update } from "@/store";
+import { todaysLines } from "@/plan";
+import { countSession } from "@/reminders";
+import { getState } from "@/store";
 import { Btn, H, Lab, Muted, Screen, Spoken, Top } from "@/ui";
 
 export default function Short() {
@@ -14,7 +15,7 @@ export default function Short() {
         <Btn
           title="I said it"
           onPress={() => {
-            update(sessionPatch);
+            countSession();
             router.back();
           }}
         />

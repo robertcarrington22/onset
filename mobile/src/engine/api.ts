@@ -75,6 +75,13 @@ export async function* chat(messages: Message[], final: boolean, signal: AbortSi
   }
 }
 
+// Practice lines written for chosen sounds. Empty when the engine can't be reached.
+export async function makeLines(body: { sounds: string[]; length: number; count: number; avoid: string[]; situations: string[] }): Promise<string[]> {
+  const r = await fetch(`${BASE}/api/lines`, { method: "POST", headers: headers("application/json"), body: JSON.stringify(body) });
+  if (!r.ok) throw new Error(`lines ${r.status}`);
+  return ((await r.json()) as { lines?: string[] }).lines ?? [];
+}
+
 export async function coach(body: { analysis: Analysis; snapshot: Snapshot; transcript: string }): Promise<Coach> {
   const r = await fetch(`${BASE}/api/coach`, {
     method: "POST",

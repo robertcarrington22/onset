@@ -1,5 +1,6 @@
 import { useRouter } from "expo-router";
 import { useState } from "react";
+import { View } from "react-native";
 import { rungStatus } from "@/plan";
 import { update, useStore } from "@/store";
 import { Btn, Field, H, Lede, LinkText, Row, Screen, Top } from "@/ui";
@@ -19,9 +20,9 @@ export default function Ladder() {
   };
 
   return (
-    <Screen top={<Top right={<LinkText title="Move" onPress={() => router.push("/ladder-edit")} />} />}>
-      <H>Your ladder.</H>
-      <Lede>Hardest at the top. Pick any rung, any time.</Lede>
+    <Screen top={<Top back right={<LinkText title="Move" onPress={() => router.push("/ladder-edit")} />} />}>
+      <H>Out in the world.</H>
+      <Lede>Hardest at the top. Pick any one, any time.</Lede>
       {s.ladder.map((r) => (
         <Row
           key={r.id}
@@ -38,6 +39,12 @@ export default function Ladder() {
       ) : (
         <LinkText title="Add my own" onPress={() => setAdding(true)} />
       )}
+      <View style={{ height: 18 }} />
+      <Row
+        title="Your lines"
+        sub={s.myLines?.length ? `${s.myLines.length} saved` : "Words you'll want for these"}
+        onPress={() => router.push("/lines")}
+      />
     </Screen>
   );
 }

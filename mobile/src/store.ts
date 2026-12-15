@@ -48,6 +48,9 @@ export type Totals = { lines: number; gentle: number; onPurpose: number; lengths
 // Parts of the screen after each line. The person hides what they don't want.
 export type AfterKey = "say" | "marked" | "labels" | "tip";
 
+// A line they say in real life: their name, their order, how they answer the phone.
+export type MyLine = { id: string; text: string; on: string };
+
 export type State = {
   setupDone: boolean;
   word: "stutter" | "stammer" | "none" | "";
@@ -59,6 +62,7 @@ export type State = {
   place: string;
   days: number;
   remindMinute: number; // minutes after midnight
+  remindersOn: boolean;
   reminderLine: string;
   badWeekNote: string;
   quietPlan: "less" | "same" | "off";
@@ -84,6 +88,12 @@ export type State = {
   cards: CardKey[];
   hideAfter: AfterKey[]; // parts of the after-line screen turned off
   faceCalib: FaceCalib | null; // what the camera has learned about this face, as numbers
+  myLines: MyLine[]; // their own lines, newest first
+  mixMine: boolean; // two of their lines close out a planned session
+  focus: string[]; // starting sounds they chose to practice, empty for the everyday mix
+  madeLines: Record<string, string[]>; // lines Claude wrote for a set of sounds at a length, not yet said
+  madeUsed: string[]; // the last written lines they said, so new ones don't repeat them
+  hardSounds: string[]; // starting sounds they marked as hard for them
   reduceMotion: boolean;
   appearance: "" | "light" | "dark";
 };
@@ -101,6 +111,7 @@ const blank = (): State => ({
   place: "",
   days: 4,
   remindMinute: 7 * 60 + 40,
+  remindersOn: true,
   reminderLine: "",
   badWeekNote: "",
   quietPlan: "less",
@@ -126,6 +137,12 @@ const blank = (): State => ({
   cards: ["week", "milestones", "targets", "done", "real", "heldBack"],
   hideAfter: [],
   faceCalib: null,
+  myLines: [],
+  mixMine: true,
+  focus: [],
+  madeLines: {},
+  madeUsed: [],
+  hardSounds: [],
   reduceMotion: false,
   appearance: "",
 });

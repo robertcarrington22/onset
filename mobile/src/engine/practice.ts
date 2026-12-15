@@ -12,6 +12,16 @@ import { createSpeaker, speakAll } from "./voice";
 
 export type PracticePhase = "ready" | "listening" | "thinking" | "heard" | "nowords" | "offline" | "nomic";
 
+// A short, plain reason, shown small so a person can pass it on.
+function describe(err: unknown): string {
+  const m = err instanceof Error ? err.message : String(err);
+  if (/transcribe 401/.test(m)) return "The service didn't accept the app's key.";
+  if (/transcribe 429/.test(m)) return "Too many tries in a minute. Wait a moment.";
+  if (/transcribe 5\d\d/.test(m)) return "The service had a problem with that recording.";
+  if (/network|fetch|internet|offline|timed out/i.test(m)) return "The phone couldn't reach the service.";
+  return m.slice(0, 120);
+}
+
 export type Result = { line: string | null; text: string; analysis: Analysis | null; swaps: Swap[]; stretching: boolean };
 
 export function usePractice() {
@@ -20,6 +30,7 @@ export function usePractice() {
   const [result, setResult] = useState<Result | null>(null);
   const [results, setResults] = useState<Result[]>([]);
   const [watching, setWatching] = useState(false);
+  const [problem, setProblem] = useState("");
   const alive = useRef(true);
   // The camera starts after the mic and may still be starting when Done is
   // tapped, so the turn holds on to the start and settles it before stopping.
@@ -72,28 +83,48 @@ export function usePractice() {
     camera.current = null;
     setWatching(false);
     const face = starting && (await starting) ? await stopFace() : null;
+    // Only a failure to get the words back is a connection problem. If the
+    // words come back and the measuring trips, the turn still counts and
+    // shows what was heard, just without the analysis.
+    let heard: Awaited<ReturnType<typeof hear>>;
     try {
-      const heard = await hear(measure);
-      if (!alive.current) return;
-      if (!heard?.words.length) {
-        setPhase("nowords");
-        return;
+      heard = await hear(measure);
+    } catch (err) {
+      if (alive.current) {
+        setProblem(describe(err));
+        setPhase("offline");
       }
-      const analysis = measure ? judge(heard.text, heard.words, heard.acoustic, stretching, face, getState().faceCalib ?? null) : null;
-      update((s) => ({
-        log: logTurn(s.log ?? [], analysis),
-        totals: addTurn(s.totals, analysis, line ? (s.lineLength ?? null) : null, stretching),
-        ...(analysis ? { profile: learnFrom(s.profile, analysis), faceCalib: learnFace(s.faceCalib ?? null, analysis, stretching) } : {}),
-      }));
-      const next: Result = { line, text: heard.text, analysis, swaps: line ? swaps(line, heard.words) : [], stretching };
-      setResult(next);
-      setResults((r) => [...r, next]);
-      setPhase("heard");
-      const say = analysis?.targets?.say;
-      if (say && getState().voiceOn && shows(getState(), "say")) speakAll(speaker, say, () => {});
-    } catch {
-      if (alive.current) setPhase("offline");
+      return;
     }
+    if (!alive.current) return;
+    if (!heard?.words.length) {
+      setPhase("nowords");
+      return;
+    }
+    const said = heard;
+    let analysis: Analysis | null = null;
+    try {
+      analysis = measure ? judge(said.text, said.words, said.acoustic, stretching, face, getState().faceCalib ?? null) : null;
+    } catch (err) {
+      console.error("judge", err);
+    }
+    let learned: { profile?: ReturnType<typeof learnFrom>; faceCalib?: ReturnType<typeof learnFace> } = {};
+    try {
+      if (analysis) learned = { profile: learnFrom(getState().profile, analysis), faceCalib: learnFace(getState().faceCalib ?? null, analysis, stretching) };
+    } catch (err) {
+      console.error("learn", err);
+    }
+    update((s) => ({
+      log: logTurn(s.log ?? [], analysis),
+      totals: addTurn(s.totals, analysis, line ? (s.lineLength ?? null) : null, stretching),
+      ...learned,
+    }));
+    const next: Result = { line, text: said.text, analysis, swaps: line ? swaps(line, said.words) : [], stretching };
+    setResult(next);
+    setResults((r) => [...r, next]);
+    setPhase("heard");
+    const say = analysis?.targets?.say;
+    if (say && getState().voiceOn && shows(getState(), "say")) speakAll(speaker, say, () => {});
   };
 
   const letGo = () => {
@@ -107,5 +138,5 @@ export function usePractice() {
     setPhase("ready");
   };
 
-  return { phase, result, results, watching, start, done, letGo, again };
+  return { phase, result, results, watching, problem, start, done, letGo, again };
 }

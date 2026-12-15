@@ -6,7 +6,7 @@ import { hideTabs } from "@/chrome";
 import { useTalk } from "@/engine/talk";
 import { update, useStore } from "@/store";
 import { space, text, useTokens } from "@/theme";
-import { Block, Btn, Dots, Field, Lab, LinkText, Muted, Orbit, Spoken, Top } from "@/ui";
+import { Block, Btn, confirm, Dots, Field, Lab, LinkText, Muted, Orbit, Spoken, Top } from "@/ui";
 
 // Their words stay folded, so the screen isn't a transcript to read back.
 function Yours({ words }: { words: string }) {
@@ -33,6 +33,12 @@ export default function Talk() {
   const [typed, setTyped] = useState("");
   const scroll = useRef<ScrollView>(null);
   const { phase, held, askedAboutDone } = turn;
+  const startOver = async () => {
+    if (!(await confirm("Start over?", "This conversation goes away. Nothing from it is kept.", "Start over"))) return;
+    turn.reset();
+    setTyped("");
+    setTyping(false);
+  };
 
   // The tab bar goes away during a turn, so nothing competes with Done.
   useEffect(() => {
@@ -107,7 +113,14 @@ export default function Talk() {
       style={{ flex: 1, backgroundColor: t.bg, paddingTop: inset.top }}
     >
       <View style={{ paddingHorizontal: space.gutter }}>
-        <Top right={<LinkText title={voiceOn ? "Voice on" : "Words only"} onPress={() => update({ voiceOn: !voiceOn })} />} />
+        <Top
+          right={
+            <View style={{ flexDirection: "row", gap: 18, alignItems: "center" }}>
+              {phase === "idle" && turn.turns.length > 1 ? <LinkText title="Start over" onPress={startOver} /> : null}
+              <LinkText title={voiceOn ? "Voice on" : "Words only"} onPress={() => update({ voiceOn: !voiceOn })} />
+            </View>
+          }
+        />
         <Lab>Talk. No notes, nothing reviewed.</Lab>
       </View>
       <ScrollView ref={scroll} style={{ flex: 1 }} contentContainerStyle={{ paddingHorizontal: space.gutter, paddingTop: 14, paddingBottom: 12, gap: 14 }}>

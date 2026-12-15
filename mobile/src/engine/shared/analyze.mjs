@@ -21,14 +21,15 @@ const INTERJECTIONS = new Set(["um", "uh", "uhm", "umm", "er", "erm", "hmm", "hm
 const COMMON_SHORT = new Set(["a", "i", "an", "am", "as", "at", "be", "by", "do", "go", "he", "if", "in", "is", "it", "me", "my", "no", "of", "oh", "ok", "on", "or", "so", "to", "up", "us", "we"]);
 const CONTINUANTS = new Set(["fricative", "nasal", "liquid", "vowel"]);
 
-// Thresholds. Tuned to be conservative: missing a mild event is better than
-// telling someone they blocked when they were thinking.
+// Thresholds. Loosened in Dec 2026 to catch more: with audio, a timing-only
+// block or prolongation still has to be confirmed by the sound (targets.mjs),
+// so these mostly decide what the sound can confirm.
 const T = {
-  blockGap: 0.7, // seconds of silence before a mid-phrase word
+  blockGap: 0.5, // seconds of silence before a mid-phrase word
   blockGapAfterPunct: 2.0, // after a sentence end, pauses are usually thought
   initialBlockGap: 1.5, // silence before the very first word
-  prolongMin: 0.9, // seconds
-  prolongRatio: 2.5, // × expected duration for the word's syllable count
+  prolongMin: 0.6, // seconds
+  prolongRatio: 2.0, // × expected duration for the word's syllable count
   secPerSyllable: 0.22,
 };
 
@@ -256,6 +257,27 @@ export function analyzeTurn({ text = "", words = [], recordingStart = 0 } = {}) 
           continue;
         }
       }
+    }
+
+    // Phrase repetitions ("I want I want to"): two or three words said again
+    // straight away. Marked on the first word of the copy that went on.
+    let phraseRun = null;
+    for (const n of [3, 2]) {
+      const same = (a, b) => toks.slice(a, a + n).every((t, k) => toks[b + k] && t.norm === toks[b + k].norm);
+      if (i + 2 * n > toks.length || !same(i, i + n)) continue;
+      if (toks.slice(i, i + n).every((t) => INTERJECTIONS.has(t.norm))) continue;
+      let times = 2;
+      while (i + (times + 1) * n <= toks.length && same(i, i + times * n)) times += 1;
+      phraseRun = { n, times };
+      break;
+    }
+    if (phraseRun) {
+      const { n, times } = phraseRun;
+      const last = i + n * (times - 1);
+      const phrase = toks.slice(i, i + n).map((t) => (t.norm === "i" ? "I" : t.norm)).join(" ");
+      push("word_repetition", last, { times, phrase }, times >= 3 ? 0.9 : 0.65);
+      i = last - 1;
+      continue;
     }
 
     // Word repetitions ("I I I", "the the")

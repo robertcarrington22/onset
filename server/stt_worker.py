@@ -32,7 +32,7 @@ from faster_whisper import WhisperModel
 from acoustics import analyze
 
 MODEL = os.environ.get("ONSET_WHISPER_MODEL", "small.en")
-PROMPT = "Um, so, uh, I was, I was thinking, like, hmm, maybe we we could, could go."
+PROMPT = "Um, so, uh, I-I was, I was thinking, like, hmm, m-m-maybe we we could, c-could go."
 SAMPLE_RATE = 16000
 
 

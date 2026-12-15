@@ -153,7 +153,7 @@ export default function ReportBack() {
               kind="secondary"
               onPress={() => router.replace({ pathname: "/real/set", params: real.rungId ? { rung: real.rungId } : {} })}
             />
-            <Btn title="Something else on the ladder" kind="secondary" onPress={() => router.dismissTo("/ladder")} />
+            <Btn title="Pick another situation" kind="secondary" onPress={() => router.dismissTo("/ladder")} />
             <Btn title="Decide at check-in" onPress={leave} />
           </>
         }
@@ -204,7 +204,7 @@ export default function ReportBack() {
       }
     >
       <H>{why === "backed" ? "Backing out tells me the step was the wrong size." : "Okay. What now?"}</H>
-      <Opt title="Make it smaller" sub="Pick an easier rung" on={nextUp === "small"} onPress={() => setNextUp("small")} />
+      <Opt title="Make it smaller" sub="Pick an easier one" on={nextUp === "small"} onPress={() => setNextUp("small")} />
       <Opt title="Same thing, another day" on={nextUp === "again"} onPress={() => setNextUp("again")} />
       <Opt title="Drop it for now" on={nextUp === "drop"} onPress={() => setNextUp("drop")} />
     </Screen>

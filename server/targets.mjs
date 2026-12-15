@@ -16,13 +16,20 @@
 // loudness alone performed no better than chance in the one published test
 // (US patent 10,789,966), and even that purpose-built system caught 58% of what
 // therapists heard. Findings are what it heard, not what happened.
+//
+// Dec 2026: tuned toward catching more. Every start after a silence is checked,
+// not only phrase starts; short silences with a sharp stop and release count as
+// blocks; a sound said twice beyond what the words explain is a repetition; and
+// the pace of each phrase is measured, most of all right after a stuck moment.
+// Everything still goes on the record with its confidence, and only the surest
+// finding is said out loud.
 
 import { checkFace } from "./face.mjs";
 
 export const LIMITS = {
   onset: {
-    hardRiseMs: 45, // full level reached this fast
-    hardEarlyDb: 4, // already this close to peak 30 ms in
+    hardRiseMs: 60, // full level reached this fast (was 45 before the Dec 2026 sensitivity pass)
+    hardEarlyDb: 5, // already this close to peak 30 ms in (was 4)
     hardBalanceDb: -6, // harmonics this strong in the first 50 ms (patent midpoint is about -8)
     gentleShiftDb: 7, // harmonics arriving this much later means it was eased in
     gentleRiseMs: 90,
@@ -38,16 +45,23 @@ export const LIMITS = {
     abruptFallMs: 30, // voice cut off this fast at a phrase end
   },
   phonation: {
-    minBreak: 0.25, // seconds; the accepted minimum for a disfluent pause, and above all fluent stop closures
+    minBreak: 0.2, // seconds; longer than a stop closure. Phrases split at 0.25 s, so breaks run 0.2 to 0.25 s
   },
   repetition: {
-    minTimes: 3, // two alike syllables in a row is ordinary speech
+    minTimes: 2, // two alike syllables are ordinary unless they sit inside one word that can't account for them
     minExtra: 1, // units beyond what the words there can account for
+    minExtraTwice: 0.5, // the same, for a sound said twice inside a single word
   },
   block: {
     minGap: 0.5, // seconds; the measurement literature's cutoff
+    shortGap: 0.25, // a shorter silence counts only with a sharp stop or release around it
     abruptFallMs: 40,
     abruptRiseMs: 45,
+  },
+  pace: {
+    minNuclei: 4, // syllables in a phrase before its pace means anything
+    fastSps: 6.5, // syllables a second; conversational speech runs about 4 to 6
+    burst: 1.3, // this many times the turn's own pace right after a stuck moment is rushing out of it
   },
   speak: {
     minConfidence: 0.6, // below this it goes in the record but is not said aloud
@@ -61,6 +75,7 @@ const ERROR_NAMES = {
   trail_off: "trailing off",
   cut_off: "cut-off ending",
   voicing_break: "voicing break",
+  rushed: "rushed pace",
 };
 export { ERROR_NAMES };
 
@@ -155,7 +170,10 @@ export function judgeAcoustics(acoustic, wordInfo, context = {}) {
   // because they rest on timing and similarity rather than fine level.
   for (const r of acoustic.repetitions ?? []) {
     if (r.times < LIMITS.repetition.minTimes || !wordInfo.length) continue;
-    if (extraUnits(r, wordInfo) < LIMITS.repetition.minExtra) continue;
+    if (r.times === 2) {
+      const touched = wordInfo.filter((w) => Math.min(r.end, w.end) - Math.max(r.start, w.start) > 0.02).length;
+      if (touched !== 1 || extraUnits(r, wordInfo) < LIMITS.repetition.minExtraTwice) continue;
+    } else if (extraUnits(r, wordInfo) < LIMITS.repetition.minExtra) continue;
     const w = wordAt(wordInfo, r.end);
     events.push({
       type: "sound_repetition",
@@ -164,7 +182,7 @@ export function judgeAcoustics(acoustic, wordInfo, context = {}) {
       end: r.end,
       times: r.times,
       source: "sound",
-      confidence: r.times >= 4 ? 0.75 : 0.65,
+      confidence: r.times >= 4 ? 0.75 : r.times === 3 ? 0.65 : 0.5,
     });
   }
 
@@ -186,13 +204,29 @@ export function judgeAcoustics(acoustic, wordInfo, context = {}) {
   const phrases = acoustic.phrases ?? [];
   for (let i = 0; i < (acoustic.gaps ?? []).length; i++) {
     const gap = acoustic.gaps[i];
-    if (gap.duration < LIMITS.block.minGap) continue;
+    if (gap.duration < LIMITS.block.shortGap) continue;
     const w = wordAt(wordInfo, gap.end);
     if (afterSentence(wordInfo, w)) continue;
     const before = phrases[i]?.offset;
     const after = phrases[i + 1]?.onset;
     const stopped = before && before.fall_ms <= LIMITS.block.abruptFallMs;
     const released = after && after.rise_ms <= LIMITS.block.abruptRiseMs;
+    // A short silence mid-sentence is a block only when the voice was cut off
+    // into it or burst out of it. After a comma it's phrasing.
+    if (gap.duration < LIMITS.block.minGap) {
+      if (afterComma(wordInfo, w) || !(stopped || released || gap.audible)) continue;
+      events.push({
+        type: "block",
+        ...tag(w),
+        start: gap.start,
+        end: gap.end,
+        gap: gap.duration,
+        audible: gap.audible,
+        source: "sound",
+        confidence: 0.4 + (stopped ? 0.1 : 0) + (released ? 0.1 : 0) + (gap.audible ? 0.1 : 0),
+      });
+      continue;
+    }
     events.push({
       type: "block",
       ...tag(w),
@@ -220,6 +254,19 @@ export function judgeAcoustics(acoustic, wordInfo, context = {}) {
     if (j.verdict === "hard") add("hard_onset", p.onset.t, j.confidence, { rise_ms: p.onset.rise_ms, h2h1_db: p.onset.h2h1_db }, opener);
     if (j.verdict === "pressed") add("pressed_contact", p.onset.t, j.confidence, { contact_db: p.onset.contact_db, kind: p.onset.kind }, opener);
 
+    // Every start after a short silence inside the phrase, judged the same way.
+    for (const r of p.restarts ?? []) {
+      const w = wordAt(wordInfo, r.t);
+      const k = judgeOnset(r);
+      if (k.verdict === "gentle" || k.verdict === "hard" || k.verdict === "between") {
+        onsets.checked += 1;
+        onsets[k.verdict] += 1;
+        if (w) opened.push({ sound: w.sound, cls: w.cls, verdict: k.verdict });
+      }
+      if (k.verdict === "hard") add("hard_onset", r.t, k.confidence, { rise_ms: r.rise_ms, h2h1_db: r.h2h1_db, restart: true }, w);
+      if (k.verdict === "pressed") add("pressed_contact", r.t, k.confidence, { contact_db: r.contact_db, kind: r.kind, restart: true }, w);
+    }
+
     const c = p.contour;
     if (c && c.nuclei >= LIMITS.amplitude.minNuclei) {
       for (const s of c.spikes) {
@@ -241,6 +288,31 @@ export function judgeAcoustics(acoustic, wordInfo, context = {}) {
 
   errors.sort((a, b) => b.confidence - a.confidence || a.t - b.t);
   return { errors, events, onsets, opened, phrases: phrases.length, skipped: null };
+}
+
+const STUCK = new Set(["block", "prolongation", "sound_repetition", "word_repetition"]);
+
+// How fast each phrase went, in syllables a second, and where it rushed. A phrase
+// counts as rushed when it is fast for anyone, or when it is much faster than
+// this person's own pace in the same turn right after a stuck moment, which is
+// the push to get the rest out.
+export function judgePace(acoustic, wordInfo, events = []) {
+  const L = LIMITS.pace;
+  const phrases = (acoustic?.phrases ?? []).filter((p) => p.contour?.syllable_ms && p.contour.nuclei >= L.minNuclei);
+  if (!acoustic?.quality?.ok || !phrases.length) return { sps: null, phrases: [], errors: [] };
+  const rated = phrases.map((p) => ({ start: p.start, end: p.end, sps: Math.round((10000 / p.contour.syllable_ms)) / 10 }));
+  const sorted = rated.map((r) => r.sps).sort((a, b) => a - b);
+  const mid = sorted[Math.floor(sorted.length / 2)];
+  const errors = [];
+  for (const r of rated) {
+    const stuckBefore = events.some((e) => STUCK.has(e.type) && e.end <= r.start + 0.3 && e.end >= r.start - 1.0);
+    const burst = rated.length >= 2 && stuckBefore && r.sps >= mid * L.burst;
+    const fast = r.sps >= L.fastSps;
+    if (!burst && !fast) continue;
+    const w = wordAt(wordInfo, r.start);
+    errors.push({ type: "rushed", t: r.start, confidence: burst ? 0.65 : r.sps >= L.fastSps + 1 ? 0.6 : 0.5, measure: { sps: r.sps, turn_sps: mid, after_stuck: burst }, ...tag(w) });
+  }
+  return { sps: mid, phrases: rated, errors };
 }
 
 // Sound-based stutter events join the ones found in the words. Where both
@@ -301,6 +373,7 @@ export function joinAcoustic(segments = []) {
         offset: p.offset && { ...p.offset, t: at(p.offset.t) },
         contour: p.contour && { ...p.contour, spikes: (p.contour.spikes ?? []).map((s) => ({ ...s, t: at(s.t) })) },
         breaks: (p.breaks ?? []).map((b) => ({ ...b, t: at(b.t) })),
+        restarts: (p.restarts ?? []).map((r) => ({ ...r, t: at(r.t) })),
         pitch_breaks: (p.pitch_breaks ?? []).map((b) => ({ ...b, t: at(b.t) })),
       })),
     );
@@ -322,18 +395,22 @@ function round(n) {
   return Math.round(n * 1000) / 1000;
 }
 
+// The one or two clearest things the camera saw, in the order people notice them.
+function whatTheFaceDid(e) {
+  const first = e.pressed ? "Your lips pressed together and held." : e.eyes ? "Your eyes shut and held." : e.tense ? "Your face tightened and held." : e.tremor ? "Your lips or jaw shook." : "You looked away.";
+  const more = e.pressed && e.eyes ? " Your eyes shut too." : e.tremor && (e.pressed || e.eyes || e.tense) ? " Your lips or jaw shook." : "";
+  return first + more;
+}
+
 // The surest stutter moment and the surest target error, as a few spoken
 // sentences. Plain code, so it is instant and exact: a voice-to-voice loop can't
 // wait on a model call, and a sentence about someone's speech should say only
 // what was measured.
 const SAY_EVENT = {
-  block: (w, e) =>
-    e?.seen
-      ? `${e.sure ? "A block" : "It looked like a block"} before "${w}". ${e.pressed ? "Your lips pressed together and held." : "Your face tightened and held."}`
-      : `It sounded like a block before "${w}".`,
+  block: (w, e) => (e?.seen ? `${e.sure ? "A block" : "It looked like a block"} before "${w}". ${whatTheFaceDid(e)}` : `It sounded like a block before "${w}".`),
   prolongation: (w) => `You held the start of "${w}" for a while.`,
   sound_repetition: (w) => `You repeated the first sound of "${w}".`,
-  word_repetition: (w) => `"${w === "i" ? "I" : w}" came out more than once.`,
+  word_repetition: (w, e) => (e?.phrase ? `"${e.phrase}" came out more than once.` : `"${w === "i" ? "I" : w}" came out more than once.`),
 };
 const SAY_ERROR = {
   hard_onset: (w) => `On "${w}", your voice came in all at once. Try easing into it.`,
@@ -342,6 +419,7 @@ const SAY_ERROR = {
   trail_off: (w) => `Your voice faded out on "${w}". Try carrying it through the end of the phrase.`,
   cut_off: (w) => `"${w}" ended abruptly. Try letting the end taper off.`,
   voicing_break: (w) => `Your voice stopped and restarted before "${w}". Try keeping it moving into that word.`,
+  rushed: (w) => `You sped up from "${w}" on. Try giving each syllable its full length.`,
 };
 
 export function spokenFindings(events, judged) {
@@ -366,8 +444,14 @@ export function spokenFindings(events, judged) {
 export function withSound(analysis, acoustic, context = {}) {
   const judged = judgeAcoustics(acoustic, analysis.wordInfo, context);
   const merged = mergeEvents(analysis.events, judged.events, { heard: Boolean(acoustic) });
-  const camera = context.face ? checkFace(merged, context.face, acoustic, (t) => tag(wordAt(analysis.wordInfo, t)), context.faceCalib ?? null) : null;
+  const camera = context.face ? checkFace(merged, context.face, acoustic, (t) => tag(wordAt(analysis.wordInfo, t)), context.faceCalib ?? null, analysis.wordInfo) : null;
   const events = camera ? camera.events : merged;
+  // Stretching on purpose is slow by design, so pace is only judged otherwise.
+  const pace = judgePace(acoustic, analysis.wordInfo, events);
+  if (!context.stretching && pace.errors.length) {
+    judged.errors.push(...pace.errors);
+    judged.errors.sort((a, b) => b.confidence - a.confidence || a.t - b.t);
+  }
   const byType = {};
   for (const e of events) byType[e.type] = (byType[e.type] || 0) + 1;
   const words = analysis.summary.words;
@@ -386,8 +470,9 @@ export function withSound(analysis, acoustic, context = {}) {
       opened: judged.opened,
       phrases: judged.phrases,
       skipped: judged.skipped,
+      pace: { sps: pace.sps, phrases: pace.phrases },
       say: spokenFindings(events, judged),
     },
-    ...(camera ? { faceCheck: { stretches: camera.stretches, calibrated: camera.calibrated } } : {}),
+    ...(camera ? { faceCheck: { stretches: camera.stretches, calibrated: camera.calibrated, seen: camera.seen } } : {}),
   };
 }

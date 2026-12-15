@@ -106,7 +106,7 @@ test("one weak last syllable is ordinary; a fade across two is trailing off", ()
 
 test("short voiced gaps are stop closures, not voicing breaks", () => {
   const breaks = (duration) => [phrase({ breaks: [{ t: 1.2, duration }] })];
-  assert.equal(judgeAcoustics(acoustic({ phrases: breaks(0.2) }), words).errors.length, 0);
+  assert.equal(judgeAcoustics(acoustic({ phrases: breaks(0.18) }), words).errors.length, 0);
   assert.equal(judgeAcoustics(acoustic({ phrases: breaks(0.3) }), words).errors[0].type, "voicing_break");
 });
 
@@ -248,4 +248,89 @@ test("a fade into a block mid-sentence is not trailing off", () => {
   const trails = (w) => judgeAcoustics(acoustic({ phrases: [fading] }), w).errors.filter((e) => e.type === "trail_off").length;
   assert.equal(trails(midway), 0);
   assert.equal(trails(atEnd), 1);
+});
+
+// Dec 2026 sensitivity pass.
+test("a hard start after a short silence inside a phrase is called", () => {
+  const p = phrase({ restarts: [{ ...hard, t: 1.6 }] });
+  const j = judgeAcoustics(acoustic({ phrases: [p] }), words);
+  const e = j.errors.find((x) => x.type === "hard_onset");
+  assert.ok(e);
+  assert.equal(e.word, "tastes");
+  assert.equal(e.measure.restart, true);
+  assert.equal(j.onsets.checked, 2);
+});
+
+test("a short silence with a sharp stop and release is a block", () => {
+  const left = phrase({ start: 0.5, end: 1.5, offset: { t: 1.5, fall_ms: 20 } });
+  const right = phrase({ start: 1.85, end: 2.5, onset: voiced({ t: 1.85, rise_ms: 20 }) });
+  const gaps = [{ start: 1.5, end: 1.85, duration: 0.35, audible: false }];
+  const w = [word(0, "Apple", 0.5, 1.0, { syllables: 2 }), word(1, "pie", 1.1, 1.5), word(2, "tastes", 1.85, 2.2), word(3, "good", 2.25, 2.5)];
+  const j = judgeAcoustics(acoustic({ phrases: [left, right], gaps }), w);
+  const b = j.events.find((e) => e.type === "block");
+  assert.ok(b);
+  assert.equal(b.word, "tastes");
+  assert.ok(b.confidence >= 0.5 && b.confidence < LIMITS.speak.minConfidence + 0.01);
+});
+
+test("a short silence that eases out and in is phrasing, not a block", () => {
+  const left = phrase({ start: 0.5, end: 1.5, offset: { t: 1.5, fall_ms: 120 } });
+  const right = phrase({ start: 1.85, end: 2.5, onset: voiced({ t: 1.85, rise_ms: 90 }) });
+  const gaps = [{ start: 1.5, end: 1.85, duration: 0.35, audible: false }];
+  const w = [word(0, "Apple", 0.5, 1.0, { syllables: 2 }), word(1, "pie", 1.1, 1.5), word(2, "tastes", 1.85, 2.2), word(3, "good", 2.25, 2.5)];
+  assert.equal(judgeAcoustics(acoustic({ phrases: [left, right], gaps }), w).events.length, 0);
+});
+
+test("a short silence after a comma is never a block", () => {
+  const left = phrase({ start: 0.5, end: 1.5, offset: { t: 1.5, fall_ms: 20 } });
+  const right = phrase({ start: 1.85, end: 2.5, onset: voiced({ t: 1.85, rise_ms: 20 }) });
+  const gaps = [{ start: 1.5, end: 1.85, duration: 0.35, audible: false }];
+  const w = [word(0, "Apple", 0.5, 1.0, { syllables: 2 }), word(1, "pie,", 1.1, 1.5), word(2, "tastes", 1.85, 2.2), word(3, "good", 2.25, 2.5)];
+  assert.equal(judgeAcoustics(acoustic({ phrases: [left, right], gaps }), w).events.length, 0);
+});
+
+test("a sound said twice that the words can't explain is a repetition", () => {
+  const repetitions = [{ start: 1.6, end: 2.0, times: 2, unit_ms: 110, similarity: 0.85 }];
+  const one = [word(0, "Apple", 0.5, 1.0, { syllables: 2 }), word(1, "pie", 1.1, 1.5), word(2, "tastes", 1.6, 2.6), word(3, "good", 2.65, 2.9)];
+  const j = judgeAcoustics(acoustic({ repetitions }), one);
+  assert.equal(j.events[0]?.type, "sound_repetition");
+  assert.equal(j.events[0].confidence, 0.5);
+});
+
+test("a fast phrase is called rushed", () => {
+  const fast = phrase({ contour: contour({ syllable_ms: 140 }) });
+  const out = withSound(analysis, acoustic({ phrases: [fast] }));
+  const e = out.targets.errors.find((x) => x.type === "rushed");
+  assert.ok(e);
+  assert.equal(out.targets.pace.sps, 7.1);
+});
+
+test("an ordinary pace is not rushed", () => {
+  const out = withSound(analysis, acoustic());
+  assert.equal(out.targets.errors.filter((x) => x.type === "rushed").length, 0);
+  assert.equal(out.targets.pace.sps, 4.5);
+});
+
+test("speeding up right after a stuck moment is rushing out of it", () => {
+  const a = phrase({ start: 0.5, end: 1.5, contour: contour({ syllable_ms: 250 }) });
+  const b = phrase({ start: 2.2, end: 3.2, contour: contour({ syllable_ms: 170 }) });
+  const c = phrase({ start: 3.6, end: 4.6, contour: contour({ syllable_ms: 250 }) });
+  const heard = { ...analysis, events: [{ type: "block", index: 2, word: "tastes", start: 1.5, end: 2.2, confidence: 0.8, source: "sound" }] };
+  const out = withSound(heard, acoustic({ phrases: [a, b, c], gaps: [{ start: 1.5, end: 2.2, duration: 0.7, audible: true }, { start: 3.2, end: 3.6, duration: 0.4, audible: false }] }));
+  const e = out.targets.errors.find((x) => x.type === "rushed");
+  assert.ok(e);
+  assert.equal(e.measure.after_stuck, true);
+  assert.ok(e.confidence >= LIMITS.speak.minConfidence);
+});
+
+test("stretching on purpose is never called rushed or slow", () => {
+  const fast = phrase({ contour: contour({ syllable_ms: 140 }) });
+  const out = withSound(analysis, acoustic({ phrases: [fast] }), { stretching: true });
+  assert.equal(out.targets.errors.filter((x) => x.type === "rushed").length, 0);
+});
+
+test("restarts move with their piece when a turn is joined", () => {
+  const p = phrase({ restarts: [{ ...hard, t: 0.4 }] });
+  const out = joinAcoustic([{ acoustic: acoustic({ phrases: [p] }), shift: 0 }, { acoustic: acoustic({ phrases: [p] }), shift: 5 }]);
+  assert.equal(out.phrases[1].restarts[0].t, 5.4);
 });

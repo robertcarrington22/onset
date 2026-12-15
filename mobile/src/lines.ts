@@ -15,7 +15,7 @@ export const LENGTHS: { name: string; words: [number, number] }[] = [
   { name: "A few words", words: [2, 3] },
   { name: "A short sentence", words: [4, 8] },
   { name: "A long sentence", words: [9, 15] },
-  { name: "A few sentences", words: [16, 60] },
+  { name: "A short paragraph", words: [16, 60] },
 ];
 
 export const wordCount = (line: string) => line.trim().split(/\s+/).filter(Boolean).length;
@@ -25,6 +25,20 @@ export const fits = (line: string, length: Length) => {
   const n = wordCount(line);
   return n >= lo && n <= hi;
 };
+
+// Sounds grouped the way speech therapy names them. Keys match what
+// initialSound() returns for a word's first sound, so "phone" counts as f and
+// "city" as s.
+export type SoundGroup = { key: string; name: string; sounds: string[] };
+
+export const SOUND_GROUPS: SoundGroup[] = [
+  { key: "plosive", name: "Plosives", sounds: ["p", "b", "t", "d", "k", "g"] },
+  { key: "fricative", name: "Fricatives", sounds: ["f", "v", "s", "z", "sh", "th", "h"] },
+  { key: "nasal", name: "Nasals", sounds: ["m", "n"] },
+  { key: "vowel", name: "Vowels", sounds: ["a", "e", "i", "o", "u"] },
+  { key: "liquid", name: "Liquids and glides", sounds: ["l", "r", "w", "y"] },
+  { key: "affricate", name: "Affricates", sounds: ["ch", "j"] },
+];
 
 export const clampLength = (n: number): Length => Math.max(MIN_LENGTH, Math.min(MAX_LENGTH, Math.round(n))) as Length;
 
@@ -61,6 +75,25 @@ const ONE_WORD = [
   "Honestly.",
   "Perfect.",
   "Saturday.",
+  "Maybe.",
+  "Never.",
+  "Nothing.",
+  "Midnight.",
+  "Noodles.",
+  "Morning.",
+  "Avocado.",
+  "Exactly.",
+  "Upstairs.",
+  "Eleven.",
+  "Island.",
+  "Really.",
+  "Later.",
+  "Wednesday.",
+  "Yellow.",
+  "Cheers.",
+  "Chocolate.",
+  "July.",
+  "Jeans.",
 ];
 
 const FEW_WORDS = [
@@ -98,6 +131,21 @@ const FEW_WORDS = [
   "Excuse me.",
   "Behind you.",
   "Where's the station?",
+  "Not right now.",
+  "My treat.",
+  "Nice meeting you.",
+  "Chicken or fish?",
+  "Juice, please.",
+  "Join us tonight.",
+  "Chips and salsa.",
+  "Any time.",
+  "On my way.",
+  "Is it open?",
+  "After you.",
+  "All set.",
+  "Right this way.",
+  "Room for two?",
+  "Lunch is ready.",
 ];
 
 const SHORT_SENTENCE = [
@@ -155,6 +203,13 @@ const SHORT_SENTENCE = [
   "That's the one I was looking for.",
   "Thanks for getting back to me.",
   "She said to ask for you.",
+  "My order number is forty-two.",
+  "Next Tuesday works better for me.",
+  "Nobody mentioned the price changed.",
+  "Jasmine tea for me, please.",
+  "Check the second drawer for batteries.",
+  "Cheese and crackers sound perfect.",
+  "Jordan is meeting us at eight.",
 ];
 
 const LONG_SENTENCE = [
@@ -189,6 +244,26 @@ const LONG_SENTENCE = [
   "Hey, can you send me the address one more time?",
   "Can I ask a quick question about the second page of the form?",
   "Let's meet at the corner by the bank, it's easier to find.",
+  "My sister is flying in on Friday, so I'll need the car.",
+  "Next week is a little busy, but Thursday afternoon should work for me.",
+  "Nobody at the front desk could tell me where the elevator was.",
+  "Maybe we could split the appetizers and each order a main dish.",
+  "Morning meetings are fine, but please keep them under half an hour.",
+  "Sorry I missed your call, I was driving and couldn't pick up.",
+  "Five of us are coming, so we'll need a bigger table near the window.",
+  "She said the package should arrive sometime between noon and three tomorrow.",
+  "Have you tried the new pizza place that opened next to the library?",
+  "Jenny said the concert starts at eight, so let's leave around seven.",
+  "Check the weather before we go, because it might rain this afternoon.",
+  "Chairs are stacked in the back room if you need a few more.",
+  "June is usually the best month to visit, before it gets too hot.",
+  "Charlie asked if we could push dinner back to seven thirty tonight.",
+  "Jokes aside, I really think we should book the tickets this week.",
+  "Every Saturday morning we walk the dog down to the farmers market.",
+  "I'd like to return these shoes, they're a size too small.",
+  "Our flight lands at nine, so we should be home by eleven.",
+  "Let me know if you need anything else before the meeting starts.",
+  "Would you be able to send me the address one more time?",
 ];
 
 const FEW_SENTENCES = [
@@ -212,6 +287,33 @@ const FEW_SENTENCES = [
   "When I was a kid, we lived near a lake. Every summer my dad took us out on a little boat. I still think about those mornings.",
   "Pardon me, is anyone sitting here? I'll only be a few minutes. I need somewhere to plug in my phone.",
   "We're thinking about getting a dog. My partner wants a big one, and I want something small. We'll probably end up with a medium one.",
+  "Sorry, I'm a few minutes late. The train sat in the tunnel for a while. Did I miss anything important?",
+  "Five years ago I moved here for work. I didn't know anyone at first. Now it feels like home.",
+  "So here's the plan for Saturday. We meet at the park around ten. Bring a chair and something to share.",
+  "Happy birthday! I hope you have a great day. Let's get dinner next week to celebrate properly.",
+  "My name is on the reservation, but it might be under my partner's name. Could you check both? Thanks for your patience.",
+  "Not sure if this is the right line. I'm picking up a prescription. Should I wait here or over there?",
+  "Next time we should book earlier. Everything was sold out by the time we looked. Maybe next month?",
+  "Morning, everyone. Thanks for joining so early. Let's start with a quick update from each team.",
+  "Nice to finally meet you in person. I've heard a lot about your work. How long have you been on the team?",
+  "Maybe we could meet halfway. There's a coffee shop near the station. Does four o'clock work for you?",
+  "Remember to bring your ID tomorrow. They check it at the door. Without it, they won't let you in.",
+  "Let's take the scenic route home. It adds ten minutes, but the view is worth it. I'll drive if you want.",
+  "Your table is ready. Follow me, please. Can I start you off with something to drink?",
+  "Would it be all right if I left a little early today? I have an appointment at four. I can finish the report tonight.",
+  "Excuse me, does this bus go downtown? I need to get off near the museum. Could you tell me which stop?",
+  "I'll have the salmon, please. Could I get the dressing on the side? And a glass of water too.",
+  "Actually, I changed my mind. Could I get the soup instead of the salad? Sorry for the trouble.",
+  "Our neighbors are having a party on Saturday. They invited the whole building. Do you want to come with me?",
+  "Every year we say we'll plan a trip. Every year it doesn't happen. This year let's pick a date now.",
+  "Is this seat taken? I'll only be a minute. I'm waiting for a friend who's running late.",
+  "Anyone want to grab lunch? There's a new taco place around the corner. My treat this time.",
+  "Joe called while you were out. He wants to move the meeting to Thursday. Can you call him back?",
+  "Check-in is at three, but they might let us in early. Let's drop the bags off first. Then we can find lunch.",
+  "Chicken soup sounds perfect tonight. I'll pick up bread on the way home. Do we need anything else?",
+  "June is going to be busy. We have two weddings and a work trip. Let's keep the weekends in July free.",
+  "Chocolate or vanilla? I can never decide. Let's get one of each and share them. Deal?",
+  "Jamie is bringing the speakers for the party. I'll handle the food. Can you pick up some ice on your way over?",
 ];
 
 export const BANKS: Record<Length, string[]> = {

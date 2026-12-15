@@ -118,6 +118,8 @@ export type Phrase = {
   contour: Contour;
   breaks: VoicingBreak[];
   pitch_breaks: PitchBreak[];
+  // How the voice came back in after each break, measured like a phrase start.
+  restarts?: Onset[];
 };
 
 export type Gap = { start: number; end: number; duration: number; audible: boolean };
@@ -1167,9 +1169,16 @@ export function analyze(audio: Float32Array): Acoustic {
       }
     }
     const breaks: VoicingBreak[] = [];
+    const restarts: Onset[] = [];
     for (const [p, q] of runs(silent)) {
       const seconds = (q - p) * FRAME_S;
-      if (seconds >= BREAK_MIN_S) breaks.push({ t: pyRound(frameTime(a + p), 3), duration: pyRound(seconds, 2) });
+      if (seconds < BREAK_MIN_S) continue;
+      breaks.push({ t: pyRound(frameTime(a + p), 3), duration: pyRound(seconds, 2) });
+      // A hard start can come after any short silence, not only at a phrase start.
+      if (q < size) {
+        const again = measureOnset(x, frameTime(a + q), floor, f0, nccf, db);
+        if (again) restarts.push(again);
+      }
     }
     const startS = frameTime(a);
     const endS = frameTime(b);
@@ -1183,6 +1192,7 @@ export function analyze(audio: Float32Array): Acoustic {
       contour: measureContour(units, a, b, voiced),
       breaks,
       pitch_breaks: findPitchBreaks(f0, a, b),
+      restarts,
     });
   }
 

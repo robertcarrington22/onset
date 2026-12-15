@@ -164,7 +164,7 @@ export default function Setup() {
         foot={
           <>
             {next()}
-            <Muted style={{ textAlign: "center" }}>Leave any blank. This becomes your ladder, and you can move anything.</Muted>
+            <Muted style={{ textAlign: "center" }}>Leave any blank. This becomes your list of situations, and you can move anything.</Muted>
           </>
         }
       >
@@ -275,7 +275,7 @@ export default function Setup() {
         <Row title="Onset doesn't keep recordings." sub="Your audio passes through Cloudflare to become text, then it's gone. Nothing is saved there." />
         <Row title="Your words go to an AI service." sub="Anthropic's Claude writes replies and notes from the text. Your audio doesn't go with it." />
         <Row title="Talk is never reviewed." sub="Nothing about how a Talk turn sounded is measured, anywhere." />
-        <Row title="Everything else stays on this phone." sub="Your ladder, notes, numbers, and pattern. One button in Settings erases it all." />
+        <Row title="Everything else stays on this phone." sub="Your situations, notes, numbers, and pattern. One button in Settings erases it all." />
       </View>
     </Screen>
   );

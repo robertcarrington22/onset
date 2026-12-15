@@ -24,7 +24,7 @@ export default function TabsLayout() {
       }}
     >
       <Tabs.Screen name="today" options={tab("Today", "today")} />
-      <Tabs.Screen name="ladder" options={tab("Ladder", "ladder")} />
+      <Tabs.Screen name="train" options={tab("Practice", "practice")} />
       <Tabs.Screen name="talk" options={tab("Talk", "talk")} />
       <Tabs.Screen name="progress" options={tab("Progress", "progress")} />
     </Tabs>

@@ -1,13 +1,41 @@
 import { useRouter } from "expo-router";
 import { useState } from "react";
+import { addLine } from "@/my-lines";
 import { Btn, Chip, Chips, Field, H, Lab, Lede, Screen, Top } from "@/ui";
 
 export default function Soon() {
   const router = useRouter();
   const [what, setWhat] = useState("");
   const [line, setLine] = useState("");
+  const said = line.trim();
+
+  // Saying it here runs it as a one-line Practice, which counts as a session.
+  const sayNow = () => {
+    addLine(said);
+    router.replace({ pathname: "/practice", params: { say: said } });
+  };
+
   return (
-    <Screen top={<Top close />} foot={<Btn title="Done" onPress={() => router.back()} />}>
+    <Screen
+      top={<Top close />}
+      foot={
+        said ? (
+          <>
+            <Btn title="Say it now" onPress={sayNow} />
+            <Btn
+              title="Save it for later"
+              kind="quiet"
+              onPress={() => {
+                addLine(said);
+                router.back();
+              }}
+            />
+          </>
+        ) : (
+          <Btn title="Done" kind="secondary" onPress={() => router.back()} />
+        )
+      }
+    >
       <Lab>Two minutes before</Lab>
       <H>What's coming up?</H>
       <Chips>
@@ -16,7 +44,7 @@ export default function Soon() {
         ))}
       </Chips>
       <Field label="Your first line" value={line} onChangeText={setLine} placeholder="Hi, this is me, calling about my refill." />
-      <Lede style={{ marginTop: 16 }}>It counts if you say it. Say the line out loud a couple of times, then go.</Lede>
+      <Lede style={{ marginTop: 16 }}>Say it out loud once or twice, then go. It's saved to your lines, so it's there next time.</Lede>
     </Screen>
   );
 }
