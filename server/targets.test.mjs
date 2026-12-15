@@ -106,7 +106,7 @@ test("one weak last syllable is ordinary; a fade across two is trailing off", ()
 
 test("short voiced gaps are stop closures, not voicing breaks", () => {
   const breaks = (duration) => [phrase({ breaks: [{ t: 1.2, duration }] })];
-  assert.equal(judgeAcoustics(acoustic({ phrases: breaks(0.18) }), words).errors.length, 0);
+  assert.equal(judgeAcoustics(acoustic({ phrases: breaks(0.24) }), words).errors.length, 0);
   assert.equal(judgeAcoustics(acoustic({ phrases: breaks(0.3) }), words).errors[0].type, "voicing_break");
 });
 
@@ -143,7 +143,7 @@ test("the spoken line names the word and the sensation, never a number", () => {
   const j = judgeAcoustics(acoustic({ phrases: [phrase({ onset: hard })] }), words);
   const line = spokenFindings(events, j);
   assert.match(line, /block before "pie"/);
-  assert.match(line, /On "apple", your voice came in all at once/);
+  assert.match(line, /You started "apple" without easing in/);
   assert.doesNotMatch(line, /\d|ms\b|dB|percent|score/);
 });
 
@@ -258,19 +258,29 @@ test("a hard start after a short silence inside a phrase is called", () => {
   assert.ok(e);
   assert.equal(e.word, "tastes");
   assert.equal(e.measure.restart, true);
-  assert.equal(j.onsets.checked, 2);
+  assert.equal(j.onsets.checked, 1); // the gentle count stays about phrase starts
 });
 
-test("a short silence with a sharp stop and release is a block", () => {
+test("a fast start the harmonics don't confirm counts, but isn't called out", () => {
+  const unsure = voiced({ rise_ms: 18, early_db: 0.2, h2h1_db: -9, h2h1_shift_db: 0 });
+  const j = judgeAcoustics(acoustic({ phrases: [phrase({ onset: unsure })] }), words);
+  assert.equal(j.onsets.hard, 1);
+  assert.equal(j.errors.length, 0);
+});
+
+test("a short silence with strain in it and a sharp stop and release is a block", () => {
   const left = phrase({ start: 0.5, end: 1.5, offset: { t: 1.5, fall_ms: 20 } });
   const right = phrase({ start: 1.85, end: 2.5, onset: voiced({ t: 1.85, rise_ms: 20 }) });
-  const gaps = [{ start: 1.5, end: 1.85, duration: 0.35, audible: false }];
+  const gaps = [{ start: 1.5, end: 1.85, duration: 0.35, audible: true }];
   const w = [word(0, "Apple", 0.5, 1.0, { syllables: 2 }), word(1, "pie", 1.1, 1.5), word(2, "tastes", 1.85, 2.2), word(3, "good", 2.25, 2.5)];
   const j = judgeAcoustics(acoustic({ phrases: [left, right], gaps }), w);
   const b = j.events.find((e) => e.type === "block");
   assert.ok(b);
   assert.equal(b.word, "tastes");
-  assert.ok(b.confidence >= 0.5 && b.confidence < LIMITS.speak.minConfidence + 0.01);
+  assert.ok(b.confidence >= LIMITS.speak.minConfidence);
+  // The same silence with no strain in it is ordinary phrasing to the mic.
+  const quiet = gaps.map((g) => ({ ...g, audible: false }));
+  assert.equal(judgeAcoustics(acoustic({ phrases: [left, right], gaps: quiet }), w).events.length, 0);
 });
 
 test("a short silence that eases out and in is phrasing, not a block", () => {
@@ -289,20 +299,18 @@ test("a short silence after a comma is never a block", () => {
   assert.equal(judgeAcoustics(acoustic({ phrases: [left, right], gaps }), w).events.length, 0);
 });
 
-test("a sound said twice that the words can't explain is a repetition", () => {
+test("a sound heard twice is ordinary speech", () => {
   const repetitions = [{ start: 1.6, end: 2.0, times: 2, unit_ms: 110, similarity: 0.85 }];
   const one = [word(0, "Apple", 0.5, 1.0, { syllables: 2 }), word(1, "pie", 1.1, 1.5), word(2, "tastes", 1.6, 2.6), word(3, "good", 2.65, 2.9)];
-  const j = judgeAcoustics(acoustic({ repetitions }), one);
-  assert.equal(j.events[0]?.type, "sound_repetition");
-  assert.equal(j.events[0].confidence, 0.5);
+  assert.equal(judgeAcoustics(acoustic({ repetitions }), one).events.length, 0);
 });
 
 test("a fast phrase is called rushed", () => {
-  const fast = phrase({ contour: contour({ syllable_ms: 140 }) });
+  const fast = phrase({ contour: contour({ syllable_ms: 130 }) });
   const out = withSound(analysis, acoustic({ phrases: [fast] }));
   const e = out.targets.errors.find((x) => x.type === "rushed");
   assert.ok(e);
-  assert.equal(out.targets.pace.sps, 7.1);
+  assert.equal(out.targets.pace.sps, 7.7);
 });
 
 test("an ordinary pace is not rushed", () => {
@@ -324,7 +332,7 @@ test("speeding up right after a stuck moment is rushing out of it", () => {
 });
 
 test("stretching on purpose is never called rushed or slow", () => {
-  const fast = phrase({ contour: contour({ syllable_ms: 140 }) });
+  const fast = phrase({ contour: contour({ syllable_ms: 130 }) });
   const out = withSound(analysis, acoustic({ phrases: [fast] }), { stretching: true });
   assert.equal(out.targets.errors.filter((x) => x.type === "rushed").length, 0);
 });

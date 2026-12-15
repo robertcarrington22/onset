@@ -68,8 +68,9 @@ No real stuttered speech has gone through it. The check below used 80 fluent lin
 | Trailing off | 1 | 8 of 80 |
 | Gentle onset, first phrase | not applicable | 31 of 32 |
 
-Two limits sit behind those numbers:
+Three things sit behind those numbers:
 
+- **Fluent speech has a guard.** `server/fluent.test.mjs` fails if any of the 80 fluent lines is called a block, a held sound or a repetition. A looser version shipped from Dec 10 to 15, 2026 and called 11 blocks and 9 repeats that weren't there.
 - **Hard onset means "not eased in."** Fluent synthetic speech reads as hard about as often as the edited hard lines, because ordinary speech isn't gentle. Gentle and not-gentle separate cleanly. Fast and very fast do not.
 - **The thresholds are starting points.** No published source gives millisecond cutoffs: the Hollins and Kassel criteria are proprietary. The best published system caught 58.5% of what therapists caught at 71.5%, on 3,586 recordings from 65 people who stutter (US patent 10,789,966).
 

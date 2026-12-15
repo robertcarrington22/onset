@@ -17,19 +17,18 @@
 // (US patent 10,789,966), and even that purpose-built system caught 58% of what
 // therapists heard. Findings are what it heard, not what happened.
 //
-// Dec 2026: tuned toward catching more. Every start after a silence is checked,
-// not only phrase starts; short silences with a sharp stop and release count as
-// blocks; a sound said twice beyond what the words explain is a repetition; and
-// the pace of each phrase is measured, most of all right after a stuck moment.
-// Everything still goes on the record with its confidence, and only the surest
-// finding is said out loud.
+// Dec 10, 2026 loosened these to catch more. Run against 80 fluent lines, that
+// version called 11 blocks and 9 repeated sounds that weren't there, so on Dec 15
+// the parts behind them came back out. Nothing here gets looser unless
+// fluent.test.mjs still passes, and real recordings should set the next numbers
+// (eval/README.md).
 
 import { checkFace } from "./face.mjs";
 
 export const LIMITS = {
   onset: {
-    hardRiseMs: 60, // full level reached this fast (was 45 before the Dec 2026 sensitivity pass)
-    hardEarlyDb: 5, // already this close to peak 30 ms in (was 4)
+    hardRiseMs: 60, // full level reached this fast
+    hardEarlyDb: 5, // already this close to peak 30 ms in
     hardBalanceDb: -6, // harmonics this strong in the first 50 ms (patent midpoint is about -8)
     gentleShiftDb: 7, // harmonics arriving this much later means it was eased in
     gentleRiseMs: 90,
@@ -45,22 +44,21 @@ export const LIMITS = {
     abruptFallMs: 30, // voice cut off this fast at a phrase end
   },
   phonation: {
-    minBreak: 0.2, // seconds; longer than a stop closure. Phrases split at 0.25 s, so breaks run 0.2 to 0.25 s
+    minBreak: 0.25, // seconds; above every stop closure in fluent speech, which reached 0.24
   },
   repetition: {
-    minTimes: 2, // two alike syllables are ordinary unless they sit inside one word that can't account for them
+    minTimes: 3, // two alike syllables in a row is ordinary speech
     minExtra: 1, // units beyond what the words there can account for
-    minExtraTwice: 0.5, // the same, for a sound said twice inside a single word
   },
   block: {
     minGap: 0.5, // seconds; the measurement literature's cutoff
-    shortGap: 0.25, // a shorter silence counts only with a sharp stop or release around it
+    shortGap: 0.25, // a shorter silence counts only with a strained sound in it and a sharp stop or release
     abruptFallMs: 40,
     abruptRiseMs: 45,
   },
   pace: {
     minNuclei: 4, // syllables in a phrase before its pace means anything
-    fastSps: 6.5, // syllables a second; conversational speech runs about 4 to 6
+    fastSps: 7.5, // syllables a second; fluent lines reached 7.1
     burst: 1.3, // this many times the turn's own pace right after a stuck moment is rushing out of it
   },
   speak: {
@@ -170,10 +168,7 @@ export function judgeAcoustics(acoustic, wordInfo, context = {}) {
   // because they rest on timing and similarity rather than fine level.
   for (const r of acoustic.repetitions ?? []) {
     if (r.times < LIMITS.repetition.minTimes || !wordInfo.length) continue;
-    if (r.times === 2) {
-      const touched = wordInfo.filter((w) => Math.min(r.end, w.end) - Math.max(r.start, w.start) > 0.02).length;
-      if (touched !== 1 || extraUnits(r, wordInfo) < LIMITS.repetition.minExtraTwice) continue;
-    } else if (extraUnits(r, wordInfo) < LIMITS.repetition.minExtra) continue;
+    if (extraUnits(r, wordInfo) < LIMITS.repetition.minExtra) continue;
     const w = wordAt(wordInfo, r.end);
     events.push({
       type: "sound_repetition",
@@ -182,7 +177,7 @@ export function judgeAcoustics(acoustic, wordInfo, context = {}) {
       end: r.end,
       times: r.times,
       source: "sound",
-      confidence: r.times >= 4 ? 0.75 : r.times === 3 ? 0.65 : 0.5,
+      confidence: r.times >= 4 ? 0.75 : 0.65,
     });
   }
 
@@ -211,10 +206,11 @@ export function judgeAcoustics(acoustic, wordInfo, context = {}) {
     const after = phrases[i + 1]?.onset;
     const stopped = before && before.fall_ms <= LIMITS.block.abruptFallMs;
     const released = after && after.rise_ms <= LIMITS.block.abruptRiseMs;
-    // A short silence mid-sentence is a block only when the voice was cut off
-    // into it or burst out of it. After a comma it's phrasing.
+    // A short silence mid-sentence is a block only with a strained sound in it
+    // and a sharp stop or release beside it. Fluent speech has plenty of the
+    // second without the first. A silent one is the camera's to find (face.mjs).
     if (gap.duration < LIMITS.block.minGap) {
-      if (afterComma(wordInfo, w) || !(stopped || released || gap.audible)) continue;
+      if (afterComma(wordInfo, w) || !gap.audible || !(stopped || released)) continue;
       events.push({
         type: "block",
         ...tag(w),
@@ -223,7 +219,7 @@ export function judgeAcoustics(acoustic, wordInfo, context = {}) {
         gap: gap.duration,
         audible: gap.audible,
         source: "sound",
-        confidence: 0.4 + (stopped ? 0.1 : 0) + (released ? 0.1 : 0) + (gap.audible ? 0.1 : 0),
+        confidence: 0.5 + (stopped ? 0.1 : 0) + (released ? 0.1 : 0),
       });
       continue;
     }
@@ -251,19 +247,17 @@ export function judgeAcoustics(acoustic, wordInfo, context = {}) {
       onsets[j.verdict] += 1;
       if (opener) opened.push({ sound: opener.sound, cls: opener.cls, verdict: j.verdict });
     }
-    if (j.verdict === "hard") add("hard_onset", p.onset.t, j.confidence, { rise_ms: p.onset.rise_ms, h2h1_db: p.onset.h2h1_db }, opener);
+    // Fast and very fast don't separate, so a start is only called out when the
+    // harmonics agree. The rest still count as starts that weren't eased in.
+    if (j.verdict === "hard" && j.confidence >= LIMITS.speak.minConfidence) add("hard_onset", p.onset.t, j.confidence, { rise_ms: p.onset.rise_ms, h2h1_db: p.onset.h2h1_db }, opener);
     if (j.verdict === "pressed") add("pressed_contact", p.onset.t, j.confidence, { contact_db: p.onset.contact_db, kind: p.onset.kind }, opener);
 
-    // Every start after a short silence inside the phrase, judged the same way.
+    // A start after a short silence inside the phrase can be called out, but it
+    // stays out of the gentle count, which is about how phrases begin.
     for (const r of p.restarts ?? []) {
       const w = wordAt(wordInfo, r.t);
       const k = judgeOnset(r);
-      if (k.verdict === "gentle" || k.verdict === "hard" || k.verdict === "between") {
-        onsets.checked += 1;
-        onsets[k.verdict] += 1;
-        if (w) opened.push({ sound: w.sound, cls: w.cls, verdict: k.verdict });
-      }
-      if (k.verdict === "hard") add("hard_onset", r.t, k.confidence, { rise_ms: r.rise_ms, h2h1_db: r.h2h1_db, restart: true }, w);
+      if (k.verdict === "hard" && k.confidence >= LIMITS.speak.minConfidence) add("hard_onset", r.t, k.confidence, { rise_ms: r.rise_ms, h2h1_db: r.h2h1_db, restart: true }, w);
       if (k.verdict === "pressed") add("pressed_contact", r.t, k.confidence, { contact_db: r.contact_db, kind: r.kind, restart: true }, w);
     }
 
@@ -413,7 +407,7 @@ const SAY_EVENT = {
   word_repetition: (w, e) => (e?.phrase ? `"${e.phrase}" came out more than once.` : `"${w === "i" ? "I" : w}" came out more than once.`),
 };
 const SAY_ERROR = {
-  hard_onset: (w) => `On "${w}", your voice came in all at once. Try easing into it.`,
+  hard_onset: (w) => `You started "${w}" without easing in. Try letting your voice rise into it.`,
   pressed_contact: (w) => `The start of "${w}" sounded pressed. Try a lighter touch.`,
   loudness_spike: (w) => `Your voice jumped louder on "${w}". Try keeping it level.`,
   trail_off: (w) => `Your voice faded out on "${w}". Try carrying it through the end of the phrase.`,
