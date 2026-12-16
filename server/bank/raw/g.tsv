@@ -1,0 +1,927 @@
+0	order	Garlic
+0	order	Gravy
+0	order	Grapes
+0	order	Granola
+0	order	Guacamole
+0	order	Gouda
+0	order	Grits
+0	order	Grapefruit
+0	order	Gumbo
+0	order	Goulash
+0	order	Gazpacho
+0	order	Guava
+0	order	Gravlax
+0	order	Graham
+0	order	Greens
+0	order	Grill
+0	order	Grilled
+0	order	Garnish
+0	order	Gum
+0	order	Goat
+0	order	Glaze
+0	order	Grain
+0	order	Gallon
+0	order	Glass
+0	order	Goblet
+0	order	Ground
+0	order	Gyoza
+0	order	Grape
+0	order	Garden
+0	phone	Goodbye
+0	phone	Greeting
+0	phone	Guess
+0	phone	Grab
+0	phone	Garbled
+0	phone	Gone
+0	phone	Got
+0	phone	Gotcha
+0	phone	Glitch
+0	meet	Grace
+0	meet	Gary
+0	meet	Gabriel
+0	meet	Gwen
+0	meet	Gordon
+0	meet	Gloria
+0	meet	Gustavo
+0	meet	Greta
+0	meet	Gus
+0	meet	Gail
+0	meet	Grant
+0	meet	Gabby
+0	meet	Gopal
+0	meet	Goran
+0	meet	Guillermo
+0	meet	Galen
+0	meet	Gita
+0	meet	Gideon
+0	meet	Grandma
+0	meet	Grandpa
+0	meet	Granddaughter
+0	meet	Grandson
+0	meet	Girlfriend
+0	meet	Guy
+0	meet	Guest
+0	meet	Godmother
+0	meet	Gang
+0	work	Goal
+0	work	Grade
+0	work	Group
+0	work	Graph
+0	work	Gardener
+0	work	Guard
+0	work	Guide
+0	work	Grocer
+0	work	Groundskeeper
+0	work	Glazier
+0	work	Guidelines
+0	work	Gain
+0	work	Gap
+0	work	Gear
+0	work	Gig
+0	work	Go
+0	work	Greenlight
+0	work	Grind
+0	work	Guarantee
+0	shop	Gift
+0	shop	Giftwrap
+0	shop	Groceries
+0	shop	Gadget
+0	shop	Gloves
+0	shop	Glasses
+0	shop	Gown
+0	shop	Garment
+0	shop	Gardening
+0	shop	Gasket
+0	shop	Glue
+0	shop	Goggles
+0	shop	Gauze
+0	shop	Gamepad
+0	shop	Grater
+0	shop	Griddle
+0	shop	Gravel
+0	shop	Grout
+0	shop	Guitar
+0	shop	Golf
+0	shop	Gold
+0	help	Gate
+0	help	Gas
+0	help	Garage
+0	help	Guidance
+0	help	Grip
+0	help	Gutter
+0	help	Gust
+0	help	Goose
+0	help	Gecko
+0	doctor	Gums
+0	doctor	Gland
+0	doctor	Grogginess
+0	doctor	Grumpy
+0	doctor	Gargle
+0	home	Grass
+0	home	Guestroom
+0	home	Glassware
+0	home	Game
+0	home	Goldfish
+0	home	Gerbil
+0	home	Greenhouse
+0	home	Grandkids
+0	out	Gallery
+0	out	Glacier
+0	out	Gulf
+0	out	Gorge
+0	out	Grove
+0	out	Green
+0	out	Grandstand
+0	out	Galveston
+0	out	Gainesville
+0	out	Glendale
+0	out	Greenville
+0	out	Glasgow
+0	out	Guadalajara
+0	out	Guam
+0	out	Grenada
+0	out	Ghana
+0	out	Guatemala
+0	out	Greece
+0	out	Good
+0	out	Great
+0	out	Gorgeous
+0	out	Grand
+0	out	Glad
+0	out	Gray
+0	out	Goofy
+0	out	Giddy
+0	out	Gutsy
+0	out	Goodnight
+0	out	Gusty
+0	order	Gumdrops
+0	order	Gorgonzola
+0	out	Gettysburg
+0	work	Gauge
+0	work	Glossary
+0	work	Grammar
+0	work	Greeter
+0	work	Golfer
+0	home	Glow
+0	home	Gadgets
+0	home	Grocery
+1	order	Garlic bread
+1	order	Grilled cheese
+1	order	Green beans
+1	order	Gravy on top
+1	order	Granola, please
+1	order	Goat cheese salad
+1	order	Guacamole and chips
+1	order	Grilled chicken
+1	order	Grapefruit juice
+1	order	Gumbo, please
+1	order	Go big
+1	order	Gluten free?
+1	order	Glass of milk
+1	order	Get the guac
+1	order	Grab me one
+1	order	Green tea
+1	order	Gouda, sliced thin
+1	order	Grape soda
+1	order	Good choice
+1	order	Garden salad
+1	order	Ground beef
+1	order	Grande, please
+1	order	Grilled shrimp
+1	order	Graham crackers
+1	order	Glazed donut
+1	order	Gravy fries
+1	order	Go ahead
+1	order	Got any gum?
+1	phone	Got your message
+1	phone	Good morning
+1	phone	Good afternoon
+1	phone	Gotta run
+1	phone	Gotta go
+1	phone	Great, thanks
+1	phone	Got it
+1	phone	Guess who
+1	phone	Gabe here
+1	phone	Grace speaking
+1	phone	Good to hear
+1	phone	Getting another call
+1	phone	Got cut off
+1	phone	Glad you called
+1	phone	Greg calling
+1	phone	Good timing
+1	phone	Goodnight, Gail
+1	phone	Great to hear
+1	meet	Gary, right?
+1	meet	Gwen, hi
+1	meet	Glad you came
+1	meet	Got a minute?
+1	meet	Good seeing you
+1	meet	Grab a seat
+1	meet	Guess who’s here
+1	meet	Gordon, my grandpa
+1	meet	Gloria’s girlfriend
+1	meet	Great party
+1	meet	Gus says hi
+1	meet	Good luck, Grant
+1	meet	Gabby and Greta
+1	meet	Going so soon?
+1	meet	Glad you’re good
+1	meet	Guests are here
+1	meet	Gopal, welcome
+1	meet	Gorgeous dress
+1	meet	Good vibes
+1	meet	Grandma Gail
+1	meet	Get over here
+1	meet	Go Giants
+1	meet	Good game
+1	work	Good work
+1	work	Great job, Gwen
+1	work	Got a sec?
+1	work	Group meeting
+1	work	Going over budget
+2	work	Got the go ahead
+1	work	Get it done
+1	work	Give me ten
+1	work	Good catch
+1	work	Group chat
+1	work	Got your email
+1	work	Getting there
+1	work	Grant approved
+1	work	Go team
+1	work	Good point
+1	work	Gotta prep
+1	work	Great question
+1	work	Guest speaker
+1	work	Gary’s out today
+1	work	Grading papers
+1	work	Going remote
+1	work	Graph looks good
+2	work	Give it a go
+1	work	Glad to help
+1	shop	Gift receipt, please
+1	shop	Got a bag?
+1	shop	Gift card
+1	shop	Gloves in large
+1	shop	Groceries for Sunday
+1	shop	Got this size?
+1	shop	Garden hose
+1	shop	Golf balls
+1	shop	Gas grill
+1	shop	Gift wrap
+1	shop	Good deal
+1	shop	Going rate?
+1	shop	Gray or green?
+1	shop	Got it cheaper
+1	shop	Get two
+1	shop	Greeting cards
+1	shop	Grill brush
+1	shop	Garbage bags
+1	shop	Gallon of milk
+1	help	Grab that, please
+1	help	Got a pen?
+1	help	Get help
+1	help	Gate’s locked
+1	help	Gas is low
+1	help	Going my way?
+1	help	Garage door’s stuck
+1	help	Got directions?
+1	help	Grab the door
+1	help	Got a charger?
+1	help	Go left
+1	help	Go straight
+1	help	Gas station?
+1	help	Get in
+1	help	Give it here
+1	help	Go get Gary
+1	help	Got a tissue?
+1	doctor	Getting better
+1	doctor	Got a fever
+1	doctor	Getting worse
+1	doctor	Gargle salt water
+1	doctor	Gown on, please
+1	doctor	Going in Monday
+1	doctor	Got my results?
+1	doctor	Good news
+1	doctor	Glands are swollen
+1	doctor	Got a refill?
+1	doctor	Groggy all morning
+1	home	Good night
+1	home	Get up
+1	home	Go to bed
+1	home	Grab a towel
+1	home	Garbage day
+1	home	Grass needs cutting
+1	home	Grill’s hot
+1	home	Game night
+1	home	Grandkids are coming
+1	home	Goldfish needs feeding
+1	home	Get the door
+1	home	Go get dressed
+1	home	Garage is full
+1	home	Garden looks great
+1	home	Gutters need cleaning
+1	home	Groceries are in
+1	home	Good dinner
+1	home	Glass broke
+1	home	Gate’s open
+1	home	Got the mail
+1	out	Game tonight
+1	out	Golf on Saturday
+1	out	Going out
+1	out	Gas up first
+1	out	Gallery opening
+1	out	Great view
+1	out	Green Bay trip
+1	out	Garden tour
+1	out	Get tickets
+1	out	Go Packers
+1	out	Good seats
+1	out	Grab a bite?
+1	out	Glacier hike
+1	out	Get in line
+1	out	Gorgeous day
+1	out	Galveston beach
+1	out	Going camping
+1	out	Getting late
+1	out	Got the tickets?
+1	order	Grits, extra butter
+1	order	Goat cheese tart
+1	order	Grilled salmon
+1	order	Gravy, extra
+1	order	Guava pastry
+1	order	Good coffee here
+1	order	Get the gumbo
+1	phone	Gotta take this
+1	phone	Glad it’s sorted
+1	phone	Good chatting
+1	phone	Grandma’s calling
+1	phone	Got voicemail
+1	meet	Gabriel, my guy
+1	meet	Good to know
+1	meet	Good for you
+1	meet	Got kids?
+1	meet	Go Gators
+1	meet	Gail and Gus
+1	work	Great presentation
+1	work	Good meeting
+1	work	Gig economy
+1	work	Got bumped up
+1	work	Going on leave
+1	work	Goal met
+1	work	Guidelines changed
+1	shop	Gold earrings
+1	shop	Green sweater
+1	shop	Good quality
+1	shop	Got a coupon
+1	shop	Grocery list
+1	shop	Gardening gloves
+1	help	Grab the ladder
+1	help	Got a jack?
+1	help	Gate code?
+1	help	Go around
+1	doctor	Going in Thursday
+1	doctor	Gauze and tape
+1	home	Game’s on
+1	home	Grill’s out back
+1	home	Got leftovers
+1	home	Guest bed’s made
+1	home	Grab the remote
+1	out	Golf course
+1	out	Got a table?
+1	out	Great band
+1	out	Gas prices
+1	out	Grand Canyon
+2	order	Got any garlic bread left?
+2	order	Grilled cheese and a glass of milk
+2	order	Go ahead and get the gumbo
+2	order	Green tea, and a glazed donut, please
+2	order	Goat cheese salad, no grapes, please
+2	order	Grits and gravy on the side
+2	order	Give me the grilled chicken, please
+2	order	Gouda on the burger, if you’ve got it
+2	order	Good call, get the garlic fries
+2	order	Grande latte to go, please
+2	order	Garden salad with grilled shrimp
+2	order	Going with the green curry tonight
+2	order	Get me a glass of water too
+2	order	Got a gluten free option?
+2	order	Granola with yogurt and grapes, please
+2	order	Guava pastry and a good strong coffee
+2	order	Grab us a table, I’ll get the food
+2	order	Gravy on the fries, go for it
+2	order	Got room for the guacamole?
+2	order	Glazed salmon with green beans, please
+2	order	Ground beef or grilled chicken? Grilled
+2	order	Gumbo’s good here, give it a try
+2	order	Glass of grape juice for the kid
+2	order	Got it, a grilled cheese and soup
+2	order	Good portions, get the half size
+2	order	Graham cracker crust? Good, get that one
+2	order	Get the gyoza, they’re great here
+2	phone	Got your message, getting back to you
+2	phone	Good morning, Grace speaking, how can I help?
+2	phone	Give me a call when you get in
+2	phone	Gotta go, Gary’s on the other line
+2	phone	Glad you called, I was going to call
+2	phone	Got cut off, sorry, go ahead
+2	phone	Good time to talk? Got a minute?
+2	phone	Give Grandma a call this weekend
+2	phone	Getting another call, hang on, Gwen
+2	phone	Got the address, I’ll text Gordon
+2	phone	Good news, the guy got back to me
+2	phone	Glad to hear the game went well
+2	phone	Gabriel, give me five minutes, I’m driving
+2	phone	Got a second? It’s about the garage
+2	phone	Good to hear your voice, Grandpa
+2	phone	Grace, I’ve got Gloria on the line
+2	phone	Got voicemail again, going to text her
+2	phone	Gotta hang up, the guests are here
+2	phone	Give me the number, I’ll call the guy
+2	phone	Great talking to you, good night
+2	meet	Good to meet you, I’m Grace
+2	meet	Great to see you again, Gordon
+2	meet	Glad you could make it, Gwen
+2	meet	Grab a seat, the game’s about to start
+2	meet	Guess who’s back in town? Gabriel
+2	meet	Gloria, this is my good friend Greta
+2	meet	Good seeing you, give my best to Gail
+2	meet	Going to the game Saturday? Come along
+2	meet	Grandma, this is my girlfriend Gita
+2	meet	Glad we finally got to meet
+2	meet	Got kids? We’ve got two girls
+2	meet	Gopal and I go way back
+2	meet	Guests are getting here around eight
+2	meet	Gus, good to see you, how’ve you been?
+2	meet	Good luck with the new gig, Grant
+2	meet	Gabby’s going to love you, I’m sure
+2	meet	Get over here, Galen, it’s been forever
+2	meet	Going already? It was great catching up
+2	meet	Gorgeous dress, Gloria, is it new?
+2	meet	Grandpa Gordon, this is my friend Greg
+2	meet	Give me your number, let’s get coffee
+2	meet	Glad you got here safe, Gwen
+2	work	Good work on the grant proposal, Gwen
+2	work	Got a sec to go over the goals?
+2	work	Group meeting got moved to Tuesday
+2	work	Going over budget again, guys
+2	work	Got the go ahead from Gary
+2	work	Give me ten minutes, then let’s go
+2	work	Great question, let me get back to you
+2	work	Getting there, should be good by Friday
+2	work	Grant got approved, great news, team
+2	work	Glad to help, give me the details
+2	work	Guest speaker gets here at noon
+2	work	Good point, Greta, let’s go with that
+2	work	Got your email, going through it now
+2	work	Grace is out, give her a day
+2	work	Get the group together after lunch
+2	work	Gary’s going to lead the kickoff
+2	work	Good meeting, great energy, guys
+2	work	Guidelines changed, go read the update
+2	work	Gig’s over Friday, got another lined up
+2	work	Glad we got that settled, good work
+2	shop	Gift receipt, please, it’s a gift
+2	shop	Good deal on the gas grill here
+2	shop	Grab a cart, we’ve got a lot
+2	shop	Got any gardening gloves in large?
+2	shop	Going to get groceries, need anything?
+2	shop	Gray or green? Go with gray
+2	shop	Gift card’s got twenty left on it
+2	shop	Golf balls are on sale, grab some
+2	shop	Got a coupon for the garden stuff
+2	shop	Garbage bags and a gallon of milk
+2	shop	Get two, they’re buy one, get one
+2	shop	Greeting cards are by the gift wrap
+2	shop	Got a bag for these groceries?
+2	shop	Green sweater looks good on you
+2	shop	Gold earrings for my girlfriend’s birthday
+2	shop	Guitar strings? Got any in stock?
+2	shop	Garden hose keeps getting tangled, got another?
+2	help	Gate’s locked, got the code?
+2	help	Going my way? Could I get a ride?
+2	help	Go left at the gas station
+2	help	Got directions to the gallery?
+2	help	Grab the ladder from the garage, please
+2	help	Got a jack? I’ve got a flat
+2	help	Get Gary, he knows how to do this
+2	help	Gotta get to Glendale, which train goes there?
+2	help	Give me the bag, I’ve got it
+2	help	Grandma’s gate is jammed, can you go look?
+2	help	Going the wrong way? Go back two blocks
+2	doctor	Getting better, but still kind of groggy
+2	doctor	Gown goes on with the opening in back
+2	doctor	Good news, the results look good
+2	doctor	Glands are swollen, got a sore throat
+2	doctor	Getting worse at night, going on a week
+2	doctor	Gotta get a flu shot this year
+2	doctor	Grandpa’s going in for a checkup Tuesday
+2	home	Good morning, got any coffee going?
+2	home	Get up, guys, we’re going to be late
+2	home	Grab a towel, the grass is wet
+2	home	Garbage goes out Tuesday night, don’t forget
+2	home	Grill’s hot, go get the burgers
+2	home	Grandkids are coming, get the guest room ready
+2	home	Go get dressed, Grandma’s going to be here
+2	home	Garage is full of Greg’s stuff again
+2	home	Garden looks great since you got the gravel
+2	home	Gutters need cleaning before it gets cold
+2	home	Groceries are in the car, grab a bag
+2	home	Got the mail, a package came for Gabby
+2	home	Goldfish needs feeding, go do it now
+2	home	Get the door, it’s probably the guy
+2	home	Going to bed, good night, guys
+2	home	Got leftovers if you’re getting hungry
+2	home	Guest bed is made, got extra blankets
+2	home	Grab the remote, the game’s starting
+2	home	Glass of water? Go ahead, get one
+2	out	Got tickets to the game tonight
+2	out	Golf on Saturday? Gary’s got a tee time
+2	out	Going out for a bite, want to go?
+2	out	Gas up first, the tank’s getting low
+2	out	Gallery opening is Friday, let’s go
+2	out	Good seats, we got lucky
+2	out	Grab a bite after the game?
+2	out	Glacier hike was gorgeous, go if you can
+2	out	Go for a walk around the garden?
+2	out	Get in line, the gates open at six
+2	out	Gorgeous day, let’s go to the beach
+2	out	Galveston was great, the girls loved it
+2	out	Going camping in Grand Canyon next month
+2	out	Getting late, guess we should go
+2	out	Got the tickets? Good, let’s go
+2	out	Green Bay in December gets so cold
+2	out	Great band, I’d go see them again
+2	out	Golf course has a good little grill
+2	order	Gotta get the garlic shrimp
+2	order	Grilled veggies, go easy on the garlic
+2	order	Greek salad with grilled chicken
+2	order	Guacamole’s gone, got more?
+2	order	Get the grits, they’re so good
+2	order	Good burger, great fries, go figure
+2	order	Gumbo and garlic bread, that’s it
+2	order	Gotta try the goat cheese pizza
+2	order	Grilled fish, greens on the side
+2	order	Got a booth for a group of six?
+2	order	Go light on the gravy, please
+2	order	Granola bar and a green juice
+2	phone	Gail, got a minute to go over Sunday?
+2	phone	Glad I got you, it’s Gopal
+2	phone	Got a call from the garage guy
+2	phone	Good to go, I’ll get it sent
+2	phone	Guess I got the wrong number, sorry
+2	phone	Gloria’s going to give you a call
+2	phone	Go ahead, I’ve got a good signal now
+2	phone	Got two missed calls from Grace
+2	phone	Gotta call the gas company today
+2	phone	Give the guy a call about the gutters
+2	phone	Gwen, good, you got my text
+2	meet	Gita, good to finally meet you
+2	meet	Got to meet your grandma, she’s great
+2	meet	Greg, this is Gabby, she’s a gardener
+2	meet	Good to see you guys again
+2	meet	Glad Gus got you to come
+2	meet	Going to grab drinks? Get a soda
+2	meet	Gordon got married? Good for him
+2	meet	Grandma Gloria, meet my friend Grant
+2	meet	Guests got here early, go say hi
+2	meet	Gabriel’s girlfriend is so great
+2	meet	Good game today, Gustavo, great goal
+2	meet	Get to know Greta, she’s great
+2	meet	Got any plans this weekend, Gail?
+2	work	Gotta go over the grant budget again
+2	work	Group lunch Friday, Gary’s getting tacos
+2	work	Got good feedback from the guest speaker
+2	work	Give the group a heads up, please
+2	work	Goals look good, let’s get going
+2	work	Getting the graphs ready for the board
+2	work	Gwen got promoted, good for her
+2	work	Going to grab coffee before the meeting
+2	work	Good progress on the garden project
+2	work	Got a gig lined up for March
+2	work	Gopal’s going to give the update
+2	work	Grab the slides, the group’s waiting
+2	work	Got to get these graded by Monday
+2	work	Great feedback from the guests today
+2	work	Going through the guidelines with Grace
+2	work	Good to get that off my plate
+2	shop	Got gift wrap at the register?
+2	shop	Grocery store’s got a great sale on grapes
+2	shop	Glasses frames come in gold or gray
+2	shop	Gloves are great, I’ll get two pairs
+2	shop	Grab a gallon of milk on your way
+2	shop	Got a garden hose that’s longer?
+2	shop	Gift card for my granddaughter, please
+2	shop	Good price for a gas grill, honestly
+2	shop	Going back for the green one, hang on
+2	shop	Got any gadgets for the garage?
+2	shop	Golf shoes in a size ten? Got any?
+2	shop	Glue and gift tags, that’s all
+2	shop	Garage shelves are going on sale Sunday
+2	shop	Grandpa’s gift, got any good ideas?
+2	help	Got a sec? I’m going the wrong way
+2	help	Gotta get to the garage before it closes
+2	help	Grab my bag, the gate’s closing
+2	help	Gust of wind got my hat, grab it
+2	help	Going to need a hand, got a minute?
+2	help	Get the guard, the gate won’t open
+2	help	Give the guy a minute, he’s got it
+2	help	Grandpa’s got a flat, can you go help?
+2	help	Got any glue? My heel came off
+2	help	Grab a grocery cart for me?
+2	help	Garage light’s out, got a flashlight?
+2	doctor	Going in to get my gums checked
+2	doctor	Getting groggy from the new pills
+2	doctor	Gotta get blood work? Got it
+2	doctor	Got my flu shot, good to go
+2	doctor	Good to hear the results came back good
+2	doctor	Gargling helps, but it’s getting old
+2	doctor	Grandma’s getting her eyes checked Tuesday
+2	doctor	Got a little dizzy getting up
+2	home	Grass is getting long, got time Saturday?
+2	home	Garden’s got tomatoes, go grab a few
+2	home	Gate keeps banging, go latch it
+2	home	Grandkids got here, go say hi
+2	home	Got the guest room ready for Greta
+2	home	Goldfish got out of the bowl? Get him
+2	home	Garage door’s open again, go get it
+2	home	Game’s on, grab some snacks
+2	home	Got any glue for this broken frame?
+2	home	Good dinner, Gwen, thanks for cooking
+2	home	Grill needs gas, go get a tank
+2	home	Gutter’s leaking over the garage again
+2	home	Get the grapes out of the fridge
+2	home	Going to give the dog a bath
+2	home	Glasses are in the top cupboard, grab two
+2	out	Going to the gallery, got time?
+2	out	Got a table for four? Good
+2	out	Grand Canyon was gorgeous, go in spring
+2	out	Game got rained out, go figure
+2	out	Green Bay game, got the good seats
+2	out	Gotta get gas before the highway
+2	out	Golf after work? Gary’s got clubs
+2	out	Going to Galveston for the weekend
+2	out	Good hike, great views, got sunburned
+2	out	Grab tickets before they’re gone
+2	out	Got lost going to the garden show
+2	out	Great night, good food, good company
+2	out	Gorgeous sunset, grab a photo
+2	order	Gravy and biscuits for the girls
+2	order	Golden fries, go easy on salt
+2	order	Garlic butter on the corn? Great
+2	order	Guacamole on the side, got it
+2	phone	Good afternoon, this is Gordon at the garage
+2	phone	Got a good number for Gloria?
+2	phone	Gabby got the job, guess what
+2	phone	Grace gave me your number
+2	phone	Gotta call you back, getting groceries
+2	phone	Grandma got the flowers, she’s so glad
+2	meet	Good meeting you, Galen, take care
+2	meet	Gus and Gail got a golden retriever
+2	meet	Gloria grew up in Glasgow, actually
+2	meet	Got a name tag? Grab one here
+2	meet	Greta’s group is going to the game
+2	work	Got the green light for the launch
+2	work	Grace is going to grab the projector
+2	work	Good recap, Gwen, got everything I need
+2	work	Gotta get the grant report out Friday
+2	work	Goals got pushed to next quarter
+2	work	Group’s going to lunch, grab your coat
+2	work	Gary’s got a good handle on it
+2	work	Give the guests a tour, please
+2	shop	Got it in green, by any chance?
+2	shop	Gift bags are going fast, grab one
+2	shop	Goggles for swimming, got any for kids?
+2	shop	Grater and a garlic press, please
+2	shop	Good gloves for the garden, any ideas?
+2	shop	Gold chain, can you gift wrap it?
+2	help	Go get help, the gate is jammed
+2	help	Got a guy who does gutters?
+2	help	Grab the garden hose, quick
+2	help	Give me the grocery bags, I’ve got them
+2	help	Guard said go to gate four
+2	doctor	Gums get sore when I brush
+2	doctor	Got the gown on, good to go
+2	doctor	Going in for my yearly, got a referral?
+2	doctor	Getting a second opinion, good idea?
+2	home	Grab the groceries from the garage fridge
+2	home	Got the grill going, come eat
+2	home	Grandpa’s going to get the girls
+2	home	Guest towels are in the green basket
+2	home	Good night, Gabby, get some sleep
+2	out	Got tickets for the garden tour
+2	out	Going golfing, back by four
+2	out	Gondola ride was great, go early
+2	out	Grabbing gas, then going to Gail’s
+2	out	Gallery’s got a great new show
+2	out	Good trail, gets steep near the top
+3	order	Grilled cheese for the kids, and I’ll go with the gumbo
+3	order	Give me the grilled salmon with green beans, and go light on the butter
+3	order	Goat cheese salad sounds good, but could I get it without the grapes?
+3	order	Going to get the green curry, and my girlfriend wants the gyoza
+3	order	Grande latte, and could you give it an extra shot? Got a long day
+3	order	Good call on the garlic fries, let’s get another order for the group
+3	order	Grits, eggs, and a big glass of grapefruit juice, that’s it for me
+3	order	Get us a round of green tea, and we’ll order once Gary gets here
+3	order	Gravy on the side, please, my grandpa likes to go easy on it
+3	order	Got a gluten free menu? My guest can’t have wheat
+3	order	Glazed donut and a coffee to go, and grab one for Greg too
+3	order	Granola with yogurt for me, and the girls will get pancakes
+3	order	Guava pastries look great, can I get a box of six to go?
+3	order	Gumbo’s gone already? Guess I’ll go with the grilled shrimp instead
+3	order	Grab us a table by the window, I’ll go get the drinks
+3	phone	Good morning, Grace speaking, how can I help you get set up today?
+3	phone	Got your message about the garage, I’ll give the guy a call
+3	phone	Give me a call when you get home, it’s about Grandma’s birthday
+3	phone	Gotta go, Gary’s on the other line, but I’ll call you right back
+3	phone	Glad you called, I was going to give you a ring this afternoon
+3	phone	Got cut off there, sorry, go ahead and give me that number again
+3	phone	Guess who called me today? Gloria, and she’s coming to the game
+3	phone	Gwen’s not around, but I can give her the message when she gets in
+3	phone	Got the address for the gallery, I’ll text it to the group
+3	phone	Grandpa, good to hear your voice, how’s the garden coming along?
+3	phone	Give the gas company a call, the guy never showed up
+3	phone	Gabriel left a message, he’s going to get the tickets for Saturday
+3	phone	Good time to talk? I’ve got a few questions about the grant
+3	meet	Good to meet you, I’m Grace, Greta’s friend from the gallery
+3	meet	Great to see you again, Gordon, how’s the new gig going?
+3	meet	Glad you could make it, Gwen, go grab a plate before it’s gone
+3	meet	Got a minute? I want you to meet Gus, he’s a great guy
+3	meet	Guess who’s back in town? Gabriel, and he brought his girlfriend
+3	meet	Gloria and I go way back, we grew up on the same street
+3	meet	Gary’s been our neighbor for ten years, he’s got the best garden
+3	meet	Going to the game on Saturday? We’ve got an extra ticket if you want
+3	meet	Gail, give my best to your girls, I hope they’re doing great
+3	meet	Good seeing you guys, let’s get dinner soon, maybe at that Greek place
+3	meet	Gopal’s the one who got me into golf, believe it or not
+3	meet	Gus and Greta are getting married in August, isn’t that great?
+3	work	Good work on the grant proposal, Gwen, the group was really impressed
+3	work	Got a second to go over the goals before the meeting starts?
+3	work	Group meeting got moved to Tuesday, so give everyone a heads up
+3	work	Going over budget again, guys, so let’s go through every line
+3	work	Got the go ahead from Gary, so let’s get started Monday
+3	work	Great question, let me get the numbers and get back to you by Friday
+3	work	Getting close, the graphs should be good to go by end of day
+3	work	Grant got approved, so we’ve got funding through the end of the year
+3	work	Gotta get these papers graded before I go home tonight
+3	work	Guest speaker gets here at noon, can someone go greet her at the gate?
+3	work	Gopal’s going to give the update, and Grace will go over the numbers
+3	work	Give it a go, and if it doesn’t work, we’ll get another guy
+3	work	Good point, Greta, let’s go with your version of the graph
+3	work	Gary’s got a dentist thing, so Gail’s going to run the group today
+3	work	Glad we got that settled, now let’s go get some lunch
+3	shop	Gift receipt, please, it’s going to my granddaughter for her graduation
+3	shop	Good deal on the gas grill, but does it come with a cover?
+3	shop	Grab a cart, we’ve got a long grocery list and I forgot my bag
+3	shop	Got any gardening gloves in large? These are going to be too tight
+3	shop	Going to get groceries after work, so text me if you need anything
+3	shop	Gray or green? I’d go with green, it goes with everything you’ve got
+3	shop	Golf balls are on sale, so grab a couple of boxes for Gary
+3	shop	Garbage bags, a gallon of milk, and some grapes, that’s all we need
+3	shop	Gold earrings look great, can you get them in a gift box?
+3	help	Grab the door for me, please, I’ve got my hands full with groceries
+3	help	Garage door’s stuck halfway, could you help me give it a good push?
+3	help	Going my way? I could use a ride to the grocery store on Grant Street
+3	help	Got a jack in your trunk? I’ve got a flat and mine’s gone
+3	help	Get Gary, he’s good with this kind of thing, he’ll know what to do
+3	help	Gotta get to Glendale by four, which train goes there the fastest?
+3	help	Give me that bag, I’ve got it, you go get the door
+3	help	Grandma’s gate is jammed again, can you go take a look this afternoon?
+3	help	Got a minute? I lost my glasses somewhere around the garden
+3	doctor	Getting better, but I still get groggy in the afternoon, is that normal?
+3	doctor	Got a fever since Thursday, and my glands are getting kind of swollen
+3	doctor	Going in Monday to go over the results with Doctor Gupta
+3	doctor	Grandpa’s going in for his checkup Tuesday, can I go in with him?
+3	doctor	Gotta get a flu shot before the holidays, got any openings this week?
+3	home	Good morning, got any coffee going? I’ve got a long day ahead
+3	home	Garbage goes out Tuesday night, so give me a hand with the bins
+3	home	Grill’s hot, so go get the burgers and the grilled corn out of the fridge
+3	home	Game night at our place on Saturday, so get some good snacks
+3	home	Garage is full of Greg’s stuff again, can we give some of it away?
+3	home	Garden looks great since we got the new gravel path, good idea
+3	home	Gutters need cleaning before it gets cold, can you get the ladder?
+3	home	Going to bed, good night, guys, don’t stay up too late with the game
+3	out	Got tickets to the game tonight, want to go grab a bite first?
+3	out	Golf on Saturday? Gary’s got a tee time at eight if you’re good with early
+3	out	Going out for a bite after work, want to go? We’re getting Greek
+3	out	Gas up first, the tank’s getting low and it’s a long drive to Galveston
+3	out	Gallery opening is Friday, and Greta’s got a piece in the show
+3	out	Great view from up here, glad we got up before the crowds
+3	out	Good seats tonight, we’re going to get a great look at the stage
+3	out	Glacier hike was gorgeous, go if you get the chance this summer
+3	out	Get in line now, the gates open at six and it gets packed
+3	out	Galveston was great, the girls loved the beach and the gumbo
+3	out	Going camping at the Grand Canyon next month, got any good tips?
+3	out	Getting late, guess we should go before the garage closes
+3	out	Green Bay in December gets so cold, so grab your good gloves
+3	order	Garlic knots for the table, and give me a glass of the house lemonade
+3	order	Got any of the guava cake left? My girlfriend’s been talking about it all day
+3	order	Grilled chicken wrap, no onions, and could I get a green salad instead of fries?
+3	order	Gotta get the gumbo, Gary says it’s the best thing on the menu
+3	order	Green beans and grits on the side, and go heavy on the gravy
+3	order	Get me a grilled cheese and a cup of tomato soup, that’s good
+3	order	Good morning, could I get a granola bowl and a glass of grapefruit juice?
+3	phone	Good afternoon, this is Gordon from the garage, your car’s good to go
+3	phone	Got a minute? Greg wants to go over the guest list for Saturday
+3	phone	Grace said to give you a call about the gutter guy she used
+3	phone	Grandma got her new phone set up, so give her a call and say hi
+3	phone	Gabby’s going to call you back, she’s in the garden right now
+3	meet	Glad you guys got to meet, Greta’s been wanting to meet you for ages
+3	meet	Grandpa Gus, this is Grant, we go to the same gallery classes
+3	meet	Good to finally put a face to the name, Gail, I’ve heard great things
+3	meet	Gabriel and I grew up together, we go back to the second grade
+3	meet	Got time for a coffee? I’d love to get to know you guys better
+3	meet	Gloria’s girls are going to the same school as ours, small world
+3	meet	Going around the room, give your name and one good thing from the week
+3	work	Got good news, guys, the grant came through and we’re getting the full amount
+3	work	Gotta go over the goals for next quarter, can we get the group together Thursday?
+3	work	Gary’s going to give a quick update, then Grace will go over the graphs
+3	work	Getting a lot of good feedback on the guide, so great work, everybody
+3	work	Give me a day to go through it, and I’ll get you my notes
+3	work	Group lunch is Friday, so give Gwen your orders by Wednesday
+3	work	Good catch on the budget gap, Gordon, that could’ve gone badly
+3	work	Going to be out Monday, so Gail’s got the front desk covered
+3	work	Got a new guy starting Tuesday, can someone give him a tour?
+3	shop	Got any gift sets? I’m looking for something good for my grandma
+3	shop	Glasses look great on you, go with the gold frames, they suit you
+3	shop	Grocery bill keeps going up, I guess everything’s getting pricey
+3	shop	Gardening gloves, a garden hose, and some grass seed, that should do it
+3	shop	Got a coupon for the grill, can I get it at the sale price too?
+3	shop	Going to get the gray one, the green one’s got a little stain
+3	shop	Gift wrap, please, it’s going to my godson for his graduation
+3	shop	Got any golf gloves in a men’s large? Gary wore his out
+3	help	Got a minute? I’m going the wrong way, how do I get to Grand Street?
+3	help	Grab my bags, please, I’ve got to go get the girls from the gate
+3	help	Gate won’t open, can you get the guard to give us a hand?
+3	help	Got a jump cable? The car won’t go and the garage is closed
+3	help	Going to need some help getting the grill into the garage, got a sec?
+3	help	Give me a hand with Grandma’s groceries? She’s got a lot of bags
+3	help	Got a guy who’s good with gutters? Ours are getting clogged again
+3	help	Go grab the first aid kit from the garage, it’s on the green shelf
+3	doctor	Got a sore throat and my glands are swollen, can I get seen today?
+3	doctor	Getting really groggy on the new pills, is there a good time to take them?
+3	doctor	Gums get sore when I brush, should I go see the dentist again?
+3	doctor	Got my results? Good, can you go over them with me on the phone?
+3	doctor	Good to see the swelling going down, give it another week or two
+3	home	Grass is getting long, got time Saturday to give me a hand with the mower?
+3	home	Garden’s got so many tomatoes, go grab a few for your grandma
+3	home	Grandkids got here early, so go say hi before they get into the garage
+3	home	Got the guest room ready for Greta, she’s getting in around nine
+3	home	Game’s starting, go grab the chips and get comfy on the couch
+3	home	Good dinner tonight, Gwen, thanks for going to all that trouble
+3	home	Gutters are leaking over the garage door again, can you give the guy a call?
+3	home	Glasses are in the top cupboard, grab two and get the good plates too
+3	out	Going to the gallery Saturday, got time to grab lunch after?
+3	out	Grand Canyon was gorgeous, but go in spring before it gets too hot
+3	out	Game got rained out, so we’re going to go get pizza instead
+3	out	Got the good seats for the Green Bay game, we’re going to freeze
+3	out	Golf after work? Gary’s got an extra set of clubs you can borrow
+3	out	Going to Galveston this weekend, the girls want to go to the beach
+3	out	Good hike today, great views, and I got a little sunburned on my neck
+3	out	Got lost going to the garden show, but we got there eventually
+4	order	Got any garlic bread left? We’d love a basket for the table. Then I’ll go with the grilled salmon, and my girlfriend will get the green curry.
+4	order	Good morning. Could I get a grande latte and a glazed donut? And grab a granola bar for my coworker Greg, he’s going to be late.
+4	order	Grilled cheese for the kids, please. I’ll get the gumbo, and Gary wants the goat cheese salad. Go light on the dressing, he’s picky.
+4	order	Going to order for the whole group. Guacamole and chips to start, then grilled shrimp tacos all around. Got any good hot sauce?
+4	phone	Good afternoon, this is Grace from the garage. Your car is good to go. Give us a call if you want us to keep it until tomorrow.
+4	phone	Got your message, Gwen. I’m going to be out all day, but give me a call tonight. Glad the game went well for the girls.
+4	phone	Gotta keep this quick, I’m getting on a train. Gloria wants to move the dinner to Friday. Give me a call back when you get a sec.
+4	phone	Grandma, it’s Gabby. Got the flowers you sent, they’re gorgeous. Going to come by Sunday, so give me a call if you need anything.
+4	phone	Getting a lot of static on this line. Go ahead and give me your number again. I’ve got a pen, go slow.
+4	meet	Good to meet you, I’m Grace. Greta’s told me so much about you. Got a drink? The good stuff is in the kitchen, go help yourself.
+4	meet	Gordon, great to see you again. How’s the new gig going? Gail said you guys are thinking of moving to Glendale.
+4	meet	Glad you could make it, Gwen. Go grab a plate before it’s all gone. Gus made his famous garlic chicken and it’s going fast.
+4	meet	Guess who’s back in town? Gabriel, with his new girlfriend. They’re going to come to the game Saturday, so get ready.
+4	meet	Gopal, this is my grandpa Gordon. He’s the one who got me into golf. Grandpa, Gopal’s got a great swing, you should go out together.
+4	work	Good work on the grant proposal, Gwen. The group was really impressed. Got a minute later to go over the budget with me?
+4	work	Group meeting got moved to Tuesday. Give everyone a heads up, and get the graphs ready. Gary’s going to want to go through them line by line.
+4	work	Got the go ahead from the board. We’re going to get started Monday. Grace, can you get the team together for a quick kickoff?
+4	work	Getting close on the guide. Should be good to go by Friday. Give me one more day to get the graphics in.
+4	work	Guest speaker gets here at noon. Can someone go greet her at the gate? Get her a coffee and give her a quick tour of the floor.
+4	shop	Gift receipt, please. It’s going to my granddaughter for her graduation. Got a gift box too? She loves a good box.
+4	shop	Going to get groceries after work. Got a list going on the fridge, so add anything you need. Grapes, garlic, and a gallon of milk so far.
+4	shop	Good deal on the gas grill, but I’ve got to measure the patio first. Can you hold it until Sunday? I’ll give you a call either way.
+4	help	Got a minute? I’m going the wrong way, I think. Trying to get to Grand Street. Do I go left at the gas station or keep going?
+4	help	Garage door’s stuck halfway again. Could you give me a hand? Grab the other side, and we’ll give it a good push together.
+4	help	Gate’s locked and I forgot the code. Got a number for the guard? I’ve got groceries in the car and they’re getting warm.
+4	help	Grandma’s gate is jammed again. Can you go take a look? I’d go, but I’ve got the girls until six.
+4	help	Got a jack in your trunk? I’ve got a flat, and the guy at the garage won’t get here for an hour. I’d be so grateful.
+4	doctor	Got a fever since Thursday, and my glands are getting swollen. Going to work is getting hard. Can I get seen today, or should I go to urgent care?
+4	doctor	Good news, the results came back good. Keep going with the same dose, and give us a call if you get groggy again. We’ll see you in August.
+4	doctor	Getting a sore throat every time it gets cold. Gargling helps a bit. Got any other ideas, or is this going to keep happening every winter?
+4	home	Good morning, guys. Get up and get dressed, we’re going to Grandma’s. Grab your coats, it’s getting cold out there.
+4	home	Grass is getting long, and the garden needs weeding. Got time Saturday to give me a hand? I’ll get the good coffee.
+4	home	Grandkids are coming Friday. Let’s get the guest room ready tonight. Got the extra blankets? Grab them from the garage.
+4	home	Game night at our place on Saturday. Gwen’s bringing her famous dip, and Greg’s got a new game. Go get some snacks, please.
+4	home	Garage is full of Greg’s stuff again. Can we give some of it away? I can’t get the car in, and it’s getting ridiculous.
+4	out	Got tickets to the game tonight. Want to go grab a bite first? There’s a good burger place by the gate, and they’re quick.
+4	out	Golf on Saturday? Gary’s got a tee time at eight. Get there a bit early, the parking lot gets packed. Bring a good pair of gloves.
+4	out	Galveston was great. The girls got to go to the beach every day, and the gumbo was so good. Going back next summer for sure.
+4	out	Going camping at the Grand Canyon next month. Got any good tips? Gail says go early, before it gets hot and the crowds get there.
+4	out	Gallery opening is Friday, and Greta’s got a piece in the show. Going to go with Gus. Got time to grab dinner after?
+4	out	Getting late, guys. Guess we should go before the garage closes. Great night, though. Let’s get together again soon.
+4	work	Gotta go over the goals for next quarter. Can we get the group together Thursday? Grace has the numbers, and Gopal’s got a few good ideas for growth.
+4	work	Got a new guy starting Tuesday. His name is Grant. Can someone give him a tour and get him a laptop? Gwen, could you grab lunch with him?
+4	shop	Gardening gloves, a garden hose, and some grass seed. That should get us going. Got a cart? These bags are getting heavy.
+4	meet	Gloria and I go way back. We grew up on the same street in Gainesville. Got married the same year, too. Good to finally get you two together.
+4	home	Grill’s out of gas again. Can you go get a new tank before the guests get here? Gary’s bringing burgers, and I’ve got the grilled corn going.
+4	phone	Grace gave me your number. I’m calling about the guitar you’re selling. Is it still good? Give me a call back, I could go see it tonight.

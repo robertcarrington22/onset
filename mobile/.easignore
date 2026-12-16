@@ -7,3 +7,6 @@ web-build/
 *.log
 assets/brand/
 .env.local
+
+# The drawing engine for the browser check, copied from canvaskit-wasm
+public/canvaskit.wasm

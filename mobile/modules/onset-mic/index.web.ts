@@ -7,7 +7,9 @@ export default {
   requestPermission: async () => true,
   start: async () => "sample://turn",
   stop: async (): Promise<string | null> => "sample://turn",
+  next: async (): Promise<string | null> => "sample://turn",
   cancel: async () => {},
+  showLine: async () => {},
   play: async (_uri: string) => true,
   stopPlaying: async () => {},
 };

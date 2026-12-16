@@ -28,6 +28,7 @@ export type Report = {
   happened?: "no" | "some" | "fine" | "hard";
   meant?: "yes" | "swap" | "other";
   why?: string;
+  predicted?: string; // what they thought would happen, from before
 };
 
 export type Kept = { line: string; on: string };
@@ -47,7 +48,8 @@ export type Read = { on: string; from: "practice" | "rehearsal"; meant: "yes" | 
 // until they've said it with the word in it.
 export type Changed = { line: string; word: string; on: string };
 
-// How often Practice says what it heard: every line, every third, or at the end.
+// How many words to look at again after a run: two, one, or none. The numbers are
+// from when this was how often a line got a note, so nobody's choice changed.
 export type NoteEvery = 1 | 3 | 0;
 
 // What the Progress tab shows, chosen by the person. Order is fixed.
@@ -62,6 +64,9 @@ export type AfterKey = "say" | "marked" | "labels" | "tip";
 
 // A line they say in real life: their name, their order, how they answer the phone.
 export type MyLine = { id: string; text: string; on: string };
+
+// How a run was, in their words. It sets how long tomorrow's lines are.
+export type Feel = { on: string; was: "easy" | "okay" | "hard" };
 
 export type State = {
   schema: number; // bumped when saved data needs bringing up to date, in load()
@@ -114,6 +119,9 @@ export type State = {
   rehearsals: number; // rehearsed conversations finished
   reduceMotion: boolean;
   appearance: "" | "light" | "dark";
+  feels: Feel[];
+  praised: Record<string, number>; // how many times each kind of praise has been said, so lines rotate
+  voiceUsual: number; // how loud their voice usually reaches the mic, for the scale of the voice line
 };
 
 const KEY = "onset.state";
@@ -173,6 +181,9 @@ const blank = (): State => ({
   rehearsals: 0,
   reduceMotion: false,
   appearance: "",
+  feels: [],
+  praised: {},
+  voiceUsual: 0,
 });
 
 const peek = (key: string) => {

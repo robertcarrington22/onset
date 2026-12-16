@@ -10,6 +10,7 @@ interface OnsetFaceModule {
   permission(): Promise<Permission>;
   requestPermission(): Promise<boolean>;
   start(): Promise<boolean>;
+  next(): Promise<FaceRows>; // this line's rows, with the camera still running
   stop(): Promise<FaceRows>;
   cancel(): Promise<void>;
 }

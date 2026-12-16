@@ -1,0 +1,2061 @@
+0	meet	Hello
+0	meet	Hi
+0	meet	Hey
+0	meet	Howdy
+0	meet	Hannah
+0	meet	Henry
+0	meet	Hector
+0	meet	Hiro
+0	meet	Hana
+0	meet	Hassan
+0	meet	Holly
+0	meet	Hugo
+0	meet	Hailey
+0	meet	Harold
+0	meet	Heidi
+0	meet	Hamid
+0	meet	Hunter
+0	meet	Hazel
+0	meet	Howard
+0	meet	Helen
+0	meet	Hank
+0	meet	Harriet
+0	meet	Hakim
+0	meet	Hope
+0	meet	Harvey
+0	meet	Hattie
+0	meet	Hollis
+0	meet	Hoang
+0	meet	Hyun
+0	meet	Hamza
+0	out	Houston
+0	out	Hartford
+0	out	Hoboken
+0	out	Harlem
+0	out	Hudson
+0	out	Honolulu
+0	out	Helena
+0	out	Hampton
+0	out	Hialeah
+0	out	Hamilton
+0	out	Harrisburg
+0	out	Hollywood
+0	out	Huntington
+0	out	Halifax
+0	out	Highway
+0	out	Hike
+0	out	Hill
+0	out	Hilltop
+0	out	Harbor
+0	out	Horizon
+0	out	Horse
+0	out	Hawk
+0	out	Holiday
+0	out	Halloween
+0	out	Hockey
+0	out	Hiking
+0	out	Hotel
+0	out	Hostel
+0	out	Hydrant
+0	order	Ham
+0	order	Hummus
+0	order	Honey
+0	order	Hamburger
+0	order	Hazelnut
+0	order	Hotcakes
+0	order	Halibut
+0	order	Hoagie
+0	order	Hibachi
+0	order	Horseradish
+0	order	Herring
+0	order	Hominy
+0	order	Hot
+0	order	Half
+0	order	Hearty
+0	order	Hungry
+0	order	Habanero
+0	order	Hollandaise
+0	order	Hash
+0	shop	Hat
+0	shop	Hanger
+0	shop	Hammer
+0	shop	Handbag
+0	shop	Hairbrush
+0	shop	Hairdryer
+0	shop	Hoodie
+0	shop	Hose
+0	shop	Hardware
+0	shop	Helmet
+0	shop	Headphones
+0	shop	Hinge
+0	shop	Hook
+0	shop	Handle
+0	shop	Houseplant
+0	shop	Highlighter
+0	shop	Hamper
+0	shop	Heater
+0	shop	Hammock
+0	work	Hire
+0	work	Hiring
+0	work	Headline
+0	work	Headquarters
+0	work	Handshake
+0	work	Handwriting
+0	work	Homework
+0	work	Hustle
+0	work	Hurry
+0	work	History
+0	work	Holder
+0	work	Heading
+0	work	Housekeeper
+0	work	Handyman
+0	work	Hairdresser
+0	work	Hygienist
+0	work	Host
+0	work	Hostess
+0	work	Hotline
+0	work	Hallway
+0	work	Hashtag
+0	work	Headset
+0	home	Home
+0	home	House
+0	home	Household
+0	home	Housework
+0	home	Hamster
+0	home	Hearth
+0	home	Heat
+0	home	Hall
+0	home	Hedge
+0	home	Hatch
+0	home	Husband
+0	home	Hug
+0	home	Homemade
+0	home	Hometown
+0	home	Honeymoon
+0	home	Houseboat
+0	home	Hobby
+0	home	Humid
+0	home	Heatwave
+0	home	Hummingbird
+0	help	Help
+0	help	Helper
+0	help	Helpful
+0	help	Hold
+0	help	Hand
+0	help	Hint
+0	help	How
+0	help	However
+0	help	Here
+0	help	Huddle
+0	help	Hurdle
+0	help	Happen
+0	help	Hopeful
+0	help	Humble
+0	help	Humor
+0	help	Hundred
+0	help	Huge
+0	help	Human
+0	help	Heavy
+0	help	Hard
+0	help	Happy
+0	help	High
+0	help	Hidden
+0	help	Hollow
+0	help	Hop
+0	help	Hunt
+0	help	Hunch
+0	help	Hunger
+0	help	Hut
+0	help	Hay
+0	help	Hen
+0	help	Herd
+0	help	Hero
+0	help	Harvest
+0	help	Harmony
+0	doctor	Health
+0	doctor	Healthy
+0	doctor	Head
+0	doctor	Heart
+0	doctor	Heel
+0	doctor	Hip
+0	doctor	Height
+0	doctor	Hiccup
+0	doctor	Headache
+0	doctor	Hygiene
+0	doctor	Hospital
+0	doctor	Hamstring
+0	doctor	Heal
+0	doctor	Heartbeat
+1	meet	Hi there
+1	meet	Hello again
+1	meet	Hey Hannah
+1	meet	Hi, I’m Hugo
+1	meet	How’s it going?
+1	meet	How are you?
+1	meet	How’ve you been?
+1	meet	Happy to help
+1	meet	Hi everyone
+1	meet	Hello, Henry
+1	meet	Hey stranger
+1	meet	Hiya, Holly
+1	meet	Had a blast
+1	meet	Happy birthday
+1	meet	Happy Friday
+1	meet	Happy holidays
+1	meet	Happy anniversary
+1	meet	Here he comes
+1	meet	Hey, long time
+1	meet	Hey, you two
+1	meet	Hi, neighbor
+1	meet	Hugs to everyone
+1	meet	How’s Hector?
+1	meet	How’s your mom?
+1	meet	How’s the family?
+1	meet	Hector says hi
+1	meet	Hannah’s here
+1	meet	Hold the door
+1	meet	Here’s my number
+1	order	Hot coffee, please
+1	order	Ham and cheese
+1	order	Hash browns, please
+1	order	Half a dozen
+1	order	Hold the onions
+1	order	Hold the mayo
+1	order	Hummus and pita
+1	order	Half and half
+1	order	Here, please
+1	order	Hot tea
+1	order	Hot chocolate, please
+1	order	Halibut, please
+1	order	Hamburger, medium well
+1	order	Hold the ice
+1	order	Heavy cream, please
+1	order	Home fries
+1	order	Hazelnut latte, please
+1	order	Habanero salsa
+1	order	Half portion
+1	order	Half sweet, please
+1	order	Huevos rancheros
+1	order	Hoagie, no tomato
+1	order	Hold the pickles
+1	order	House salad
+1	phone	Hello, it’s me
+1	phone	Hi, it’s Hamid
+1	phone	Hold, please
+1	phone	Hang on
+1	phone	Hang on, please
+1	phone	Hold on
+1	phone	Hear me now?
+1	phone	Hear me okay?
+1	phone	Hello? Hello?
+1	phone	Hi, who’s this?
+1	phone	Hey, can’t talk
+1	phone	Here’s the thing
+1	phone	Holding for Helen
+1	phone	Hello, front desk
+1	phone	Hi, calling back
+1	phone	Have a minute?
+1	phone	Have a sec?
+1	phone	Have you heard?
+1	phone	Hope you’re well
+1	phone	Hope all’s well
+1	phone	Happy to hold
+1	phone	Hi, wrong number
+1	phone	Hello, Harold speaking
+1	phone	Hey, call me
+1	work	Heads up
+1	work	Heading out
+1	work	Here’s the file
+1	work	Here’s the link
+1	work	Have it Monday?
+1	work	Happy to cover
+1	work	Handing it off
+1	work	Hard deadline
+1	work	Hold that thought
+1	work	Hiring freeze
+1	work	Huge win
+1	work	Half day tomorrow
+1	work	Hybrid schedule
+1	work	Hold the call
+1	work	Hit send
+1	work	How’d it go?
+1	work	How’s the pitch?
+1	work	Have the numbers?
+1	work	Highlights, please
+1	work	Holiday schedule
+1	work	Hand it over
+1	work	Handled it
+1	work	Halfway there
+1	work	Hiring update
+1	work	His desk
+1	work	Her call
+1	shop	How much?
+1	shop	How much, roughly?
+1	shop	Have a bag?
+1	shop	Have this smaller?
+1	shop	Here’s my receipt
+1	shop	Hangers over there?
+1	shop	Holding these, thanks
+1	shop	Hats are where?
+1	shop	Hardware aisle?
+1	shop	Half off?
+1	shop	Half price today?
+1	shop	Hand towels?
+1	shop	Hiking socks?
+1	shop	Hair ties?
+1	shop	Hoodies in back?
+1	shop	Holiday hours?
+1	shop	Hang it up
+1	shop	Hand me that?
+1	shop	Heaters on sale?
+1	shop	Has it shipped?
+1	help	Help, please
+1	help	Help me out?
+1	help	Here you go
+1	help	Here, let me
+1	help	Hold this?
+1	help	Happy to
+1	help	Hate to ask
+1	help	Hard to say
+1	help	Hope so
+1	help	Hopefully soon
+1	help	Heavy box
+1	help	Hurry up
+1	help	Hurry, please
+1	help	Help with this?
+1	help	Have a pen?
+1	help	Have a charger?
+1	help	Huge favor?
+1	help	Here, take mine
+1	help	Hit the lights
+1	help	Hop in
+1	help	Hang tight
+1	help	Heard you
+1	help	How come?
+1	help	How so?
+1	help	How about now?
+1	help	How about Tuesday?
+1	help	How about lunch?
+1	home	Home soon
+1	home	Home by six
+1	home	Home already?
+1	home	Heading home
+1	home	Hungry yet?
+1	home	Here’s dinner
+1	home	Help yourself
+1	home	Hang your coat
+1	home	Have a snack
+1	home	Hot shower
+1	home	Heat’s on
+1	home	Heater’s broken
+1	home	House is quiet
+1	home	Hand wash only
+1	home	Happy weekend
+1	home	Hello, sweetheart
+1	home	Hi, honey
+1	home	Hey, kiddo
+1	home	Have fun
+1	home	Hamster’s loose
+1	home	Hallway light
+1	home	Honey, I’m home
+1	home	Hush, baby’s sleeping
+1	home	Homework done?
+1	doctor	Hip hurts
+1	doctor	Headache again
+1	doctor	Hurts here
+1	doctor	Here, mostly
+1	doctor	Hard to sleep
+1	doctor	Heartburn lately
+1	doctor	Heel pain
+1	doctor	How long?
+1	doctor	How often?
+1	doctor	How many times?
+1	doctor	Height and weight
+1	doctor	Healthy, mostly
+1	doctor	Hiccups again
+1	doctor	Haven’t slept well
+1	doctor	Hold still
+1	doctor	Health insurance card
+1	doctor	Hands are tingly
+1	doctor	Hot and cold
+1	doctor	Hearing test?
+1	out	Hop on
+1	out	Hike tomorrow?
+1	out	Hiking Saturday?
+1	out	Hot out today
+1	out	Humid today
+1	out	Heavy rain
+1	out	Head north
+1	out	Head left
+1	out	Hailing a cab
+1	out	Halfway home
+1	out	Hotel lobby
+1	out	Highway’s jammed
+1	out	Here’s our stop
+1	out	Hold my spot
+1	out	Hold the elevator
+1	out	Harbor walk?
+1	out	Holiday plans?
+1	out	Hockey tonight?
+1	out	Hudson River
+1	out	Hill’s steep
+1	out	Hot dog stand
+2	order	Hi, could I have a hot coffee?
+2	order	Hot tea with honey, please
+2	order	Half a ham sandwich, please
+2	order	How hot is the chili?
+2	order	Hold the onions on the hamburger
+2	order	Hummus plate, and hold the olives
+2	order	Have you got hazelnut syrup?
+2	order	How big is the half order?
+2	order	Hash browns, extra crispy, and hot sauce
+2	order	Here, I’ll have the halibut
+2	order	Hi, I’d like the house salad
+2	order	Has the soup got ham in it?
+2	order	Hot chocolate for him, please
+2	order	Half sweet, hold the whipped cream
+2	order	How long is the wait here?
+2	order	Heavy cream, not half and half
+2	order	Hey, can I add hot sauce?
+2	order	Hello, how many in your party?
+2	order	He’ll have the hamburger, medium
+2	order	Her order had no hummus on it
+2	order	House dressing, and hold the croutons
+2	order	How much for a half dozen?
+2	order	Have the hoagies got cheese on them?
+2	order	Habanero salsa, if you have it
+2	order	Hearty breakfast, but hold the toast
+2	order	Hot oatmeal with honey, please
+2	order	Here’s a coupon, if that helps
+2	order	Hamburger, no bun, hold the cheese
+2	order	Huevos rancheros and a hot coffee
+2	order	How spicy is the house curry?
+2	order	Hi, I had a reservation here
+2	order	Hand me the hot sauce, please
+2	order	How fresh is the halibut today?
+2	order	Hi, how late is the kitchen open?
+2	order	Hold the ice, I like it here warm
+2	order	Hey, is the hummus made here?
+2	order	How’s the hash today, any good?
+2	phone	Hi, this is Hannah from upstairs
+2	phone	Hello, is Henry home?
+2	phone	Hi, I’m calling about the house
+2	phone	Hold on, here he is
+2	phone	Hang on, I’ll get her
+2	phone	Hello, how can I help?
+2	phone	Hey, can you hear me now?
+2	phone	Hi, I’m having trouble hearing you
+2	phone	Hello, I’m returning his call
+2	phone	Hey, I’ll call back in half an hour
+2	phone	Hi, I’m calling to hold a table
+2	phone	Hello, has my package shipped?
+2	phone	Hey, how’s your week going?
+2	phone	Hi, it’s Hamid, how are you?
+2	phone	Hold, please, I’ll put you through to Helen
+2	phone	Hello, is this the hardware store?
+2	phone	Hi, do you have Hector’s number?
+2	phone	Hey, sorry, I had you on hold
+2	phone	Hi, I’m hoping to book a haircut
+2	phone	Hello, I’d like to reach housekeeping
+2	phone	Hi, I think I have the wrong number
+2	phone	How soon can you have someone here?
+2	phone	Hello, I’m calling for Harold Hughes
+2	phone	Hi, I’m checking on my hotel booking
+2	phone	Hey, I’m heading over now
+2	phone	Hi, how much does a house call cost?
+2	phone	Hello, who handles billing here?
+2	phone	Hey, it’s me, have a minute?
+2	phone	Hey, happy birthday, how was your day?
+2	phone	Hold on, I hear the doorbell
+2	phone	Hey, I can hardly hear you
+2	phone	Hello, I’m hoping you can help
+2	phone	Hey Holly, how did it go?
+2	phone	Hi, I’ll hold for a manager
+2	phone	Hi, is this a good time, Hannah?
+2	phone	Hello, I have a question about my bill
+2	phone	Has anyone called here for me?
+2	phone	Hi, I’m returning a call from Helen
+2	meet	Hi, I’m Hiro, nice to meet you
+2	meet	Hey, have we met before?
+2	meet	Hello, how do you know Hannah?
+2	meet	How long have you lived here?
+2	meet	Have you been here before?
+2	meet	Hi, I’m Helen, Hector’s sister
+2	meet	Hey, how was your holiday?
+2	meet	Hello again, how have you been?
+2	meet	Happy to finally meet you, Henry
+2	meet	His name is Hugo, he’s great
+2	meet	Hi, I think we met at Hannah’s
+2	meet	Has anyone seen Harvey yet?
+2	meet	Hey, did you have a nice weekend?
+2	meet	He’s from Houston, originally
+2	meet	Her family lives in Hartford
+2	meet	Hi, you must be Hassan
+2	meet	Hey, great hat, where’s it from?
+2	meet	How’s the new house coming along?
+2	meet	Hello, welcome, help yourself to snacks
+2	meet	Hey, I’ve heard a lot about you
+2	meet	Hi, I’m here with Hailey
+2	meet	How did you hear about this?
+2	meet	He’s the one with the hat
+2	meet	Hey, happy new year to you
+2	meet	Hopefully we can hang out soon
+2	meet	Here, have a seat with us
+2	meet	Hey, how’s Hartford treating you?
+2	meet	His sister had a baby girl
+2	meet	Hello, I’m Harold from next door
+2	meet	How’s your husband doing these days?
+2	meet	Have you tried the hummus yet?
+2	meet	Hey, I like your haircut
+2	meet	Hi, I’m Hamza, a friend of Holly’s
+2	meet	Hey, how’s everybody doing tonight?
+2	meet	Hi, have you met my husband?
+2	meet	Her husband works at the hotel
+2	meet	How many years have you been here?
+2	meet	Hey, haven’t seen you in a while
+2	work	Here’s the update on the hiring plan
+2	work	Hey, do you have a minute?
+2	work	Have you had a chance to look?
+2	work	Hold off on sending that, hang on
+2	work	Heads up, the meeting moved to half past
+2	work	Happy to help with the handoff
+2	work	How’s the Henderson account going?
+2	work	He’s handling the client call
+2	work	Her report is half done
+2	work	Has anyone heard back from them?
+2	work	Hit me up if you have questions
+2	work	Hey, I’ll be half an hour late
+2	work	Heading to the meeting now, hold on
+2	work	Hiring is on hold until March
+2	work	Highlights from today’s huddle, here
+2	work	Hannah’s out, so I’m covering for her
+2	work	Help me understand the timeline here
+2	work	How hard is the deadline?
+2	work	Have the holiday numbers come in?
+2	work	Here’s what I have so far
+2	work	Happy to hop on a call
+2	work	Hold that thought, here comes Harold
+2	work	His team handles the billing
+2	work	Hey, how should we handle this?
+2	work	How many hires do we need?
+2	work	Hey, can you help me with this?
+2	work	Half the team is home sick
+2	work	He has the slides, ask him
+2	work	Hand the file over to Hector
+2	work	Have we heard from the client?
+2	work	Hey, nice work on the handout
+2	work	Hopefully we hit the target this quarter
+2	work	Heading out early, I have an appointment
+2	work	His laptop is having problems again
+2	work	How about we huddle at three?
+2	work	Hey, who’s hosting the call?
+2	work	He’s out, but Helen can help
+2	shop	How much is this hat?
+2	shop	Hey, where’s the hardware aisle?
+2	shop	How much are the hangers?
+2	shop	Hello, I’m looking for a hair dryer
+2	shop	Hi, are the hoodies on sale?
+2	shop	How long is the holiday sale?
+2	shop	Here’s my receipt for the helmet
+2	shop	Hey, could you hold this for me?
+2	shop	Hi, I’d like to return this heater
+2	shop	Have you got hiking boots here?
+2	shop	How heavy is this one?
+2	shop	Help me find a gift for my husband?
+2	shop	Hello, do you sell hooks here?
+2	shop	Hats are half off today, right?
+2	shop	Hand towels are over here
+2	shop	How hard is it to put together?
+2	shop	Hi, I’ll take the black hoodie
+2	shop	Hold on, I have a coupon
+2	shop	Hey, the tag says half price
+2	shop	How much for the houseplant?
+2	shop	Here, I’ll carry the heavy bag
+2	shop	Hi, can I have a gift receipt?
+2	shop	Hello, where are the hair ties?
+2	shop	Hey, does this come with a hose?
+2	shop	How fresh is the honey here?
+2	shop	Hi, I’m here to pick up an order
+2	shop	Hey, these headphones aren’t working
+2	shop	Have you seen my husband? He wandered off
+2	shop	Hi, how late are you open tonight?
+2	shop	Has this helmet got a warranty?
+2	help	Hold the door, my hands are full
+2	help	Hand me that hammer, would you?
+2	help	Help me hang this picture?
+2	help	How do I get to the highway?
+2	help	Have you got a minute to help?
+2	help	Here, let me hold that for you
+2	help	Hey, how does this thing work?
+2	help	Happy to help, what do you need?
+2	help	Hurry, the bus is here
+2	help	How do I turn the heat up?
+2	help	Hey, I could use a hand here
+2	help	Hate to bother you, but I need help
+2	help	Hi, I’m a little lost here
+2	help	Hang on, I’ll grab a hammer
+2	help	How far is the hotel from here?
+2	help	Hold my bag for half a minute?
+2	help	Hey, have you seen my keys?
+2	help	How much should I tip here?
+2	help	Has anyone got a phone charger here?
+2	help	Here, take my hand
+2	help	Help me carry the groceries home?
+2	help	Hope this isn’t a hassle
+2	help	Heavy box, could you help?
+2	help	How should I handle this?
+2	help	Hey, which way is Harbor Street?
+2	help	Hi, could you help me with the map?
+2	help	Hold the ladder, I’m heading up
+2	help	Here’s the problem, the hinge is loose
+2	help	How do you open this hatch?
+2	help	Hey, I think you dropped your hat
+2	help	How can I help you, honey?
+2	help	Hurry up, we’re holding everyone up
+2	help	Hey, is this the line for help?
+2	help	Has anybody seen a black handbag?
+2	doctor	Hi, I have an appointment at ten
+2	doctor	Here’s my health insurance card
+2	doctor	Headaches have been happening a lot
+2	doctor	Hip has been hurting for weeks
+2	doctor	How often do I have to take these?
+2	doctor	Hi, I’m here for my checkup
+2	doctor	How high was my blood pressure?
+2	doctor	Here, it hurts right here
+2	doctor	Hard to sleep, my hip aches
+2	doctor	Have you got any healthy snack ideas?
+2	doctor	How soon can I head back to work?
+2	doctor	He has a cough that won’t quit
+2	doctor	Her height is about five feet
+2	doctor	Hold still, this will help
+2	doctor	How much water should I have?
+2	doctor	Healthy, mostly, but my hip hurts
+2	doctor	Hi, has my referral come through?
+2	doctor	How long has the rash been there?
+2	doctor	Have I had this shot before?
+2	doctor	Hey, how long until the results come back?
+2	home	Honey, I’m home, what’s for dinner?
+2	home	Hey, have you seen the remote?
+2	home	Hang your coat by the heater
+2	home	House is a mess, half unpacked
+2	home	Heat’s off again, honey
+2	home	He’s having dinner at his friend’s house
+2	home	Hannah, have you done your homework?
+2	home	Hungry? I made hot soup
+2	home	Home by nine, I’ll have dinner ready
+2	home	Here, hold the baby for a minute
+2	home	Has the dog had dinner yet?
+2	home	Heading to bed, have a good night
+2	home	Happy weekend, let’s have pancakes
+2	home	Hot water heater is acting up
+2	home	Hey, who left the hose on?
+2	home	Hugs before school, come here
+2	home	Hamster got out of his cage again
+2	home	How hot should the oven be?
+2	home	Henry, help your sister with that
+2	home	Have you fed the hamster?
+2	home	He’s home, I hear the garage
+2	home	Homemade pizza tonight, hope that’s okay
+2	home	Hey, help me fold the laundry?
+2	home	Hold on, the kettle’s whistling, hang on
+2	home	Hallway light needs a new bulb, honey
+2	home	How was your day at the hospital?
+2	out	Hey, how far is the hike?
+2	out	How about the place on Hudson?
+2	out	Hot out here today, isn’t it?
+2	out	Humid again, I hate August
+2	out	Here’s our stop, hop off
+2	out	Hiking trail starts behind the hotel
+2	out	Have you been to Hoboken?
+2	out	Hailing a cab, hang on
+2	out	Highway’s jammed, let’s head back
+2	out	How about we walk along the harbor?
+2	out	His car is parked up the hill
+2	out	Hotel lobby, half past six?
+2	out	Hungry? There’s a hot dog stand
+2	out	Hard to find parking around here
+2	out	Hey, is Harlem far from here?
+2	out	How’s the weather in Houston?
+2	out	Here comes the bus, hurry up
+2	out	Heavy rain, so we stayed home
+2	out	Head up the hill and turn left
+2	out	Hope the rain holds off tonight
+2	out	Hey, how long is the line?
+2	out	Holiday lights look great, huh?
+2	out	He’s waiting for us at the harbor
+2	out	Halfway there, hang in there
+2	out	Huge crowd at the hockey game tonight
+2	out	How was the hike yesterday?
+2	out	Hey, let’s grab a table by the heater
+2	shop	Have these headphones come in yet?
+2	shop	Hi, how heavy is the big one?
+2	shop	Hello, are the hats here on sale?
+2	help	Hand me the tape and hold this end
+2	help	Help, I locked myself out of the house
+2	help	How heavy is it? I’ll help you
+2	home	Hi honey, how was work today?
+2	home	Hey, have you fed the cat?
+2	home	House smells great, what are you having?
+2	out	Hey, heading to the harbor, want to come?
+2	work	Hector has the hiring numbers now
+2	work	How’s the handbook coming along, Hana?
+2	phone	Hello, I’m having a hard time logging in
+2	phone	Hey, how’s the house hunt going?
+3	order	Hi, could I get a hamburger with the hot peppers on the side?
+3	order	How hungry are you? The half portion here is pretty huge
+3	order	Have you got anything with hummus that isn’t too heavy?
+3	order	Hold the onions on his, and I’ll have mine with extra hot sauce
+3	order	Hello, we’re a party of six, how long is the wait here tonight?
+3	order	Hot tea with honey for her, and a hazelnut latte for me
+3	order	Half a dozen bagels, please, and could I have the honey butter too?
+3	order	Has the house soup got any ham in it, or is it vegetarian?
+3	order	He’ll have the halibut, and I’m hoping you still have the hash browns
+3	order	Here’s my order, a ham and cheese on rye, hold the mustard
+3	order	Hey, I asked for no mayo, could I have a new hoagie?
+3	order	How hot is the habanero salsa, honestly, on a scale of one to ten?
+3	order	Hi, I had a reservation for two at half past seven under Hassan
+3	order	Hey, how big are the hotcakes? I’m pretty hungry this morning
+3	order	Hamburger for him, hold the pickles, and the house salad for her
+3	order	Huevos rancheros with a side of home fries, please, and hot coffee
+3	order	Hi, is there a happy medium between mild and the hot one?
+3	order	Heavy cream on the side, please, since he likes his coffee light
+3	order	How much is the half tray of hummus for the party on Saturday?
+3	order	Hey, sorry to hassle you, but could I have some more hot water?
+3	order	Here’s the thing, he has a nut allergy, so no hazelnut anything
+3	phone	Hi, this is Helen from the hotel, I’m calling about your booking
+3	phone	Hello, I’m hoping to schedule a haircut for sometime around half past four
+3	phone	Hey, I can hardly hear you, can you head somewhere quieter?
+3	phone	Hold on a second, Hannah, I have another call coming in here
+3	phone	Hi, I have a question about my bill, how do I read this part?
+3	phone	Hey, it’s Hector, I’m heading over now, should be there in half an hour
+3	phone	Hello, I’m returning a call from Mister Hughes about the house on Hill Street
+3	phone	Hang on, I’m having trouble hearing you, let me call you right back
+3	phone	Hi, I’m calling to check whether the hardware store has any heaters left
+3	phone	Hey, happy birthday, I hope you’re having a great day with the family
+3	phone	Hello, how late is the help desk open, and do I have to hold?
+3	phone	Hi, is Holly home? I’m her friend Hana from the hiking club
+3	phone	Hey, have you heard from Harvey? He hasn’t been answering his phone all day
+3	phone	Hi, this is Hamid, I had an appointment with you on Tuesday and missed it
+3	phone	Hello, I’m calling for housekeeping, could someone bring up two more hangers, please?
+3	phone	Hi, I’m hoping you can help me, I think I was charged twice here
+3	phone	Hey, how’s your mom doing? I heard she had a hard week
+3	phone	Hi, I’d like to hold a table for four tonight, around half past eight
+3	meet	Hi, I’m Hiro, I think we met at Hannah’s house last summer
+3	meet	Hey, how have you been? I haven’t seen you since the holiday party
+3	meet	Hello, you must be Henry, Holly has told me so much about you
+3	meet	Have you met my husband, Howard? He’s the one by the heater
+3	meet	He’s from Hartford originally, but he’s been here for about half his life
+3	meet	Hi, I’m Hailey, I work with Hector in the history department upstairs
+3	meet	His sister and I went to high school together, we haven’t talked in years
+3	meet	How did you hear about this place? I had no idea it was here
+3	meet	Hello, welcome, help yourself to anything, the hummus is homemade by Hana
+3	meet	Haven’t seen you here in ages, how are you holding up?
+3	meet	Hey, happy new year, how was the holiday with your family?
+3	meet	Her husband plays hockey on Thursdays, so she’s here with us tonight
+3	meet	Hi, sorry I’m late, the highway was a mess and I had to head around
+3	meet	Hey, is it your first time here? I’ll show you how it works
+3	meet	Hope you’re hungry, we have way too much food here tonight
+3	meet	How’s the new house? Is the neighborhood as quiet as you hoped?
+3	work	Here’s the plan, Hannah handles the client and I’ll help with the handoff
+3	work	Hey, do you have half an hour this afternoon to go over the hiring plan?
+3	work	Has anyone heard back from headquarters about the holiday schedule yet?
+3	work	How’s the Henderson project going? I heard you hit a few hurdles last week
+3	work	Hold off on sending the report, I have a few changes to the headline
+3	work	Heads up, the huddle moved to half past ten, and Harold is hosting
+3	work	His team is handling the launch, so we can help with the follow up
+3	work	Hi, I’m the new hire, Hamza, is this where I hang my badge?
+3	work	Hopefully we can hit the target this month, but it’s going to be hard
+3	work	He has the numbers, but he’s out until Thursday, so ask Helen instead
+3	work	How hard would it be to have the draft ready by tomorrow afternoon?
+3	work	Hey, I’ll be half an hour late, my train is held up outside the station
+3	work	Hiring is on hold for now, but we’re hoping to open two roles in March
+3	work	Have you had a chance to look at the handbook draft I sent over?
+3	work	Her presentation went really well, I think the client was happy with how it landed
+3	work	Hey, how should we handle the customer who has called four times this week?
+3	work	Hand the files over to Hector before you head out for the holiday
+3	shop	How much are the hiking boots? The tag fell off this one here
+3	shop	Hey, where would I find hangers and hooks? I’m setting up a new closet
+3	shop	Hello, I’d like to return this heater, it hasn’t worked since I got it home
+3	shop	Have you got any hats that aren’t wool? My husband is allergic to it
+3	shop	Hold on, I have a coupon here somewhere, it’s for half off one item
+3	shop	Hi, is the holiday sale still going? I saw an ad for half price headphones
+3	shop	How heavy is this one? I have to carry it up four flights at home
+3	shop	Help me pick a gift for my husband, he’s into hiking and history books
+3	shop	Here’s my receipt, I was hoping to swap this for the same helmet in blue
+3	shop	Hey, does this hose come with the nozzle, or is that sold separately here?
+3	shop	Hey, the hamper on the shelf says half off, but it rang up full price
+3	help	Hey, could you help me lift this? It’s heavier than I thought it would be
+3	help	Hold the door for a second, please, I have my hands full with these boxes
+3	help	How do I get to the highway from here? My phone has no signal
+3	help	Hi, sorry to bother you, I’m a little lost, is Harbor Street near here?
+3	help	Here, let me help you with that, it looks like the handle is broken
+3	help	Has anyone got a hammer I could borrow? I’m hanging a few pictures at home
+3	help	Hey, I think you dropped your hat back there, by the hot dog stand
+3	help	Hand me that wrench, and hold the flashlight right here while I look
+3	help	How should I handle this? The landlord hasn’t answered my calls in a week
+3	help	Hurry, the bus is here, and the next one won’t come for another half hour
+3	help	Happy to help, but I’ll need you to hold the ladder while I climb up
+3	help	Hey, do you happen to have a charger? My phone is almost out of battery
+3	help	How far is the hotel from here? I was hoping I could walk it
+3	help	Hey, the hinge on this gate is loose, how do I let the manager know?
+3	doctor	Here’s my health insurance card, and I have a new address since my last visit
+3	doctor	How often do I have to take these, and should I have them with food?
+3	doctor	Headaches have been happening most afternoons, usually after a long day at the computer
+3	doctor	Hi, has my referral come through yet? I was hoping to have it by now
+3	doctor	How soon can I head back to the gym after this heals?
+3	doctor	He has had a cough for about a week, and it hasn’t gotten any better
+3	doctor	How high was my blood pressure today? It was a little high last time
+3	doctor	Have you got any ideas for healthy snacks I can have at work?
+3	home	Honey, I’m home, what’s for dinner? I’m so hungry I could eat a horse
+3	home	Hannah, have you finished your homework? You have hockey practice at six
+3	home	Here, hold the baby for a minute while I heat up her bottle
+3	home	Hot water heater is acting up again, I’ll have someone come look at it
+3	home	Homemade pizza tonight, I hope that’s okay, I have all the stuff for it
+3	home	Henry, help your sister with the dishes, and then you can have dessert
+3	home	Have you fed the hamster today? He looks hungry and his water is empty
+3	home	Hurry up and get your shoes on, we have to head out in five minutes
+3	home	Hey, how about we have breakfast for dinner tonight, like pancakes and hash browns?
+3	out	Hey, how far is the hike? I want to be home before it gets dark
+3	out	How about the little place on Hudson? I hear they have great hamburgers
+3	out	Hot out here today, huh? Let’s head inside and grab something cold
+3	out	Here’s our stop, hop off and I’ll meet you by the hotel entrance
+3	out	Have you ever been to Hoboken? It’s only half an hour from here
+3	out	Highway’s jammed, let’s take the back roads and head up over the hill
+3	out	Hey, is Harlem far from here? I’m meeting a friend there for lunch
+3	out	Hope the rain holds off tonight, we have tickets for the outdoor show
+3	out	Hey, let’s grab a table by the heater, it’s freezing out here tonight
+3	out	How was the hike yesterday? I heard the trail was really muddy halfway up
+3	out	Huge crowd at the harbor tonight, I think there’s a concert happening
+4	order	Hi, could I get two hamburgers, one with no onions? He’ll also have a side of home fries. And could you hold the pickles on both? Thanks so much.
+4	order	Hey, how’s the halibut today? I had it here last month and it was great. If it’s fresh, I’ll have that with the house salad and a hot tea with honey.
+4	order	Hello, I’m picking up an order for Harris. It should be a half tray of hummus and a dozen hoagies. Have they been packed yet, or should I wait here?
+4	phone	Hi, this is Hannah calling from upstairs. Our heat has been off since this morning, and it’s getting pretty cold. Could someone have a look today? I’m home all afternoon, so any time works.
+4	phone	Hey, it’s Hector. I’m heading over now, but the highway is a mess, so I’ll be about half an hour late. Hold dinner if you can. I’ll call you when I’m close.
+4	phone	Hello, I’m hoping to change my hotel booking. I have two nights in March, and I’d like to add a third. How much would that be? I’m happy to hold if you need to check.
+4	phone	Hi, I’m returning a call from Helen about the house on Harbor Street. She left a message yesterday. I’m home after five, or she can reach me here any time today.
+4	meet	Hi, I’m Hiro. I think we met at Hannah’s house over the holidays. You were the one with the great hat, right? How have you been? I hope the new job is going well.
+4	meet	Hello, you must be Hassan. Holly has told me so much about you. How was the drive from Hartford? I hear the highway was awful today. Help yourself to something to eat.
+4	meet	Haven’t seen you in ages. How’s everything? I heard you moved into a new house near the harbor. We should have you over for dinner soon, if you’re free some Saturday.
+4	work	Heads up, the huddle moved to half past ten. Harold is hosting, and he wants an update from each team on hiring. Have your numbers handy, and keep it short if you can.
+4	work	Hey, do you have half an hour today? I’d like help with the handoff for the Henderson account. Hannah is out next week, so we have to have everything handled by Friday.
+4	work	Here’s where we are. Hiring is on hold until March, but headquarters says we can have one temp. I’m hoping we hear back soon. How should we handle the workload until then?
+4	work	Happy to help with the slides. Send me what you have so far, and I’ll have a draft back to you by four. Has anyone heard how long the client wants the presentation to be?
+4	shop	Hi, I bought this heater here last week, and it hasn’t worked since I got it home. Here’s my receipt. Could I have a new one, or would it be easier to get my money back?
+4	shop	Hey, I’m looking for a gift for my husband. He’s into hiking, so I was thinking a hat or some heavy socks. Have you got anything like that here? Something warm would be great.
+4	shop	Hello, how much are the hangers? I need about a hundred for a new closet. Do you have them in boxes, or are they sold one at a time? I’d hate to carry them home loose.
+4	shop	Hold on, I have a coupon here. It says half off any one item, so I’d like to use it on the helmet. Here it is. Hopefully it hasn’t expired, I got it in the mail last week.
+4	help	Hey, could you help me with this? It’s much heavier than I thought. If you hold that end, I’ll take this one, and we can head up the stairs together. Thanks, I owe you.
+4	help	Hi, sorry to bother you. I’m a little lost. I’m trying to get to the hotel on Harbor Street, and my phone has no signal. How far is it from here, and which way should I head?
+4	help	Has anyone got a hammer? I’m hanging a few pictures at home, and I can’t find mine anywhere. I’ll have it back to you by tonight. I’m happy to trade you some homemade cookies.
+4	help	Hurry, the bus is here. Hand me your bag, and I’ll hold the door. The next one won’t come for another half hour, and we have to be home before the sitter heads out.
+4	doctor	Hi, I have an appointment at half past nine. My hip has been hurting for a few weeks, mostly when I head up the stairs. Here’s my health insurance card. Have I filled out everything you need?
+4	doctor	How often do I have to take these? And should I have them with food? I had a headache the last time I took something like this on an empty stomach, so I’m hoping to avoid that.
+4	doctor	He has had a cough for about a week, and it hasn’t gotten better. He’s eating fine and sleeping okay, but he’s been home from school for three days. How long should it last?
+4	home	Honey, I’m home. What’s for dinner? I’m so hungry. Have the kids had their homework checked? Henry said he had a hard math sheet, so I can help him with it after we eat.
+4	home	Hey, the hot water heater is acting up again. I had a cold shower this morning. Can you call the guy who helped us last time? His number should be on the fridge, I think.
+4	home	Hannah, have you fed the hamster? His water is empty again. He’s your pet, so you have to remember. After that, hang up your coat and help me set the table, please.
+4	home	Homemade pizza tonight, I hope that’s okay. I have all the stuff for it. If you head to the store, could you grab some more cheese? We have half a bag left, and that won’t be enough.
+4	out	Hey, how was the hike? I heard the trail was muddy halfway up the hill. We’re thinking about heading out there Saturday. Have you got any tips, or should we skip it this time of year?
+4	out	Hot out here today, huh? Let’s head inside and grab something cold. There’s a place on Hudson with great hamburgers, and it’s only half a block away. I’m starving, honestly.
+4	out	Here’s our stop. Hop off and I’ll meet you by the hotel. I have to grab my bag from the back. Hold my spot in line if they start letting people in before I get there.
+3	order	Hello, I’d like a ham and swiss for pickup, and hold the mustard, please
+3	order	Hi, how long have you had the hazelnut cake? It looks so good
+3	order	Hey, could we have a high chair here for our little one, please?
+3	phone	Hey, I’m on hold with the bank, so I’ll have to call you back
+3	phone	Hello, is this the front desk? The heater in our room hasn’t come on
+3	phone	Hi, I’m calling about the house for rent, has it been taken yet?
+3	phone	Hey, how about I call you back in half an hour, when I’m home?
+3	meet	How long have you two been here? I feel like I only got here
+3	meet	Hey, I love your hat, where did you find it? I have to have one
+3	meet	Hassan, have you met Heidi yet? She moved here from Houston in the spring
+3	meet	Hi, how do you know the host? I’m Holly, his sister from Hartford
+3	work	Happy to help with the slides, send me what you have so far
+3	work	Hi, quick question, who has the key? I have to head into the supply room
+3	work	Heading into a meeting now, but I’ll have an answer for you in an hour
+3	work	Hey, how did the handoff go? I heard Hector had a hard time with it
+3	work	Has the hiring manager had a look at the résumés I sent over yesterday?
+3	shop	Hi, have you got this hoodie in a large? The medium is a bit tight
+3	shop	Hello, could you hold these for me? I have to head out to the car
+3	shop	Hey, how much would it be to have the hem taken up on these?
+3	shop	Hats, hoodies, and hiking socks are all half off today, right?
+3	help	Help me carry the groceries home, would you? I have way too many bags here
+3	help	Hey, I have no idea how this works, could you help me for a minute?
+3	help	Hang on, I’ll hold the gate open while you head through with the stroller
+3	doctor	Hi, I have an appointment with Doctor Hassan at half past nine, I’m early
+3	doctor	Hard to sleep lately, my hip aches when I lie on my side at home
+3	home	Hang your coat up by the heater, it’s soaking wet, and have some hot cocoa
+3	home	He’s having dinner at his friend’s house tonight, so it’ll be the two of us
+3	home	House is a mess, but help yourself to anything, there’s ham in the fridge
+3	home	Hey, who left the hose on in the yard? Half the garden is flooded
+3	home	Hey, how about we hang the pictures in the hallway this weekend?
+3	out	Hockey game starts at seven, so we should head out from the house by six
+3	out	Holiday lights are up on Harbor Street this year, have you seen them yet?
+3	out	Hard to find parking around here, so I usually head over on the bus
+3	out	Hey, have you been to the new hot dog place by the train station?
+3	out	How about we hike the trail by the lake and head to lunch after?
+4	meet	Hey, have you met my husband, Howard? He got here from work. Howard, this is Heidi, she lives two houses down from us. She has a dog named Hugo who loves our yard.
+4	meet	Hi, I’m Hamza, a friend of Hannah’s from high school. She has told me so much about you. How long have you lived here? I hear the neighborhood is great for walking.
+4	out	Hey, how about a hike on Saturday? There’s a trail by the harbor that’s supposed to be pretty easy. We could head out early, have lunch at that place on Hudson, and be home by three.
+4	work	Hi, I’m the new hire, Hana. I’m here to meet Harold, but I’m not sure where his office is. Could you help me find it? I have a badge, but I haven’t been given a desk yet.
+4	work	Hey, I’ll be half an hour late this morning. My train is held up outside the station. Could you let Helen know? I have the handouts for the meeting, so hold off on starting until I’m there.
+4	shop	Hi, do you have this hoodie in a larger size? The medium is a bit tight across the shoulders. If not, I’ll have a look at the hats instead. My husband needs a new one for the holidays.
+4	shop	Hey, the hamper on the shelf says half off, but it rang up at full price. Here’s the tag. Could you have a look? I’m happy to wait while you check with your manager.
+4	phone	Hello, I’m hoping you can help me. I was charged twice for my hotel room last weekend. I have both charges here on my statement. How long would it take to have one refunded?
+4	phone	Hey, happy birthday. I hope you’re having a great day. I tried you earlier, but it went to voicemail. Have a good dinner tonight, and I’ll see you at Hannah’s house on Sunday.
+4	help	How do I get to the highway from here? My phone is out of battery, and I have no map. I’m heading to Hartford, and I have to be there by noon. Is it a left or a right at the light?
+4	help	Hey, could you hold the ladder for me? I’m hanging the holiday lights, and I’d hate to fall. It’ll only take half an hour. Hand me that hook when I get to the top, please.
+4	doctor	Hi, I’m here for my checkup. I’ve been healthy, mostly, but I have had a few headaches lately, usually in the afternoon. I’m hoping it’s nothing. How long will the appointment take today?
+4	home	Henry, help your sister with the dishes, please. Then you can have dessert. And after that, it’s homework. You have a history test tomorrow, and I’d like to hear how you studied for it.
+1	home	Has he eaten?
+1	home	He’s asleep
+1	home	Her turn
+1	home	His turn next
+1	home	Hands washed?
+1	home	Have a bath
+1	home	Hop in bed
+1	home	Hat and gloves
+1	home	Hush now
+1	home	Hold my hand
+2	home	Hang up your towel
+2	home	Help me set the table?
+2	home	Help with the dishes?
+1	home	Hamper’s full
+1	home	Heat’s too high
+1	home	Hot water’s out
+1	home	Hallway’s a mess
+1	home	Here, kitty
+1	home	Here, boy
+2	home	He needs a walk
+2	home	He ate my sock
+2	home	Has she been fed?
+1	home	Her leash, please
+1	home	Hold him still
+1	home	Hairball again
+1	out	Hi, neighbor
+1	out	Hedges look great
+2	out	Hose is still on
+1	out	Have our mail?
+2	home	Heard the upstairs neighbors?
+1	home	Hogging the bathroom?
+1	home	Hold my packages?
+2	home	Her dishes, not mine
+1	home	House meeting tonight
+1	home	Heat bill’s here
+1	out	Hotel’s nice
+1	out	Have our passports?
+1	out	Have the tickets?
+2	out	Home in a week
+2	out	Heading to the gate
+2	out	Holding a window seat
+2	out	Half an hour delay
+2	out	How’s the jet lag?
+1	out	Here on vacation
+1	out	Hostel was fine
+1	home	Heat the pan
+1	home	Halve the onion
+2	home	Hand me the whisk
+1	home	Hot, careful
+1	home	Honey or sugar?
+2	home	Hard boiled or scrambled?
+1	home	How much salt?
+1	home	Hasn’t risen yet
+1	home	Herbs on top
+1	home	Hollandaise is tricky
+1	home	Hungry already
+1	out	Hit it hard
+1	out	Home run
+1	out	Halftime already?
+1	out	Huge game tonight
+1	out	Hustle back
+1	out	Hoops later?
+1	out	Hat trick
+1	out	Hamstring’s tight
+1	out	Hold the line
+1	out	Hot today
+1	out	Hailing outside
+1	out	Hazy out
+1	out	Hurricane season
+1	out	Heavy snow tonight
+1	out	Hot and sticky
+1	out	Hard frost overnight
+1	out	Humidity’s brutal
+1	home	Half each?
+1	shop	How much total?
+1	shop	Have change?
+1	shop	Have a twenty?
+2	home	Haven’t been paid yet
+1	home	Hold off spending
+1	home	Hefty bill
+1	home	He owes me
+1	home	Homework first
+1	home	History test Friday
+1	home	Hand it in
+1	home	Hard class
+1	home	Have your backpack?
+1	home	Haven’t studied yet
+2	home	Half a grade higher
+1	home	High school reunion
+1	out	Hiking’s my thing
+1	home	Hobby room
+1	home	Hand knitting
+2	home	Have a puzzle going
+1	out	Hunting for records
+1	home	Hinge is loose
+2	home	Hole in the wall
+1	home	Hammer and nails?
+1	home	Handle came off
+1	home	Hot water heater
+1	home	Hire somebody?
+1	home	Hardly a scratch
+1	phone	Home safe?
+1	phone	Here now
+1	phone	Heading over
+1	phone	Haha, nice
+2	phone	Hope it went well
+1	phone	Heard anything?
+1	phone	Hit my phone
+1	phone	Hey, call back
+2	phone	Hi, it’s me again
+2	phone	Hope you’re feeling better
+1	phone	Hello from Houston
+1	meet	Heard that one?
+1	meet	Ha, good one
+1	meet	Har har
+0	meet	Hilarious
+1	meet	Hold on, though
+1	meet	Hmm, maybe not
+1	meet	Hard disagree
+1	meet	Hear me out
+1	meet	Half right
+2	meet	Have to say no
+1	meet	Honestly, I’ll pass
+1	meet	Happy to skip
+1	meet	Hard pass
+1	meet	Hold up, actually
+2	meet	Hang on, I’ve changed my mind
+1	meet	Heck, why not
+1	meet	Here’s what happened
+2	meet	Have I told you?
+1	meet	He tripped
+1	meet	Hit the brakes
+1	out	Here’s my floor
+1	out	Hold it, please
+1	out	Hot in here
+1	out	Hello again, neighbor
+1	out	How’s the week?
+1	out	Hectic, huh?
+1	out	Heading up?
+2	out	Have a good one
+1	out	Hang in there
+1	work	Hear us okay?
+1	work	Hold on, unmuting
+1	work	Hand up here
+1	work	Have the slides?
+1	work	Hide my camera
+1	work	Here’s my screen
+1	work	Hit record
+1	work	Hello, everyone
+1	work	Happy to start
+2	work	Hand off to Hamid
+1	work	Highlights first
+1	work	Here’s the agenda
+1	work	Hold questions
+2	meet	Hi, you must be Hana
+2	meet	Have you been waiting?
+0	meet	Hungry?
+1	meet	Having fun?
+1	meet	Hold my coat?
+2	meet	Hope this is okay
+2	meet	Had a great time
+1	meet	Home by midnight
+1	out	Happy hour?
+2	meet	Hats off to you
+1	meet	Happy housewarming
+1	meet	Hugs all around
+1	meet	Hosting next time?
+2	meet	Hand me a plate
+1	meet	Hottest party around
+1	meet	Head count?
+1	meet	Hot dogs ready
+1	work	Hit the deadline
+1	work	Hours approved?
+1	work	Hire them
+1	work	Hold that meeting
+2	work	Hand me the stapler
+1	work	Heading to lunch
+1	work	Here till five
+1	work	Happy with it
+2	work	Hard no from legal
+1	work	Haven’t read it
+1	work	Have feedback?
+2	shop	Hold it for me?
+2	shop	Have it in blue?
+2	shop	Has this got a warranty?
+2	shop	Have a bigger size?
+1	shop	How’s it fit?
+1	shop	Heavier one?
+1	shop	Hand cream?
+1	shop	Hot sauce aisle?
+1	shop	Have my size?
+1	shop	Holding my place
+1	order	Hot, please
+1	order	Ham on rye
+1	order	Hash browns crispy
+1	order	House red sauce
+1	order	Hold the cheese
+1	order	Half a sandwich
+2	order	Honey on the side
+1	order	Herbal tea
+1	order	Have a menu?
+2	order	Have a high chair?
+2	order	Here or to go?
+1	order	Here, please
+1	order	Halfway done
+1	help	Hold the ladder?
+1	help	Help me lift?
+2	help	Have a minute free?
+2	help	Hand me that box?
+2	help	Help me find it?
+1	help	Hold my bag?
+2	help	Have a jump cable?
+1	help	Have a spare?
+2	help	Hate to bother you
+1	help	Happy to drive
+1	help	Here’s a hand
+2	doctor	Hurts when I bend
+1	doctor	Hard to swallow
+1	doctor	Hot all night
+1	doctor	Headaches mostly
+1	doctor	Hand’s swollen
+1	doctor	Have a refill?
+1	doctor	How serious?
+1	doctor	How many days?
+2	doctor	Heals in a week?
+1	doctor	Hip’s better
+1	doctor	Hives again
+1	doctor	Have my results?
+2	doctor	Here for a checkup
+1	doctor	Hearing’s fine
+1	doctor	Heart rate okay?
+1	doctor	Hold your breath
+0	meet	Hilarious
+0	meet	Hungry
+0	home	Hair
+0	shop	Haircut
+0	meet	Handsome
+0	help	Handful
+0	out	Hang
+0	meet	Harsh
+0	help	Hassle
+0	meet	Hate
+0	work	Haul
+0	out	Haunted
+0	out	Hawaii
+0	work	Hazard
+0	shop	Headband
+0	out	Headlight
+0	doctor	Hearing
+0	out	Helicopter
+0	shop	Hem
+0	home	Hide
+0	work	Highlight
+0	out	Hit
+0	doctor	Hoarse
+0	home	Hole
+0	shop	Hood
+0	out	Hoop
+0	out	Horn
+0	home	Hotdog
+0	out	Hover
+0	home	Hum
+0	out	Humidity
+0	doctor	Hurt
+0	home	Husky
+0	meet	Hal
+0	meet	Harper
+0	meet	Heather
+0	meet	Hayden
+0	meet	Herman
+0	meet	Hiroshi
+0	meet	Huda
+0	meet	Hilda
+0	meet	Hadi
+0	out	Hagerstown
+0	out	Hackensack
+0	out	Hanover
+0	out	Henderson
+0	out	Hilo
+0	out	Harrisonburg
+0	order	Horchata
+0	order	Hoisin
+0	order	Hotpot
+0	order	Haddock
+0	order	Huckleberry
+0	work	Hairstylist
+0	work	Handler
+0	work	Headcount
+0	work	Handout
+0	home	Hug
+0	out	Hiker
+0	order	Hazel
+0	home	Homesick
+1	home	Hang it up
+1	home	He’s napping
+1	home	Hungry, buddy?
+1	home	Help your brother
+1	home	Hold still, sweetie
+1	home	Heads up, catch
+1	home	Hide and seek?
+2	home	Hurry, bus is here
+1	home	Hold the leash
+1	home	He’s barking again
+1	home	Hamster’s fine
+1	home	Her bowl’s empty
+1	home	Hush, it’s late
+1	home	Hallway light’s out
+1	home	Heater’s clicking
+1	home	Hinge squeaks
+1	home	Hold it steady
+1	home	Here’s the drill
+1	home	Hard water stains
+1	home	Hot pan, careful
+1	home	Heat the oven
+2	home	Hand me the lid
+1	home	Hash for breakfast?
+1	home	Hamburgers tonight?
+1	home	Homemade or frozen?
+1	home	Hot soup, anyone?
+1	home	Half the recipe
+1	out	Hot in Phoenix?
+1	out	Hazy morning
+1	out	Hail last night
+1	out	Humid again
+1	out	Hot spell
+1	out	Hats and sunscreen
+1	out	Hiking boots on
+1	out	Halfway up
+1	out	Head for shade
+1	out	Hop on board
+1	out	Hostel’s nearby
+1	out	Have a map?
+1	out	Hotel shuttle?
+1	out	Helmet on
+1	out	Hockey practice moved
+1	out	Hustle, guys
+1	out	Huge catch
+1	out	Hit the showers
+1	meet	Hold that thought
+1	meet	Happy for you
+1	meet	Hard to believe
+1	meet	Hold on, really?
+1	meet	Hey, guess what
+1	meet	Heard about Hana?
+1	meet	Have you heard?
+1	meet	Hats off
+1	meet	Happens to everyone
+1	meet	Hang on, wait
+1	meet	Hm, fair point
+2	meet	Hey, cut it out
+2	meet	Hard to say no
+1	meet	Hey, nice dress
+1	meet	Hey, nice haircut
+1	meet	Head home soon?
+1	meet	Hosting Friday?
+1	work	Heads down today
+1	work	Huddle at ten
+1	work	Hiring two people
+2	work	Hand me the clicker
+1	work	Hear the echo?
+1	work	Headphones on
+1	work	Hit mute
+2	work	Hard stop at noon
+1	work	Half the team
+1	work	Hold the invite
+1	phone	Hi, Mom
+1	phone	Hi, Dad
+1	phone	Hey, sis
+1	phone	Holler later
+1	phone	Heard your message
+1	phone	Hope that’s okay
+1	phone	Home by nine
+1	phone	Heading out soon
+1	phone	Hit traffic
+1	shop	Hang on, wallet
+1	shop	Here’s my card
+1	shop	Hand basket?
+1	shop	How much each?
+1	shop	Hoodie, medium
+1	order	Hummus wrap
+1	order	Hot honey wings
+1	order	Half order, please
+1	order	Ham and eggs
+1	help	Hand truck?
+1	help	Heavy, careful
+1	help	Help me carry?
+2	doctor	Hives on my arm
+1	doctor	Hoarse lately
+1	doctor	Hard to breathe
+2	home	Has the dog had his dinner?
+2	home	He hid my keys again
+2	home	Hang your jacket on the hook
+2	home	Have you brushed your teeth yet?
+2	home	He has a loose tooth
+2	home	Hurry, the bus will be here soon
+2	home	Help your sister with her shoes
+2	home	His bedtime is half past eight
+2	home	How many cookies did you have?
+2	home	Hide the presents before he gets home
+2	home	Hey, keep your hands to yourself
+2	home	He hates when I cut his hair
+2	home	How was school, honey?
+2	home	Here, let me tie that for you
+2	home	He keeps hogging the swing
+2	home	Heads up, Grandma’s coming over tonight
+2	home	He’s been chewing on the couch again
+2	home	Hold the gate so he doesn’t run off
+2	home	How old is your dog now? He’s huge
+2	home	His tail hasn’t stopped wagging
+2	home	Have you walked the dog yet?
+2	home	He’s scared of the vacuum
+2	home	Hamster got out of the cage again
+3	out	Hi, did our package end up at your house?
+2	out	Hey, your hedge is hanging over the fence
+3	out	Have you met the new family across the street?
+3	out	How long have you two been on this block?
+2	out	Happy to water your plants while you’re away
+2	out	Hope the noise last night wasn’t too bad
+2	home	Her friends stayed up until three, I heard
+2	home	How about we split groceries this month?
+2	home	He left his dishes in the sink again
+2	home	Have you paid your half of the rent?
+2	home	Heads up, my sister’s staying here this weekend
+2	home	Hot water ran out halfway through my shower
+2	out	Hope the hotel has a pool
+2	out	Hi, how far is the beach from here?
+2	out	How do we get to the old harbor?
+2	out	Here’s the boarding pass, hang on to it
+2	out	Hope our luggage made it here too
+3	out	Half the trip was rain, but we had fun
+2	out	Have you ever been to Hawaii?
+2	out	Hi, can we check our bags here?
+2	out	How long is the drive to the cabin?
+2	home	How long do these have to bake?
+3	home	Here, taste this and tell me how it is
+2	home	Have you ever made bread from scratch?
+2	home	His chili recipe is the best I’ve had
+2	home	How do you get your rice so fluffy?
+2	home	Her lasagna takes about half the day
+2	out	He hit it right over the fence
+2	out	How many laps have you done?
+2	out	Her team hasn’t lost a game all season
+2	out	Have you been to a hockey game?
+2	out	How did the race go this morning?
+2	out	His knee is finally healed, so he’s back
+3	out	Hoping it holds off raining until after the game
+2	out	Heavy rain all afternoon, so plans have changed
+2	out	How hot is it supposed to get?
+2	out	Hail is coming down sideways out there
+2	out	Have you seen the forecast for the weekend?
+2	out	Hope it clears up before the hike
+2	home	How much did the plumber end up charging?
+2	home	Have we paid the electric bill yet?
+2	home	Half my paycheck goes straight to rent
+3	home	Hold off on buying anything big this month, honey
+2	home	Has your refund come through yet?
+2	home	Have you finished your homework or not?
+2	home	His teacher wants to meet with us
+2	home	How did the history test go?
+2	home	He has a spelling quiz every Friday
+2	home	Help me pack her backpack for tomorrow
+2	home	Have you signed his permission slip?
+2	home	He’s been learning guitar. He’s getting good
+2	home	How long have you been knitting?
+2	home	Her garden is huge this summer
+2	home	Have you ever tried rock climbing?
+3	home	He builds model trains in the basement for hours
+2	home	How’s the painting class going?
+2	home	Hiking is how I spend most weekends
+2	home	Has the guy come about the heater yet?
+3	home	How hard can it be to hang a shelf?
+2	home	He patched the hole in the hallway wall
+2	home	Have we got any more lightbulbs?
+3	home	How much would it cost to have someone do it?
+2	phone	Hey, here now, where are you?
+2	phone	Home safe, thanks for having me over
+2	phone	Have you left yet? Hurry up
+3	phone	Hope your interview went well, text me how it went
+2	phone	Happy birthday, hope you have a great one
+2	phone	Hi, this is Helen, returning your call
+3	phone	Hey, it’s me, call me back when you have a sec
+3	phone	Hi, it’s Hassan from the clinic, give us a call
+2	phone	Hello, this message is for Heather
+3	phone	Hey, just wanted to check in, hope you’re good
+3	phone	Hi, I’m calling about the house on Hill Street
+2	meet	He said what? Oh, that’s hilarious
+3	meet	Ha, I have to tell my husband that one
+2	meet	How do you always have the best jokes?
+2	meet	Hold on, I hear what you’re saying, but
+2	meet	Have you thought about it from his side?
+2	meet	How about we meet halfway on this?
+3	meet	Hate to say it, but I think he’s right
+3	meet	Happy to help, but I can’t this weekend, sorry
+3	meet	Hosting is a lot, so I’ll have to pass
+2	meet	Honey, I have to say no this time
+2	meet	Have to sit this one out, sorry
+2	meet	Hold on, I’m changing my mind about that
+2	meet	Here’s a better idea, actually, hear me out
+2	meet	How about the other one instead?
+2	home	Her room looks like a hurricane hit it
+3	home	Has anyone seen the remote? I’ve looked everywhere here
+2	home	He has to be in bed by eight
+2	home	Have you seen her other shoe?
+2	home	Have the kids had lunch yet?
+2	home	How many times have I asked you?
+2	home	He’s hiding behind the curtain again
+2	home	Her tooth finally fell out at dinner
+2	home	Has he been sleeping through the night?
+2	home	Help me find the other mitten, please
+2	home	Her first word was hi
+2	home	He wants a hamster for his birthday
+2	home	He sleeps on my side of the bed
+2	home	Has the dog been out since lunch?
+2	home	Her paws are muddy, hold the towel
+2	home	He hears the treat bag from upstairs
+2	home	Hold on, the cat wants to come in
+2	home	He’s due for his shots next month
+3	home	Her fish has been in that tank for years
+3	out	Hey, have you heard the news about the bakery?
+2	out	How’s the new baby? Have you slept?
+2	out	Hi, I think I have your package
+2	out	Happy to grab your mail while you’re gone
+2	out	Have you seen a gray cat around here?
+3	out	He waves at me every morning from his porch
+2	home	Hey, can you hold it down a little?
+2	home	Have you been eating my yogurt?
+2	home	Hold on, who finished the coffee?
+2	home	How do you want to handle the cleaning?
+2	home	Her boyfriend is basically living here now
+3	home	Have you got a minute to talk about the bills?
+2	out	Have you got the hotel address handy?
+2	out	How early do we have to be there?
+2	out	He forgot his headphones at home again
+2	out	Here’s the plan for the first day
+2	out	Hope the weather holds up for the trip
+2	out	Hi, how do I get to the ferry?
+2	out	Have you ever been to Halifax?
+2	out	How was your trip? Did you have fun?
+2	out	Her flight lands around half past ten
+2	out	Hi, is breakfast included with the room?
+2	home	How long should the chicken rest?
+2	home	Have a taste and see what it needs
+2	home	He makes the best pancakes I’ve ever had
+2	home	Hand me the cutting board, would you?
+2	home	How much garlic is too much garlic?
+2	home	Heat the pan until it’s really hot
+2	home	Have we got enough for everybody?
+3	home	Her soup recipe has been in the family forever
+2	home	How did you get the crust this crispy?
+3	out	He hit a home run his first time up
+2	out	How’s your knee holding up after the race?
+2	out	Her serve has gotten so much better
+2	out	Has anybody got the score?
+2	out	He’s been playing hockey since he was four
+2	out	Have you signed up for the half marathon?
+2	out	How many goals has she scored this year?
+2	out	Hope they hold on and win this
+2	out	Hot enough out there for you?
+2	out	Heard it might hail later this afternoon
+2	out	Heavy fog this morning, so drive slow
+2	out	How cold is it supposed to get tonight?
+2	out	Have you got an umbrella I can borrow?
+2	out	Hope the snow holds off until we’re home
+2	out	Hard to believe it’s this warm in December
+3	home	How much do we have left for the month?
+2	home	Have you looked at the credit card bill?
+3	home	He paid me back half of what he owes
+2	home	Hold on to the receipt, just in case
+2	home	How did we spend that much on groceries?
+2	home	Have you set up the automatic payments?
+2	home	Her allowance is five dollars a week
+2	home	Have you got your homework folder?
+2	home	How was the field trip to the museum?
+2	home	He has a hard time with fractions
+2	home	Her teacher says she’s helping the other kids
+2	home	Has the school called back about the bus?
+2	home	Have you studied for the history final?
+3	home	How many pages does the report have to be?
+2	home	He’s been taking pictures of birds for years
+2	home	Her quilts are honestly a work of art
+2	home	How did you get into woodworking?
+2	home	Have you ever tried making your own pasta?
+2	home	He spends hours in the garage tinkering
+2	home	How long have you been playing the piano?
+2	home	Have you finished that book I lent you?
+2	home	Hand me the screwdriver, the little one
+2	home	How long has the faucet been dripping?
+2	home	He came and looked at the heater today
+2	home	Have you tried turning it off and on?
+2	home	Hang on, I think the hinge is bent
+2	home	Hire someone, it’s not worth the headache
+2	home	Hole in the screen is getting bigger
+2	phone	Hey, how’s it going? Haven’t heard from you
+2	phone	Here’s the address, see you at seven
+3	phone	Happy anniversary, you two, hope it’s a good one
+3	phone	Have fun tonight and text me when you’re home
+2	phone	Hi, it’s Hugo, sorry I missed you
+3	phone	Hey, are we still on for tomorrow? Hit me back
+2	phone	Hi, this is Holly from the dentist’s office
+2	phone	Hello, I’m calling for Mister Hayes
+2	phone	Have you got a sec to call me?
+3	phone	Hi, it’s your sister, hope you’re hanging in there
+2	meet	Have you heard this one? It’s so bad
+3	meet	He told me the worst joke I’ve ever heard
+2	meet	How does he come up with this stuff?
+2	meet	Hold on, I have a better one
+2	meet	Have you ever noticed how cats hate Mondays?
+3	meet	He laughed so hard he had to sit down
+2	meet	Hear me out, I think there’s another way
+2	meet	How about we try it his way first?
+3	meet	He has a point, but I see it differently
+3	meet	Hang on, I’m not sure that’s how it happened
+3	meet	Hate to disagree, but I liked the first one
+3	meet	Happy to come next time, but I have plans
+3	meet	Have to say no, I’m already booked that night
+2	meet	Hosting sounds fun, but our place is tiny
+3	meet	Hold off on booking, I might have changed my mind
+2	meet	Here’s the thing, I’d rather stay in tonight
+2	meet	Hang on, let’s do Thursday instead
+3	meet	Had a change of heart, I’m coming after all
+3	meet	He was so sure, then halfway through he changed his mind
+2	meet	Here’s what happened at the store today
+2	meet	Have I told you about my landlord?
+2	meet	He walked in holding a giant cake
+2	meet	Halfway home I realized I had his keys
+2	meet	He tripped over the dog and dropped everything
+2	out	Hi, how’s your week been so far?
+2	out	Hold the door, I’m heading up too
+2	out	How’s the weather looking out there?
+2	out	Have you been waiting long for the elevator?
+2	out	Happy Friday, any big plans this weekend?
+2	out	Hey, nice to see a friendly face
+2	out	How long is this line, do you think?
+2	out	He’s been in there a while, huh?
+2	out	Hope it moves a little faster than yesterday
+2	work	Hello, can everyone hear me okay?
+2	work	Hang on, my screen froze for a second
+2	work	Have I shared the right window?
+2	work	Hi, sorry, I had trouble getting in
+2	work	How’s the picture on your end?
+2	work	Hold on, my headphones just died
+2	work	Hey, you’re on mute, Hamid
+2	work	Have you got the link for the deck?
+2	work	Here’s where we are as of today
+2	work	How we got here is pretty simple
+2	work	Hit the next slide when you’re ready
+2	work	Hold your questions until the end, please
+2	work	Here’s the one number that matters most
+2	work	Happy to walk through the details after
+2	work	Half of our sales came from repeat customers
+2	work	Here’s a quick look at the timeline
+3	meet	Hi, you look great, have you been here long?
+2	meet	Have you been to this place before?
+2	meet	How do you know Hailey, anyway?
+2	meet	Had a really nice time tonight
+2	meet	Hope we can do this again soon
+2	meet	How about a walk after dinner?
+2	meet	Have you got any brothers or sisters?
+3	meet	He picked a great place for a first date
+3	meet	Hi, come on in, here, give me your coat
+2	meet	Help yourself to anything in the kitchen
+2	meet	Have you met my roommate, Hiro?
+2	meet	How do you know the host?
+2	meet	Happy birthday, how does it feel?
+2	meet	Hey, who brought these, they’re amazing
+2	meet	Hope you saved room for cake
+2	meet	Having a great time, thanks for having us
+2	meet	Head over whenever, we’ll be here all night
+2	home	Her tooth fell out halfway through dinner
+2	home	Help me find his other mitten
+2	home	He hogs my side of the bed
+2	home	Has the dog been out since he ate?
+3	home	Hold on, the cat wants to come back in
+2	home	His sneakers have holes in both toes
+2	home	Homework, then you can have the tablet
+2	home	Hands off your brother’s plate, please
+2	home	Half of his toys are under the couch
+2	home	Hungry again? You had lunch an hour ago
+2	home	Heard him giggling in his sleep last night
+2	home	Hot dogs for the kids, burgers for us
+2	home	Her bike helmet is hanging in the garage
+2	home	Honey, have you seen the baby wipes?
+2	home	Hide the candy before she finds it
+2	home	He’s had three bowls of cereal already
+2	home	Her hamster bites if you hold it wrong
+2	home	His leash is hanging by the door
+2	home	Hairy dog, so the couch is hopeless
+2	home	Head scratches are his favorite thing
+2	home	He howls whenever the mail truck comes
+3	out	Hi, I’m Hassan, we live in the house on the corner
+2	out	Happy to keep an eye on the house
+2	out	His dog keeps digging under our fence
+3	out	Hope the new baby lets you sleep a little
+3	out	Hey, have a good trip, we’ll grab your mail
+2	out	How is your husband feeling these days?
+2	home	Have you seen my hoodie anywhere?
+3	home	Hate to ask, but can you help with rent?
+2	home	Hang on, whose hair is in the drain?
+2	home	He’s having friends over again tonight
+2	home	His alarm goes off at five every morning
+2	home	Hold your laundry until mine is done, okay?
+2	home	Half the fridge is his leftovers
+2	out	Hope the hotel lets us check in early
+2	out	How long is the layover in Houston?
+3	out	Hats, sunscreen, and water, have we got it all?
+3	out	He fell asleep on the plane in half a minute
+2	out	Hiking up there took us half the day
+2	out	Hostel was cheap, but the beds were hard
+3	out	Highway was empty, so we made it here early
+2	out	How do you say hello in Portuguese?
+2	out	Her suitcase is heavier than mine somehow
+2	out	Head straight, then left at the harbor
+2	home	How long has this been in the fridge?
+3	home	Have a little of this and see how it tastes
+2	home	Hand me the board and that big knife
+2	home	Half a lemon should be plenty here
+2	home	Hot pan, so hold it with the towel
+3	home	Have we got enough rice for the whole house?
+2	home	Her grandmother’s recipe has a lot of heart
+3	home	How do you get the crust so crispy here?
+2	out	Hustle, he’s wide open
+2	out	His first home run was in the rain
+2	out	How’s the knee holding up after that hit?
+2	out	Her backhand has really come along this year
+2	out	Has anybody heard the score?
+2	out	Hockey season starts the week after Halloween
+2	out	He’s hoping to make the high school team
+2	out	Hard to watch when they play like this
+2	out	Hot enough for you out here?
+2	out	Heavy fog this morning, so head out slow
+2	out	Hope it stops raining before the hike
+2	out	Hail dented the hood of my car
+3	out	Hard to believe how warm it is for December
+3	out	How cold is it supposed to get here tonight?
+2	out	Have you heard if it’s going to snow?
+2	out	Humid days like this make my hair huge
+3	home	Have you looked at how high the card bill is?
+3	home	How did we spend half the budget on takeout?
+2	home	He paid back half of what he owes
+3	home	Holding off on the trip until we have savings
+3	home	Her allowance is five dollars a week, and she hoards it
+2	home	How much do we have left until payday?
+2	home	Hope the tax refund comes through soon
+3	home	How was the field trip? Did you have fun?
+2	home	Has the school heard back about the bus?
+2	home	He has a hard time with fractions
+2	home	Her teacher says she helps the other kids
+2	home	History homework takes him forever
+2	home	Hold on, the report is how many pages?
+2	home	Heading back to school next fall, he hopes
+2	home	He’s taken pictures of hawks for years
+2	home	How did you get into woodworking? Hobby?
+2	home	Her quilts are hanging in the library now
+2	home	Have you finished the book I handed you?
+2	home	His model trains take up half the basement
+2	home	Hiking every weekend has me hooked
+3	home	Hand me the little screwdriver, the one with the red handle
+2	home	Hole in the screen is getting huge
+2	home	How long has the faucet been dripping here?
+3	home	He came by and had a look at the heater
+2	home	Hard to hang a shelf on this wall
+3	home	Have you tried turning the heat off and on?
+2	home	Hire a handyman, it’s not worth the hassle
+2	phone	Hey, here’s the address, see you at seven
+2	phone	Have you got a second to call me?
+2	phone	Here at the restaurant, grabbing us a table
+2	phone	Hope your interview went well, how’d it go?
+2	phone	Heading home now, need anything from the store?
+2	phone	Hi, it’s Heather, I’m running a little behind
+3	phone	Hi, this is Holly, I have your order ready
+2	phone	Happy birthday, hope you have the best day
+2	meet	Have you heard the one about the hen?
+2	meet	He tells that joke at every holiday dinner
+2	meet	Hilarious, how did I not see that coming?
+3	meet	Hold on, I have to hear the end of this
+3	meet	Here’s the thing, I see it a little differently
+3	meet	How about we hear what she has to say first?
+3	meet	He might have a point, I hate to admit it
+3	meet	Happy to help, but I have plans this weekend
+2	meet	Have to pass on hosting this year, sorry
+2	meet	Hard no on the camping trip, I’m afraid
+2	meet	Hang on, I’ve had a change of plans
+2	meet	Heading out after all, hold me a seat
+2	meet	Here’s what happened when I got home
+2	meet	Halfway home, I realized I had her phone
+3	meet	He walked in holding the biggest cake I’ve ever seen
+2	meet	His face when he saw everyone, honestly priceless
+3	meet	Have I told you how I met my husband?
+2	out	Hi, how’s your week been holding up?
+2	out	Have you been waiting here long?
+2	out	Happy Friday, have any plans for the weekend?
+2	out	How long has this line been here?
+2	out	Hope the elevator hurries up today
+2	out	Hey, haven’t seen you in a few weeks
+2	out	How’s it looking out there, still hot?
+3	work	Hang on, my screen froze for half a second
+2	work	Have I got the right window shared here?
+2	work	How’s the picture on your end, Hector?
+2	work	Hey, you’re on mute, Hannah
+2	work	Here’s where the project stands as of today
+3	work	Hold your questions, I’ll have time at the end
+2	work	Here’s the one number we have to hit
+3	work	Half our sales came from repeat customers this year
+3	work	Happy to go through the details afterward, here or online
+2	work	Here’s how we got to this point
+3	work	His slides are next, so hang on a minute
+3	meet	Have you been here before? I hear it’s great
+3	meet	Had a really nice time, I hope you did too
+2	meet	How about a walk around the harbor after?
+3	meet	Hope we can do this again, maybe next week
+3	meet	His idea of a first date was a hike
+2	meet	Have any brothers or sisters at home?
+2	meet	Help yourself to anything, the drinks are here
+2	meet	Hey, who brought these? Have you tried one?
+2	meet	Hope you saved room, here comes the cake
+2	meet	Hosting a party is harder than it looks
+2	meet	Hang your coat in the hall closet
+3	meet	How do you two know each other? Here, sit
+3	meet	Her playlist is the whole reason this party works
+2	work	Hiring is on hold until the new year
+2	work	He handled the client call by himself
+2	work	Her numbers were higher than anyone’s this quarter
+2	work	Have the new hires had their training yet?
+2	work	How’s the handoff going with Hector’s team?
+2	work	Hold the meeting until Helen gets here
+2	work	Half the office is out with the flu
+3	work	Heading to the warehouse, back in half an hour
+3	work	His desk is the one by the window, here
+2	work	Hours on the timesheet have to add up
+2	work	Huge thanks to everyone who helped with this
+3	shop	Hi, do you have this in a half size?
+2	shop	How much is the hat in the window?
+2	shop	Hold this for me while I look around?
+2	shop	Have these come in a larger size?
+2	shop	He needs a heavier coat for the winter
+2	shop	Her birthday is Thursday, any ideas for her?
+3	shop	Hangers go here, or should I hand them to you?
+3	shop	Hey, is this on sale or is that the old tag?
+2	shop	How long does the warranty last on these?
+2	shop	Half off everything on that rack, right?
+2	order	Hi, how big is the half order?
+2	order	Ham and cheese, hot if you can
+2	order	He’ll have the hamburger, no pickles
+2	order	Her coffee is the one with honey
+3	order	House salad with the dressing on the side, here
+2	order	Have you got anything without peanuts? He’s allergic
+2	order	Hot tea for her and a hot chocolate
+2	order	How hot is the house chili?
+2	order	Half caf, please, with a little honey
+2	order	Hash browns and two eggs, how about you?
+2	help	Hey, could you help me with this box?
+3	help	Have you got a minute to help me move the couch?
+2	help	Hold the door, my hands are full
+3	help	Hate to bother you, but have you got a pen?
+2	help	Help me get this up the hill?
+3	help	How do I get to the hospital from here?
+3	help	Hi, I think I locked myself out of the house
+2	help	His car won’t start, have you got cables?
+2	doctor	Hurts here when I lift my arm
+2	doctor	How long will it take to heal?
+2	doctor	He’s had a fever since last night
+2	doctor	Her cough has hung on for two weeks
+2	doctor	Have you got my test results here?
+3	doctor	How many of these should I have a day?
+2	doctor	Hip has been sore since I started hiking
+2	doctor	Hives keep showing up on my hands
+2	home	He hasn’t touched his vegetables
+2	home	Her nap was only half an hour
+2	home	His jacket is still hanging on the chair
+2	home	Have him wash his hands before dinner
+2	home	Hurry and grab your hat, we’re leaving
+2	home	Her stuffed rabbit has to come with us
+2	home	He thinks the hallway is haunted
+2	home	Has she had her bath yet?
+3	home	Hop up here and let me see your knee
+3	home	He hit his head on the table, but he’s fine
+2	home	Her drawing is hanging on the fridge
+3	home	How was the sleepover? Did you sleep at all?
+2	home	He hasn’t stopped talking about the zoo
+2	home	Holding hands in the parking lot, please
+3	home	Her bunny got out and hid under the bed
+3	home	He has to go out every couple of hours
+3	home	His bed is in the corner by the heater
+2	home	Has the vet called back about her test?
+2	home	Hairballs all over the hallway again
+3	home	He hears the can opener from anywhere in the house
+3	out	Hi, hope we didn’t keep you up last night
+3	out	His tree dropped half its leaves in our yard
+3	out	Have you heard the new couple has a baby?
+2	out	Hello, I’m Hana, I just moved in upstairs
+3	out	Happy to help if you need a hand moving
+3	out	Her garden has the best tomatoes on the street
+3	out	Hey, have you got a ladder I could borrow?
+2	home	Hang on, who used all the hot water?
+3	home	His music was up until two in the morning
+2	home	Have you seen the heating bill this month?
+2	home	Hate to bring it up, but the dishes
+2	home	He says he’ll handle the kitchen this week
+2	home	How about a house dinner on Sunday?
+3	home	Her cat and my dog have finally made peace
+2	out	Hotel’s about half a mile from the station
+2	out	How many hours is the train ride?
+2	out	He packed half his closet for a weekend
+2	out	Have you got the hotel confirmation handy?
+2	out	Holiday traffic had us sitting for hours
+2	out	Hope they have a crib at the hotel
+3	out	Hiked to the waterfall and had lunch by the lake
+3	out	Here’s a picture of the view from our hotel
+2	out	How was the food over there?
+3	out	Her bag is the one with the yellow handle
+2	out	Halfway through the drive he got carsick
+2	home	Hold the pot while I pour, it’s heavy
+2	home	How many eggs does the recipe have?
+3	home	His secret is a little honey in the sauce
+2	home	Have you ever had homemade hummus?
+2	home	Hot oil, so keep your hands back
+2	home	Heat it up for two minutes, then stir
+2	home	Her pie crust is way better than mine
+2	home	He burned the rice, so we’re having takeout
+3	home	How long do you let the dough rise here?
+2	out	He hit it off the post twice
+3	out	Hold the ball and wait for him to get open
+2	out	Her team has a home game Saturday
+2	out	Hard practice today, so he’s wiped out
+2	out	How long has she been swimming?
+3	out	His favorite part is the hot dogs at halftime
+3	out	Hope we get the home field for the playoffs
+2	out	Heavy wind out there, hold onto your hat
+2	out	How hot was it in Houston?
+2	out	Her porch flooded in that last storm
+3	out	Hail the size of golf balls, have you seen it?
+3	out	Heat wave is supposed to hang around all week
+2	out	Hard rain started halfway through the walk
+2	home	How much is the internet bill now?
+2	home	Have you budgeted for the holidays yet?
+2	home	He spent his whole paycheck on a guitar
+2	home	Her savings have really added up this year
+3	home	How are we going to split the vacation house?
+2	home	Hang on to that coupon, it’s half off
+2	home	Have you finished the math homework?
+2	home	His science fair project has a volcano
+2	home	Her history teacher is really hard
+2	home	How did she do on the spelling test?
+2	home	He lost his library book again
+2	home	Have the high school forms gone in yet?
+2	home	Homework time, phones in the hallway basket
+3	home	Her piano recital is the second Saturday in May
+2	home	He’s been learning how to bake bread
+3	home	How many plants have you got in here now?
+2	home	Her watercolors are hanging all over the house
+2	home	His record collection takes up half the hall
+2	home	Have you got a hobby outside of work?
+2	home	Hockey cards were his whole childhood
+3	home	Hand me the hammer and a couple of nails
+2	home	How hard is it to replace a faucet?
+2	home	Her landlord hasn’t sent anyone for the heater
+2	home	Hinge on the cabinet door finally broke
+3	home	He patched the hole, now we have to paint it
+2	home	Hold the ladder, I’m heading up
+2	home	Heater makes a humming noise all night
+2	phone	Hey, how’d it go with the landlord?
+2	phone	Here, look at this picture he sent
+2	phone	Happy holidays from all of us here
+2	phone	Hope the drive home was okay
+2	phone	Hi, this is Hiroshi, calling about the apartment
+2	phone	Hello, I have a delivery for Hailey Brooks
+2	phone	Hey, heads up, I’m running late
+3	phone	Have a great trip, text me when you land
+3	phone	Hi, it’s Helen, give me a call when you’re home
+2	phone	He says he’s on his way
+2	meet	Here’s a joke my kid told me
+2	meet	He swears it happened, I have my doubts
+2	meet	How do you hear about these things first?
+2	meet	Have you seen the video of the hamster?
+3	meet	Hold on, I have to tell you what he said
+3	meet	Her laugh is the best part of the joke
+3	meet	Hang on, I don’t think that’s how it went
+2	meet	How can you like that more than this?
+2	meet	Have you thought about how she’ll take it?
+3	meet	He’s wrong, but I hear where he’s coming from
+3	meet	Happy to do it another time, not this week
+3	meet	Hold on, I have to say no to that one
+2	meet	Hosting at our place won’t work this year
+2	meet	How about I bring dessert instead of hosting?
+2	meet	Here’s my answer, and it’s a polite no
+2	meet	Have you changed your mind? Because I have
+2	meet	Heard myself say yes and changed my mind
+3	meet	He was going to Hawaii, now he’s going home
+2	meet	Halfway through the hike, it started to hail
+3	meet	He locked his keys in the car, with it running
+2	meet	Her flight got canceled, so she drove here
+2	meet	He tried to hand me a live crab
+3	meet	How did the story end? Did he find it?
+2	out	Hi, is anybody heading to the lobby?
+2	out	Hey, how’s the new job treating you?
+2	out	Have a good weekend, see you here Monday
+2	out	How many floors does this thing have?
+2	out	Here’s my stop, have a good one
+2	out	Hope your day gets better from here
+2	out	He’s been holding the door for everyone
+2	work	Hi everyone, have we got Helen on?
+2	work	Hang on, I think I hear an echo
+2	work	How about you share your screen instead?
+2	work	Hey, your camera’s frozen, hold on
+2	work	Here are the highlights from last month
+2	work	Her team handled most of this work
+2	work	How we handle returns has to change
+3	work	Here’s a chart that shows how far we’ve come
+2	work	Happy to take questions here at the end
+2	work	Hit pause there, I want to say something
+2	meet	Hi, have you been waiting here long?
+2	meet	How was your day? Mine was hectic
+2	meet	He’s funny, I had a great time
+2	meet	Have dinner with me again next week?
+2	meet	How about we head somewhere for dessert?
+2	meet	Her texts were the highlight of my week
+2	meet	Hey, here’s to a great night
+2	meet	Have a seat, I’ll get the drinks
+2	meet	Happy new year, how was your night?
+2	meet	Hats and costumes are in the hall
+3	meet	His party is at the house up the hill
+2	meet	Have you had any of the hot wings?
+2	meet	How late are you two staying?
+2	meet	Hey, here’s a plate, help yourself
+2	work	He’s heading up the new project
+2	work	Have you heard who they hired?
+2	work	Holiday party is at the hotel downtown
+2	work	Her presentation had the whole room hooked
+2	work	How about we hold this meeting standing up?
+2	work	Heads up, the client moved the deadline
+2	work	His email had half the facts wrong
+2	work	Have the invoices gone out this week?
+2	work	How’s the hiring going for the help desk?
+3	shop	Hi, have you got these in a half size?
+2	shop	How heavy is the bigger suitcase?
+2	shop	Hold on, the price here says something else
+2	shop	He’s looking for a hat for his dad
+2	shop	Have you got the hoodie in green?
+2	shop	Her size is medium, have you got it?
+2	shop	How late are you open on holidays?
+2	order	Hi, how hot is the hot sauce?
+2	order	He’d like a hot dog with everything
+2	order	Half a dozen of the honey rolls, please
+2	order	Have you got a high chair for her?
+2	order	Hamburger, medium, and he’ll have the same
+2	order	Hold the onions on his, please
+3	order	Herbal tea for her, and hot water for me
+2	order	How big is the house special?
+2	help	Hi, can you help me hang this up?
+3	help	Have you got a hand free for a second?
+2	help	Hold the other end while I tie it
+2	help	He can’t reach, could you help him?
+2	help	Hey, how do I get to the highway?
+3	help	Help me look, I had my keys a minute ago
+3	help	His tire is flat, have you got a jack?
+2	doctor	He’s had a headache since yesterday
+2	doctor	How long until the stitches heal?
+2	doctor	Her ankle is swollen, she hurt it hiking
+3	doctor	Have you got a minute to look at his rash?
+2	doctor	How often should I have him take it?
+2	doctor	Heartburn hits me after almost every meal
+2	doctor	Hand is still sore from the fall, here
+2	home	Hop up here, let me see
+2	home	He hit his head, but he’s okay
+2	home	Her bunny is hiding under the bed
+2	home	His bed is the one by the heater
+2	home	Have the twins had their snack?
+2	home	Her braids took me half an hour
+2	home	He’s too heavy to carry now
+2	home	Hiccups again? Have some water
+2	home	He has the hiccups, poor guy
+2	home	Hamster wheel squeaks all night
+2	home	His food bowl has been licked clean
+2	home	He hides under the bed during storms
+2	home	Help me give him his pill
+2	out	Hi there, how’s the new house?
+2	out	He mows his lawn at seven on Saturdays
+2	out	How’s your mom? I heard she was sick
+2	out	Hope we can have you over soon
+2	home	Here’s the house cleaning schedule
+2	home	Her stuff is all over the hallway
+3	home	He’s had the same pizza box out for days
+2	home	Have you got the spare house key?
+2	out	Hotel pool is heated, bring your suit
+2	out	How was Honolulu? Have you got pictures?
+2	out	He hates flying, so we’re driving
+2	out	Have the kids got their headphones?
+2	out	Half our bags are still in the car
+2	home	How long does the ham have to cook?
+2	home	Hold the bowl while I whisk this
+2	home	He puts hot sauce in everything
+2	home	Her tacos are honestly the best
+2	home	Homemade pizza night, help me with the dough
+2	out	He scored his first goal today
+2	out	Her race is at half past nine
+2	out	How did the home opener go?
+2	out	Hope the rain holds off for the game
+2	out	He’s hoping for snow on his birthday
+2	out	Hazy and hot again, how lovely
+2	home	How much did the new heater cost?
+2	home	He says he’ll have the money Friday
+2	home	Hold on, how much was dinner?
+2	home	Her tuition goes up again next year
+2	home	His teacher says he’s a huge help
+2	home	Have you packed her lunch for tomorrow?
+2	home	Her homeroom has thirty kids
+2	home	How many hours is she in class?
+2	home	He’s been baking his own bread on weekends
+2	home	Have you seen his new bird feeder?
+2	home	Her hobby has turned into a little business
+2	home	Hang the picture a little higher
+2	home	He’s handy, ask him about the sink
+2	home	How long will the repair take?
+2	phone	Heading over, have the coffee on
+2	phone	Hope you had a good birthday
+2	phone	Hey, here’s the photo from last night
+2	phone	Hi, it’s Hal, have you got a sec?
+2	phone	Hello, this is a message for Hassan
+2	meet	He swears the fish was this big
+2	meet	Her impression of the boss is hilarious
+2	meet	Hey, how is that even possible?
+2	meet	Hold on, I don’t think so
+2	meet	Have you considered his side of things?
+2	meet	Happy to, but honestly I can’t
+3	meet	Hard to say no to her, but I did
+2	meet	Hang on, let me rethink this
+2	meet	Here’s a funny thing that happened at work
+2	meet	He showed up two hours early
+2	out	Hi, are you heading to the fourth floor?
+2	out	How hot is it in here?
+2	out	Have you tried the new place downstairs?
+2	work	Hi, can you hear me alright?
+2	work	Hold on, I’ll share my screen here
+2	work	Here’s how the launch went
+2	work	His numbers have been holding steady
+2	work	Happy to hand it over to Heather now
+3	meet	Have you ever had Korean barbecue? Here’s a good spot
+2	meet	How’s your food? Mine’s great
+2	meet	He’s sweet, I hope he calls
+2	meet	Her party had a hot cocoa bar
+2	meet	Hey, whose house is this, anyway?
+2	work	Has the handbook been updated yet?
+2	work	Her desk is by the copy machine, here
+2	work	Hold on, I have another call coming in
+2	shop	Have you got a smaller one of these?
+2	shop	How much is it with the holiday discount?
+3	shop	He’d like it in black, if you have it
+2	order	He’ll have a hot coffee, black
+2	order	Have you got any hazelnut creamer?
+2	help	Help me hold this while it dries
+3	help	Have you got a charger I could use for an hour?
+2	doctor	His fever has been high since Sunday
+2	doctor	How long should he stay home from school?

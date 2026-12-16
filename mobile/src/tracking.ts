@@ -91,7 +91,7 @@ export function tinyDate(day: string) {
 }
 
 export const AFTER: { key: AfterKey; title: string; sub: string }[] = [
-  { key: "say", title: "What I heard, in a sentence", sub: "Read out loud too, if voice is on" },
+  { key: "say", title: "What I heard, in a sentence", sub: "The clearest thing in that line" },
   { key: "marked", title: "Your words, marked", sub: "Underlines where something showed up" },
   { key: "labels", title: "What showed up", sub: "Names for each thing, like hard onset" },
   { key: "tip", title: "Try this", sub: "One thing to try on the next line" },

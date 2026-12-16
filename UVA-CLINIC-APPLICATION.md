@@ -2,13 +2,13 @@
 
 Due January 5, 2027. Decisions by January 26. Form: https://forms.gle/chGuqVmVvb5ZcbXM6
 
-Answers are in form order. Robert confirmed the facts on December 15, 2026, except the one item still marked **[CONFIRM]**.
+Answers are in form order. Robert confirmed the facts on December 15, 2026.
 
 ## Eligibility
 
 - **Email:** robertcarrington22@gmail.com
 - **Connection to Greater Charlottesville:** Based elsewhere, but a founder can meet here as needed (based in New York)
-- **Can a founder meet 2-5 times, late January through April?** Yes. The first meeting should be in person. **[CONFIRM the trip to Charlottesville, around late January]**
+- **Can a founder meet 2-5 times, late January through April?** Yes. The first meeting should be in person.
 
 ## Formation
 
@@ -28,7 +28,7 @@ Answers are in form order. Robert confirmed the facts on December 15, 2026, exce
 **In two sentences, what does the company do?** (400 max)
 
 <!--400-->
-> Onset is an iPhone app that helps adults who stutter keep practicing speech techniques after therapy ends. Users speak aloud, hear specific feedback on what the app heard, and build up to real conversations.
+> I've stuttered my whole life, and after a therapy program changed how I talk, the hard part was keeping up the practice on my own. So I'm building Onset, an iPhone app where adults who stutter speak out loud, hear specific feedback, and work up to real conversations.
 
 ## Legal need
 
@@ -37,7 +37,7 @@ Answers are in form order. Robert confirmed the facts on December 15, 2026, exce
 **What should be finished by April, and why does it matter now?** (700 max)
 
 <!--700-->
-> By April I need (1) a company that owns the app, (2) a privacy policy, consent screens and terms ready for public release, and (3) clear limits on what I can claim, so Onset stays a practice tool and is not presented as treatment or a medical device. Onset records voices, can optionally read facial movement, and uses outside AI providers, so users need to know exactly what happens to their data. I also need to know whether the name can be protected, since "easy onset" is a common speech therapy term. The app is built and in private testing. I won't release it publicly until these are settled.
+> I stutter, so I know how personal a recording of your own speech is. Onset records voices, can read facial movement if you turn that on, and uses outside AI providers, so I owe users a clear account of where their data goes. By April I need a company that owns the app; a privacy policy, consent screens and terms ready for release; and clear limits on what I can claim, because this is practice, not treatment. I also need to know whether the name can be protected, since "easy onset" is a common therapy term. The app is built and in private testing, and I won't release it publicly until this is settled.
 
 ## Conflict check
 
@@ -56,7 +56,7 @@ Answers are in form order. Robert confirmed the facts on December 15, 2026, exce
 **What could law students learn from working with you?** (350 max)
 
 <!--350-->
-> How privacy, health-claim, trademark and consumer law apply to one real product that handles voice and face data. Students would draft documents that ship and see their advice change an app's screens and wording.
+> They'd work with a founder who is also the user. I can tell them what it's like to stutter and be recorded, and they'd turn that into consent screens, claims and terms that ship in a real product. It touches privacy, health claims, trademark and consumer law.
 
 - **Local programs:** None
 - **How did you hear about the clinic?** I contacted Rahul Keshap in September 2026, and he sent me the application.
@@ -64,6 +64,6 @@ Answers are in form order. Robert confirmed the facts on December 15, 2026, exce
 **Anything else we should know?** (350 max)
 
 <!--350-->
-> I wrote to Rahul in September about a different project, Counter. I'm applying with Onset because it is further along and legal review now stands between it and a public release. I stutter and went through intensive therapy myself, and I built this for the practice that comes after.
+> After UVA I waited tables in Jackson Hole for two years, partly as exposure therapy: my stutter in front of strangers every night. I still stutter today, and Onset is the practice partner I want for myself. I wrote to Rahul in September about another project, Counter. Onset is further along and is my focus now.
 
 - **Acknowledgment:** Read it, then check "I understand."

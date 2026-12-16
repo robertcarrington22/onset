@@ -41,6 +41,16 @@ export async function stopFace(): Promise<FaceRows | null> {
   }
 }
 
+// One line ends and the next begins without the camera stopping.
+export async function nextFace(): Promise<FaceRows | null> {
+  try {
+    const got = await OnsetFace.next();
+    return got.rows.length ? got : null;
+  } catch {
+    return null;
+  }
+}
+
 export const cancelFace = () => {
   void OnsetFace.cancel().catch(() => {});
 };

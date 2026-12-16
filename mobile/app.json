@@ -3,7 +3,7 @@
     "name": "Onset",
     "slug": "onset",
     "scheme": "onset",
-    "version": "1.2.0",
+    "version": "1.3.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "automatic",
@@ -12,7 +12,7 @@
       "supportsTablet": false,
       "bundleIdentifier": "com.robertcarrington.onset",
       "infoPlist": {
-        "NSMicrophoneUsageDescription": "Onset listens when you tap Talk, so you can practice out loud and have a conversation. Recording stops when you tap Done, and Onset doesn't keep recordings.",
+        "NSMicrophoneUsageDescription": "Onset listens when you tap Start or Talk, so you can practice out loud and have a conversation. It stops when you tap Done, and Onset doesn't keep recordings.",
         "ITSAppUsesNonExemptEncryption": false,
         "NSCameraUsageDescription": "Onset uses the front camera only in Practice, and only if you turn it on. It reads face movement to catch blocks the microphone can't hear. No video is kept or sent."
       }

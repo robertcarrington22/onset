@@ -1,0 +1,705 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-15T22:00:00Z"
+ },
+ "title": "Onset UI concepts",
+ "launch": {
+  "view": "canvas"
+ },
+ "pages": [],
+ "boards": {
+  "A0-Try-it.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Tap through it",
+   "radius": 44,
+   "is_interactive": true
+  },
+  "Main.dc.html": {
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Today",
+   "radius": 44
+  },
+  "A59-Today-Done.dc.html": {
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Today, after practice",
+   "radius": 44
+  },
+  "A60-Today-Line.dc.html": {
+   "x": 1410,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Today, the other way: line first",
+   "radius": 44
+  },
+  "A2-Speak.dc.html": {
+   "x": 1880,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "In the current",
+   "radius": 44
+  },
+  "A30-Good.dc.html": {
+   "x": 2350,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Praise, for the line before",
+   "radius": 44
+  },
+  "A4-Line.dc.html": {
+   "x": 2820,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Last, your own words",
+   "radius": 44
+  },
+  "A3-Heard.dc.html": {
+   "x": 3290,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "After practice",
+   "radius": 44
+  },
+  "A14-Word.dc.html": {
+   "x": 3760,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "One word, up close",
+   "radius": 44
+  },
+  "A75-Heard-Hard.dc.html": {
+   "x": 4230,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "After a hard one",
+   "radius": 44
+  },
+  "A76-Today-Use.dc.html": {
+   "x": 4700,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Today, with a line to use",
+   "radius": 44
+  },
+  "A51-Hub.dc.html": {
+   "x": 0,
+   "y": 964,
+   "w": 390,
+   "h": 844,
+   "title": "Practice",
+   "radius": 44
+  },
+  "A16-Practice.dc.html": {
+   "x": 470,
+   "y": 964,
+   "w": 390,
+   "h": 844,
+   "title": "Sounds",
+   "radius": 44
+  },
+  "A52-Everyday.dc.html": {
+   "x": 940,
+   "y": 964,
+   "w": 390,
+   "h": 844,
+   "title": "Everyday, by where you say it",
+   "radius": 44
+  },
+  "A53-Ordering.dc.html": {
+   "x": 1410,
+   "y": 964,
+   "w": 390,
+   "h": 844,
+   "title": "One set, before the mic",
+   "radius": 44
+  },
+  "A54-Name.dc.html": {
+   "x": 1880,
+   "y": 964,
+   "w": 390,
+   "h": 844,
+   "title": "Your name",
+   "radius": 44
+  },
+  "A55-Swap.dc.html": {
+   "x": 2350,
+   "y": 964,
+   "w": 390,
+   "h": 844,
+   "title": "Words you swap",
+   "radius": 44
+  },
+  "A56-Questions.dc.html": {
+   "x": 2820,
+   "y": 964,
+   "w": 390,
+   "h": 844,
+   "title": "Questions, no script",
+   "radius": 44
+  },
+  "A57-On-Purpose.dc.html": {
+   "x": 3290,
+   "y": 964,
+   "w": 390,
+   "h": 844,
+   "title": "Stuttering on purpose",
+   "radius": 44
+  },
+  "A58-Telling.dc.html": {
+   "x": 3760,
+   "y": 964,
+   "w": 390,
+   "h": 844,
+   "title": "Telling people",
+   "radius": 44
+  },
+  "A61-Community.dc.html": {
+   "x": 0,
+   "y": 1928,
+   "w": 390,
+   "h": 844,
+   "title": "Community: your circle",
+   "radius": 44
+  },
+  "A77-Find.dc.html": {
+   "x": 470,
+   "y": 1928,
+   "w": 390,
+   "h": 844,
+   "title": "Before you have a circle",
+   "radius": 44
+  },
+  "A67-Join.dc.html": {
+   "x": 940,
+   "y": 1928,
+   "w": 390,
+   "h": 844,
+   "title": "The first time",
+   "radius": 44
+  },
+  "A62-Voice.dc.html": {
+   "x": 1410,
+   "y": 1928,
+   "w": 390,
+   "h": 844,
+   "title": "One of the five, playing",
+   "radius": 44
+  },
+  "A63-Table.dc.html": {
+   "x": 1880,
+   "y": 1928,
+   "w": 390,
+   "h": 844,
+   "title": "The live talk: theirs",
+   "radius": 44
+  },
+  "A64-Floor.dc.html": {
+   "x": 2350,
+   "y": 1928,
+   "w": 390,
+   "h": 844,
+   "title": "The live talk: yours",
+   "radius": 44
+  },
+  "A65-Tell.dc.html": {
+   "x": 2820,
+   "y": 1928,
+   "w": 390,
+   "h": 844,
+   "title": "A note between talks",
+   "radius": 44
+  },
+  "A78-Send.dc.html": {
+   "x": 3290,
+   "y": 1928,
+   "w": 390,
+   "h": 844,
+   "title": "Send it or keep it",
+   "radius": 44
+  },
+  "A66-Groups.dc.html": {
+   "x": 3760,
+   "y": 1928,
+   "w": 390,
+   "h": 844,
+   "title": "Meeting in real life",
+   "radius": 44
+  },
+  "A68-Report.dc.html": {
+   "x": 4230,
+   "y": 1928,
+   "w": 390,
+   "h": 844,
+   "title": "Report, block or leave",
+   "radius": 44
+  },
+  "A79-River.dc.html": {
+   "x": 4700,
+   "y": 1928,
+   "w": 390,
+   "h": 844,
+   "title": "The other way: no people, only wins",
+   "radius": 44
+  },
+  "A18-Them.dc.html": {
+   "x": 0,
+   "y": 2892,
+   "w": 390,
+   "h": 844,
+   "title": "Their turn",
+   "radius": 44
+  },
+  "A19-You.dc.html": {
+   "x": 470,
+   "y": 2892,
+   "w": 390,
+   "h": 844,
+   "title": "Your turn",
+   "radius": 44
+  },
+  "A20-Ended.dc.html": {
+   "x": 940,
+   "y": 2892,
+   "w": 390,
+   "h": 844,
+   "title": "After the rehearsal",
+   "radius": 44
+  },
+  "A26-Before.dc.html": {
+   "x": 0,
+   "y": 3856,
+   "w": 390,
+   "h": 844,
+   "title": "Reward: your words, when needed",
+   "radius": 44
+  },
+  "A24-After.dc.html": {
+   "x": 470,
+   "y": 3856,
+   "w": 390,
+   "h": 844,
+   "title": "Reward: expected, then happened",
+   "radius": 44
+  },
+  "A25-After-Hard.dc.html": {
+   "x": 940,
+   "y": 3856,
+   "w": 390,
+   "h": 844,
+   "title": "The same reward on a hard day",
+   "radius": 44
+  },
+  "A39-Wins.dc.html": {
+   "x": 0,
+   "y": 4820,
+   "w": 390,
+   "h": 844,
+   "title": "Progress",
+   "radius": 44
+  },
+  "A70-Win-Count.dc.html": {
+   "x": 470,
+   "y": 4820,
+   "w": 390,
+   "h": 844,
+   "title": "Win count, opened",
+   "radius": 44
+  },
+  "A71-Win-Month.dc.html": {
+   "x": 940,
+   "y": 4820,
+   "w": 390,
+   "h": 844,
+   "title": "A month, one day touched",
+   "radius": 44
+  },
+  "A72-Win-Six.dc.html": {
+   "x": 1410,
+   "y": 4820,
+   "w": 390,
+   "h": 844,
+   "title": "Six months, by the week",
+   "radius": 44
+  },
+  "A73-Win-Year.dc.html": {
+   "x": 1880,
+   "y": 4820,
+   "w": 390,
+   "h": 844,
+   "title": "A year, by the month",
+   "radius": 44
+  },
+  "A50-Add.dc.html": {
+   "x": 2350,
+   "y": 4820,
+   "w": 390,
+   "h": 844,
+   "title": "Add one yourself",
+   "radius": 44
+  },
+  "A49-Little.dc.html": {
+   "x": 2820,
+   "y": 4820,
+   "w": 390,
+   "h": 844,
+   "title": "All of this week's",
+   "radius": 44
+  },
+  "A42-Ask.dc.html": {
+   "x": 3290,
+   "y": 4820,
+   "w": 390,
+   "h": 844,
+   "title": "Check-in, a Speech question",
+   "radius": 44
+  },
+  "A43-Ask-Mind.dc.html": {
+   "x": 3760,
+   "y": 4820,
+   "w": 390,
+   "h": 844,
+   "title": "Check-in, a Mind question",
+   "radius": 44
+  },
+  "A44-Result.dc.html": {
+   "x": 4230,
+   "y": 4820,
+   "w": 390,
+   "h": 844,
+   "title": "Your two scores",
+   "radius": 44
+  },
+  "A45-Result-Down.dc.html": {
+   "x": 4700,
+   "y": 4820,
+   "w": 390,
+   "h": 844,
+   "title": "A harder week, said plainly",
+   "radius": 44
+  },
+  "A40-Speech.dc.html": {
+   "x": 5170,
+   "y": 4820,
+   "w": 390,
+   "h": 844,
+   "title": "Speech, opened",
+   "radius": 44
+  },
+  "A41-Mind.dc.html": {
+   "x": 5640,
+   "y": 4820,
+   "w": 390,
+   "h": 844,
+   "title": "Mind, opened",
+   "radius": 44
+  },
+  "A46-Wins-First.dc.html": {
+   "x": 6110,
+   "y": 4820,
+   "w": 390,
+   "h": 844,
+   "title": "Progress on day one",
+   "radius": 44
+  },
+  "A48-Dark-Wins.dc.html": {
+   "x": 6580,
+   "y": 4820,
+   "w": 390,
+   "h": 844,
+   "title": "Progress, dark",
+   "radius": 44
+  },
+  "A8-Lock.dc.html": {
+   "x": 0,
+   "y": 5784,
+   "w": 390,
+   "h": 844,
+   "title": "Lock Screen, before the call",
+   "radius": 44
+  },
+  "A13-Island.dc.html": {
+   "x": 470,
+   "y": 5784,
+   "w": 390,
+   "h": 844,
+   "title": "Dynamic Island",
+   "radius": 44
+  },
+  "A9-Home.dc.html": {
+   "x": 940,
+   "y": 5784,
+   "w": 390,
+   "h": 844,
+   "title": "Widgets",
+   "radius": 44
+  },
+  "A5-Easier.dc.html": {
+   "x": 1410,
+   "y": 5784,
+   "w": 390,
+   "h": 844,
+   "title": "Something easier",
+   "radius": 44
+  },
+  "A6-Menu.dc.html": {
+   "x": 1880,
+   "y": 5784,
+   "w": 390,
+   "h": 844,
+   "title": "Change this line",
+   "radius": 44
+  },
+  "A12-Longest.dc.html": {
+   "x": 2350,
+   "y": 5784,
+   "w": 390,
+   "h": 844,
+   "title": "Longest line",
+   "radius": 44
+  },
+  "A31-Sayings.dc.html": {
+   "x": 0,
+   "y": 6748,
+   "w": 1250,
+   "h": 700,
+   "title": "Ways to say good job",
+   "radius": 44
+  },
+  "A10-Dark-Today.dc.html": {
+   "x": 0,
+   "y": 7712,
+   "w": 390,
+   "h": 844,
+   "title": "Today, dark",
+   "radius": 44
+  },
+  "A27-Dark-Practice.dc.html": {
+   "x": 470,
+   "y": 7712,
+   "w": 390,
+   "h": 844,
+   "title": "Sounds, dark",
+   "radius": 44
+  },
+  "A69-Dark-Community.dc.html": {
+   "x": 940,
+   "y": 7712,
+   "w": 390,
+   "h": 844,
+   "title": "Community, dark",
+   "radius": 44
+  },
+  "A74-Dark-Count.dc.html": {
+   "x": 1410,
+   "y": 7712,
+   "w": 390,
+   "h": 844,
+   "title": "Win count, dark",
+   "radius": 44
+  },
+  "A11-Dark-Heard.dc.html": {
+   "x": 1880,
+   "y": 7712,
+   "w": 390,
+   "h": 844,
+   "title": "After practice, dark",
+   "radius": 44
+  },
+  "B1-Open.dc.html": {
+   "x": 0,
+   "y": 8936,
+   "w": 390,
+   "h": 844,
+   "title": "Opens on your line",
+   "radius": 44
+  },
+  "B2-Speak.dc.html": {
+   "x": 470,
+   "y": 8936,
+   "w": 844,
+   "h": 390,
+   "title": "Mic on, phone on its side",
+   "radius": 44
+  },
+  "B3-Heard.dc.html": {
+   "x": 1394,
+   "y": 8936,
+   "w": 844,
+   "h": 390,
+   "title": "What it heard",
+   "radius": 44
+  },
+  "C1-Street.dc.html": {
+   "x": 0,
+   "y": 10160,
+   "w": 390,
+   "h": 844,
+   "title": "Home",
+   "radius": 44
+  },
+  "C2-Rehearse.dc.html": {
+   "x": 470,
+   "y": 10160,
+   "w": 390,
+   "h": 844,
+   "title": "Rehearsing a call",
+   "radius": 44
+  },
+  "C3-Windows.dc.html": {
+   "x": 940,
+   "y": 10160,
+   "w": 390,
+   "h": 844,
+   "title": "Places",
+   "radius": 44
+  },
+  "D1-Page.dc.html": {
+   "x": 0,
+   "y": 11384,
+   "w": 390,
+   "h": 844,
+   "title": "Today's page",
+   "radius": 44
+  },
+  "D2-Speak.dc.html": {
+   "x": 470,
+   "y": 11384,
+   "w": 390,
+   "h": 844,
+   "title": "Mic on",
+   "radius": 44
+  },
+  "D3-Past.dc.html": {
+   "x": 940,
+   "y": 11384,
+   "w": 390,
+   "h": 844,
+   "title": "Last Tuesday",
+   "radius": 44
+  }
+ },
+ "order": [
+  "A0-Try-it.dc.html",
+  "Main.dc.html",
+  "A59-Today-Done.dc.html",
+  "A60-Today-Line.dc.html",
+  "A2-Speak.dc.html",
+  "A30-Good.dc.html",
+  "A4-Line.dc.html",
+  "A3-Heard.dc.html",
+  "A14-Word.dc.html",
+  "A75-Heard-Hard.dc.html",
+  "A76-Today-Use.dc.html",
+  "A51-Hub.dc.html",
+  "A16-Practice.dc.html",
+  "A52-Everyday.dc.html",
+  "A53-Ordering.dc.html",
+  "A54-Name.dc.html",
+  "A55-Swap.dc.html",
+  "A56-Questions.dc.html",
+  "A57-On-Purpose.dc.html",
+  "A58-Telling.dc.html",
+  "A61-Community.dc.html",
+  "A77-Find.dc.html",
+  "A67-Join.dc.html",
+  "A62-Voice.dc.html",
+  "A63-Table.dc.html",
+  "A64-Floor.dc.html",
+  "A65-Tell.dc.html",
+  "A78-Send.dc.html",
+  "A66-Groups.dc.html",
+  "A68-Report.dc.html",
+  "A79-River.dc.html",
+  "A18-Them.dc.html",
+  "A19-You.dc.html",
+  "A20-Ended.dc.html",
+  "A26-Before.dc.html",
+  "A24-After.dc.html",
+  "A25-After-Hard.dc.html",
+  "A39-Wins.dc.html",
+  "A70-Win-Count.dc.html",
+  "A71-Win-Month.dc.html",
+  "A72-Win-Six.dc.html",
+  "A73-Win-Year.dc.html",
+  "A50-Add.dc.html",
+  "A49-Little.dc.html",
+  "A42-Ask.dc.html",
+  "A43-Ask-Mind.dc.html",
+  "A44-Result.dc.html",
+  "A45-Result-Down.dc.html",
+  "A40-Speech.dc.html",
+  "A41-Mind.dc.html",
+  "A46-Wins-First.dc.html",
+  "A48-Dark-Wins.dc.html",
+  "A8-Lock.dc.html",
+  "A13-Island.dc.html",
+  "A9-Home.dc.html",
+  "A5-Easier.dc.html",
+  "A6-Menu.dc.html",
+  "A12-Longest.dc.html",
+  "A31-Sayings.dc.html",
+  "A10-Dark-Today.dc.html",
+  "A27-Dark-Practice.dc.html",
+  "A69-Dark-Community.dc.html",
+  "A74-Dark-Count.dc.html",
+  "A11-Dark-Heard.dc.html",
+  "B1-Open.dc.html",
+  "B2-Speak.dc.html",
+  "B3-Heard.dc.html",
+  "C1-Street.dc.html",
+  "C2-Rehearse.dc.html",
+  "C3-Windows.dc.html",
+  "D1-Page.dc.html",
+  "D2-Speak.dc.html",
+  "D3-Past.dc.html"
+ ],
+ "notes": {
+  "t0": {
+   "x": 0,
+   "y": -240,
+   "text": "A. The current",
+   "kind": "title1",
+   "maxW": 1330
+  },
+  "t1": {
+   "x": 0,
+   "y": 8696,
+   "text": "B. Across the room",
+   "kind": "title1",
+   "maxW": 1330
+  },
+  "t2": {
+   "x": 0,
+   "y": 9920,
+   "text": "C. The street",
+   "kind": "title1",
+   "maxW": 1330
+  },
+  "t3": {
+   "x": 0,
+   "y": 11144,
+   "text": "D. The daybook",
+   "kind": "title1",
+   "maxW": 1330
+  }
+ },
+ "designSystems": []
+}

@@ -1,0 +1,910 @@
+0	meet	Maria
+0	meet	Marcus
+0	meet	Mei
+0	meet	Malik
+0	meet	Maya
+0	meet	Mateo
+0	meet	Megan
+0	meet	Mike
+0	meet	Mona
+0	meet	Miguel
+0	meet	Morgan
+0	meet	Mia
+0	meet	Min
+0	meet	Mariam
+0	meet	Mustafa
+0	meet	Molly
+0	meet	Marco
+0	meet	Monique
+0	meet	Max
+0	meet	Martin
+0	meet	Mabel
+0	meet	Mason
+0	meet	Meera
+0	meet	Milo
+0	meet	Mandy
+0	meet	Mitch
+0	meet	Marisol
+0	meet	Moses
+0	meet	Mira
+0	meet	Monty
+0	out	Miami
+0	out	Memphis
+0	out	Madison
+0	out	Milwaukee
+0	out	Minneapolis
+0	out	Montreal
+0	out	Mobile
+0	out	Monterey
+0	out	Macon
+0	out	Medford
+0	out	Manhattan
+0	out	Malibu
+0	out	Mesa
+0	out	Modesto
+0	out	Missoula
+0	out	Mountain
+0	out	Meadow
+0	out	Museum
+0	out	Movie
+0	out	Motel
+0	out	Map
+0	out	Mile
+0	out	Moon
+0	out	Mud
+0	out	Motorcycle
+0	out	Monument
+0	out	Marina
+0	out	Mall
+0	out	Market
+0	order	Muffin
+0	order	Mango
+0	order	Milk
+0	order	Mushroom
+0	order	Meatball
+0	order	Macaroni
+0	order	Melon
+0	order	Mustard
+0	order	Mozzarella
+0	order	Mint
+0	order	Maple
+0	order	Marinara
+0	order	Mocha
+0	order	Meatloaf
+0	order	Menu
+0	order	Medium
+0	order	Milkshake
+0	order	Margherita
+0	order	Molasses
+0	order	Meal
+0	shop	Mug
+0	shop	Mirror
+0	shop	Mattress
+0	shop	Mitten
+0	shop	Mop
+0	shop	Magnet
+0	shop	Marker
+0	shop	Magazine
+0	shop	Microwave
+0	shop	Mixer
+0	shop	Mower
+0	shop	Mitt
+0	shop	Mascara
+0	shop	Moisturizer
+0	shop	Marble
+0	shop	Measuring
+0	shop	Merchandise
+0	shop	Mailbox
+0	shop	Mat
+0	work	Manager
+0	work	Mechanic
+0	work	Mover
+0	work	Musician
+0	work	Midwife
+0	work	Mentor
+0	work	Machinist
+0	work	Meeting
+0	work	Memo
+0	work	Monday
+0	work	March
+0	work	May
+0	work	Message
+0	work	Mistake
+0	work	Method
+0	work	Milestone
+0	work	Metrics
+0	work	Mileage
+0	work	Margin
+0	work	Model
+0	work	Monitor
+0	work	Mouse
+0	work	Marketing
+0	home	Mom
+0	home	Mama
+0	home	Morning
+0	home	Midnight
+0	home	Mess
+0	home	Mail
+0	home	Mudroom
+0	home	Mantel
+0	home	Monkey
+0	home	Music
+0	home	Mittens
+0	home	Mopping
+0	home	Moving
+0	home	Marriage
+0	help	Me
+0	help	More
+0	help	Much
+0	help	Maybe
+0	help	Minute
+0	help	Moment
+0	help	Mind
+0	help	Money
+0	help	Million
+0	help	Middle
+0	help	Mood
+0	help	Motor
+0	help	Mouth
+0	help	Mystery
+0	help	Measure
+0	help	Membership
+0	help	Mention
+0	help	Merchant
+0	help	Modern
+0	help	Month
+0	help	Master
+0	help	Memory
+0	help	Metal
+0	help	Match
+0	help	Math
+0	help	Magic
+0	help	Major
+0	help	Many
+0	help	Most
+0	help	Mostly
+0	help	Made
+0	help	Make
+0	help	Mix
+0	help	Mild
+0	help	Mellow
+0	doctor	Medicine
+0	doctor	Muscle
+0	doctor	Migraine
+0	doctor	Mask
+0	doctor	Mole
+0	doctor	Mobility
+0	doctor	Measles
+0	doctor	Massage
+0	doctor	Meds
+0	doctor	Mouthwash
+1	meet	Morning, Maria
+1	meet	Meet my mom
+1	meet	Meet Marcus
+1	meet	My name’s Mei
+1	meet	Me too
+1	meet	Make yourself comfortable
+1	meet	Mike says hi
+1	meet	Miss you
+1	meet	Missed you guys
+1	meet	Mostly good, you?
+1	meet	Much better now
+1	meet	Morning, everyone
+1	meet	My pleasure
+1	meet	My friend Max
+1	meet	Maya’s here
+1	meet	Mateo, right?
+1	meet	Mona, hi
+1	meet	Moved here recently?
+1	meet	Mutual friends
+1	meet	Meeting someone?
+1	meet	Marvelous, thanks
+1	meet	Mmm, maybe
+1	order	Medium mocha, please
+1	order	Mushroom pizza
+1	order	More napkins, please
+1	order	Menu, please?
+1	order	Make it two
+1	order	Make it large
+1	order	Mild salsa
+1	order	Meatball sub
+1	order	Maple syrup?
+1	order	Mac and cheese
+1	order	Margherita, medium
+1	order	Mint tea
+1	order	Mustard only
+1	order	Mozzarella sticks
+1	order	Medium rare
+1	order	Muffin, warmed up
+1	order	Melon cup
+1	order	Milkshake, chocolate
+1	order	Mixed greens
+1	order	More water?
+1	order	Mostly veggies
+1	order	Meatloaf special
+1	order	Mashed potatoes
+1	phone	Morning, Mike
+1	phone	Maria speaking
+1	phone	Message received
+1	phone	Mind holding?
+1	phone	Missed your call
+1	phone	Mute yourself
+1	phone	Main office, please
+1	phone	Manager, please
+1	phone	Me again
+1	phone	Mom, call me
+1	phone	Many thanks
+1	phone	Make it quick
+1	phone	My signal’s bad
+1	phone	Meet at noon?
+1	phone	Mike here
+1	phone	Muffled, sorry
+1	work	Meeting moved
+1	work	Monday works
+1	work	Morning standup
+1	work	Made the deadline
+1	work	Mostly done
+1	work	More data
+1	work	Meet Thursday?
+1	work	My bad
+1	work	My mistake
+1	work	Mind reviewing?
+1	work	Minutes attached
+1	work	Memo sent
+1	work	Monthly report
+1	work	Manager approved
+1	work	Marketing’s call
+1	work	Missed it
+1	work	Making progress
+1	work	Midday sync
+1	work	Max is out
+1	work	Moving on
+1	work	Major milestone
+1	work	Mentioned it
+1	shop	Medium, please
+1	shop	Maybe later
+1	shop	Mostly browsing
+1	shop	My receipt
+1	shop	More colors?
+1	shop	Matching mugs?
+1	shop	Marked down?
+1	shop	Mirror over there?
+1	shop	Mops, which aisle?
+1	shop	Magnets, maybe
+1	shop	Mailing this
+1	shop	Membership card
+1	shop	Men’s section?
+1	shop	Measure this?
+1	shop	Microwave safe?
+1	shop	Made here?
+1	shop	Many sizes?
+1	shop	Maple or oak?
+1	shop	Marker set
+1	shop	Mittens, please
+1	help	Mind helping?
+1	help	Mind if I?
+1	help	Move over, please
+1	help	Meet me there
+1	help	Maybe tomorrow
+1	help	Maybe not
+1	help	More or less
+1	help	Must be nice
+1	help	Makes sense
+1	help	Makes me happy
+1	help	Much appreciated
+1	help	Mind the step
+1	help	Mind your head
+1	help	Move it left
+1	help	Mine’s broken
+1	help	My keys
+1	help	My wallet’s missing
+1	help	Map, please?
+1	help	Make room
+1	help	Merge left
+1	help	Mail it
+1	help	Middle one
+1	help	Miles away
+1	help	Might work
+1	help	Must be here
+1	home	Mom’s home
+1	home	Morning, sweetie
+1	home	Mail’s here
+1	home	Movie night?
+1	home	Make your bed
+1	home	Mop the floor
+1	home	Mind the cat
+1	home	Mac for dinner
+1	home	My turn
+1	home	Mine, please
+1	home	Messy room
+1	home	Mud everywhere
+1	home	Milk’s gone
+1	home	Microwave’s beeping
+1	home	Midnight snack
+1	home	Music down, please
+1	home	Monday again
+1	home	Missed the bus
+1	doctor	My back
+1	doctor	My knee
+1	doctor	My shoulder
+1	doctor	Mostly mornings
+1	doctor	Medium pain
+1	doctor	Mild ache
+1	doctor	Medication list
+1	doctor	Muscle cramps
+1	doctor	Many years
+1	doctor	Maybe twice
+1	doctor	Mornings are worse
+1	doctor	Mask on?
+1	doctor	Measure my height?
+1	doctor	Migraines lately
+1	out	Meet you there
+1	out	Movie tonight?
+1	out	Mall’s packed
+1	out	Market’s open
+1	out	Museum Sunday?
+1	out	Mountain views
+1	out	Miami next week
+1	out	Main Street
+1	out	Mile away
+1	out	Muddy trail
+1	out	Map says left
+1	out	Middle seat
+1	out	Moving truck
+1	out	Memphis trip
+1	out	Matinee tickets
+1	out	Marina walk
+1	phone	Morning, it’s Maya
+1	phone	Mom? You there?
+1	phone	Missed you earlier
+1	phone	Message me later
+1	phone	Mail it over?
+1	phone	Meeting’s at two
+1	phone	Mind texting instead?
+1	phone	Marcus, hey
+1	phone	Monday’s fine
+1	phone	My number changed
+1	phone	Might be late
+1	phone	Making a reservation
+1	phone	Main menu, please
+1	phone	Maybe at five?
+1	phone	Mostly free tomorrow
+1	phone	Moving my appointment
+1	phone	Mike’s line, please
+1	phone	More options, please
+1	meet	Met him once
+1	meet	Mia’s cousin
+1	meet	My husband, Martin
+1	meet	Married two years
+1	meet	Moved from Memphis
+1	meet	Marco’s friend
+1	meet	Miss Moore?
+1	meet	Mister Mendez?
+1	order	Mocha, extra hot
+1	order	Milk, no sugar
+1	order	Mild, please
+1	order	Meat lovers
+1	order	Mushroom soup
+1	order	Mango lassi
+1	order	Medium fries
+1	order	Mint chip, please
+1	work	Morning meeting?
+1	work	Mostly finished
+1	work	Message sent
+1	work	Mondays are busy
+1	work	Missing a slide
+1	work	Memo’s ready
+1	work	Must ship today
+1	home	Mmm, smells good
+1	home	Mom, I’m home
+1	home	Make breakfast?
+1	home	Mow the lawn
+1	home	Mail anything?
+2	order	May I have a medium mocha?
+2	order	Medium coffee with milk, please
+2	order	Mind if I make a change?
+2	order	Mushroom and mozzarella, medium size
+2	order	Make mine a medium, please
+2	order	More maple syrup, if you have it
+2	order	Mac and cheese for my son
+2	order	Milk on the side, and more napkins
+2	order	My order was the meatball sub
+2	order	Mild sauce for me, medium for him
+2	order	Medium rare, with mashed potatoes, please
+2	order	Mixed greens, with the mustard dressing
+2	order	Might I see the menu again?
+2	order	Margherita pizza, and make it a large
+2	order	My friend wants the meatloaf special
+2	order	Make that two muffins, my mistake
+2	order	Mint tea with a little milk
+2	order	Maybe the mushroom risotto, I think
+2	order	Much spicier than I expected, more water?
+2	order	Morning, a medium coffee and a muffin
+2	order	Mozzarella sticks to start, maybe two orders
+2	order	Mmm, the melon looks good today
+2	order	Mostly vegetables for me, no meat
+2	order	May we move to a bigger table?
+2	order	Meatballs, but no marinara on mine
+2	order	Mocha with almond milk, medium size
+2	order	Make it to go, my ride’s here
+2	order	My kid wants the mini pancakes
+2	order	Medium iced tea, mostly ice is fine
+2	order	Milkshake for me, a malt for Mike
+2	order	Mind adding mushrooms to the omelet?
+2	order	Most popular thing on the menu?
+2	order	Marinara on the side, please, for me
+2	order	Melted cheese on mine, more than usual
+2	phone	Morning, this is Maria from Main Street
+2	phone	May I speak with Mister Moore?
+2	phone	Mike, it’s me, are you around?
+2	phone	My phone’s acting up, can you hear me?
+2	phone	Maybe I misdialed, is this Marcus?
+2	phone	Make sure you call me back
+2	phone	Meet me at the main entrance
+2	phone	Mom, I missed your message earlier
+2	phone	Morning, I’m calling about my appointment
+2	phone	My flight moved to Monday morning
+2	phone	Mind if I put you on mute?
+2	phone	Messages keep going to voicemail, my bad
+2	phone	May I leave a message for Megan?
+2	phone	Mostly free Monday, maybe Tuesday too
+2	phone	Mail it to my home address, please
+2	phone	Many thanks for calling me back
+2	phone	My manager asked me to make this call
+2	phone	Monday at noon might work for me
+2	phone	Mind spelling that for me, ma’am?
+2	phone	Missed you, sorry, I was in a meeting
+2	phone	Mia, can I call you in a minute?
+2	phone	Main office? I’m trying to reach Mona
+2	phone	Must have been my mistake, sorry
+2	phone	Morning, is the museum open today?
+2	phone	Make it Thursday, my Monday’s full
+2	phone	More than a month since we talked
+2	meet	My name is Mei, nice to meet you
+2	meet	Meet my mom, Monique
+2	meet	Marcus, meet my roommate Max
+2	meet	Morning, everyone, I’m Malik
+2	meet	My friends call me Mo
+2	meet	Maya mentioned you might be here
+2	meet	Married, two kids, and a mean dog
+2	meet	Moved here from Memphis in May
+2	meet	Mateo, my man, how’ve you been?
+2	meet	Molly made the cake, isn’t it amazing?
+2	meet	Met my husband at a museum
+2	meet	Miss Mendez, my daughter’s teacher, hi
+2	meet	My sister is moving to Miami
+2	meet	Morgan and I met in Madison
+2	meet	Mike’s band is playing at midnight
+2	meet	Mia, my neighbor, she makes amazing pies
+2	meet	Many of my friends live nearby
+2	meet	Must be nice to have the morning free
+2	meet	Marisol, meet Milo, he’s my cousin
+2	meet	My wife and I moved in Monday
+2	meet	Missed you at the party last month
+2	meet	Mom says you’re a musician
+2	meet	My family’s from Montreal, mostly
+2	meet	Martin, this is my coworker Megan
+2	meet	Meeting you was the highlight of my month
+2	meet	Mutual friends with Mona, I think
+2	meet	Moving is so much work, isn’t it?
+2	work	Meeting moved to Monday at nine
+2	work	My manager wants the memo by noon
+2	work	Mind if I share my screen?
+2	work	More data might make this clearer
+2	work	Morning, I’ll be a few minutes late
+2	work	Monthly numbers look much better
+2	work	Missed the meeting, mind sending the notes?
+2	work	Marketing needs more time on this
+2	work	Make sure the margins match
+2	work	My mistake, I’ll make the change
+2	work	Most of the team is remote Monday
+2	work	Might need more money in the budget
+2	work	Mike is managing the move this month
+2	work	Mind reviewing my draft this morning?
+2	work	Meet me in the main conference room
+2	work	Main thing is to meet the deadline
+2	work	Midweek might be better for me
+2	work	Metrics are mostly where we want them
+2	work	My laptop’s monitor keeps flickering
+2	work	Morning standup is moving to ten
+2	work	Maria’s team made the milestone early
+2	work	Messaging the client now, more soon
+2	work	Make the slides match the memo
+2	work	Many thanks for the help this morning
+2	work	May I take Monday off?
+2	work	Most clients mentioned the same thing
+2	work	Must have missed your message, sorry
+2	work	Monday works, maybe after lunch
+2	work	Moving the review to March, more time
+2	work	My plate is full this month
+2	work	Marcus mentioned a mistake in the model
+2	work	Mostly done, missing one more section
+2	shop	Medium in this, maybe in the blue?
+2	shop	Mostly browsing, thanks, maybe later
+2	shop	More colors in the back, maybe?
+2	shop	My receipt says this was marked down
+2	shop	Matching mugs, are they sold as a set?
+2	shop	Mirror’s over by the mattresses, I think
+2	shop	Make sure this is microwave safe?
+2	shop	Membership card, mine’s in my phone
+2	shop	Men’s shoes are on the main floor?
+2	shop	Measure this rug for me?
+2	shop	Made in Mexico, nice, how much?
+2	shop	Many sizes, but no medium left?
+2	shop	Must be a mistake on the price
+2	shop	My mom loves these candles
+2	shop	Mittens and matching hats on sale?
+2	shop	Marker sets for my son’s class
+2	shop	Microwave on sale, what’s the model?
+2	shop	Moisturizer for sensitive skin, maybe?
+2	shop	Mattress delivery on Monday morning?
+2	shop	Missing a button, may I get a discount?
+2	shop	More than I meant to spend
+2	shop	Mostly need something for my mom
+2	help	Mind helping me move this?
+2	help	Move over a little, my mistake
+2	help	Meet me by the main gate
+2	help	Maybe we can try tomorrow morning
+2	help	Makes sense, thanks so much
+2	help	My keys are missing, have you seen them?
+2	help	Map says the museum is this way
+2	help	Mind holding my bag a minute?
+2	help	Must be the wrong address, my mistake
+2	help	Many thanks, that means a lot
+2	help	Make room for the moving truck
+2	help	My car won’t start, mind a jump?
+2	help	Mind watching my stuff a minute?
+2	help	Might you know where Main Street is?
+2	help	Mostly I need a ride to the market
+2	help	My mom needs a hand with groceries
+2	help	Machine ate my money, who do I ask?
+2	help	Mail this for me on your way?
+2	help	Middle one is mine, the maroon one
+2	help	Mind if I borrow your marker?
+2	help	Missing my bus, which way is the station?
+2	help	May I cut in? My kid’s melting down
+2	help	Must be heavy, may I help?
+2	doctor	My knee hurts most in the morning
+2	doctor	My back’s been bad for a month
+2	doctor	Mild pain, mostly when I move
+2	doctor	Medication list is on my phone
+2	doctor	Muscle cramps at night, mostly calves
+2	doctor	Migraines maybe twice a month
+2	doctor	Mornings are worse, my joints are stiff
+2	doctor	May I have a copy of my results?
+2	doctor	More water and more sleep, got it
+2	doctor	My mom had the same thing
+2	doctor	Mind if my husband comes in?
+2	doctor	Mostly fine, but my shoulder aches
+2	doctor	Medicine makes me a little dizzy
+2	doctor	Measure my blood pressure again?
+2	doctor	Missed my last appointment, my mistake
+2	doctor	My throat’s been sore since Monday
+2	doctor	Maybe it’s my allergies acting up
+2	doctor	My insurance changed in March
+2	home	Mail came, mostly bills, of course
+2	home	Movie night, my turn to pick
+2	home	Mop the kitchen floor, mind the dog
+2	home	Mac and cheese for dinner tonight, mmm
+2	home	Milk’s gone, can you make a run?
+2	home	Morning, sweetie, did you sleep much?
+2	home	Music down, please, I’m on a meeting
+2	home	Mud all over my clean floor
+2	home	Muffins are in the oven, ten minutes
+2	home	Messy room, make it neat by Monday
+2	home	Mind the cat, she’s by the mat
+2	home	My turn to make breakfast tomorrow
+2	home	Mow the lawn before the rain, maybe
+2	home	Microwave’s beeping, your meal is ready
+2	home	Midnight snack again? Mom will notice
+2	home	Monday again, my favorite, not
+2	home	Mattress came, mind helping me move it?
+2	home	Missed the bus, may I get a ride?
+2	out	Meet me at the movie at seven
+2	out	Museum’s free on Monday mornings
+2	out	Market’s open, let’s grab some melons
+2	out	Mall is packed, maybe come back later
+2	out	Mountain trail is muddy, mind your step
+2	out	Main Street has the most parking
+2	out	Miami next month, I’m making plans
+2	out	Mile and a half from here, maybe
+2	out	Middle seat is mine, sorry
+2	out	Matinee tickets are much cheaper
+2	out	Marina walk after dinner, maybe?
+2	out	Moving truck’s blocking my driveway
+2	out	Memphis has amazing music, you’d love it
+2	out	Map says make a left at the mall
+2	out	Most places close at midnight here
+2	out	Must be a parade on Main Street
+2	out	Morning run by the marina, want to come?
+2	out	Many people at the market today
+2	out	Meet you at the museum steps
+2	order	Muffin of the day, what’s in it, mostly?
+2	order	May I get more ice in mine?
+2	order	My usual, a medium with oat milk
+2	order	Mushrooms on half, mozzarella on all of it
+2	order	Maybe a side of mashed potatoes, too
+2	phone	Mike, my card changed, I’ll update it online
+2	phone	Morning, may I book a massage for Monday?
+2	phone	My mom wants to move her appointment
+2	phone	Message me the address, I’m on my way
+2	phone	Mind calling me after my meeting?
+2	phone	May I have the main number for billing?
+2	phone	Maria, my train is running ten minutes late
+2	phone	Mostly calling to make sure you’re okay
+2	phone	Miguel here, I’m returning your message
+2	meet	Must be your first time at the market
+2	meet	Made it, sorry, my train was a mess
+2	meet	Mostly I work from my apartment these days
+2	meet	Meet Mandy, she’s my oldest friend
+2	meet	My cousin Moses, he moved in last month
+2	meet	Max, my man, it’s been months
+2	meet	Malik and I go way back, middle school
+2	meet	Mona mentioned you’re a mechanic
+2	work	Monday morning is my most productive time
+2	work	My calendar’s a mess, mind picking a time?
+2	work	Maybe we move the launch to mid March
+2	work	Must finish the model before the meeting
+2	work	Mia’s presenting the metrics this morning
+2	work	Mind giving me a minute to read this?
+2	work	Make a copy before you make changes
+2	work	Morning, everyone, let’s make this meeting quick
+2	work	My vote is to move ahead this month
+2	work	Missed a number, my mistake, I’ll update it
+2	shop	May I get a bag for my mugs?
+2	shop	Mops and mats, which aisle are they in?
+2	shop	Maple or mahogany, which matches more?
+2	shop	May I return it? My receipt is missing
+2	shop	Mall closes at midnight on Mondays, right?
+2	shop	Magazines and mints by the register, maybe?
+2	shop	Much cheaper online, may you match the price?
+2	shop	Mirror like this, but maybe smaller?
+2	shop	Medium sweatshirt, in maroon if you have it
+2	shop	My son needs markers and a math notebook
+2	shop	Mattress firmness, what do you mean by medium?
+2	help	Much easier with two, mind grabbing that end?
+2	help	My mom fell behind, mind waiting a minute?
+2	help	Maybe the manager can help me
+2	help	Map’s confusing, mind pointing me to the museum?
+2	help	Move your car a little, mine’s blocked in
+2	help	My bag’s stuck, mind giving it a pull?
+2	help	Maybe I’m lost, is this Maple Avenue?
+2	help	Mostly I need help with the mail slot
+2	doctor	Much better since my last appointment, mostly
+2	doctor	Mask on in the waiting room, I mean?
+2	doctor	My doctor mentioned a follow up in March
+2	doctor	Medium pain, maybe a five most days
+2	doctor	My mouth gets dry with this medicine
+2	doctor	More than a month of morning headaches
+2	doctor	May I get a refill on my meds?
+2	doctor	Morning appointments work best for me
+2	doctor	My ankle’s still swollen, much more than Monday
+2	doctor	Mind explaining that one more time?
+2	home	Make your bed, my love, before you go
+2	home	Morning, mind making the coffee?
+2	home	Mostly leftovers tonight, maybe some soup
+2	home	Mind putting the milk back in the fridge?
+2	home	My room’s a mess, I’ll clean it Monday
+2	home	Mattress is too soft, my back’s a mess
+2	home	Maybe we move the couch by the window
+2	home	Mail the rent check this morning, please
+2	home	Movie’s about to start, mind the popcorn
+2	home	Music lessons are Monday, don’t forget, Mia
+2	out	Must be a long line at the museum
+2	out	Morning walk by the marina, then muffins?
+2	out	Many restaurants on Main Street, pick one
+2	out	Miami was so much fun last May
+2	out	Maybe we take the metro, much faster
+2	out	Mind the mud, it rained all morning
+2	out	Movie starts at nine, meet you at eight
+2	out	Market on Saturday mornings is my favorite
+2	out	Monterey was beautiful, the most amazing views
+2	out	Milwaukee’s cold in March, bring mittens
+2	out	Midtown traffic is a mess right now
+2	out	My parking meter runs out in ten minutes
+2	out	Maps say it’s a mile, maybe more
+3	order	Morning, may I get a medium mocha and a muffin, maybe the blueberry one?
+3	order	My friend wants the meatball sub, and I’ll have the mushroom soup with more bread
+3	order	May we move to a table by the window? My mom is a little cold
+3	order	Make mine a medium, with almond milk, and could you make it extra hot?
+3	order	Mushroom and mozzarella pizza, medium, and maybe some garlic knots for my son
+3	order	Mild salsa for me, but my husband likes it much hotter, if you have it
+3	order	More maple syrup, please, and maybe some more napkins when you get a minute
+3	order	Medium rare for me, with mashed potatoes, and mixed greens instead of fries
+3	order	Mac and cheese for the kids, and I’ll have the meatloaf special, my usual
+3	order	Mango lassi and a mint tea, and we might order more food in a minute
+3	order	Mind if I make a change? I meant the mushroom burger, not the meatball one
+3	order	Most of us want the margherita, but my sister wants meat, so make it half
+3	order	Milkshake for me, a malt for Mike, and two medium fries for the table
+3	order	Mostly vegetables for me, no meat, and maybe the mixed rice on the side
+3	order	My order came with mayo, but I asked for mustard, mind swapping it?
+3	order	Meal for two, and may we get the main courses at the same time?
+3	order	Morning, my usual, please, the medium drip with milk and a morning bun
+3	order	Much too salty, mind if I swap this for the minestrone instead?
+3	order	Make it to go, my meeting moved up, and I’m running late already
+3	order	Muffins are all gone? Maybe a scone, then, and a small mocha
+3	phone	Morning, this is Maria from Main Street, I’m calling about my missed appointment Monday
+3	phone	May I speak with Mister Moore? I’m returning a message he left me this morning
+3	phone	Mom, I missed your message, I was in a meeting, mind calling me back?
+3	phone	My flight moved to Monday morning, so I might miss the first meeting
+3	phone	Mind if I put you on mute for a minute? My dog is making noise
+3	phone	May I leave a message for Megan? My name is Mateo, she has my number
+3	phone	Mostly free Monday, maybe Tuesday morning, so pick whichever one works for you
+3	phone	Many thanks for calling me back, I know your morning must be busy
+3	phone	My manager asked me to make this call about the March invoice
+3	phone	Monday at noon might work for me, but I’ll confirm by email in a minute
+3	phone	Mind spelling that name for me? I want to make sure my notes are right
+3	phone	Main office? I’m trying to reach Mona in marketing, may I have her extension?
+3	phone	Morning, is the museum open on Mondays, or is it closed until Tuesday?
+3	phone	Make it Thursday, my Monday is full of meetings, and Tuesday’s a mess
+3	phone	Messages keep going to my old number, mind updating it in your system?
+3	phone	More than a month since we talked, Marco, how have you been, man?
+3	meet	Meet my mom, Monique, she’s visiting from Montreal for the month
+3	meet	Marcus, meet my roommate Max, he makes the most amazing coffee
+3	meet	Morning, everyone, I’m Malik, and I’m managing the move to the new office
+3	meet	My friends call me Mo, mostly because my name is much too long
+3	meet	Maya mentioned you might be here tonight, I’m so glad I made it
+3	meet	Moved here from Memphis in May, and I miss the music most of all
+3	meet	Mateo, my man, how have you been? It’s been months since the wedding
+3	meet	Molly made the cake, isn’t it amazing? She made the frosting from scratch
+3	meet	Met my husband at a museum, of all places, in front of a map
+3	meet	My sister is moving to Miami next month, so we’re having a little party
+3	meet	Mike’s band is playing at midnight, you must come, they’re much better now
+3	meet	Mia, my neighbor, makes amazing pies, and she might bring one tonight
+3	meet	Many of my friends live nearby, so I’m at the market most mornings
+3	meet	Marisol, meet Milo, he’s my cousin, and he moved here from Madison
+3	meet	My wife and I moved in Monday, so the house is still a mess
+3	meet	Mom says you’re a musician, do you play much around town these days?
+3	work	Meeting moved to Monday at nine, so mind sending me the memo by Friday?
+3	work	My manager wants the monthly numbers by noon, and I’m missing the marketing data
+3	work	Mind if I share my screen? I made a model that might make this clearer
+3	work	Morning, I’ll be a few minutes late, my train is moving much slower than usual
+3	work	Missed the meeting this morning, mind sending me the notes and the main takeaways?
+3	work	Marketing needs more time, so maybe we move the launch to the middle of March
+3	work	Make sure the margins match the template, the last memo looked a little messy
+3	work	Most of the team is remote Monday, so maybe we meet Tuesday morning instead
+3	work	Mike is managing the move this month, so message him with any questions
+3	work	Mind reviewing my draft this morning? I’d like to send it before my meeting
+3	work	Main thing is meeting the deadline, so let’s not make too many more changes
+3	work	Metrics are mostly where we want them, but the margin is a little thin
+3	work	Maria’s team made the milestone early, and management mentioned it in the meeting
+3	work	Many thanks for the help this morning, the client meeting went much better
+3	work	May I take Monday off? My mom is having a small procedure that morning
+3	work	Marcus mentioned a mistake in the model, mind looking at the March numbers?
+3	work	Mostly done with the report, I’m missing one more section on market share
+3	shop	Medium in this, maybe in the blue? The one on the mannequin is my size
+3	shop	Mostly browsing, thanks, but maybe you could help me find a gift for my mom
+3	shop	Matching mugs would make a nice gift, are they sold as a set of four?
+3	shop	Make sure this one is microwave safe, my last mug cracked in the microwave
+3	shop	Men’s shoes are on the main floor, or did they move to the mezzanine?
+3	shop	Mittens and matching hats on sale? My kids need some for the mountains next month
+3	shop	Microwave on sale, what’s the model number? I might pick it up Monday
+3	shop	Mattress delivery on Monday morning would be perfect, my old one is a mess
+3	shop	Mind holding this for me? I might come back after my meeting with more money
+3	help	Mind helping me move this table? It’s much heavier than I thought it would be
+3	help	Map says the museum is this way, but I might be mixed up, mind checking?
+3	help	Mind holding my bag a minute? My son needs help with his shoe
+3	help	Must be the wrong address, my mistake, do you know where Maple Street is?
+3	help	Make room for the moving truck, mind pulling your car up a little more?
+3	help	My car won’t start, mind giving me a jump? It might be the battery
+3	help	Might you know where Main Street is? My map keeps sending me in circles
+3	help	Mostly I need a ride to the market, maybe Monday, if you’re heading that way
+3	help	My mom needs a hand with her groceries, mind meeting us at the main door?
+3	help	Machine took my money, and nothing came out, may I talk to a manager?
+3	help	Mail this for me on your way to the post office? My meeting runs late
+3	help	May I cut in? My kid is melting down, and I only have the milk
+3	doctor	Muscle cramps at night, mostly in my calves, maybe more since I started running
+3	doctor	Migraines maybe twice a month, mostly in the morning, and they make me miss work
+3	doctor	Medicine makes me a little dizzy in the morning, may I take it at night?
+3	doctor	Missed my last appointment, my mistake, may I make a new one for Monday?
+3	doctor	My insurance changed in March, so I might need to update my membership card
+3	home	Mom, my friends are coming over, mind if they stay for movie night?
+3	home	Make your bed before you go, and mind the mess in the bathroom, too
+3	home	Mail came, mostly bills, but there’s a magazine for you on the mat
+3	home	Movie night, my turn to pick, and I’m picking the one about the mountains
+3	home	Mop the kitchen floor, mind the dog, she might track mud all over it
+3	home	Mac and cheese for dinner, mmm, my favorite, mind if I make extra?
+3	home	Milk’s gone, can you make a run to the market? Maybe grab muffins too
+3	home	Muffins are in the oven, they need ten more minutes, so mind the timer
+3	home	Messy room, mister, make it neat by Monday or no more movie nights
+3	home	My turn to make breakfast tomorrow, so maybe pancakes with maple syrup?
+3	home	Microwave is beeping, your meal is ready, mind if I take mine first?
+3	home	Midnight snack again? Mom will notice the missing cookies in the morning
+3	out	Meet me at the movie at seven, my treat, and maybe dinner after?
+3	out	Museum’s free on Monday mornings, so maybe we make a day of it
+3	out	Market’s open, let’s grab some melons and maybe some muffins for the morning
+3	out	Mall is packed, maybe we come back on Monday when it’s much quieter
+3	out	Mountain trail is muddy, mind your step, my boots are already a mess
+3	out	Main Street has the most parking, so meet me by the movie theater there
+3	out	Miami next month, I’m making plans to see my mom and my aunt Maria
+3	out	Middle seat is mine, sorry, mind if I squeeze by for a minute?
+3	out	Matinee tickets are much cheaper, so maybe we go Monday afternoon instead
+3	out	Memphis has amazing music, you must go, I’ll make you a list of places
+3	out	Many people at the market this morning, maybe there’s a festival or something
+3	out	Moving truck is blocking my driveway, mind if I park in front of your house?
+4	order	Morning, may I get a medium mocha with oat milk? And maybe a muffin, too, the blueberry one. My friend will have the same, but make hers a small. Thanks so much.
+4	order	My order came with mayo, but I asked for mustard. Mind swapping it? I’m sorry to make a fuss. My meeting starts in a few minutes, so maybe I could take it to go instead.
+4	order	Mushroom pizza for the table, and make it a large. My son wants mac and cheese, and my mom will have the minestrone. May we also get more water when you have a minute?
+4	order	Mind if I make a change to my order? I meant the meatloaf, not the meatball sub. My mistake. And maybe add mashed potatoes on the side, if it’s not too much trouble.
+4	phone	Morning, this is Maria from Main Street. I’m calling to move my appointment from Monday to Tuesday. My manager moved a meeting, and I can’t make the morning slot. May I get something after lunch?
+4	phone	Mike, it’s me. My phone is about to go, so I’ll make this quick. Meet me by the main entrance of the museum at nine. My sister might come too, if that’s okay with you.
+4	phone	Mom, I missed your message earlier. I was in a meeting most of the morning. My afternoon is much freer, so maybe I can call you after lunch. Miss you, and say hi to Dad.
+4	phone	Many thanks for calling me back. My name is Mateo Martinez, and I’m calling about my March bill. I think there might be a mistake. May I go over the charges with you for a minute?
+4	meet	My name is Mei, and I moved here in March. Maya mentioned you might be at the party tonight. She says you make amazing music. Mind if I join you for a minute? I don’t know many people yet.
+4	meet	Meet my mom, Monique. She’s visiting from Montreal for the month. Mom, this is Marcus, my coworker. He’s the one who made the map for our trip to the mountains. He’s much better at planning than me.
+4	meet	Mateo, my man, how have you been? It’s been months. I missed you at Molly’s birthday. My wife and I moved to a new place in May, so we’ve been a mess, but you must come by soon.
+4	meet	Morning, everyone. I’m Malik, and I’m managing the move to the new office. Most of you have met me already. My main job this month is making sure the move goes well, so message me with anything.
+4	work	Meeting moved to Monday at nine. Mind sending me the memo by Friday? My manager wants to read it before the meeting, and I’d like to make a few more changes. Many thanks for the help.
+4	work	Missed the meeting this morning, my train was a mess. Mind sending me the notes? Mostly I need the main takeaways and any action items for me. I’ll make up for it at Monday’s meeting.
+4	work	Marketing needs more time on the launch, so maybe we move it to mid March. Most of the materials are ready, but the messaging needs more work. Mind if I mention this to Maria today?
+4	work	Metrics are mostly where we want them this month. Margins are a little thin, but the market moved against us. My take is we stay the course. May I walk you through the model this afternoon?
+4	shop	My receipt says this was marked down, but it rang up at full price. Mind checking? The sign by the mugs says twenty, and it scanned at much more. Maybe the system missed the markdown this morning.
+4	shop	Mostly browsing, thanks. Maybe you could help me find a gift for my mom. She loves candles and mugs, mostly. My budget is maybe forty. Anything you might recommend in that range would be amazing.
+4	shop	Mattress delivery on Monday morning would be perfect. My old mattress is a mess, and my back is sore most mornings. Mind if I pay now? And may I get the delivery window by message, maybe the night before?
+4	help	Mind helping me move this table? It’s much heavier than it looks. My husband is at work, and my son is too small. Maybe if you take that end, we can make it up the steps in a minute.
+4	help	My car won’t start, and I’m in the middle of the market lot. Mind giving me a jump? I have the cables. It might be the battery, since it made the same noise last month. Many thanks.
+4	help	Map says the museum is this way, but I might be mixed up. My phone keeps moving the pin. Mind pointing me toward Main Street? I’m meeting my mom at the main entrance at noon.
+4	doctor	My knee hurts most in the morning, and it’s much worse when I move after sitting for a while. Maybe it’s from running. My mom has arthritis, so I wanted to mention that. May I get an X ray?
+4	doctor	Migraines maybe twice a month, mostly in the morning. They make me miss work, which my manager has mentioned. My medicine helps a little, but not much. Might there be something more I could try?
+4	home	Mom, my friends are coming over tonight. Mind if they stay for movie night? We’ll make our own popcorn and clean up the mess after. Maybe we can use the big room, since the TV is much bigger.
+4	home	Morning, sweetie. Did you sleep much? You were up so late. Make your bed before you go, and mind the mud by the door. My meeting runs late tonight, so maybe you can make the mac and cheese.
+4	home	Milk is gone, and we have no muffins left. Mind making a run to the market? Maybe grab more maple syrup too. My mom is coming for brunch Monday, and I want to make her pancakes.
+4	out	Meet me at the movie at seven. My treat this time. Maybe we can get dinner after, at that Mexican place on Main Street. Most nights it’s packed, but on Mondays it’s much quieter.
+4	out	Museum is free on Monday mornings, so maybe we make a day of it. My sister wants to come too. We could meet at the main steps, see the new exhibit, then walk to the market for lunch.
+4	out	Mountain trail was so muddy this morning. Mind your step if you go. My boots are a mess, and I almost slipped twice. Maybe wait until the weekend, when it’s had more time to dry out.
+3	phone	Mike, my phone’s almost out, so meet me at the main entrance at nine
+3	phone	Missed you earlier, I was in a meeting, but I’m free most of the morning
+3	phone	Morning, Megan, mind if we move our call to Monday? My week is a mess
+3	meet	My name is Mei, I moved here in March, and Maya says hi
+3	meet	Marco, this is my mom, she made the empanadas, so make sure you try one
+3	shop	My receipt says this was marked down, but it rang up much more than that
+3	shop	Must be a mistake, the sign says twenty, but it scanned at much more
+3	shop	More than I meant to spend, but my mom will love it, I’ll take it
+3	shop	Missing a button, may I get a discount or maybe swap it for another one?
+3	shop	Mind if I grab a medium? The small is much too tight on me
+3	shop	Maybe you have this mug in maroon? My mother collects them
+3	help	My keys are missing and my car’s locked, may I borrow your phone a minute?
+3	help	Mind grabbing the other end? This mattress is much heavier than it looks
+3	help	Maybe you could help me, my map says the market is somewhere near here
+3	help	My mom is stuck in the elevator, may I talk to the building manager?
+3	doctor	My knee hurts most in the morning, much worse when I move after sitting
+3	doctor	My back’s been bad for a month, mostly when I make the bed
+3	doctor	Mild pain, mostly when I move my arm, maybe a three most days
+3	doctor	Medication list is on my phone, mind if I read it to you?
+3	doctor	May I have my results mailed? My memory isn’t great these days
+3	doctor	My mom had the same thing, so I wanted to mention it to you
+3	doctor	Mostly fine, but my shoulder aches when I sleep on my left side, mostly mornings
+3	doctor	Must I keep taking the medicine once I feel better, or may I stop?
+3	doctor	My mouth feels numb, is that normal after this kind of medicine?
+3	doctor	Morning headaches most days, maybe from my mattress, but I’m not sure
+3	home	Morning, sweetie, did you sleep much? You were on your phone until midnight
+3	home	Mind taking the trash out? My hands are full with the muffin tray
+3	home	Make sure the oven’s off before you leave, my mom almost forgot last month
+3	home	Monday is my late night, so maybe you make dinner, maybe meatballs?
+3	home	My brother is staying with us this month, mind if he takes the main bedroom?
+3	home	Mail’s piling up on the mat, mind sorting it while I make lunch?
+3	out	Meet me by the mall entrance, I’m parked in the middle row near the movies
+3	out	Maybe we grab lunch in Midtown, there’s a great Mexican place on my block
+3	out	Must be a holiday, the market is closed and the museum is packed
+3	out	Mind if we stop at the marina? My friend Max works on a boat there
+3	out	Morning hike up the mountain, then maybe muffins at the café on Main
+3	order	Mind if we split the meatball sub? My appetite isn’t much today
+3	order	May I have the mushroom soup in a mug instead of a bowl?
+3	order	Morning, is the muffin of the day made with maple, or is that the scone?
+3	work	Mind covering my morning meeting? My kid’s school called, and I must head out
+3	work	Monday’s meeting might run long, so maybe move your call to the afternoon
+4	order	May I get the mushroom burger, medium, with mixed greens instead of fries? My friend wants the meatloaf. And could we get more water? We’ve been waiting a while, and my mouth is dry.
+4	order	Morning. My usual, please, a medium drip with milk and one sugar. Maybe a muffin, too, if there are any left. My meeting moved up, so I’m in a bit of a rush this morning.
+4	phone	May I speak with Mister Moore? I’m returning a message he left me this morning. My name is Megan Miller. He mentioned a meeting on Monday, and I wanted to make sure the time still works.
+4	phone	Mind if I call you back in a minute? My other line is ringing, and it might be my mom. She’s moving this month, so she calls me about ten times a day. I’ll be quick, I promise.
+4	meet	Molly made the cake, isn’t it amazing? She made the frosting from scratch this morning. My kids helped, mostly by eating the leftovers. Make sure you grab a piece before Mike takes the last one.
+4	meet	Met my husband at a museum, of all places. We were both standing in front of the same map, and he made a joke about it. My mom still says it’s the most romantic thing she’s ever heard.
+4	work	Mind reviewing my draft this morning? I’d like to send it before my meeting at ten. Mostly I need eyes on the numbers in the middle section. My manager will read it, so it must be clean.
+4	work	Most of the team is remote Monday, so maybe we meet Tuesday morning instead. My calendar is mostly open then. Mind sending a new invite? I’ll make sure Maria and Marcus can make it.
+4	shop	Mind if I try this on in a medium? The small is much too tight. My sister has the same jacket, and I love it on her. Maybe I’ll get the maroon one, if you have it in my size.
+4	shop	Matching mugs would make a nice gift for my mom. Are they sold as a set? She has one mug from the market that she loves, so maybe something like that, but more modern.
+4	help	My keys are missing, and my car is locked with my phone in it. May I borrow your phone a minute? My mom has a spare key, and she lives maybe ten minutes from here. I’m so sorry.
+4	help	Mind holding my bag a minute? My son needs help with his shoe. He’s been melting down all morning, and I’m about to miss my bus. Many thanks, you’re a lifesaver. I’ll be one moment.
+4	doctor	My back has been bad for about a month, mostly when I make the bed or bend down. Maybe it’s my mattress. My mom thinks I should try a massage. May I ask what you would recommend?
+4	home	Make your bed before you go, and mind the mess in the bathroom. My mom is coming Monday morning, and I want the house to look much better than last time. Maybe we can clean together after dinner.
+4	out	Market is open this morning, so let’s grab some melons and maybe some muffins. My sister wants to meet us there around nine. Mind if we stop at the marina after? Max said the boats are amazing.

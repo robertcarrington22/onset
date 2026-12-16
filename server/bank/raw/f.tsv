@@ -1,0 +1,925 @@
+0	order	Fries
+0	order	Fish
+0	order	Fruit
+0	order	Fajitas
+0	order	Falafel
+0	order	Feta
+0	order	Fudge
+0	order	Flan
+0	order	Fennel
+0	order	Figs
+0	order	Frosting
+0	order	Fritters
+0	order	Focaccia
+0	order	Fondue
+0	order	Frittata
+0	order	Fettuccine
+0	order	Flatbread
+0	order	Filet
+0	order	Flounder
+0	order	Frappe
+0	order	Float
+0	order	Fork
+0	order	Fizzy
+0	order	Fried
+0	order	Fresh
+0	order	Frozen
+0	order	Flavor
+0	order	Fillet
+0	order	Pho
+0	order	Pheasant
+0	phone	Phone
+0	phone	Phonebook
+0	phone	Fax
+0	phone	Forward
+0	phone	Follow
+0	phone	Feedback
+0	phone	Fine
+0	phone	Five
+0	phone	Four
+0	phone	Fifteen
+0	phone	Fifty
+0	phone	Fourteen
+0	phone	Forty
+0	meet	Friend
+0	meet	Family
+0	meet	Father
+0	meet	Fiona
+0	meet	Felix
+0	meet	Fatima
+0	meet	Farah
+0	meet	Frank
+0	meet	Francesca
+0	meet	Fernando
+0	meet	Felipe
+0	meet	Faith
+0	meet	Femi
+0	meet	Freya
+0	meet	Farid
+0	meet	Fumiko
+0	meet	Phil
+0	meet	Phoebe
+0	meet	Phyllis
+0	meet	Finn
+0	meet	Fran
+0	meet	Fred
+0	meet	Fiance
+0	meet	Folks
+0	meet	Fellow
+0	work	File
+0	work	Folder
+0	work	Form
+0	work	Fee
+0	work	Forecast
+0	work	Funding
+0	work	Feature
+0	work	Figures
+0	work	Finance
+0	work	Farmer
+0	work	Firefighter
+0	work	Florist
+0	work	Photographer
+0	work	Pharmacist
+0	work	Foreman
+0	work	Freelancer
+0	work	Fundraiser
+0	work	Factory
+0	work	Fiscal
+0	work	Flowchart
+0	work	Format
+0	work	Font
+0	work	Footnote
+0	work	Final
+0	work	Focus
+0	work	Phase
+0	shop	Flowers
+0	shop	Footwear
+0	shop	Fabric
+0	shop	Flannel
+0	shop	Fleece
+0	shop	Furniture
+0	shop	Faucet
+0	shop	Filter
+0	shop	Flashlight
+0	shop	Frame
+0	shop	Freezer
+0	shop	Fan
+0	shop	Fragrance
+0	shop	Fridge
+0	help	Favor
+0	help	Flat
+0	help	Fence
+0	help	Find
+0	help	Forgot
+0	help	Floor
+0	help	Funnel
+0	doctor	Fever
+0	doctor	Flu
+0	doctor	Fatigue
+0	doctor	Foot
+0	doctor	Finger
+0	doctor	Physical
+0	doctor	Phlegm
+0	doctor	Fracture
+0	doctor	Fluids
+0	home	Fireplace
+0	home	Front
+0	home	Floors
+0	home	Folding
+0	home	Furnace
+0	home	Food
+0	home	Feeding
+0	home	Foyer
+0	home	Futon
+0	out	Friday
+0	out	February
+0	out	Fall
+0	out	Festival
+0	out	Farm
+0	out	Ferry
+0	out	Field
+0	out	Forest
+0	out	Fountain
+0	out	Fair
+0	out	Fireworks
+0	out	Flight
+0	out	Fresno
+0	out	Florida
+0	out	Fargo
+0	out	Philadelphia
+0	out	Phoenix
+0	out	Flagstaff
+0	out	France
+0	out	Finland
+0	out	Fiji
+0	out	Fun
+0	out	Fancy
+0	out	Funny
+0	out	Fabulous
+0	out	Fantastic
+0	out	Fast
+0	out	Free
+0	out	Friendly
+0	out	Famous
+0	out	Freezing
+0	out	Foggy
+0	out	Full
+0	out	Feisty
+0	out	Fluffy
+0	out	Fragile
+1	order	Fries, please
+1	order	Fish tacos
+1	order	French toast
+1	order	Fried chicken
+1	order	Fruit cup
+1	order	Fresh lemonade
+1	order	Falafel wrap
+1	order	Feta on top
+1	order	Fudge sundae
+1	order	Fajitas for two
+1	order	Fried rice
+1	order	Fish and chips
+1	order	Flat white
+1	order	Frozen yogurt
+1	order	Fried eggs
+1	order	Fresh squeezed juice
+1	order	For here
+1	order	For two, please
+1	order	Four tacos
+1	order	Fork, please
+1	order	Fancy coffee
+1	order	Full order
+1	order	Fillet, medium
+1	order	Fresh bread?
+1	order	French fries
+1	order	Focaccia, please
+1	order	Fizzy water
+1	order	Pho, please
+1	phone	Found your number
+1	phone	Fine, thanks
+1	phone	Free tomorrow?
+1	phone	Friday works
+1	phone	Five minutes
+1	phone	Forward it
+1	phone	Follow up later
+1	phone	Feel better
+1	phone	For sure
+1	phone	Funny story
+1	phone	Fair enough
+1	phone	Phone’s off
+1	phone	Fax it over
+1	phone	Fill me in
+1	phone	Fiona speaking
+1	phone	Felix here
+1	phone	Feel free
+1	phone	Few minutes?
+1	phone	Phil, hi
+1	meet	Fun meeting you
+1	meet	Felipe, hey
+1	meet	Family’s good
+1	meet	Fatima, right?
+1	meet	Friends of Frank
+1	meet	Farah’s sister
+1	meet	Fine, you?
+1	meet	First time here?
+1	meet	Feel at home
+1	meet	Freya from work
+1	meet	Fernando’s cousin
+1	meet	Fellow runner
+1	meet	Fan of yours
+2	meet	Frank, this is Phoebe
+1	meet	Fun party
+1	meet	Fancy seeing you
+1	meet	Fifth grade teacher
+1	meet	Folks are great
+1	meet	Fiance, actually
+1	meet	Family friend
+1	work	File’s attached
+1	work	Final draft
+1	work	Forecast’s up
+1	work	Feedback, please?
+1	work	Follow up Friday
+1	work	Funding approved
+2	work	Fill out the form
+1	work	Four o’clock?
+1	work	Focus group
+1	work	Fiscal year
+1	work	Fresh eyes
+1	work	Feels done
+1	work	First thing tomorrow
+1	work	Phase two
+1	work	Free at four?
+1	work	Fair point
+1	work	Folder’s shared
+1	work	Font’s too small
+1	work	Footnote missing
+1	work	Factory tour
+1	work	Floor meeting
+1	work	Front desk
+1	work	Fully booked
+1	work	Fine by me
+1	work	Fridays off
+1	shop	Fitting room?
+1	shop	For a gift
+1	shop	Fragrance counter
+1	shop	Flannel shirt
+1	shop	Fleece jacket
+1	shop	Five dollars?
+1	shop	Final sale
+1	shop	Free shipping?
+1	shop	Furniture section
+1	shop	Faucet parts
+1	shop	Fridge filter
+1	shop	Fresh flowers
+1	shop	Phone charger
+1	shop	Fabric softener
+1	shop	Fall colors
+1	shop	Full price
+1	shop	Fits fine
+1	shop	Floor lamp
+1	shop	Frame for this
+1	shop	Fifty percent off
+1	help	Favor to ask
+1	help	Flat tire
+1	help	Found your wallet
+1	help	Fell asleep
+1	help	Follow me
+1	help	Front entrance?
+1	help	First floor
+1	help	Find the exit?
+1	help	Fence is down
+1	help	Forgot my keys
+1	help	Fan’s broken
+1	help	Flashlight, anyone?
+1	help	Phone’s lost
+1	help	Find Felix
+1	help	Fill it up
+1	help	Forms are here
+1	doctor	Fever since Friday
+1	doctor	Flu shot
+1	doctor	Feeling better
+1	doctor	Feeling worse
+1	doctor	Foot hurts
+1	doctor	Finger’s swollen
+1	doctor	Fasting, yes
+1	doctor	Fluids and rest
+1	doctor	Follow up visit
+1	doctor	Physical exam
+1	doctor	Feels tight
+1	doctor	Five milligrams
+1	doctor	Fine, mostly
+1	doctor	First visit
+1	home	Fold the laundry
+1	home	Feed the fish
+1	home	Floors are clean
+1	home	Fridge is empty
+1	home	Fireplace is on
+1	home	Front door’s open
+1	home	Furnace is loud
+1	home	Family dinner
+1	home	Fresh sheets
+1	home	Food’s ready
+1	home	Fan on, please
+1	home	Find the remote
+1	home	Faucet’s dripping
+1	home	Phone’s charging
+1	home	Folding chairs
+1	home	Feed the cat
+1	out	Friday night
+1	out	Fall festival
+1	out	Farm stand
+1	out	Ferry ride
+1	out	Football Sunday
+1	out	Fireworks tonight
+1	out	First class
+1	out	Flight’s delayed
+1	out	Fair’s in town
+1	out	Fun night
+1	out	Forest hike
+1	out	Fountain square
+1	out	Flagstaff trip
+1	out	Florida in February
+1	out	Phoenix is hot
+1	out	Philly cheesesteak
+1	out	Front row
+1	out	Fancy dinner
+1	out	Find a spot
+1	out	Food trucks
+1	order	Feta salad
+1	order	Fried pickles
+1	order	Fruit tart
+1	order	Flan for dessert
+1	order	Four coffees
+1	order	Fresh fruit bowl
+1	order	Fried calamari
+1	phone	Phone’s breaking up
+1	phone	Fax number?
+1	phone	Freya, call back
+1	phone	Friday at four
+1	phone	Found it
+1	meet	Farid, welcome
+1	meet	Fumiko, hello
+1	meet	Friendly folks
+1	meet	Fred’s brother
+1	meet	Family photo?
+1	meet	Fun times
+1	work	Fax machine
+1	work	Finance team
+1	work	Final numbers
+1	work	Feature request
+1	work	Fast turnaround
+1	work	Full time
+1	shop	Flower bouquet
+1	shop	Fancy frames
+1	shop	Foam pillows
+1	shop	Free sample?
+1	shop	Food court
+1	help	Fallen branch
+1	help	Flag him down
+1	help	Fetch the ladder
+1	doctor	Flu symptoms
+1	doctor	Foot cramp
+1	doctor	Fresh bandage
+1	home	Fence needs paint
+1	home	Fresh coffee
+1	home	Fold the towels
+1	out	Farmers market
+1	out	Film festival
+1	out	Fishing trip
+2	order	Fries and a fish sandwich, please
+2	order	Fish tacos, four of them, please
+2	order	French toast with fresh fruit
+2	order	Fried chicken, family size, for here
+2	order	Falafel wrap with feta, please
+2	order	Fresh lemonade for the four of us
+2	order	For here, with a few extra forks
+2	order	Fajitas for two, flour tortillas
+2	order	Fudge sundae for the kids to share
+2	order	Fried rice and four spring rolls
+2	order	Fish and chips, fries extra crispy
+2	order	Flat white, foamy, for here
+2	order	Fruit cup instead of fries, please
+2	order	Frozen yogurt, the fudge flavor, please
+2	order	Five coffees for the front office
+2	order	Fennel salad sounds fun, I’ll try it
+2	order	Fried eggs, flipped, with French toast
+2	order	Feta and fig flatbread for the table
+2	order	Fresh bread first, if that’s free
+2	order	Focaccia with fennel, it’s fantastic here
+2	order	Few more fries? Thanks, they’re fantastic
+2	order	Fillet of fish, no fries, salad instead
+2	order	Flan for me, fudge cake for Phil
+2	order	Four fish tacos and fries to go
+2	order	Fizzy water and a fruit tart
+2	order	Fried pickles for the table, please
+2	order	Full order of fries, not half
+2	order	Philly cheesesteak, fries on the side
+2	phone	Found your number on the flyer
+2	phone	Fine, thanks, and how’s the family?
+2	phone	Free tomorrow for a quick phone call?
+2	phone	Friday works for me, after five
+2	phone	Five minutes, then I’m free to talk
+2	phone	Forward me the file when you can
+2	phone	Follow up with Fiona on Friday
+2	phone	For sure, I’ll phone you first thing
+2	phone	Funny story, Felix called me first
+2	phone	Fair enough, let’s figure it out Friday
+2	phone	Phone’s off till four, text me
+2	phone	Fax it over to the front desk
+2	phone	Fill me in when you’re free
+2	phone	Felix here, following up on the form
+2	phone	Feel free to call anytime after four
+2	phone	Few minutes? I’ve got a funny update
+2	phone	Phil, hi, are you free Friday?
+2	phone	Found it, the file was in my folder
+2	phone	Forgot to call you back, sorry, Fran
+2	phone	Family’s fine, thanks for asking, Frank
+2	phone	Five o’clock on Friday, is that fine?
+2	meet	Fun meeting you, Felipe, finally
+2	meet	Fatima, right? Farah’s friend from school?
+2	meet	Friends of Frank, first time here
+2	meet	Farah’s sister, Fatima, from Florida
+2	meet	First time here? Feel free to look around
+2	meet	Feel at home, food’s in the kitchen
+2	meet	Freya from work, my favorite coworker
+2	meet	Fernando’s cousin, from Fresno, actually
+2	meet	Fan of your photos, they’re fantastic
+2	meet	Frank, this is Phoebe, my friend from college
+2	meet	Fancy seeing you here on a Friday
+2	meet	Fifth grade was forever ago, Felix
+2	meet	Folks, this is my fiance, Finn
+2	meet	Family friend from way back in Philly
+2	meet	Fran, finally, I’ve heard so much about you
+2	meet	Fiona and I met at the fall festival
+2	meet	Fred’s my father in law, he’s fun
+2	meet	Fumiko, feel free to join us anytime
+2	meet	Farid, first one here as always
+2	meet	Few of us are going for food after
+2	meet	Fun party, thanks for inviting us, Phil
+2	meet	Felipe’s family is from Phoenix
+2	meet	Freya, you look fantastic, how’ve you been?
+2	meet	Friendly faces, finally, what a relief
+2	work	File’s attached, feel free to forward it
+2	work	Final draft is due Friday at five
+2	work	Forecast for the fall looks fine
+2	work	Feedback on the first draft, please?
+2	work	Funding came through for phase four
+2	work	Fill out the form and file it
+2	work	Four o’clock? I’m free for a few
+2	work	Focus group feedback was fantastic
+2	work	Fiscal year finishes in February
+2	work	Fresh eyes on this file would help
+2	work	First thing tomorrow, I’ll finish the forecast
+2	work	Phase two kicks off in four weeks
+2	work	Free at four for a quick follow up?
+2	work	Fair point, let’s flag it for Felix
+2	work	Folder’s shared, find the final version
+2	work	Font’s too small on the first slide
+2	work	Footnote’s missing from the fourth page
+2	work	Front desk needs five more folders
+2	work	Fully booked on Friday, sorry, Fiona
+2	work	Fine by me, let’s finalize it
+2	work	Fridays off for the summer, finally
+2	work	Figures for the fourth quarter look fine
+2	work	Felix is filling in for Fran this week
+2	work	Factory floor gets loud after four
+2	work	Forms go to the front office first
+2	work	Finance wants the file by Friday
+2	work	Feature request from four different clients
+2	work	Phil’s taking the follow up calls
+2	shop	Fitting room? I found a few things
+2	shop	For a gift, could you wrap it fancy?
+2	shop	Fragrance counter is on the first floor
+2	shop	Flannel shirts, four for fifty dollars
+2	shop	Fleece jacket, in forest green, please
+2	shop	Five dollars for that? Fair price
+2	shop	Final sale, so no refunds, folks
+2	shop	Free shipping on orders over fifty
+2	shop	Furniture’s on the fourth floor
+2	shop	Faucet parts? First aisle on the left
+2	shop	Fridge filter for a French door fridge
+2	shop	Fresh flowers for my father, please
+2	shop	Phone charger, the fast one, please
+2	shop	Fabric softener and four rolls of foil
+2	shop	Fall colors are in, finally
+2	shop	Full price? I figured it was on sale
+2	shop	Fits fine, I’ll take the four pack
+2	shop	Floor lamp in the front window, how much?
+2	shop	Frame for this family photo, please
+2	shop	Fifty percent off the fall stuff
+2	shop	Flip flops for the family, four pairs
+2	shop	Frying pan, the fancy nonstick one
+2	help	Favor to ask, are you free Friday?
+2	help	Flat tire, do you have a few minutes?
+2	help	Found your wallet by the front door
+2	help	Follow me, the front entrance is this way
+2	help	First floor, then follow the signs
+2	help	Find the exit? It’s past the fountain
+2	help	Fence is down, the dog’s in the field
+2	help	Forgot my keys, can I use your phone?
+2	help	Flashlight, anyone? Fuse box is in the front
+2	help	Phone’s lost, can you call it for me?
+2	help	Find Felix for me, he’s got the form
+2	help	Fill it up, please, front pump
+2	help	Forms are here, fill out the first page
+2	help	Fallen branch blocking the front walk
+2	help	Fetch the ladder from the front porch
+2	help	Feel free to ask if you get lost
+2	doctor	Fever since Friday, feeling kind of foggy
+2	doctor	Flu shot, first one this fall
+2	doctor	Feeling better, the fever finally broke
+2	doctor	Feeling worse since Friday, frankly
+2	doctor	Foot hurts when I flex it
+2	doctor	Finger’s swollen from the fall
+2	doctor	Fasting since four, is that fine?
+2	doctor	Fluids and rest for the first few days
+2	doctor	Follow up visit in four weeks
+2	doctor	Physical forms for football, please
+2	doctor	Feels tight in the front of my foot
+2	doctor	Five milligrams, first thing in the morning
+2	doctor	Fine, mostly, but I’ve been feeling tired
+2	doctor	First visit, I filled out the forms
+2	doctor	Flu symptoms for a few days now
+2	home	Fold the laundry before Phil gets home
+2	home	Feed the fish, and the cat, please
+2	home	Floors are finally clean, feet off
+2	home	Fridge is empty, should we order food?
+2	home	Fireplace is on, feel how warm it is
+2	home	Furnace is making a funny noise again
+2	home	Family dinner on Friday, five o’clock
+2	home	Fresh sheets on the bed, finally
+2	home	Find the remote, it’s somewhere on the futon
+2	home	Feet off the couch, Felix, come on
+2	home	Faucet’s dripping, the fourth night in a row
+2	home	Phone’s charging by the front door
+2	home	Folding chairs are in the front closet
+2	home	Feed the cat first, then find your shoes
+2	home	Fresh coffee’s on, feel free to grab some
+2	out	Friday night, are you free for food?
+2	out	Fall festival is the first weekend
+2	out	Farm stand has fresh peaches, finally
+2	out	Ferry ride to the island, five dollars
+2	out	Football Sunday at Frank’s, four o’clock
+2	out	Fireworks tonight from the front field
+2	out	First class? Fancy, how’d you find that?
+2	out	Flight’s delayed, five hours, fantastic
+2	out	Fair’s in town for four days
+2	out	Fun night, we should do it Friday
+2	out	Forest hike first, then food after
+2	out	Fountain square at five, find me there
+2	out	Flagstaff trip in the fall, finally
+2	out	Florida in February, I’m so ready
+2	out	Phoenix is hot in the fall, still
+2	out	Front row seats for the football game
+2	out	Fancy dinner for Fiona’s fortieth
+2	out	Find a spot by the fountain
+2	out	Food trucks on Fourth Street, Fridays
+2	out	Farmers market opens at four, first Friday
+2	out	Film festival tickets, four of them
+2	out	Fishing trip with my father, finally
+2	order	Feta fries? I’ve never had those, fun
+2	order	Fresh fish of the day, fried or grilled?
+2	order	Four forks and a few napkins, please
+2	order	Fettuccine Alfredo, the full portion, please
+2	order	French onion soup, first, then the fish
+2	order	Frappe with whipped cream, for my friend
+2	order	Fried calamari, and four lemonades
+2	order	Frittata special, with a fruit cup
+2	order	Fondue for four, that sounds fun
+2	order	Filet, medium, with fries, please
+2	order	Phil wants the fish, I’ll have the falafel
+2	order	Pho for two, with fresh herbs
+2	order	Fudge brownie for later, to go
+2	order	Free refills on the fountain drinks?
+2	phone	Fiona, are you free for a phone call?
+2	phone	Follow up call is Friday at four
+2	phone	Fax number for the front office?
+2	phone	Freya, call back when you’re free
+2	phone	Friday at four, does that fit?
+2	phone	Five more minutes, I’m finishing up
+2	phone	Phone tag again, figures, call me
+2	phone	Felipe called, it’s about the flight
+2	phone	First thing Friday, I’ll phone them
+2	phone	Found a flight for February, call me
+2	phone	Fill out the form and phone it in
+2	phone	Funny, I was about to phone you
+2	meet	Fumiko, finally, it’s so good to meet you
+2	meet	Farid, welcome, feel free to sit
+2	meet	Friendly folks here, you’ll fit right in
+2	meet	Fred’s brother Phil, from Philly
+2	meet	Family photo? Everyone in the front
+2	meet	Fun times, we should do this Friday
+2	meet	Faith, this is my friend Femi
+2	meet	Femi’s from Fresno, he’s fantastic
+2	meet	Phyllis, how’s the family farm?
+2	meet	Felix and Finn are four now, so fun
+2	meet	First day here? Feel free to ask me
+2	work	Fax machine finally works again, folks
+2	work	Finance team found a few errors
+2	work	Final numbers are in the folder
+2	work	Feature request came from four users
+2	work	Fast turnaround on the forms, please
+2	work	Full time starting in February, finally
+2	work	Fiona’s presenting the forecast first
+2	work	Fridays are for finishing up files
+2	work	Forecast is off by a few figures
+2	work	Front office is fully staffed Friday
+2	work	Focus on the first four items
+2	work	Feedback was fair, if a bit frank
+2	work	Follow the format from the first file
+2	work	Freelancer sent the final photos
+2	work	Fundraiser is four weeks from Friday
+2	shop	Flower bouquet for my friend’s birthday
+2	shop	Fancy frames, but the fee’s a lot
+2	shop	Foam pillows, are they firm?
+2	shop	Free sample of the face cream?
+2	shop	Food court’s on the first floor
+2	shop	Fitted sheets, full size, in fog gray
+2	shop	Fragrance free soap, if you’ve got it
+2	shop	Five pack of filters for the faucet
+2	shop	Furniture delivery takes four to five weeks
+2	shop	Flowers for Friday, can I order now?
+2	shop	Fleece blanket, the fluffy one
+2	help	Fallen tree branch on the front fence
+2	help	First aid kit, is it in the front?
+2	help	Find the front desk for me?
+2	help	Follow the fence to the far gate
+2	help	Flat on the front tire, can you help?
+2	help	Five bags, can you fit them in front?
+2	help	Fridge door’s stuck, can you force it?
+2	doctor	Flu symptoms, fever and a foggy head
+2	doctor	Foot cramp first thing every morning
+2	doctor	Fresh bandage on the finger, please
+2	doctor	Fill the prescription at the front?
+2	doctor	Five days of fluids and rest
+2	doctor	Follow up in February, front desk will call
+2	doctor	Fatigue for a few weeks, feels constant
+2	doctor	Physical for the football team, Friday
+2	doctor	Phlegm for four days, a little foggy
+2	home	Fence needs painting before the fall
+2	home	Fresh coffee, fresh bagels, fantastic morning
+2	home	Fold the towels and feed the fish
+2	home	Fill the dishwasher first, then fold
+2	home	Front porch light flickers, find a bulb
+2	home	Fridge smells funny, find what’s in there
+2	home	Fan in the front room is fine
+2	home	Family’s coming Friday, find extra forks
+2	home	Furniture’s finally in the front room
+2	home	Fluffy pillows on the futon, finally
+2	out	Farmers market for fresh flowers Friday
+2	out	Film festival first weekend of February
+2	out	Fishing on the far side of the field
+2	out	Fun fair at the fairgrounds Friday
+2	out	Flight to Florida, finally booked
+2	out	Few friends, fire pit, fun night
+2	out	Forest trail, four miles, fairly flat
+2	out	Football game first, then food
+2	out	Fourth of July fireworks by the fountain
+2	out	Free festival in the park, Friday
+2	out	Fancy place, fair prices, fantastic food
+2	order	Fruit salad, no melon, for my friend
+2	order	Fish sticks for the kids, with fries
+2	order	Fresh mozzarella flatbread, the full size
+2	order	Frosted flakes? Fine, for the kids
+2	phone	Phoebe phoned, she found the files
+2	phone	Fran forwarded your number, hope that’s fine
+2	phone	Fourth time calling, finally got you
+2	phone	Phone’s at five percent, call you after
+2	meet	Fatima’s family moved from France
+2	meet	Felix is my friend from football
+2	meet	Farah, fancy running into you here
+2	meet	Frank’s a firefighter, isn’t that fun?
+2	work	Final review is first thing Friday
+2	work	Folder for February is still missing
+2	work	Funding forms are filed, finally
+2	work	Five people from finance are coming
+2	shop	Fridge on sale for four hundred
+2	shop	Fall jackets, four colors, fifty each
+2	shop	Flannel sheets feel so soft
+2	shop	Forty dollars for a phone case? Fine
+2	help	Find a fan for the front room?
+2	help	Follow the path past the fountain
+2	help	Front gate’s frozen shut, any ideas?
+2	doctor	Feeling foggy after the flu shot
+2	doctor	Follow up for the foot in four weeks
+2	doctor	Fasting labs on Friday, first thing
+2	doctor	Fluids, rest, and fever reducer, that’s it
+2	home	Frozen pizza for dinner? Fine by me
+2	home	Feed the fish before the family arrives
+2	home	Fresh flowers on the front table
+2	home	Fireplace needs firewood for the weekend
+2	out	Frisbee in the field on Friday?
+2	out	Fall foliage drive, first week of October
+2	out	Family trip to Florida in February
+2	out	Food festival downtown, free admission
+3	order	Fish tacos for me, and could my friend get the falafel with extra feta?
+3	order	French toast with fresh fruit, and a flat white for here, please
+3	order	Fried chicken for four, with fries and a few extra napkins on the side
+3	order	Fresh lemonade for the table, and four waters, the kids are thirsty
+3	order	For here, please, and could I get a fork and a few extra napkins?
+3	order	Fudge sundae for dessert, four spoons, we’re sharing with the family
+3	order	Fish and chips, but could you make the fries extra crispy for my father?
+3	order	Frozen yogurt with fudge on top, and a fruit cup for my friend
+3	order	Five coffees for the front office, and a few of those fresh muffins
+3	order	Feta and fig flatbread sounds fantastic, can we get one for the table first?
+3	order	Fries on the side, and could you swap the fried egg for fruit?
+3	order	Philly cheesesteak, fries, and a fountain drink, that’s it for me, thanks
+3	order	Four fish tacos to go, and could you throw in a few forks?
+3	order	Fettuccine for Fiona, the filet for Phil, and the fish for me
+3	order	Focaccia first, please, we’re famished, and we’ll order the rest after
+3	order	Fried calamari to start, then four orders of the fish special
+3	order	Fresh fruit bowl and a frittata, and could I get the coffee first?
+3	phone	Phone’s breaking up, so I’ll find a better spot and call you back in five
+3	phone	Found your number on the flyer for the fall festival, is it still on?
+3	phone	Fine, thanks, and how’s the family? I heard Felix finished his first year
+3	phone	Free tomorrow for a phone call? I’ve got a few things to figure out first
+3	phone	Friday works for me, but could we make it after five? I’m fully booked before
+3	phone	Forward me the file when you get a minute, and I’ll fill out the form
+3	phone	Follow up with Fiona on Friday, she said she’d have the final figures by then
+3	phone	Funny story, Felix phoned me first, so I figured you’d already heard
+3	phone	Fax it over to the front desk, and they’ll forward it to my office
+3	phone	Fill me in when you’re free, I feel like I’ve fallen behind on everything
+3	phone	Fiona speaking, how can I help you? Is this about the form you faxed?
+3	phone	Felix here, following up on the forms I sent over last Friday afternoon
+3	phone	Feel free to call anytime after four, my phone will be on the whole evening
+3	meet	Fun meeting you, Felipe, Fatima’s told me so much about you and your family
+3	meet	First time here? Feel free to look around, the food’s in the far room
+3	meet	Frank, this is Phoebe, my friend from college, she’s a fantastic photographer
+3	meet	Folks, this is my fiance, Finn, he finally made it to one of these
+3	meet	Fiona and I met at the fall festival four years ago, can you believe it?
+3	meet	Fumiko, feel free to join us for food after, a few of us are going
+3	meet	Farid’s always the first one here, he likes to find the best seats
+3	meet	Freya, you look fantastic, how’ve you been? It feels like forever
+3	meet	Family friends from Philly, we’ve been friends for fifteen years at least
+3	meet	Farah, this is Felix, he’s the friend from football I was telling you about
+3	meet	Femi’s from Fresno, but he’s lived here for five years, he knows every food spot
+3	work	File’s attached, so feel free to forward it to finance before Friday
+3	work	Final draft is due Friday at five, so let’s find time for feedback first
+3	work	Forecast for the fall looks fine, but the figures for February feel off
+3	work	Funding came through for phase four, so we can finally get started
+3	work	Focus group feedback was fantastic, they loved the first four features
+3	work	Fresh eyes on this file would help, could you find a few minutes Friday?
+3	work	First thing tomorrow, I’ll finish the forecast and forward it to Fiona
+3	work	Free at four for a quick follow up? It shouldn’t take more than fifteen minutes
+3	work	Fair point, let’s flag it for Felix and figure it out at the Friday meeting
+3	work	Folder’s shared, so find the final version and fill in the missing figures
+3	work	Fully booked on Friday, sorry, Fiona, could we find a time the following week?
+3	work	Fridays off for the summer, finally, so plan your four day weeks around it
+3	work	Felix is filling in for Fran this week, so forward anything urgent to him
+3	work	Finance wants the files by Friday, so let’s finish the forms first thing
+3	shop	Fitting room? I found a few things, but I’m not sure the first one fits
+3	shop	Free shipping on orders over fifty, so I’ll find a few more things first
+3	shop	Furniture’s on the fourth floor, follow the signs from the front escalator
+3	shop	Fridge filter for a French door fridge, do you have one in the front?
+3	shop	Fresh flowers for my father, he’s turning fifty on Friday, something festive
+3	shop	Fifty percent off the fall stuff, so I’m finally getting that fleece jacket
+3	shop	Frame for this family photo, a five by seven, in a fairly simple finish
+3	shop	Fragrance free soap and a few face towels, and that’s it for today
+3	shop	Found a phone case I like, but does it fit the newer phones?
+3	shop	Final sale on the floor lamps, so no refunds, but the price is fantastic
+3	help	Found your wallet by the front door, I figured you’d want it back fast
+3	help	Follow me, the front entrance is this way, past the fountain on the left
+3	help	Fence is down in the far corner, and the dog keeps finding his way out
+3	help	Flashlight, anyone? The fuse box is in the front closet and it’s pitch black
+3	help	Phone’s lost somewhere in the field, could you call it so I can find it?
+3	help	Find Felix for me, he’s got the forms and I need them filled out first
+3	help	Feel free to ask if you get lost, the floors all look the same here
+3	doctor	Fever since Friday, and I’ve been feeling kind of foggy for a few days now
+3	doctor	Flu shot for the fall, and could I get the forms for my physical too?
+3	doctor	Feeling better, the fever finally broke on Friday, but I’m still fairly tired
+3	doctor	Foot hurts when I flex it, especially first thing in the morning
+3	doctor	Fasting since four o’clock, is that fine for the blood test first thing tomorrow?
+3	doctor	Follow up visit in four weeks, and the front desk will phone to confirm
+3	doctor	Physical forms for football, please, he starts practice the first week of fall
+3	doctor	Five milligrams, first thing in the morning, with food, for the first few weeks
+3	doctor	Fatigue for a few weeks now, and I feel foggy by four every afternoon
+3	home	Fold the laundry before Phil gets home, and feed the fish while you’re at it
+3	home	Fridge is empty, so should we order food or find something in the freezer?
+3	home	Fireplace is on, so come feel how warm it is in the front room
+3	home	Furnace is making a funny noise again, could you phone the furnace guy Friday?
+3	home	Family dinner on Friday at five, so find the folding chairs from the front closet
+3	home	Food’s ready, come get it while it’s hot, and bring a few forks
+3	home	Find the remote for me? I think it fell behind the futon again
+3	home	Faucet’s been dripping for four nights, I finally called someone for Friday
+3	home	Feed the cat first, then find your shoes, we’re leaving in five minutes
+3	home	Fresh coffee’s on, feel free to grab a cup before the family gets up
+3	home	Front porch light keeps flickering, could you find a fresh bulb for it?
+3	out	Friday night, are you free for food? I found a fantastic place on Fourth Street
+3	out	Fall festival is the first weekend of October, and the fireworks are on Friday
+3	out	Farm stand finally has fresh peaches, so let’s go first thing Saturday
+3	out	Football Sunday at Frank’s, he’s got four TVs and a fridge full of food
+3	out	Flight’s delayed five hours, fantastic, I’ll find some food and a free outlet
+3	out	Forest hike first, then food after, there’s a fun little spot by the falls
+3	out	Florida in February, I’m so ready to feel the sun for a few days
+3	out	Front row seats for the football game, Felix found them for a fair price
+3	out	Fancy dinner for Fiona’s fortieth, so find something nice to wear Friday
+3	out	Food trucks are on Fourth Street every Friday, and the falafel is fantastic
+3	out	Fishing trip with my father in the fall, first one in four years
+3	order	For sure, I’ll have the fish, and my friend will have the fried chicken
+3	order	Feta on the side, please, and could I get fresh pepper on the fries?
+3	order	Fresh squeezed juice for four, and a few of those fruit cups for the kids
+3	order	Fondue for the table first, then we’ll figure out the rest of the food
+3	order	Flan for dessert, and could you bring four forks? We’re all sharing
+3	order	Fried rice with extra vegetables, and four spring rolls for the family
+3	order	Falafel plate for me, and the fish of the day for my father
+3	phone	Phoebe’s phone is off, so could you forward this to her first thing Friday?
+3	phone	Fran, it’s Felix, I found the flight info, call me when you’re free
+3	phone	Fourth time I’ve phoned the front desk, and nobody’s following up
+3	phone	Forgot to phone you back on Friday, sorry, I fell asleep early
+3	phone	Five minutes, I’m finishing a call, then I’m free for the rest of the afternoon
+3	phone	Fiona forwarded me your number, she figured we should finally talk
+3	phone	Funny, I found your voicemail from February, I never phoned you back
+3	meet	Fred’s my father in law, and he’s fun once you get to him
+3	meet	Fatima’s family is from France, and they’re visiting for a few weeks
+3	meet	Felipe, have you met Fran? She’s a florist, she did the flowers for the party
+3	meet	Few friends of ours are heading for food after this, feel free to come
+3	meet	Farah and I go back to fourth grade, she’s my oldest friend
+3	meet	Phyllis, it’s fantastic to finally meet you, Phil talks about you all the time
+3	meet	Faith found us a table in the far corner, follow me over
+3	work	Fill out the form and file it in the folder, then flag me
+3	work	Five o’clock Friday is fine, but find a room, the fourth floor is full
+3	work	Finance flagged a few figures in the forecast, can you follow up with them?
+3	work	Final round of feedback is Friday, so finish your notes by Thursday afternoon
+3	work	Freelancer sent the final photos, and they look fantastic, forward them to Fiona
+3	work	Fundraiser is four weeks from Friday, so let’s figure out the flyers first
+3	work	Front office phones are down, so field any calls from the floor for now
+3	work	Feature list is final, so let’s focus on the first four for the fall
+3	work	Fran’s out Friday, so Felix will cover the follow up calls for her
+3	shop	For a gift, could you wrap it in something fancy? It’s for my friend Fiona
+3	shop	Flannel shirts are four for fifty, so I’ll find a few for my father
+3	shop	Free returns for thirty days? Fine, I’ll take the four pack of filters
+3	shop	Furniture delivery is four to five weeks, so I’d like to order it Friday
+3	shop	Fleece blankets feel so soft, can I find these in a full size?
+3	shop	Fall boots are fifty percent off, so I finally found a pair that fits
+3	shop	Forty dollars for a phone case feels like a lot, any cheaper ones?
+3	help	Favor to ask, are you free Friday? I’m moving furniture and need a few hands
+3	help	Flat tire on the freeway, could you follow me to the next exit, please?
+3	help	Forgot my keys, can I use your phone for a few minutes to call Fran?
+3	help	Five bags won’t fit in front, could you fold the back seat for me?
+3	help	Fridge door’s stuck again, could you find a flathead screwdriver in the front drawer?
+3	help	Found a phone in the fitting room, could you take it to the front desk?
+3	help	Follow the fence to the far gate, the field entrance is on the left
+3	doctor	Fluids and rest for a few days, and follow up if the fever’s back
+3	doctor	Flu went through the family, and now I feel it in my throat and face
+3	doctor	Foot’s been swollen since the fall on Friday, could someone have a look?
+3	doctor	Fever comes and goes, mostly in the afternoon, for four or five days now
+3	doctor	Front desk said I could fill out the forms here, is that fine?
+3	doctor	Follow up appointment is in February, could I get the first available Friday?
+3	doctor	Finger feels stiff in the morning, but it’s fine by the afternoon
+3	home	Family’s coming Friday, so find the folding chairs and fresh towels for the guest room
+3	home	Fresh sheets are folded in the front closet, feel free to grab a pair
+3	home	Fan in the front room is making a funny noise, can you find out why?
+3	home	Fireplace needs firewood before Friday, could you pick some up from the farm stand?
+3	home	Furniture’s finally in the front room, so it feels like a real home
+3	home	Frozen pizza for dinner tonight? Fine, but find a few vegetables to go with it
+3	out	Farmers market on Friday has fresh flowers and the best fudge I’ve found
+3	out	Film festival is the first weekend of February, so let’s find a few films
+3	out	Fourth of July fireworks are by the fountain, find a spot before five
+3	out	Few friends are coming over for the fire pit Friday, feel free to come
+3	out	Fancy place, fair prices, and fantastic food, I’d go again in a heartbeat
+3	out	Flight to Florida is finally booked, so we fly out first thing Friday
+3	out	Frisbee in the field after work Friday? Felix found a free spot near the fountain
+4	order	Fish tacos for me, please, and the falafel wrap for my friend. Could we get a side of fries to share? And four waters, we’re fine without ice.
+4	order	For here, please. I’ll have the French toast with fresh fruit and a flat white. My father wants the fried eggs, but could he get them over easy?
+4	order	Four of us tonight, and we’re famished. Could we start with the fried calamari? Then the fish of the day for two, and the filet for Phil.
+4	order	Feta and fig flatbread for the table, please. And a fresh lemonade for me. Fiona will order when she gets here, she’s finding parking.
+4	phone	Phone’s breaking up, sorry. I’m in the car on the freeway. Could I phone you back in fifteen minutes? I’ll find a quiet spot first.
+4	phone	Found your number on the flyer for the fall festival. Are you still looking for folks to help? I’m free most Fridays, and my family can come too.
+4	phone	Felix here, following up on the forms from Friday. Did they come through on the fax? If not, I can forward them by email this afternoon.
+4	phone	Fiona, it’s Fran. I found the flight info for February. Call me when you’re free, I’d like to finalize it before the fares go up.
+4	phone	Five o’clock on Friday works for me. If something comes up, feel free to phone. I’ll have the final figures by then, so we can finish it.
+4	meet	Fun meeting you, Felipe. Fatima’s told me so much about your family. Feel free to come by the shop any time, the first coffee’s on me.
+4	meet	Frank, this is Phoebe, my friend from college. She’s a photographer, a fantastic one. Phoebe, Frank’s the one who found us this place.
+4	meet	First time here? Feel free to look around. The food’s in the far room, and the folks by the fireplace are all friends of Fred.
+4	meet	Folks, this is my fiance, Finn. He finally made it to one of these. Finn, this is Farah, Faith, and Femi, my favorite people from work.
+4	meet	Freya, you look fantastic. How’ve you been? It feels like forever. Are you still in Phoenix, or did you finally move back?
+4	work	File’s attached. Feel free to forward it to finance, but flag the figures on page four first. I think the forecast for February is off.
+4	work	Final draft is due Friday at five. Could we find time Thursday for feedback? I’d like fresh eyes on the first few pages before it goes out.
+4	work	Funding finally came through for phase four. So we can start the field work in the fall. Fiona, can you find a few dates that fit?
+4	work	Focus group feedback was fantastic. They loved the first four features. A few folks found the forms confusing, so let’s fold that into the next round.
+4	work	Fran’s out Friday, so Felix is filling in. Forward anything urgent to him. He’ll follow up with the front office on the furniture order.
+4	shop	Fitting room, please. I found a few things. The flannel shirt feels a little tight, so could you find me the same one in a larger size?
+4	shop	For a gift, please. It’s for my father, he’s turning fifty on Friday. Could you wrap it in something fancy? He’s fussy about these things.
+4	shop	Free shipping on orders over fifty? Fine, I’ll find a few more things. Fleece blankets, a phone charger, and maybe a frame for the family photo.
+4	shop	Furniture delivery takes four to five weeks. If I order Friday, could it come before the first of the month? We’ve got family flying in.
+4	help	Favor to ask. Are you free Friday afternoon? I’m moving a few pieces of furniture, and I could really use a hand. I’ll feed you after.
+4	help	Flat tire on the freeway, and my phone’s at five percent. Could you follow me to the next exit? I think there’s a service station off Fourth.
+4	help	Found your wallet by the front door. I figured you’d want it back fast. I’m at the front desk, feel free to come find me.
+4	help	Forgot my keys inside, and Fran’s not home until five. Can I use your phone for a few minutes? I’d like to phone the landlord first.
+4	help	Fence is down in the far corner again. The dog keeps finding his way into the field. Could you help me prop it up for now?
+4	doctor	Fever since Friday, and I’ve been feeling foggy for a few days. Fluids help a little. Should I come in, or follow up by phone first?
+4	doctor	Foot hurts when I flex it, mostly first thing in the morning. It feels fine by the afternoon. Could it be from the fall I had in February?
+4	doctor	Follow up visit in four weeks. The front desk will phone to confirm. If the fever comes back before then, feel free to call the office.
+4	doctor	Five milligrams, first thing in the morning, with food. For the first few weeks you might feel a little tired. That fades fairly fast.
+4	doctor	First visit here, so I filled out the forms in front. Is it fine if my father comes in with me? He’s familiar with my history.
+4	home	Fold the laundry before Phil gets home, please. And feed the fish. Fridge is fairly empty, so we might order food for dinner on Friday.
+4	home	Family dinner on Friday at five. Could you find the folding chairs in the front closet? We’ll have four more folks than usual.
+4	home	Furnace is making that funny noise again. I phoned the guy, and he can come Friday. Feel free to keep the fireplace going until then.
+4	home	Fresh coffee’s on. Feel free to grab a cup before the family gets up. Fiona left some fruit and fresh bagels on the front counter.
+4	home	Fireplace needs firewood before the weekend. Could you pick some up from the farm stand? Fred says they’ve got a fair price for a full cord.
+4	out	Friday night, are you free for food? I found a fantastic place on Fourth Street. Fish tacos, fresh salsa, and the prices are fair.
+4	out	Fall festival is the first weekend of October. Fireworks are on Friday, so let’s find a spot by the fountain early. Bring a few folding chairs.
+4	out	Flight’s delayed five hours. Fantastic. I’ll find some food and a free outlet. Feel free to go ahead to dinner without me.
+4	out	Football Sunday at Frank’s. He’s got four TVs and a fridge full of food. Feel free to bring friends, there’s room for a few more folks.
+4	out	Florida in February was fantastic. We spent four days on the beach and found a fish shack that fried everything fresh. Five stars, honestly.
+4	out	Farmers market on Friday has the best fresh flowers. Fiona and I go first thing, before the crowds. Feel free to join us, we get coffee after.

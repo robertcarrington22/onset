@@ -1,0 +1,2100 @@
+0	order	Ice
+0	order	Iced
+0	out	Icy
+0	shop	Icing
+0	out	Iceberg
+0	work	Idea
+0	work	Ideas
+0	work	Ideal
+0	help	Identify
+0	home	Idle
+0	meet	Ignore
+0	work	Image
+0	meet	Imagine
+0	work	Impact
+0	work	Import
+0	work	Important
+0	meet	Impossible
+0	meet	Impress
+0	meet	Impressive
+0	work	Improve
+0	shop	Inch
+0	shop	Inches
+0	order	Include
+0	work	Income
+0	work	Increase
+0	meet	Indeed
+0	work	Index
+0	out	India
+0	out	Indiana
+0	out	Indoor
+0	home	Indoors
+0	work	Industry
+0	help	Info
+0	help	Inform
+0	help	Information
+0	shop	Ingredient
+0	shop	Ingredients
+0	home	Inside
+0	meet	Insist
+0	work	Inspect
+0	work	Inspector
+0	home	Install
+0	order	Instant
+0	order	Instead
+0	work	Instructor
+0	doctor	Insurance
+0	work	Intend
+0	meet	Interest
+0	meet	Interesting
+0	home	Internet
+0	work	Intern
+0	work	Interview
+0	out	Into
+0	meet	Invite
+0	meet	Invitation
+0	work	Invoice
+0	work	Invest
+0	work	Investor
+0	home	Iron
+0	home	Ironing
+0	out	Island
+0	help	Issue
+0	help	Issues
+0	meet	It
+0	shop	Item
+0	shop	Items
+0	home	Itself
+0	shop	Ivory
+0	meet	Ian
+0	meet	Ida
+0	out	Idaho
+0	out	Illinois
+0	meet	Imani
+0	meet	Ingrid
+0	meet	Iris
+0	meet	Irene
+0	meet	Isaac
+0	meet	Isabel
+0	meet	Ivan
+0	meet	Ivy
+0	meet	Ira
+0	out	Iowa
+0	out	Ireland
+0	out	Irish
+0	out	Italy
+0	order	Italian
+0	out	Ithaca
+0	out	Irvine
+0	meet	I
+0	meet	I’m
+0	meet	I’d
+0	meet	I’ll
+0	meet	I’ve
+0	meet	If
+0	home	In
+0	meet	Is
+0	meet	Isn’t
+0	meet	It’s
+0	home	Its
+0	work	Ink
+0	work	Inbox
+0	work	Insert
+0	meet	Intro
+0	doctor	Itch
+0	doctor	Itchy
+0	out	Itinerary
+0	out	Igloo
+0	out	Iguana
+0	meet	Imitate
+0	out	Improv
+0	shop	Impulse
+0	work	Incident
+0	phone	Incoming
+0	out	Indie
+0	work	Individual
+0	shop	Indigo
+0	doctor	Infant
+0	work	Infinite
+0	work	Influence
+0	work	Initial
+0	work	Initials
+0	out	Inn
+0	home	Inner
+0	work	Input
+0	phone	Inquiry
+0	home	Insect
+0	work	Insight
+0	work	Inspire
+0	work	Instinct
+0	home	Instrument
+0	out	Intense
+0	work	Internal
+0	meet	Interrupt
+0	out	Intersection
+0	work	Invent
+0	work	Invention
+0	out	Invisible
+0	work	Irregular
+0	work	Itemize
+0	home	Icebox
+0	out	Iceland
+0	meet	Ike
+0	meet	Inez
+0	meet	Ilana
+0	meet	Ilya
+0	meet	Indira
+0	meet	Ignacio
+0	meet	Ismael
+0	meet	Imogen
+0	meet	Inga
+0	work	Illustrator
+0	help	Interpreter
+0	home	Installer
+0	work	Inventory
+0	home	Ignition
+0	work	Illustrate
+0	work	Immediately
+0	meet	Impatient
+0	shop	Imperfect
+0	work	Impression
+0	work	Improvement
+0	phone	Inbound
+0	out	Incline
+0	work	Incomplete
+0	help	Inconvenient
+0	meet	Incredible
+0	work	Independent
+0	shop	Inexpensive
+0	shop	Inflatable
+0	meet	Informal
+0	work	Initiative
+0	out	Innings
+0	shop	Insole
+0	help	Instructions
+0	home	Interior
+0	out	Intermission
+0	out	Interstate
+0	order	Intake
+0	meet	Ironic
+0	out	Istanbul
+0	shop	Itemized
+0	doctor	Immune
+0	doctor	Inhaler
+0	doctor	Injection
+0	doctor	Iodine
+0	doctor	Itching
+0	doctor	Insured
+0	doctor	Infection
+1	meet	I’m in
+1	meet	I’m good
+1	phone	I’m here
+1	work	I’m on it
+1	work	I’m almost done
+1	phone	I’m outside
+1	phone	I’m inside
+1	shop	I’m sold
+1	order	I’m all set
+1	shop	I’m next
+1	order	I’m in line
+1	work	I’m interested
+1	meet	I’m curious
+1	home	I’m starving
+1	phone	I’m leaving now
+1	phone	I’m coming
+1	phone	I’m running late
+1	phone	I’m at home
+1	home	I’m upstairs
+1	phone	I’m parked outside
+1	order	I’m finished
+1	work	I’m off today
+1	work	I’m free Friday
+1	help	I’m not sure
+1	meet	I’m with Ian
+1	meet	I’m with Isabel
+1	meet	I’d love that
+1	meet	I’d like that
+1	meet	I’d say yes
+1	order	I’d pass
+1	out	I’d skip it
+1	meet	I’d rather not
+1	help	I’d wait
+1	work	I’d ask Ivan
+1	order	I’d try it
+1	shop	I’ll take it
+1	order	I’ll take two
+1	work	I’ll check
+1	meet	I’ll be there
+1	phone	I’ll call back
+1	work	I’ll ask Iris
+1	order	I’ll pass
+1	doctor	I’ll wait inside
+1	work	I’ll send it
+1	shop	I’ll grab it
+1	meet	I’ll see
+1	phone	I’ll text you
+1	home	I’ll bring ice
+1	work	I’ll be in
+1	work	I’ve got it
+1	out	I’ve seen it
+1	out	I’ve been there
+1	meet	I’ve heard
+1	work	I’ve finished
+1	meet	I agree
+1	meet	I think so
+1	meet	I guess so
+1	meet	I hope so
+1	meet	I doubt it
+1	home	I forgot it
+1	doctor	I can wait
+1	order	I insist
+1	meet	I’m impressed
+1	shop	I like it
+1	shop	I love it
+1	out	I won
+1	work	I got it
+1	out	I missed it
+1	meet	I mean it
+1	out	I’m ready
+1	work	I’m in charge
+1	phone	I’m in Iowa
+1	meet	I’m sorry
+1	order	Is it ready?
+1	shop	Is it open?
+1	shop	Is it free?
+1	out	Is it far?
+1	out	Is it busy?
+1	out	Is it raining?
+1	order	Is it spicy?
+1	help	Is it here?
+1	phone	Is it Ian?
+1	order	Is that it?
+1	meet	Is that Isaac?
+1	work	Is Ivy in?
+1	phone	Is Iris home?
+1	shop	Is this it?
+1	order	Is lunch included?
+1	shop	Is tax included?
+1	out	Is it inside?
+1	work	Is it important?
+1	work	Is he in?
+1	phone	Is she in?
+1	work	Is everyone in?
+1	order	Is it Italian?
+1	out	Isn’t it great?
+1	out	Isn’t it late?
+1	shop	Isn’t it closed?
+1	meet	Isn’t that Ivan?
+1	phone	It’s me
+1	meet	It’s fine
+1	help	It’s here
+1	work	It’s in
+1	shop	It’s open
+1	order	It’s ready
+1	order	It’s my treat
+1	out	It’s my turn
+1	order	It’s on me
+1	phone	It’s Isaac
+1	phone	It’s Irene here
+1	home	It’s inside
+1	shop	It’s too much
+1	out	It’s freezing
+1	out	It’s icy out
+1	phone	It’s Ivy calling
+1	work	It’s important
+1	meet	It’s interesting
+1	shop	It’s a deal
+1	meet	It’s a date
+1	help	It’s broken
+1	out	It’s raining
+1	work	It’s done
+1	help	It works
+1	meet	It depends
+1	help	It helps
+1	meet	It happens
+1	work	It counts
+1	home	It’s late
+1	out	It’s early
+1	out	It was great
+1	shop	It looks good
+1	shop	It fits
+1	doctor	It’s itchy
+1	phone	It’s in Ithaca
+1	out	It’s in Idaho
+1	work	It might work
+1	phone	In a minute
+1	phone	In a second
+1	work	In an hour
+1	shop	In the back
+1	home	In the kitchen
+1	work	In my inbox
+1	out	In the front
+1	out	In my car
+1	out	In Indiana
+1	out	In Italy
+1	meet	In the lobby
+1	work	In person
+1	phone	In ten minutes
+1	order	In or out?
+1	order	Inside or out?
+1	order	Inside please
+1	out	Indoors please
+1	order	Inside is fine
+1	help	If possible
+1	help	If it helps
+1	help	If you can
+1	out	If it’s open
+1	work	If it works
+1	work	If Ian’s free
+1	work	If not, tomorrow
+1	shop	If it fits
+1	out	If it rains
+1	doctor	If needed
+1	order	Ice please
+1	order	Iced tea please
+1	order	Iced coffee please
+1	order	Iced latte please
+1	order	Ice water please
+1	order	Ice cream please
+1	order	Ice cream sandwich
+1	order	Italian sub
+1	order	Italian dressing please
+1	shop	Italian bread
+1	order	Italian roast
+1	work	Interesting idea
+1	shop	Interesting choice
+1	work	Important stuff
+1	home	Invite Ian
+1	home	Invite Ivy too
+1	work	Ivan’s here
+1	phone	Ivy’s running late
+1	meet	Iris said yes
+1	phone	Isaac called
+1	work	Irene’s in
+1	work	Imani’s on it
+1	work	Ingrid’s away
+1	meet	Ian, hi
+1	phone	Ian’s in Iowa
+1	help	Info please
+1	doctor	Insurance card
+1	work	Invoice attached
+1	work	Inbox is full
+1	work	Ink’s out
+1	home	Iron’s hot
+1	order	Instant coffee
+1	order	Instead of fries
+1	order	Instead, rice
+1	out	Itinerary attached
+1	work	Interview went well
+1	work	Intern starts Monday
+1	shop	In stock?
+1	doctor	Insurance first
+1	doctor	In pain
+1	doctor	It itches
+1	doctor	It’s improving
+1	doctor	I’m insured
+1	doctor	In the morning
+1	doctor	Is it infected?
+1	doctor	Is Ingrid in?
+1	doctor	Is it ibuprofen?
+1	doctor	I’m itching
+1	doctor	In my knee
+1	doctor	It’s inflamed
+1	doctor	Inhaler refill please
+1	doctor	Is it serious?
+1	doctor	I feel fine
+1	doctor	It’s my insurance
+2	phone	I’m on my way
+2	phone	I’m in a meeting right now
+2	phone	I’m in the car, can I call back?
+2	meet	I’m in the lobby by the elevators
+2	shop	I’d go with it in blue
+2	order	I’ll have the soup, it’s cold out
+2	order	I’ll have the iced tea, no lemon
+2	order	I’d like a large iced coffee
+2	order	Is it possible to get it to go?
+2	order	Is the soup any good today?
+2	order	Is there ice in that?
+2	order	It comes with fries, is that right?
+2	order	It’s for here, not to go
+2	order	Instead of fries, can I get a salad?
+2	order	If it’s no trouble, extra ice
+2	order	Iced tea for me, if you have it
+2	order	I think I’ll try the Italian sub
+2	order	I didn’t order this, I’m afraid
+2	order	Is it too late for breakfast?
+2	order	Inside, if there’s a table
+2	order	Is it okay if we sit inside?
+2	order	It looks amazing, I’ll take one
+2	order	I wanted it without onions
+2	order	Is it gluten free, by any chance?
+2	order	I’ll start with the iced latte
+2	order	I could go for some ice cream
+2	order	Is the Italian one spicy?
+2	order	It was delicious, thank you
+2	order	I was in line before him
+2	order	Isn’t this the decaf one?
+2	order	I’d love it in a bigger cup
+2	order	I’m ordering for Ivan too
+2	order	It’s two coffees and a bagel
+2	order	If it’s hot, put it in a sleeve
+2	order	I’m in the mood for pizza
+2	order	Ian wants the same thing, I think
+2	order	Ice cream for the kids, please
+2	order	Italian bread instead of the roll
+2	order	I’m all set, thanks so much
+2	phone	Is this a good time to talk?
+2	phone	Is Isaac there, by any chance?
+2	phone	It’s Irene from the front office
+2	phone	I’m calling about an invoice
+2	phone	I’d like to make an appointment
+2	phone	If he’s busy, I’ll call later
+2	phone	I’ll be in around ten
+2	phone	It went to voicemail twice
+2	phone	I missed your call, is it important?
+2	phone	I’m in Indiana until Thursday
+2	phone	Ivy, it’s me, call me back
+2	phone	I’ll text you the address in a minute
+2	phone	Is it the right number for Ian?
+2	phone	It keeps cutting out, I can’t hear you
+2	phone	I’m returning a call from Imani
+2	phone	If it’s easier, I can email instead
+2	phone	I think I have the wrong number
+2	phone	Isn’t the office closed today?
+2	phone	I’m on hold, it’s been ages
+2	phone	In about an hour would be perfect
+2	phone	It’s about the order I placed
+2	phone	I’d like to speak to Ingrid, please
+2	phone	I’ll hold, it’s no problem
+2	phone	Is there an extension for billing?
+2	phone	It’s Ian, I’m outside your building
+2	phone	I got your message this morning
+2	phone	I’m in the area if you’re free
+2	phone	I’ll call you when I land
+2	phone	Is it all right if I call tomorrow?
+2	phone	It rang once and then hung up
+2	phone	I wanted to check in on the order
+2	phone	I’m free in an hour, if that works
+2	phone	Is Iris around, or is she out?
+2	phone	It sounds like you’re in a tunnel
+2	meet	I’m Ian, I think we met in Ithaca
+2	meet	It’s nice to finally meet you
+2	meet	I’m Isabel, I work with Ivan
+2	meet	Is this your first time here?
+2	meet	I like your jacket, is it new?
+2	meet	It’s been forever, how are you?
+2	meet	I’m from Iowa, originally
+2	meet	I heard you moved to Illinois
+2	meet	Isn’t that the guy from the gym?
+2	meet	I’d love to hear about it sometime
+2	meet	If you’re free later, let’s get coffee
+2	meet	In the meantime, here’s my number
+2	meet	I’m Irene, Imani’s sister
+2	meet	Is everyone here from the office?
+2	meet	It feels like a small world
+2	meet	I didn’t catch your name, I’m sorry
+2	meet	Is Ian coming tonight or not?
+2	meet	I’m so glad you invited me
+2	meet	It was great running into you
+2	meet	I think I’ve seen you around
+2	meet	Ira, this is my friend Ingrid
+2	meet	I’ve heard so much about you
+2	meet	It’s my first week in the city
+2	meet	Isaac says you’re into hiking
+2	meet	I’d like you to meet Ivy
+2	meet	If you ever need anything, ask
+2	meet	It’s funny, I was thinking that too
+2	meet	I’m in town until Sunday
+2	meet	Is it always this busy in here?
+2	work	I’m almost done with the invoice
+2	work	I’ll send it over in an hour
+2	work	It’s in the shared folder now
+2	work	Is the meeting still at two?
+2	work	I’d push it to Friday, if we can
+2	work	It isn’t ready yet, give me a day
+2	work	If it helps, I can take the call
+2	work	In the meantime, I’ll update the sheet
+2	work	I’ve added it to the agenda
+2	work	Is anyone using this room?
+2	work	It looks like the link is broken
+2	work	I’m out Thursday, Ivan is covering
+2	work	Imani has the latest version
+2	work	I’ll look into it this afternoon
+2	work	Is this the final draft?
+2	work	It needs one more pass, I think
+2	work	I’m interviewing a candidate at three
+2	work	Isn’t the deadline next Monday?
+2	work	I’ve invited Iris to the call
+2	work	It’s an important client, let’s prep
+2	work	If Ian signs off, we’re good
+2	work	I’ll put it in writing
+2	work	Ingrid is in charge of that now
+2	work	Is it worth a quick meeting?
+2	work	I sent the invoice yesterday
+2	work	Interns start the second week of June
+2	work	Is my login still active?
+2	work	It crashed again, I lost my changes
+2	work	I’d love a second pair of eyes
+2	work	In my opinion, it’s ready to go
+2	work	I’m in back to back meetings
+2	work	Inventory is due by Friday
+2	work	I’ll need it in writing first
+2	work	Is the printer out of ink again?
+2	work	It’s on my list for today
+2	work	I’m taking the morning off
+2	work	Isaac is out sick today
+2	work	It went better than I expected
+2	work	If not today, then tomorrow morning
+2	work	I’m covering for Irene this week
+2	work	Is it all right if I leave early?
+2	work	I can’t open the attachment
+2	work	It’s the third time this week
+2	work	I’ll ask Ivy, she’d know
+2	work	Ideas are welcome, big or small
+2	work	Interesting point, let me think on it
+2	work	It’s not my call, ask Ingrid
+2	work	Is there coffee in the break room?
+2	work	It might be easier in person
+2	work	I’ve been here since seven
+2	work	In case you missed it, it moved
+2	work	I’ll update the numbers tonight
+2	work	Is it the client in Ohio?
+2	work	I’d rather keep it simple
+2	work	It isn’t my area, I’m afraid
+2	shop	Is this the only size you have?
+2	shop	I’m looking for an iron
+2	shop	Is it on sale this week?
+2	shop	It doesn’t fit, can I swap it?
+2	shop	I’d like to return this, please
+2	shop	I’ll pay with a card
+2	shop	Is there a fitting room?
+2	shop	It’s a gift, could you wrap it?
+2	shop	I’m only looking, thanks
+2	shop	Is the receipt in the bag?
+2	shop	It rang up at the wrong price
+2	shop	In the back, do you have more?
+2	shop	I need it by Saturday
+2	shop	Is this one in stock online?
+2	shop	It says two for one on the sign
+2	shop	I’d like the bigger one, please
+2	shop	If it breaks, can I bring it in?
+2	shop	Isn’t this cheaper at the other store?
+2	shop	I think it’s missing a piece
+2	shop	Items over there are half off
+2	shop	Is there an aisle for spices?
+2	shop	I can’t find the ice trays
+2	shop	It comes in ivory or gray
+2	shop	I’ve been looking everywhere for this
+2	shop	Is it okay to pay in cash?
+2	shop	It’s a little too pricey for me
+2	shop	I’ll think about it, thank you
+2	shop	In that case, I’ll take two
+2	shop	Instead of a bag, I’ll carry it
+2	help	I can’t find my keys anywhere
+2	help	Is anyone able to give me a hand?
+2	help	It won’t turn on, I’ve tried everything
+2	help	I’m lost, is Main Street this way?
+2	help	If you have a second, I need help
+2	help	Is there an easier way to do this?
+2	help	I think it’s stuck in there
+2	help	It keeps asking for a password
+2	help	I’d be grateful if you could look
+2	help	Is it safe to leave it here?
+2	help	I’ve locked myself out of the car
+2	help	Isn’t there a manager I could ask?
+2	help	Instructions are in the box, I hope
+2	help	I’m trying to find the info desk
+2	help	It got charged twice, I think
+2	help	In which direction is the station?
+2	help	I’ll need a little help with this
+2	help	Is this line for returns?
+2	help	It fell behind the couch somehow
+2	help	If I send a photo, would that help?
+2	help	I wonder if it’s under warranty
+2	help	It isn’t working since the update
+2	help	Is there someone who speaks Italian?
+2	help	I dropped it, and now it’s cracked
+2	help	Ian, can you hold the ladder?
+2	help	Ivy, could you reach the top shelf?
+2	help	I need an extra hand for a minute
+2	help	Is the elevator out of order?
+2	help	It’s heavy, can you lift the other end?
+2	help	I forgot my login again
+2	help	Is it plugged in on your end?
+2	help	I’d ask Isaac, he’s good with this
+2	help	It worked yesterday, I promise
+2	help	I’m not sure which form to fill in
+2	help	Is there a phone I could borrow?
+2	doctor	I’m here for my ten thirty
+2	doctor	It hurts when I lift my arm
+2	doctor	Is the doctor running behind?
+2	doctor	I have a new insurance card
+2	doctor	It started about a week ago
+2	doctor	If there’s a cancellation, call me
+2	doctor	I’d like to refill a prescription
+2	doctor	Is it all right to keep running?
+2	doctor	It’s itchy, mostly at night
+2	doctor	I’m allergic to penicillin
+2	doctor	In my left ear, I think
+2	doctor	Is it something I ate, maybe?
+2	doctor	I’ve been sleeping a lot better
+2	doctor	It feels a little better today
+2	doctor	Insurance should cover it, I hope
+2	doctor	Is there a form I should fill out?
+2	doctor	I’ll need a note for work
+2	doctor	If it gets worse, I’ll come back
+2	doctor	I’m due for a checkup
+2	doctor	Is Doctor Ibrahim in today?
+2	doctor	It’s my first visit here
+2	doctor	I think it’s an ear infection
+2	doctor	In the morning it’s stiff
+2	doctor	I’d rather go in the afternoon
+2	doctor	Is the pharmacy still open?
+2	doctor	It’s swollen right around here
+2	doctor	I’m taking ibuprofen for it
+2	doctor	Ice helped a little, I think
+2	doctor	Is it better to use ice or heat?
+2	doctor	I’ve had this cough for days
+2	doctor	It isn’t urgent, but I’m curious
+2	doctor	Is there a copay for this?
+2	doctor	I’m here to pick up some results
+2	doctor	If possible, a morning appointment
+2	doctor	Is my referral in the system?
+2	home	I’ll be home in an hour
+2	home	Is there anything in the fridge?
+2	home	It’s freezing in here, is the heat on?
+2	home	I’m making pasta, is that okay?
+2	home	If you’re up, can you feed the cat?
+2	home	I left the iron on, I think
+2	home	It’s your turn to take out the trash
+2	home	Is the internet down again?
+2	home	In the drawer by the sink
+2	home	I’d rather stay in tonight
+2	home	It smells amazing in here
+2	home	Ivan’s coming for dinner Friday
+2	home	I’m doing laundry if you need anything
+2	home	Isn’t it a little early for bed?
+2	home	I put it in the closet
+2	home	It needs a new light bulb
+2	home	I’ll take the dog out
+2	home	Is the dishwasher clean or dirty?
+2	home	If it rains, bring the chairs in
+2	home	Ice trays are empty again
+2	home	I think the sink is leaking
+2	home	It’s in the hall closet, top shelf
+2	home	Is anyone using the bathroom?
+2	home	In a minute, I’m on the phone
+2	home	I’ve ordered pizza for tonight
+2	home	Iris, dinner is ready
+2	home	Is it okay if Ian stays over?
+2	home	It’s quiet without the kids
+2	home	I folded the towels, they’re inside
+2	home	Isaac broke the remote again
+2	home	I’ll clean up, you cooked
+2	home	Inside the cabinet, behind the pans
+2	home	I could use a nap
+2	out	Is this seat taken?
+2	out	It’s a beautiful day, isn’t it?
+2	out	I’m thinking of getting ice cream
+2	out	Is the movie at seven or eight?
+2	out	It’s too crowded, let’s go somewhere else
+2	out	I’d love to sit by the window
+2	out	If it’s sunny, let’s go to the park
+2	out	In Italy, dinner starts so late
+2	out	I’ve never been to Idaho
+2	out	Is it far from the hotel?
+2	out	It’s my first time in Ithaca
+2	out	I’m meeting Ivy at the museum
+2	out	Is there parking near the stadium?
+2	out	It took an hour in traffic
+2	out	I’ll meet you inside the theater
+2	out	Isn’t the game on tonight?
+2	out	It’s icy, watch your step
+2	out	I parked on the second level
+2	out	If we leave now, we’ll make it
+2	out	I’m going to Iowa for the weekend
+2	out	Is the beach crowded today?
+2	out	It was such an incredible show
+2	out	Island trips are my favorite
+2	out	I bought tickets for the improv show
+2	out	In the summer we go camping
+2	out	Is the trail open all year?
+2	out	It’s an indoor pool, right?
+2	out	I want to try the new Indian place
+2	out	I’ll grab us a table outside
+2	out	Ingrid knows a great place downtown
+2	out	Ira’s band plays Friday night
+2	out	Is this the line for the ferry?
+2	out	It starts in ten minutes, hurry
+2	out	Instead of driving, let’s take the train
+2	out	Isabel wants to go bowling
+2	out	I hear it’s busy on weekends
+2	out	Interstate traffic is terrible today
+2	out	It’s only a short walk from here
+2	out	I’m up for anything tonight
+2	out	If Ian drives, I’ll pay for gas
+3	order	I’ll have the Italian sub on wheat, with everything but the peppers
+3	order	Is it possible to get the iced latte with oat milk instead?
+3	order	If it isn’t too much trouble, could I get extra ice in that?
+3	order	I think I ordered a medium, but this one looks like a large
+3	order	It’s for a group of six, so can we sit inside by the window?
+3	order	I’d like two iced teas and a basket of fries for the table
+3	order	Is the salmon cooked all the way through, or is it a little rare?
+3	order	In that case I’ll switch to the chicken, if that’s all right
+3	order	I’m ordering ahead for pickup, is it ready in about twenty minutes?
+3	order	It was supposed to come with a side, but I don’t see it here
+3	order	Instead of the soup, could I get the house salad with Italian dressing?
+3	order	I didn’t realize it came with cheese, could I get it without?
+3	order	Is there anything on the menu that isn’t fried, by any chance?
+3	order	I’m going to need a minute, it all looks so good
+3	order	If the kitchen is still open, I’d love a slice of the pie
+3	order	It’s my friend’s birthday, is there any way to put a candle in it?
+3	order	I asked for it iced, but I think they made it hot
+3	order	Isaac will have the burger, and I’ll take the fish tacos
+3	phone	I’m calling about an invoice I received, it looks like it’s been doubled
+3	phone	If it’s easier for you, I can call back in an hour or so
+3	phone	It’s Ivan from the leasing office, I’m returning your call from this morning
+3	phone	I tried the number on the website, but it isn’t going through
+3	phone	Is there any way I could speak to someone in billing today?
+3	phone	I’ll be in a meeting until two, so text me if it’s important
+3	phone	I’m sorry, I think I missed the last part, could you say it again?
+3	phone	In case my phone dies, here’s Ian’s number, he’s with me
+3	phone	I’d like to move my appointment from Tuesday to Thursday if I can
+3	phone	Is this still the best number to reach you in the evenings?
+3	phone	I’ve been on hold for twenty minutes, is anyone in the office?
+3	phone	It was nice talking to you, I’ll send the info in an email
+3	phone	If Iris calls while I’m out, tell her I’ll ring her back tonight
+3	phone	I’m in the parking lot now, which entrance is the right one?
+3	phone	It’s about the internet, it’s been going in and out all week
+3	phone	I wanted to confirm the order, it’s in the name of Imani Brooks
+3	meet	I’m Ingrid, I think we sat next to each other at the wedding
+3	meet	It’s so good to see you, it feels like it’s been years
+3	meet	I’ve heard so much about you from Ivy, it’s nice to finally meet
+3	meet	Is it your first time at one of these, or have you been before?
+3	meet	I moved here from Iowa in the spring, so I’m still learning the city
+3	meet	If you’re ever in Ithaca, I know a great little place for lunch
+3	meet	I didn’t know you and Isaac were friends, how did you two meet?
+3	meet	It’s funny, I was about to introduce myself, but you beat me to it
+3	meet	I’m in the same building as you, I think, on the sixth floor
+3	meet	Isn’t this the third time we’ve run into each other this week?
+3	meet	I’d love to grab coffee sometime if you’re interested in that
+3	meet	In my old job I worked with someone who looks a lot like you
+3	meet	Ian said you might be here, so I wanted to come say hi
+3	meet	It’s Irene, by the way, I don’t think I ever told you my name
+3	meet	I can’t stay long, but I wanted to say it was nice to meet you
+3	meet	Is everyone here a friend of the bride, or is it a mix?
+3	work	I’m almost finished with the invoice, I’ll have it in your inbox by noon
+3	work	It looks like the meeting moved to Thursday, is that still good for you?
+3	work	I’d like to bring Imani into the project, if nobody minds
+3	work	If we push it to Monday, I think we can include the new numbers
+3	work	Is anyone else having trouble with the internet, or is it only me?
+3	work	I’ve attached the latest version, it includes the changes from Ian
+3	work	It isn’t a big issue, but I wanted to flag it before the call
+3	work	In my opinion, the second idea is stronger, but I’m open to it
+3	work	I’m out Friday, so Ivan is in charge if anything comes up
+3	work	I’ll need your input on the budget before it goes to Ingrid
+3	work	Is there an easier way to pull these numbers, or is it all manual?
+3	work	It’s the third time the printer has run out of ink this week
+3	work	I interviewed two people today, and I’d like to bring one in again
+3	work	If it helps, I’m happy to take the first draft off your hands
+3	work	I think it’s important that we get the client’s sign off in writing
+3	work	Isaac is interested in helping, so I’ve added him to the thread
+3	work	It went well, I think, but I’m waiting to hear back from Irene
+3	work	I can’t make it at nine, is there any chance we could do ten?
+3	work	Inventory is a mess right now, so I’ll spend Tuesday on it
+3	work	I’m in the office all week, so stop by if you need anything
+3	work	It’s a small change, but I think it’ll make a big difference
+3	shop	I’m looking for an iron that isn’t too heavy, is there one you’d recommend?
+3	shop	Is it possible to order this in a bigger size and pick it up here?
+3	shop	If I return it within the month, is it a full refund or store credit?
+3	shop	I think it rang up twice, could you check the receipt for me?
+3	shop	I’d like to see the ivory one, the one in the window, please
+3	shop	Is there a discount if I buy the set instead of each item?
+3	shop	It says it’s in stock online, but I can’t find it in the aisle
+3	shop	I’ve been in three stores today, and this is the only one that has it
+3	shop	In the back, do you have any more of these in a medium?
+3	shop	It fits well in the shoulders, but it’s a little long in the arms
+3	shop	I can’t decide, which one would you pick if it were for you?
+3	help	I’m sorry to bother you, but is there an information desk around here?
+3	help	It keeps freezing every time I open it, and I don’t know why
+3	help	I’d really appreciate it if you could give me a hand with this box
+3	help	If I give you the details, could you look into it for me?
+3	help	Is it all right if I leave my bag here while I run inside?
+3	help	I’ve tried turning it off and on, but it isn’t doing anything
+3	help	It might be a silly question, but which way is the train station?
+3	help	I locked my keys in the car, is there anyone I can call?
+3	help	In the instructions it says to press this, but nothing is happening
+3	help	I’m trying to install this shelf, but I think I’m missing a screw
+3	help	Isn’t there someone in the building who handles these issues?
+3	help	I think I left my wallet in here, has anyone turned it in?
+3	help	If it isn’t too much to ask, could you watch my things for a minute?
+3	doctor	I’m here for my appointment at ten thirty, and I have my insurance card
+3	doctor	It started as a little itch, but now it’s red and it’s spreading
+3	doctor	Is it better to put ice on it or heat, in your experience?
+3	doctor	I’ve been taking ibuprofen for it, but it isn’t helping much
+3	doctor	If there’s an opening earlier in the week, I’d love to take it
+3	doctor	It’s mostly in the morning, it feels stiff when I first get up
+3	doctor	I’d like to check whether my insurance covers this before we start
+3	doctor	In the last few days, I’ve noticed it’s a little better
+3	doctor	Is there anything I should avoid eating while I’m on this?
+3	doctor	I think I’m due for a checkup, it’s been over a year
+3	doctor	It isn’t urgent, but I’d like someone to take a look at it
+3	doctor	I’m allergic to a few things, is it all right if I list them?
+3	doctor	Is Doctor Ibrahim in this week, or should I see someone else?
+3	doctor	If I need a refill, is it easier to call or use the portal?
+3	home	I’m making Italian tonight, is there anything you don’t want in it?
+3	home	It’s freezing in here, did someone leave the window open again?
+3	home	If you’re going to the store, could you pick up ice and milk?
+3	home	I think the internet is down, is it working on your phone?
+3	home	Is it all right if Ivy stays for dinner, her mom is running late?
+3	home	I left the iron on this morning, could you check if it’s off?
+3	home	In the cabinet over the sink, behind the cereal, I think
+3	home	It’s your turn to do the dishes, I did them last night
+3	home	I’d love it if we could stay in tonight and order something
+3	home	I’ve been meaning to clean out the closet, it’s a disaster in there
+3	home	Isaac fell asleep in the car, so I’m going to carry him in
+3	home	It smells incredible in here, what are you making, is it soup?
+3	home	I’ll fold the laundry if you put it in the dryer first
+3	home	If it’s sunny tomorrow, I want to get the garden in shape
+3	out	I’m thinking we get ice cream and walk along the river after
+3	out	Is it far from here, or can we walk it in about ten minutes?
+3	out	It’s an indoor market, so it’s open even if it rains
+3	out	I’d love to sit outside if there’s a table, it’s such a nice night
+3	out	If we leave now, I think we can make the early showing
+3	out	I’ve never been to Italy, but it’s at the top of my list
+3	out	In Ithaca there’s a waterfall you can walk to from downtown
+3	out	Isn’t the game at seven, or did they move it to eight?
+3	out	I’ll meet you inside the museum, by the gift shop
+3	out	I’m going to Idaho in the fall to see my cousins
+3	out	Is this the line for the ferry to the island, or is it that one?
+3	out	It was an incredible show, I’m so glad you talked me into it
+3	out	I think Ian wants to try the new Indian place on Fifth
+3	out	If Iris can’t come, I have an extra ticket, are you interested?
+3	out	It’s icy on the sidewalk, so wear the boots with good grip
+3	out	I hear the island is beautiful in the summer, but it’s packed
+3	work	I’ll be in late tomorrow, I have an appointment in the morning
+3	work	Isn’t it easier if we put it all in one shared sheet?
+3	phone	I’m in the airport now, I’ll call when I’m in the cab
+3	meet	It isn’t every day I meet someone else who grew up in Illinois
+3	shop	I’m interested in the blue one, is it the same price as the gray?
+3	help	If it’s in the wrong spot, I’m happy to move it, I’m sorry
+3	doctor	It’s in my right knee, it aches when I take the stairs
+3	order	I’m in a bit of a hurry, is it all right if I pay now?
+3	phone	It sounds like you’re driving, so I’ll call you back in a bit
+3	work	It might be worth a quick meeting so everyone is clear on it
+3	shop	Isn’t this the same one that was on sale last week, it was less then
+3	help	It’s a little heavy, if you could get the door I’d appreciate it
+3	out	It took an hour to find parking, so I’m running a little behind
+3	shop	I’m not in a hurry, so if you need to check the back, go ahead
+3	work	Is it all right if I share my screen, it’s easier to show you
+3	meet	I’m Ivan, Isabel’s brother, I think she mentioned I’d be coming
+3	order	Is it too late to add an order of fries, if it isn’t out yet?
+3	home	I can’t find the remote, is it in the couch again?
+3	out	If it rains, I’d rather go to the indoor climbing gym instead
+3	doctor	I think it’s an allergy, it gets itchy whenever I’m outside
+3	help	I’m new in town, is there a hardware store anywhere nearby?
+3	work	If Irene is in tomorrow, I’d like to walk her through it
+3	phone	I’ll be in the car for an hour, so it’s a good time to talk
+3	shop	It’s a little out of my budget, is there anything similar for less?
+3	home	Is it my turn to cook, or did I do it on Sunday?
+3	meet	I’d ask how you’ve been, but Ian already told me everything
+4	order	I’ll have the Italian sub, please, and an iced tea. Is it possible to get the chips on the side instead of in the bag? I’m eating in, so a tray is fine.
+4	order	I think there might be a mistake. I ordered the iced latte, but this one is hot. It isn’t a big deal, but if you have a minute, I’d love it iced.
+4	order	Is the kitchen still open? I know it’s late, but I’m starving. If it’s easier, I’ll take anything that’s quick, like soup or a salad.
+4	order	I’m picking up an order for Imani. It should be two large pizzas and a side of garlic knots. I paid online, so it’s all set, I think.
+4	order	It’s our anniversary, so is there any chance we could sit inside by the fireplace? If it isn’t free, any quiet table is fine. I’ll start with a glass of iced tea.
+4	phone	I’m in the car, so I might cut out. I wanted to let you know I’ll be in around ten instead of nine. Is that all right with you?
+4	phone	It’s Isaac again. I tried you earlier, but it went to voicemail. I have the info you asked for, so call me when you’re free and I’ll walk you through it.
+4	phone	I’m calling about an invoice I got yesterday. It looks like I was charged twice for the same item. Is there someone in billing I could talk to about it?
+4	phone	If it’s a bad time, I can call back. I only need a minute. I’m trying to confirm the address for Saturday, is it still the one in Irvine?
+4	meet	I’m Ivy, I work with Ian in the design team. It’s nice to finally meet you in person. I feel like I know you already from all the emails.
+4	meet	Is this your first time here? I’ve been coming for a while, and it’s always a fun group. If you want, I can introduce you to a few people.
+4	meet	It’s so funny running into you here. I was in Ithaca last month and thought of you. Are you still in the same apartment, or did you move?
+4	meet	I’m Isabel, by the way. I don’t think we’ve met. I’m in the building across the street, so I see you in the coffee line most mornings.
+4	meet	I didn’t know you knew Ingrid. How did you two meet? I’ve known her since we were in the same dorm in college, it feels like forever.
+4	work	I’m almost done with the report. It’s in the shared folder if you want an early look. I still need Ian’s numbers, but I’ll have it in your inbox by noon.
+4	work	Is the meeting still on for two? I have a conflict, so I’d like to push it to three if that works. If not, I can join for the first half.
+4	work	It went well with the client, I think. They liked the idea, but they want to see it in writing first. I’ll draft something tonight and send it over in the morning.
+4	work	I’m out on Friday, so Ivan is in charge. If anything comes up, he knows where everything is. I’ll check my email once or twice, but I’d rather not.
+4	work	If it helps, I can take the first draft. I’ve done a few of these before, and it isn’t too bad. I’ll need the client info from Imani, though.
+4	work	I interviewed three people today. Two of them were really good, and I’d like to bring them in again. Is it all right if I set that up for next week?
+4	work	It looks like the printer is out of ink again. I put in a request this morning. In the meantime, the one on the third floor is working.
+4	shop	I’m looking for a gift for my mom. She likes anything in ivory or cream. Is there something in that color in the front, or is it all in the back?
+4	shop	It fits, but it’s a little long in the sleeves. Is it possible to get it hemmed here, or is there a tailor nearby? I’d like it by Friday if I can.
+4	shop	I’d like to return this, please. It was a gift, and I don’t have the receipt. Is it possible to get store credit instead of a refund?
+4	shop	Is this the only size you have? I’ve been looking everywhere for it. If you can order it in a medium, I’m happy to come back and pick it up.
+4	help	I’m sorry to bother you, but I think I’m lost. I’m trying to find the info desk. Is it in this building, or is it the one across the street?
+4	help	It won’t turn on, and I’ve tried everything. I charged it all night. If you have a minute, could you take a look? I’m not sure what else to do.
+4	help	I locked my keys in the car, and it’s still running. Is there anyone in the building who could help? I’d call someone, but my phone is in there too.
+4	help	If you’re free, I could use a hand. I’m moving a couch, and it’s heavier than it looks. It’ll only take ten minutes, I promise. I’ll buy you lunch.
+4	help	Is anyone able to help me install this shelf? I have the instructions, but I think I’m missing a piece. It’s in pieces on the floor right now.
+4	doctor	I’m here for my ten thirty with Doctor Ibrahim. I have a new insurance card, so I’ll need to update it. Is there a form I should fill in while I wait?
+4	doctor	It started about a week ago. It was a little itch at first, but now it’s red and it’s spreading. I’ve tried ice, but it isn’t helping much.
+4	doctor	I’d like to make an appointment for a checkup. It’s been over a year since my last one. Is there anything open in the mornings next week?
+4	doctor	Is it all right if I keep running while I wait for the results? It hurts a little in my knee, but it isn’t too bad. I’d rather not stop if I don’t have to.
+4	home	I’m making Italian tonight, so I’ll need a few things from the store. If you’re out anyway, could you grab garlic and bread? I think we have everything else.
+4	home	It’s freezing in here. Is the heat on? I think someone left the window open in the bedroom. I’ll close it, and then I’m making tea if you want some.
+4	home	Isaac fell asleep in the car, so I’m carrying him in. Can you get the door? And if you could put his bag in his room, I’d be grateful.
+4	home	I think the internet is down again. It was fine this morning. Is it working on your phone? If not, I’ll call them and see what’s going on.
+4	home	If it’s sunny tomorrow, I want to work in the garden. It’s a mess out there. I’ll need help with the big bags of soil, though. Are you in?
+4	out	I’m thinking we get ice cream and walk by the river. It’s such a nice night. If it gets chilly, there’s a cafe on the corner we can duck into.
+4	out	Is the game at seven or eight? I want to get there early to find parking. It was a nightmare last time. If we leave at six, I think we’ll be fine.
+4	out	I’ve never been to Italy, but it’s at the top of my list. I’d love to go in the fall when it isn’t so crowded. Have you ever been?
+4	out	It was an incredible show. I’m so glad you talked me into it. I almost stayed home, but I’d have regretted it. Is there anything else you want to see this month?
+4	out	If Ian can’t come, I have an extra ticket. It’s the improv show on Friday. I think it starts at eight. Are you interested, or do you have plans?
+4	out	I’m going to Idaho in October to see my cousins. It’s my first time out there. I hear it’s beautiful in the fall. Is there anything I should see?
+1	home	I fed him
+1	home	I walked her
+2	home	Is the dog in?
+1	home	I’ll do dishes
+1	home	It’s your turn
+2	home	It’s on the counter
+1	home	Is dinner ready?
+1	home	I made extra
+1	home	Is anyone home?
+2	home	I’ll take the kids
+1	home	It’s bath time
+1	home	I’m in bed
+1	home	It’s past nine
+1	home	I locked up
+1	home	Is it unlocked?
+1	home	I swept already
+1	home	It leaks again
+2	home	I changed the sheets
+2	home	It’s in the dryer
+1	home	Iron it first
+1	home	Inside, buddy
+1	home	In you go
+1	home	In the fridge
+1	home	In the garage
+2	home	Is the cat inside?
+1	home	Ivy’s asleep
+2	home	I’ll get the door
+2	home	Is that the mail?
+1	home	I hear him
+2	home	It’s chilly in here
+2	home	Is the heat on?
+1	home	I already did
+2	home	I can’t find it
+1	home	Isaac, dinner
+1	home	It’s still warm
+1	phone	I’ll hold
+1	phone	I’m listening
+2	phone	I can hear you
+1	phone	Is now bad?
+1	phone	Is now okay?
+1	phone	It cut out
+1	phone	It keeps ringing
+2	phone	It went to voicemail
+1	phone	I’m on speaker
+1	phone	I’ll call Ian
+1	phone	It’s Imani again
+1	phone	I’ll try later
+2	phone	I missed your call
+1	phone	I’m driving
+1	phone	I’ll be quick
+1	phone	Is Iris around?
+1	phone	Is this Ingrid?
+1	phone	It’s about Friday
+2	phone	It’s kind of urgent
+1	phone	I just landed
+1	phone	In a meeting
+1	phone	It’s ringing now
+1	phone	I’ll text instead
+1	phone	I’m back
+1	phone	Is that better?
+1	phone	I lost you
+2	phone	It’s a bad line
+1	meet	I’m Isabel
+1	meet	I’m Ian’s sister
+1	meet	I remember you
+1	meet	It’s been ages
+2	meet	I love your jacket
+2	meet	Is this seat taken?
+1	meet	Is that yours?
+1	meet	I’m new here
+1	meet	I’m from Indiana
+2	meet	I grew up here
+1	meet	Is Ivan coming?
+2	meet	I came with Imani
+1	meet	It’s nice out
+1	meet	It’s so crowded
+1	meet	In from Idaho
+1	meet	Isn’t this fun?
+1	meet	I’ll introduce you
+1	meet	Introduce me
+2	meet	Is he your brother?
+1	meet	I’ve met Ingrid
+2	meet	I like the music
+2	meet	It’s my first time
+1	meet	I’m a teacher
+1	meet	I’m an engineer
+1	meet	I’m between jobs
+1	meet	It’s pretty great
+1	meet	Interesting, how so?
+1	meet	In what way?
+1	meet	Is that right?
+2	meet	I didn’t know that
+1	work	I’ll invite everyone
+2	work	I sent the invite
+2	work	I’m in Ithaca Monday
+2	work	It’s in the drive
+2	work	It’s on my list
+1	work	It’s my priority
+1	work	I need input
+1	work	Input welcome
+1	work	Ideas, anyone?
+1	work	It’s due Friday
+1	work	It shipped
+1	work	It’s live
+1	work	It’s in review
+1	work	I reviewed it
+1	work	I’ll present first
+2	work	I’ll share my screen
+2	work	Is my screen showing?
+1	work	I’m muted?
+1	work	I’m on mute
+1	work	It froze
+2	work	Is the deck ready?
+1	work	I’ll take notes
+1	work	It’s Ivy’s call
+1	work	Isaac approved it
+1	work	It’s been signed
+1	work	I’ll invoice them
+1	work	Invoice paid
+1	work	Is it billable?
+2	work	Is it in budget?
+1	work	It’s over budget
+1	work	It’s under budget
+1	work	I’m swamped
+1	work	I’m in meetings
+1	work	I’ll circle back
+1	work	I disagree, actually
+1	work	I’d push back
+2	work	I changed my mind
+1	work	In theory, yes
+1	work	In practice, no
+1	work	Ian’s presenting
+1	work	Iris has slides
+1	work	I’m out Friday
+2	shop	Is this on sale?
+2	shop	Is it in stock?
+2	shop	Is this real leather?
+2	shop	Is this the last one?
+1	shop	It’s a gift
+1	shop	It doesn’t fit
+1	shop	It runs small
+1	shop	In a medium?
+1	shop	In blue, please
+1	shop	In black?
+2	shop	In a larger size?
+1	shop	I’m browsing
+1	shop	I’m only looking
+1	shop	I’ll take both
+1	shop	I’ll pay cash
+2	shop	I’ll tap my card
+1	shop	It’s cheaper online
+1	shop	Is it returnable?
+2	shop	I have a receipt
+2	shop	It was a gift
+1	shop	It’s too pricey
+1	shop	It’s a steal
+2	shop	I’ll think about it
+2	shop	Is there a warranty?
+1	shop	Is it washable?
+1	shop	It’s perfect
+2	order	I’ll have the pasta
+2	order	I’ll do the special
+2	order	I’m ready to order
+1	order	Is it vegetarian?
+2	order	Is it gluten free?
+1	order	Is it homemade?
+1	order	Is it big?
+1	order	It’s for here
+1	order	It’s to go
+1	order	Iced, please
+1	order	Iced mocha
+1	order	Iced green tea
+1	order	Iced oat latte
+2	order	Ice on the side
+1	order	Italian soda
+1	order	Italian sausage, please
+1	order	I’ll split it
+2	order	I’m allergic to nuts
+1	order	Is there dairy?
+1	order	Is it decaf?
+1	order	It’s missing fries
+1	order	It’s cold, sorry
+1	order	Is that all?
+2	order	Is the soup good?
+1	order	In a bowl
+2	order	In a cup, please
+1	order	Instead of rice?
+1	order	I’d like water
+1	order	It’s our anniversary
+1	order	It’s her birthday
+1	help	I’m locked out
+1	help	I’m lost
+2	help	Is this the line?
+2	help	Is this the bus?
+2	help	Is that the train?
+1	help	Is anyone helping?
+2	help	I need a hand
+1	help	It won’t start
+1	help	It won’t open
+1	help	It’s stuck
+2	help	It ate my card
+1	help	It’s not loading
+1	help	It’s beeping
+2	help	Is it plugged in?
+1	help	I tried that
+2	help	I’ll hold the door
+1	help	Is this right?
+1	help	In which direction?
+2	help	Is it far from here?
+1	help	Is there parking?
+2	help	Is there a restroom?
+1	help	I dropped it
+2	help	It’s a flat tire
+1	doctor	It itches here
+1	doctor	It hurts here
+1	doctor	It started Monday
+2	doctor	It comes and goes
+2	doctor	It’s worse at night
+1	doctor	It’s getting better
+2	doctor	It’s a little better
+1	doctor	It’s sore
+1	doctor	It’s tender
+1	doctor	It’s swollen
+1	doctor	I bumped it
+1	doctor	I twisted it
+1	doctor	I slept badly
+1	doctor	I’m allergic
+1	doctor	Is it serious?
+1	doctor	Is that normal?
+1	doctor	Is it contagious?
+1	doctor	Is that bad?
+2	doctor	Is there a generic?
+1	doctor	I feel dizzy
+1	doctor	I took ibuprofen
+1	doctor	Is it covered?
+2	out	Is this the place?
+2	out	Is it a long wait?
+2	out	Is it worth it?
+1	out	It’s packed
+1	out	It’s closed today
+2	out	It’s down the street
+2	out	It’s around the corner
+2	out	It’s on the left
+2	out	It’s on Ivy Street
+1	out	In the park
+1	out	Inside the mall
+1	out	Island hopping
+1	out	It’s gorgeous out
+1	out	It’s pouring
+1	out	It’s windy
+1	out	Is it snowing?
+1	out	Icy roads tonight
+1	out	It’s our stop
+1	out	I’ll drive
+1	out	I’ll navigate
+1	out	I’ll get tickets
+2	out	I’m in seat nine
+1	out	Inning nine
+1	out	It’s tied
+2	out	It’s a home run
+2	out	I won the bet
+2	out	I’ll meet you there
+2	out	It was a blast
+1	home	It’s raining again
+1	home	Is he napping?
+1	home	I’ll walk Biscuit
+1	home	Inside, now
+1	home	It’s laundry day
+1	home	I’m cooking tonight
+2	home	Is it trash day?
+1	home	I vacuumed
+1	home	I’ll water plants
+1	home	It smells amazing
+1	home	Is it burnt?
+2	home	I’ll set the table
+1	phone	Ian, it’s me
+1	phone	I’ll be brief
+1	phone	Is everything okay?
+1	phone	I’ll call tonight
+1	phone	It’s freezing here
+1	phone	I’m almost there
+1	phone	Is he there?
+1	meet	I’m Iris
+1	meet	I’m Ivan
+2	meet	It’s great seeing you
+2	meet	I love this song
+2	meet	Is it your birthday?
+1	meet	I’m a nurse
+1	meet	I’m retired
+1	work	It’s approved
+1	work	It’s merged
+1	work	It’s still pending
+1	work	It’s on hold
+1	work	Is it urgent?
+1	work	It can wait
+1	work	Is Ian presenting?
+1	work	I’ll draft it
+1	shop	Is it handmade?
+1	shop	It’s too tight
+1	shop	In stock today?
+2	shop	I’ll need a bag
+1	order	I’d love fries
+1	order	Is breakfast over?
+1	order	Iced chai
+1	order	It’s delicious
+2	help	Is this seat free?
+1	help	I can’t reach
+1	help	It’s too heavy
+1	doctor	It aches
+1	doctor	It feels tight
+1	doctor	I’m itchy
+1	out	It’s sunny
+1	out	Is it far?
+1	out	It’s our turn
+1	out	Is that Ida?
+1	out	Island time
+1	out	It’s a tie
+1	out	Inning over
+1	out	It’s a strike
+1	home	I’m home
+1	home	It’s bedtime
+1	out	It’s nice out
+1	shop	Is it final?
+1	order	Iced, thanks
+1	work	Is it done?
+1	meet	I’m Ida
+1	phone	I’m listening, go
+2	home	If the dog barks, ignore him
+2	home	I left your plate in the oven
+2	home	It’s your sister’s turn to pick
+2	home	Is anybody using the bathroom?
+2	home	I think the sink is leaking again
+2	home	Ivy wants pancakes, is that okay?
+2	home	If you’re up first, start the coffee
+2	home	It’s cold, grab a sweater
+2	home	I put the leftovers in the fridge
+2	home	Isaac says he’s not hungry
+2	home	I told the kids ten more minutes
+2	home	Instead of pizza, how about tacos?
+2	home	In this house we take our shoes off
+2	home	I can’t believe the cat ate that
+2	home	Is the baby still asleep?
+2	home	If it’s quiet, don’t wake her
+2	home	I’ll grab milk on the way home
+2	home	It looks like the dryer is broken
+2	home	I already fed the fish
+2	home	Ingrid’s mom is picking them up
+2	home	It’s our turn to host dinner
+2	home	I found your keys in the couch
+2	home	Inside voice, please, the baby’s asleep
+2	home	Is your homework done yet?
+2	home	It’s a school night, bed by nine
+2	home	Ian, did you take the trash out?
+2	home	I need the wifi password again
+2	home	It’s way too hot in here
+2	home	If you see the landlord, tell him
+2	home	Imani from next door dropped off cookies
+2	home	I’ll be in the garage
+2	home	It’s the neighbor’s cat again
+2	home	I like the new curtains
+2	home	Isn’t it your turn to cook?
+2	home	I ironed your shirt for tomorrow
+2	home	It’s been raining all weekend
+2	home	Is the front door locked?
+2	home	I made enough for everyone
+2	home	If you’re cold, I’ll turn up the heat
+2	home	Its leash is by the door
+2	home	I swapped the bulb in the hallway
+2	home	Ivan’s staying over Friday, is that fine?
+2	home	It needs another ten minutes in the oven
+2	home	Is it okay if I borrow your charger?
+2	phone	I’m about to go into a tunnel
+2	phone	I’ll put you on speaker
+2	phone	Is this a good time to talk?
+2	phone	I’m returning your call from earlier
+2	phone	It says you called twice
+2	phone	I can call you right back
+2	phone	Ian left you a voicemail
+2	phone	If you get this, call me back
+2	phone	It’s Iris, I’m running a bit late
+2	phone	I’m outside, can you buzz me in?
+2	phone	Is Isaac with you right now?
+2	phone	It keeps dropping, I’ll call back
+2	phone	I’ll text you the address
+2	phone	Is the meeting still on for two?
+2	phone	I’m sorry, I missed what you said
+2	phone	If it’s easier, we can video call
+2	phone	It’s me again, I forgot something
+2	phone	I’ve got about five minutes
+2	phone	Is Imani there? It’s her aunt
+2	phone	I’m calling about the apartment listing
+2	phone	It’s the dentist confirming tomorrow
+2	phone	I’ll hold, that’s fine
+2	phone	If no one answers, leave a message
+2	phone	It’s loud here, give me a second
+2	phone	Is your camera on? I can’t see you
+2	phone	I think you’re frozen
+2	phone	It’s Ivy, call me when you’re free
+2	phone	I’m in the car, you’re on speaker
+2	phone	Is it too late to call?
+2	phone	I can hear the kids in the background
+2	meet	I’ve heard so much about you
+2	meet	Is this your first time here?
+2	meet	I didn’t catch your name
+2	meet	It’s nice to finally meet you
+2	meet	I work with Ivy, actually
+2	meet	If you’re ever in Ithaca, call me
+2	meet	Isn’t this place great?
+2	meet	I love what you did here
+2	meet	It feels like forever since college
+2	meet	Iris and I went to school together
+2	meet	I moved here in April
+2	meet	Is your brother still in Idaho?
+2	meet	I think we met at Ian’s wedding
+2	meet	It’s so good to see you
+2	meet	I’m the one who brought the pie
+2	meet	In a way, we’re almost neighbors
+2	meet	I like your dog, what’s his name?
+2	meet	Is that your kid on the swings?
+2	meet	I’m in the building across the street
+2	meet	If you need a sitter, I know one
+2	meet	Imani says you’re a great cook
+2	meet	I don’t think we’ve met
+2	meet	It’s my husband’s birthday party
+2	meet	Isabel invited me, I’m her cousin
+2	meet	I teach fourth grade at Lincoln
+2	meet	It’s my first time at one of these
+2	meet	Ivan told me you play tennis
+2	meet	I grew up about an hour from here
+2	meet	Is it always this busy on Fridays?
+2	meet	I’d love to hear how you two met
+2	meet	If I forget your name, remind me
+2	meet	I came for the food, honestly
+2	meet	In college I was terrible at this
+2	meet	Is anyone sitting here?
+2	meet	It was lovely meeting you both
+2	work	I can take that one
+2	work	I’ll have it done by Thursday
+2	work	Is everyone okay with a short call?
+2	work	It might be easier in person
+2	work	I’d rather wait until we have numbers
+2	work	If we push it, we lose a week
+2	work	It’s on the shared drive
+2	work	I think we should loop in Iris
+2	work	Is the client still on board?
+2	work	It’s not my area, sorry
+2	work	Isaac is out sick today
+2	work	I’m going to share my screen
+2	work	Is my screen showing up okay?
+2	work	I’ll start with the budget slide
+2	work	It was a team effort
+2	work	If anyone has questions, ask now
+2	work	I’m not sure that’s realistic
+2	work	I see your point, but I disagree
+2	work	It’s a good idea, just not now
+2	work	Ivy has a conflict at three
+2	work	I booked the big conference room
+2	work	Is lunch provided at the offsite?
+2	work	I updated the timeline this morning
+2	work	It needs one more round of edits
+2	work	Ingrid signed off on it yesterday
+2	work	I can’t make Friday, how about Monday?
+2	work	If it helps, I’ll write it up
+2	work	It’s the third time this week
+2	work	Is the printer working again?
+2	work	I’m heading out early today
+2	work	I’ll be offline after four
+2	work	It’s in my calendar now
+2	work	Is there coffee in the break room?
+2	work	I owe you one for this
+2	work	Intern interviews start next week
+2	work	Is it possible to move our call?
+2	work	I’ll need a couple more days
+2	work	In short, we’re on track
+2	work	It’s a big ask, I know
+2	work	I think I changed my mind
+2	work	Ian’s team found the bug
+2	work	It’s ready for you to review
+2	work	Is anyone else seeing this error?
+2	work	I’d keep it simple for now
+2	work	It’s a quick five minute update
+2	work	Imani is taking notes today
+2	shop	Is this the line for returns?
+2	shop	I’m looking for a birthday gift
+2	shop	It comes in three colors
+2	shop	Is there a bigger size in back?
+2	shop	I’ll take it if it’s on sale
+2	shop	It was cheaper last week
+2	shop	I don’t need a bag, thanks
+2	shop	Is the price on this right?
+2	shop	It rang up wrong, I think
+2	shop	If it doesn’t fit, can I return it?
+2	shop	I’ll try it on first
+2	shop	Is the fitting room open?
+2	shop	It feels a little scratchy
+2	shop	I’m only here for paper towels
+2	shop	Is this the organic one?
+2	shop	I’d like to exchange this
+2	shop	It’s for my niece, she’s eight
+2	shop	I can’t decide between these two
+2	shop	Is it cheaper if I buy two?
+2	shop	Is the coupon still good?
+2	shop	It’s missing a button
+2	shop	I’ll pay with my phone
+2	shop	I think this one’s damaged
+2	shop	It’s for a housewarming
+2	shop	Isn’t this the same as that one?
+2	shop	Ivy said you had good olive oil
+2	order	I’ll have the chicken, please
+2	order	Is the salmon fresh today?
+2	order	I’d like a coffee with oat milk
+2	order	Is it spicy or mild?
+2	order	It’s for pickup under Ian
+2	order	I ordered about forty minutes ago
+2	order	I think this order is wrong
+2	order	Is the kitchen still open?
+2	order	It came with no sauce
+2	order	I’ll split the bill with her
+2	order	I’d like the check, please
+2	order	Is it okay to sit outside?
+2	order	I’ll take a large iced tea
+2	order	If you have oat milk, that one
+2	order	It’s a party of six
+2	order	I’m allergic to shellfish
+2	order	Is there anything without cheese?
+2	order	It’s our first time here
+2	order	I can’t eat gluten
+2	order	Is the pie made here?
+2	order	Iced coffee, no sugar, please
+2	order	I’ll start with the soup
+2	order	In a box, please, it’s for later
+2	order	It was really good, thank you
+2	order	Instead of fries, can I get salad?
+2	order	Is breakfast served all day?
+2	order	I’d like extra ice
+2	order	It’s under Iris for seven thirty
+2	order	Is dessert included with that?
+2	order	Italian dressing on the side, please
+2	help	I think my car battery is dead
+2	help	It won’t let me log in
+2	help	I forgot my password again
+2	help	Is this the right platform?
+2	help	If you could hold the door
+2	help	I’m trying to find gate nine
+2	help	It says my card was declined
+2	help	Is there a bathroom nearby?
+2	help	I locked my keys in the car
+2	help	It’s making a weird noise
+2	help	I’m not sure how this works
+2	help	Is it okay to park here?
+2	help	I think I’m on the wrong bus
+2	help	If it’s not too much trouble
+2	help	It’s too high for me
+2	help	I can’t get the lid off
+2	help	I’ll owe you big time
+2	help	Is there a spare key somewhere?
+2	help	It keeps asking for a code
+2	help	I need someone to look at it
+2	help	In case it rains, take this
+2	help	It’s the blue house on the corner
+2	help	I dropped my glove somewhere here
+2	help	Is this where I pay?
+2	help	I need to report a lost bag
+2	help	It’s not showing my booking
+2	doctor	It started after I went running
+2	doctor	I’ve had this cough for a week
+2	doctor	It only hurts when I bend
+2	doctor	Is it okay to keep exercising?
+2	doctor	I ran out of my prescription
+2	doctor	It’s itchy and a little red
+2	doctor	I can come back next week
+2	doctor	Is there a sooner appointment?
+2	doctor	I sprained it playing basketball
+2	doctor	It wakes me up at night
+2	doctor	If it’s worse tomorrow, I’ll call
+2	doctor	Is this covered by my insurance?
+2	doctor	It feels better in the morning
+2	doctor	I take one in the morning
+2	doctor	I’d like a copy of my results
+2	doctor	It’s my son’s checkup
+2	doctor	I think it’s a pulled muscle
+2	doctor	Is ice or heat better?
+2	doctor	It got worse over the weekend
+2	doctor	I’m here for my flu shot
+2	doctor	Is it fine to drive after?
+2	doctor	I’ll need a note for work
+2	doctor	It’s been about three days
+2	out	Is this the line for tickets?
+2	out	It’s supposed to snow tonight
+2	out	I’ll grab us a table
+2	out	It’s a ten minute walk
+2	out	Is this seat open?
+2	out	I can’t believe that call
+2	out	It’s their best season in years
+2	out	If we hurry, we’ll make the train
+2	out	It’s cheaper to take the bus
+2	out	I’ll meet you by the fountain
+2	out	Is the pool open today?
+2	out	I think it’s the next exit
+2	out	It’s busier than I thought
+2	out	I love this time of year
+2	out	It’s the first warm day in weeks
+2	out	Is there a trail around the lake?
+2	out	I booked a cabin for the weekend
+2	out	It’s our last night in Italy
+2	out	In Iceland it barely got dark
+2	out	I’ll take a picture of you two
+2	out	It’s too windy for the beach
+2	out	If the game goes long, I’ll text
+2	out	Is the museum free on Sundays?
+2	out	I’d skip the line and come back
+2	out	It’s the second inning already
+2	out	I lost the bet, dinner’s on me
+2	out	Is it far to the island ferry?
+2	out	It’s the gate at the very end
+2	out	I packed snacks for the drive
+2	out	It’s icy on the bridge, careful
+2	out	Isn’t that the guy from your gym?
+2	out	It took us an hour to park
+2	out	Inside it’s much warmer
+2	out	Is the concert indoors or out?
+2	out	It looks like rain later
+2	out	I hear the band starts at nine
+2	out	If there’s a wait, let’s get ice cream
+2	home	Ideally we’d leave by eight
+2	home	Ice packs are in the freezer door
+2	home	Iris spilled juice on the rug
+2	home	Ivy’s hamster got out again
+2	home	Isaac needs a ride to soccer
+2	home	Inside the drawer, under the napkins
+2	home	Imagine if we painted this room yellow
+2	home	Instead of cleaning, let’s order in
+2	home	Ingrid’s bringing the folding chairs
+2	home	Interesting, the light flickers when it rains
+2	phone	Ivan, can you hear me now?
+2	phone	Isn’t it the middle of the night there?
+2	phone	Imani texted, she’s on her way
+2	phone	Ingrid says hi, she’s right here
+2	phone	Instead of calling, can you text?
+2	phone	Ian’s phone keeps going to voicemail
+2	phone	Ideally I’d call you after lunch
+2	meet	Ida, this is my roommate Theo
+2	meet	Isabel and her husband just moved in
+2	meet	Ivy runs the book club downstairs
+2	meet	Interesting, I never knew that about him
+2	meet	Ian’s been telling me about your trip
+2	meet	Iris, you look exactly the same
+2	meet	Ice skating was your idea, right?
+2	meet	Imagine running into you here
+2	work	Ideally, we finish this by noon
+2	work	Imani’s idea was better than mine
+2	work	Ingrid asked if we could start early
+2	work	Instead of a call, I’ll send notes
+2	work	Interesting point, can you say more?
+2	work	Ivan wants to see the final draft
+2	work	Isaac’s out, so I’ll cover his desk
+2	work	Isn’t the deadline the fifteenth?
+2	work	Imagine if this worked the first time
+2	work	Iris is presenting the quarterly numbers
+2	work	Ian, are you dialing in today?
+2	work	Ivy’s inbox is full, try her phone
+2	shop	Ivory or white, which is warmer?
+2	shop	Isn’t this the one from the ad?
+2	shop	Instead of a refund, store credit’s fine
+2	shop	Iron skillets are in aisle four
+2	shop	Ian picked this out for his mom
+2	shop	Italian bread is fresh at noon
+2	shop	Is everything here half off?
+2	order	Iced lemonade and a turkey club
+2	order	Instead of bacon, could I get avocado?
+2	order	Italian sub, no onions, extra peppers
+2	order	Ice cream for the kids, please
+2	order	Isn’t this the one with mushrooms?
+2	order	Ideally, can we sit by the window?
+2	order	Ian ordered the same thing, two please
+2	order	Iris will have what I’m having
+2	help	Ivy, could you grab the other end?
+2	help	Isn’t there an elevator in this building?
+2	help	Instructions say to press it twice
+2	help	Ice on the steps, watch your step
+2	help	Ian, can you look at my tire?
+2	help	Imani’s great with computers, ask her
+2	help	Inside, the lights won’t turn on
+2	doctor	Itchy eyes, mostly in the morning
+2	doctor	Ibuprofen helps for a few hours
+2	doctor	Ice helped the swelling go down
+2	doctor	Isn’t that a lot of pills?
+2	doctor	Ideally I’d come in before work
+2	doctor	Ivy’s due for her shots, I think
+2	out	Ice skating downtown, are you in?
+2	out	Isn’t this the best view in the city?
+2	out	Ithaca was gorgeous in the fall
+2	out	Italy in June was so hot
+2	out	Ian’s got an extra ticket Saturday
+2	out	Iris says the hike takes two hours
+2	out	Imagine if we missed the last ferry
+2	out	Inside or on the patio, your call
+2	out	Ivy wants to try the new taco place
+2	out	Isabel’s team is winning by six
+2	out	Instead of driving, let’s take the train
+2	out	Ingrid knows a shortcut through the park
+3	home	If you’re going to the store anyway, I need eggs and bread
+3	home	I think the dog wants out, he keeps staring at the door
+3	home	It’s your turn to empty the dishwasher, I did it yesterday
+3	home	Is it okay if my sister stays with us for a week?
+3	home	I told Ivy she could have one friend over, not five
+3	home	It’s been raining since Tuesday and the basement smells funny
+3	home	If the cat knocks that plant over again, it’s going outside
+3	home	I can’t remember if I turned the oven off, can you check?
+3	home	Instead of arguing about it, let’s flip a coin
+3	home	It’s so quiet when the kids are at their grandma’s
+3	home	I hung the picture, but I think it’s a little crooked
+3	home	Is it me, or is it freezing in this apartment?
+3	home	I made a list of chores, and your name is on it
+3	home	It took me an hour to put the crib together
+3	home	If you borrow my car again, fill up the tank
+3	home	I found a recipe for lemon chicken I want to try tonight
+3	home	It’s nice having the place to ourselves for once
+3	home	I swear the neighbors’ dog barks only when I’m on a call
+3	home	Isn’t it time we got a new couch, this one sags
+3	home	I think the hot water’s out again, my shower went cold
+3	home	If anyone asks, I’ll be in the garden all afternoon
+3	home	It turns out the noise was the ice maker
+3	home	I’m going to bed early, wake me if it’s important
+3	home	Is anybody else hungry, or should I only make one?
+3	home	It’s Isaac’s week to feed the fish, not mine
+3	home	I put a note on the fridge so we don’t forget
+3	home	If the plumber calls, tell him anytime after ten works
+3	home	It’s amazing how much stuff fits in that closet
+3	home	I’ll fold the laundry if you put it all away
+3	home	Is the guest room ready, or is it still full of boxes?
+3	home	Imagine if we finally finished painting the hallway this weekend
+3	home	It’s the third sock this week the dryer has eaten
+3	home	I’d rather clean the bathroom than mow the lawn, honestly
+3	home	If it snows tonight, the kids are going to be thrilled
+3	home	I’m making soup, it’ll be ready in about an hour
+3	home	It looks like someone ate the last of the ice cream
+3	phone	I’m in the parking lot, I’ll be in in a minute
+3	phone	If you can hear me, I think your mic is off
+3	phone	It’s Ingrid from the clinic, I’m calling about your appointment
+3	phone	I tried calling earlier, but it went straight to voicemail
+3	phone	Is this still a good time, or should I call back?
+3	phone	I’m about to lose signal, so I’ll text you the rest
+3	phone	It sounds like you’re outside, is this a bad time?
+3	phone	Isabel asked me to call you about the party on Saturday
+3	phone	I’ll keep it short, I know you’re in the middle of things
+3	phone	If it goes to voicemail, it means I’m in the meeting
+3	phone	It’s Ian, I’m running late, start dinner without me
+3	phone	I got your message, and yes, I can pick them up
+3	phone	Is there any way I can talk to someone in billing?
+3	phone	It’s been on hold for twenty minutes, I’m giving up
+3	phone	I’m sorry, the line’s bad, can you say that again?
+3	phone	If your camera’s on, I can’t see it on my end
+3	phone	It’s a little early here, but I’m up, go ahead
+3	phone	I’ll call you back in ten, I’m at the register
+3	phone	Is it all right if I put you on speaker for a second?
+3	phone	I left you a voicemail, but it might have cut off
+3	phone	It’s about the apartment, is it still available in June?
+2	phone	If I don’t answer, it’s because I’m driving
+3	phone	I can barely hear you, it’s windy here, hang on
+3	phone	It’s your mom, call me when you get a chance, love you
+3	phone	Is it possible to change my appointment to Thursday instead?
+3	phone	I wanted to let you know the package is in the lobby
+3	phone	It’s me, I think I left my wallet at your place
+2	phone	I have you on speaker, Imani’s here too
+3	meet	I’m Ivy, I live in the yellow house at the end
+3	meet	It’s funny, I feel like I’ve seen you at the gym
+3	meet	If you ever need a dog sitter, I’m two doors down
+2	meet	I heard you’re from Iowa, which part?
+3	meet	Is this your first one of these, or have you been before?
+3	meet	It’s my first week in the building, I’m in the corner unit
+3	meet	I think our kids are in the same class, actually
+3	meet	Isn’t it strange how we keep running into each other?
+3	meet	I would’ve said hi earlier, but I wasn’t sure it was you
+3	meet	It was so nice of you to invite us, the food’s incredible
+3	meet	If I remember right, you were the one who brought the lasagna
+3	meet	I’m terrible with names, but I never forget a face
+3	meet	It’s been forever, what have you been up to?
+3	meet	Is that your golden retriever, the one in the elevator?
+3	meet	I moved here for work, I’m an architect in an office downtown
+3	meet	It’s such a small world, Iris is my cousin too
+3	meet	I don’t know anyone here except Isaac, and he disappeared
+3	meet	If you like hiking, there’s a group that meets on Sundays
+3	meet	It’s nice to finally put a face to the name
+3	meet	I hear you’re the one who organized this whole thing
+3	meet	Is it true you used to live in Italy for a year?
+3	meet	I’m in the apartment right above you, sorry about the noise
+3	meet	It took me a while to find the place, it’s hidden
+3	meet	If it’s okay, I’ll sit with you guys
+2	meet	I like your sweater, is it handmade?
+3	meet	It’s a long story, but I ended up here by accident
+3	meet	I didn’t expect so many people, it’s a great turnout
+3	meet	Is your daughter the one who plays the violin?
+3	meet	I’m a friend of the bride, we went to college together
+3	work	I think it’s worth trying, even if it doesn’t work out
+3	work	If we start the call at nine, I can make the other one
+3	work	It’s a good plan, but I’m not sure we have the budget
+3	work	I’m happy to take the lead on the client presentation
+3	work	Is it all right if I share my screen for a minute?
+3	work	I’d like to push back a little on the timeline here
+3	work	It might be faster if Ivy and I split the list
+3	work	If nobody objects, I’ll send the invite this afternoon
+3	work	It’s not a dealbreaker, but it’s something to keep in mind
+3	work	I changed my mind, I think the first version was better
+3	work	Is anyone else having trouble getting into the system today?
+3	work	I’ll be honest, I didn’t get to it this week
+3	work	It’s a lot of work, but I think it’s doable
+3	work	I’m sorry, I can’t take that on right now, I’m full
+3	work	If it’s okay with you, I’ll present the second half
+3	work	It’s the same issue as last month, the invoices aren’t matching
+3	work	I wanted to say thanks for covering for me Friday
+3	work	Is there a reason we can’t do this in house?
+3	work	I see it differently, but I’m open to being wrong
+3	work	It looks like the client wants to move up the launch
+3	work	I’ll put it in writing so it’s all in one place
+3	work	If I’m reading this right, we’re ahead of schedule
+3	work	It’s my first presentation to the board, so wish me luck
+3	work	Isaac and I are going to grab lunch, want to come?
+3	work	I think the intern did a great job on this
+3	work	It’s important that we get this in front of Ingrid first
+3	work	I’m out Thursday and Friday, Iris is covering for me
+3	work	If you need me, I’ll be in the small meeting room
+3	work	It wasn’t my call, but I agree with it
+3	work	I’ve got a hard stop at two, so let’s keep it tight
+3	work	Is the plan still to launch in April, or did that change?
+3	work	It’s a small change, but it makes a big difference
+2	work	I’m still waiting on the numbers from finance
+3	work	If I could get those files by tonight, that’d be ideal
+3	work	It might sound silly, but what if we tried it backwards?
+3	work	I’ll take the notes and send them around after
+3	work	Isn’t it easier if we all work off the same spreadsheet?
+3	work	It’s been a long week, I think we’ve earned an early night
+3	work	I’d prefer to keep the meeting to thirty minutes if we can
+3	work	If the printer jams again, I’m going to lose it
+3	work	It’s my fault, I sent the wrong version to the client
+3	work	I’m interested in the role, but I’d need to know the hours
+3	work	Is it worth asking Ian, or is he too busy this week?
+3	shop	I’m looking for a rain jacket, something light that packs small
+3	shop	Is this the price before or after the discount?
+3	shop	If it doesn’t fit my husband, can I bring it back?
+3	shop	It’s a nice color, but I think I’d get tired of it
+3	shop	I had a coupon, but I think it expired yesterday
+3	shop	Is there a store nearby that would have this in stock?
+3	shop	It looks different online, I thought it was bigger
+3	shop	I’ll take the blue one, and can you gift wrap it?
+3	shop	It’s my first time buying a grill, what would you recommend?
+3	shop	If I sign up for the card, is it ten percent off?
+3	shop	I think the tag says one price and the shelf says another
+3	shop	Is it okay if I try these shoes on with my own socks?
+3	shop	It’s a birthday present for my dad, he’s really into fishing
+3	shop	I’m returning this, I bought it last week and it’s too small
+3	shop	It was in the clearance bin, so I think it’s final sale
+3	shop	Is this the kind that’s safe in the dishwasher?
+3	shop	I need an extension cord, at least twelve feet
+3	shop	If you have it in navy, I’ll take a large
+3	shop	It’s beautiful, but it’s a little out of my price range
+3	shop	I’ll come back when it goes on sale, thanks anyway
+3	shop	Is the bakery still open, or did I miss it?
+3	shop	It seems like everything I like is sold out
+3	shop	I’d like to pick up an order, it’s under Isabel
+3	shop	It’s for my kid’s science project, we need poster board
+3	order	I’ll have the grilled cheese and a cup of tomato soup
+3	order	Is it possible to get the burger without the bun?
+3	order	It’s my friend’s birthday, could you bring a candle with dessert?
+3	order	I think we’re ready, she’ll go first and I’ll go second
+3	order	If the fish is fresh today, I’ll have that
+3	order	It came out a little cold, could you warm it up?
+3	order	I’d like a large iced coffee with a splash of milk
+3	order	Is there anything on the menu that’s not too heavy?
+3	order	It’s for pickup, I ordered online about twenty minutes ago
+3	order	I’m allergic to peanuts, is that cooked in peanut oil?
+3	order	If it’s not too much trouble, could we move to a booth?
+3	order	It’s delicious, but I don’t think I can finish it
+3	order	I’ll take the rest home, can I get a box?
+3	order	Is it okay if we order dessert before the main course?
+3	order	It looks like we got someone else’s order by mistake
+3	order	I didn’t order the side salad, but I’ll take it
+3	order	Is the pasta made in house, or is it dried?
+3	order	If you have any specials tonight, I’d love to hear them
+3	order	It’s our first time here, what’s the thing to get?
+3	order	I’ll do the Italian sub on whole wheat, toasted, please
+3	order	Iced tea for me, and a lemonade for my son
+3	order	Is it too late to add an order of fries?
+3	order	I think the check has an extra drink on it
+3	order	It was the best meal I’ve had in weeks, honestly
+3	help	I think I’m lost, is this the way to the station?
+3	help	If you’re not busy, could you help me with this box?
+3	help	It’s stuck again, the paper keeps jamming in the same spot
+3	help	Is there anyone here who can help me find my size?
+3	help	I locked myself out, is the building manager in today?
+3	help	It says my account is locked, I don’t know why
+3	help	I’m trying to get to the airport, which train do I take?
+3	help	Is this the right line for the passport office?
+3	help	It keeps restarting every time I open the app
+3	help	I can’t get the car seat to click in, can you look?
+3	help	If it’s okay, could you watch my bag for a minute?
+3	help	It’s my first time using one of these machines
+3	help	I dropped my earring somewhere in here, it’s small and gold
+3	help	Is there a quicker way to get across town at this hour?
+3	help	It’s not urgent, but the light in the hallway is out
+3	help	I’d really appreciate it if someone could call me back today
+3	help	If you hold it steady, I’ll put the screws in
+3	help	It worked yesterday, and now it won’t even turn on
+3	help	I’m in the wrong terminal, how do I get to the other one?
+3	help	Is it possible to get a ride to the main entrance?
+3	help	It’s heavier than it looks, grab the other side
+3	help	I think the ice machine on our floor is broken
+3	doctor	It started as a headache, and now it’s in my neck too
+3	doctor	I’ve been taking ibuprofen, but it isn’t helping much
+3	doctor	Is it something I should be worried about, or is it common?
+3	doctor	It only happens when I’ve been sitting at my desk all day
+3	doctor	I think I’m due for a tetanus shot, it’s been a while
+3	doctor	If it’s possible, I’d like an early morning appointment
+3	doctor	It’s my daughter, she’s had a fever since last night
+3	doctor	I’m out of my inhaler, could I get a refill sent in?
+3	doctor	Is it okay to take this with my other medication?
+3	doctor	It feels like something is stuck in my eye
+3	doctor	I twisted my ankle stepping off a curb on Sunday
+3	doctor	It isn’t sharp, it’s more of a dull ache
+3	doctor	If I keep icing it, will that help the swelling?
+3	doctor	I’d like to talk about my results if you have a minute
+3	doctor	It’s itchy all over, and I think it started after the hike
+3	doctor	Is there a time of day that’s better to take it?
+3	doctor	I’ve had the same cough for about two weeks now
+3	doctor	It gets better in the afternoon but worse when I lie down
+3	doctor	I’m here for a follow up, Dr. Ivers asked me to come back
+3	doctor	Is it possible to get a note for my kid’s school?
+3	out	It’s supposed to rain all weekend, so maybe a movie instead?
+3	out	I booked us a table for seven, is that too early?
+3	out	If we leave now, we’ll miss the worst of the traffic
+3	out	Is it okay with you if we stop for gas on the way?
+3	out	It’s the best pizza in the city, I promise
+3	out	I can’t believe they won, it was tied in the ninth
+3	out	If you want, we can walk along the river after dinner
+3	out	It’s a little cold for the beach, but the sun is out
+3	out	I’d love to go ice skating, I haven’t been in years
+3	out	Is the trail open, or is it still closed from the storm?
+3	out	I think the concert starts at eight, but doors are at seven
+3	out	It’s our anniversary, so I wanted to take you somewhere nice
+3	out	If it’s sold out, there’s a smaller place around the corner
+3	out	It was the longest flight, but Iceland was worth it
+3	out	I’ll get the popcorn if you get the seats
+3	out	Is it far to walk, or should we grab a cab?
+3	out	It was a great first date, I think we’ll see each other again
+3	out	I lost track of time, the party was so much fun
+3	out	If the line’s this long, it must be good
+3	out	It’s a quick drive, maybe twenty minutes without traffic
+3	out	I’m in the third row, look for the green hat
+2	out	Is the island ferry still running this late?
+2	out	It’s a beautiful night, let’s eat outside
+3	out	I’ve never been to a hockey game, is it loud?
+3	out	If you see Ivan, tell him we saved him a seat
+3	out	It’s the first time I’ve seen the team play in person
+3	out	I bet you lunch the home team wins by ten
+3	out	Isn’t it nice to get out of the city for a day?
+3	out	It took us three tries, but we finally found the place
+3	out	I’d go again in a heartbeat, the food alone was worth it
+3	home	I think the dog wants out, he keeps staring at the door like it owes him
+3	home	It’s been raining since Tuesday and the basement smells funny if you go in
+3	home	It’s so quiet in here when the kids are at their grandma’s
+3	home	It took me an hour to put the crib together, and it still wobbles
+3	home	If you borrow my car again, fill up the tank, it’s on empty
+3	home	It’s nice having the place to ourselves, isn’t it?
+3	home	I think the hot water’s out again, my shower went ice cold
+3	home	I put a note on the fridge so it isn’t forgotten again
+3	home	If the plumber calls, tell him I’m in all day after ten
+3	home	It’s the third sock this week the dryer has eaten, I’m counting
+3	home	I’d rather clean the bathroom than mow the lawn, if I’m honest
+3	phone	Isabel asked me to call you about the party, is it still Saturday?
+3	phone	I’m sorry, the line’s bad, I missed that, can you say it again?
+3	phone	It’s your mom, call me when you get in, love you
+3	meet	Is this your first one of these, or have you been coming for years?
+3	meet	It’s been forever, I want to hear what you’ve been up to
+3	meet	If you’re into hiking, there’s a group that meets on Sundays
+3	meet	It’s nice to finally put a face to the name, I’m Ian
+3	meet	I hear you’re the one who organized this, it’s impressive
+3	meet	Is your daughter the one in the orchestra, with the violin?
+3	meet	I’m a friend of the bride, we were in college together
+3	work	I’m happy to take the lead on the client presentation if it helps
+3	work	I’d like to push back a little on the timeline, if I can
+3	work	I wanted to say thanks for covering for me Friday, it was a big help
+3	work	It looks like the client wants to move up the launch, is that doable?
+3	work	It’s my first presentation to the board, so I’m in early to set up
+3	work	I’ll take the notes and send them around after, if that’s useful
+3	shop	I’m looking for a rain jacket, something light that fits in a bag
+3	shop	Is this the price before or after the discount, I can’t tell
+3	shop	It’s my first time buying a grill, which one would you get if it were you?
+3	shop	I think the tag says one price and the shelf says another, is that right?
+3	shop	I need an extension cord, at least twelve feet, is there one in stock?
+3	shop	It’s for my kid’s science project, is there poster board in this aisle?
+3	order	I’ll have the grilled cheese, and is the tomato soup still available?
+3	order	It’s my friend’s birthday, is it possible to bring a candle with dessert?
+3	order	Is there anything on the menu that isn’t too heavy?
+3	order	It looks like we got someone else’s order, I think ours is the pasta
+3	order	It’s our first time here, what’s the thing to get if I like spicy?
+3	order	Iced tea for me, and a lemonade for my son if it’s fresh
+3	help	If you’re not busy, could you help me get this box into the car?
+3	help	Is there anyone here who can help me find my size in these?
+3	help	Is this the right line for the passport office, or is it upstairs?
+3	help	It’s my first time using one of these machines, is it card only?
+3	help	Is there a quicker way to get across town at this hour, or is it all traffic?
+3	doctor	It’s my daughter, she’s had a fever since last night and it isn’t going down
+3	doctor	I twisted my ankle stepping off a curb, and it’s swollen
+3	doctor	I’ve had the same cough for about two weeks, and it’s getting worse
+3	out	If we leave now, I think we’ll miss the worst of the traffic
+3	out	If you want, we can walk along the river after dinner, it’s lit up
+3	out	I think the concert starts at eight, but it says doors are at seven
+3	out	I lost track of time, it was such a fun party
+3	out	It’s a quick drive, maybe twenty minutes if there isn’t traffic
+3	out	I bet you lunch the home team wins it by ten
+3	out	It took us three tries, but I finally found the place
+3	work	If you’re fine with it, I’ll present the second half
+3	help	If you don’t mind, could you watch my bag? I’ll be in and out
+3	home	Ingredients are on the counter if you want to start the chili
+3	home	Is it all right if Ivy invites a friend over for dinner?
+3	home	I keep telling the kids it’s inside shoes only in the living room
+3	home	Instead of a big trip, I think we should stay in and rest this summer
+3	home	If the internet’s down again, I’m calling them in the morning
+3	home	I’d love it if someone other than me took the recycling out
+3	home	Isn’t it your brother’s turn to host Thanksgiving this year?
+3	home	It’s a mystery to me how the cat gets up on the fridge
+3	home	I can’t find the remote, is it in the couch again?
+3	home	Ice is in the cooler, and the drinks are in the fridge
+3	phone	If it’s easier, I can send you an email instead of calling
+3	phone	I think we got cut off, it’s me again, where were we?
+3	phone	It’s Imani, I’m in the lobby but the buzzer isn’t working
+3	phone	Is it all right if I call you during my lunch instead?
+3	phone	I’ll be in and out of signal on the train, so text me
+3	phone	It’s the third time I’ve called, is anyone in that office today?
+3	meet	It’s the first party I’ve been to since the baby, I’m out of it
+3	meet	I used to live in this neighborhood, it’s changed so much
+3	meet	If I’m not mistaken, you’re Isaac’s older sister, aren’t you?
+3	meet	I’m impressed you remembered my name, it’s been a year
+3	meet	Is it all right if I bring my roommate along next time?
+3	meet	It’s an interesting crowd tonight, I don’t know a single person
+3	meet	In my old job I traveled a lot, so I’m happy to be in one place
+3	work	It’s an interesting idea, but I worry it adds a lot of time
+3	work	I’d say it’s ninety percent done, I’m waiting on one approval
+3	work	Is it all right if I head out early for my kid’s game?
+3	work	If we can’t agree today, I think it’s fine to table it
+3	work	I’ll keep it brief, I know it’s the last meeting of the day
+3	work	It isn’t in the budget this quarter, but maybe next year
+3	work	In my experience, clients like it when we send updates early
+3	work	Instead of a long email, can we hop on a quick call?
+3	work	I’m on the train, so if I drop off, I’ll rejoin
+3	work	It’s my turn to bring donuts, any requests?
+3	shop	Is it all right if I leave this here and come back in an hour?
+3	shop	It’s a gift, so if I could get a gift receipt, that’d be great
+3	shop	If it’s in the back, I’m happy to wait
+3	shop	I’m in between sizes, so I might try both
+3	shop	It isn’t what I expected, I think I’ll return it
+3	shop	Instead of the big one, I’ll take two of the small ones
+3	order	Is it all right if I swap the fries for a side salad?
+3	order	If it’s spicy, I’ll need extra water, I’m a lightweight
+3	order	I’ll have the soup, and if it comes with bread, even better
+3	order	Instead of the steak, I think I’ll go with the salmon
+3	order	It’s a big portion, so I think we’ll share it
+3	order	I’d like a refill if it isn’t any trouble
+3	help	Is it all right if I leave my car here for an hour?
+3	help	I’m in the lobby, but it says I need a key card for the elevator
+3	help	It’s my aunt’s first time on the subway, is it this train?
+3	help	If I miss this flight, is there another one tonight?
+3	help	Instead of waiting, can I book it online?
+3	help	I’m in the wrong line, aren’t I?
+3	doctor	It isn’t painful, but it’s been itchy for days
+3	doctor	If I take it at night, is it okay to drive in the morning?
+3	doctor	I’m in a lot of pain when I lift my arm over my head
+3	doctor	Is it all right if my husband comes in with me?
+3	doctor	It’s my first physical in years, I should have come in sooner
+3	out	If it’s nice out tomorrow, I’m taking the kids to the lake
+3	out	It’s my first time in Italy, I want to eat everything
+3	out	I’d rather sit inside, it’s getting chilly
+3	out	Is it all right if we leave at halftime? I’m wiped
+3	out	In the summer this whole street is closed for the market
+3	out	It was Isaac’s first time skiing and he loved it
+3	out	I’m in line for drinks, what do you want?
+3	out	It’s a long hike, but the view at the top is incredible
+3	out	If it starts to rain, there’s a café inside the park
+4	home	I think the dog ate something in the yard. He’s been weird all afternoon and isn’t touching his food. If he’s still like this in the morning, I’ll call the vet.
+4	home	It’s your night to cook, but I can swap if you’re tired. I’m in the mood for tacos anyway. Is there ground beef in the freezer, or should I pick some up?
+4	home	If you’re home before me, can you let the plumber in? He said sometime between two and four. It’s the kitchen sink again, it’s been dripping all week.
+4	home	I can’t find the charger I keep in the drawer. Is it in your room again? I’m not mad, I need it for a call in ten minutes.
+4	home	Ivy’s sleepover is Friday, and I said yes before I asked you. Is that all right? It’s only three girls, and I’ll handle the pizza and the mess.
+4	home	It’s freezing in here. I think the heat’s been off since last night. If the landlord doesn’t call back by noon, I’m going to knock on his door.
+4	home	Instead of buying a new couch, I’d like to try a slipcover first. It’s cheaper, and if we hate it, we’re out forty dollars. I’ll measure it tonight.
+4	home	Isaac lost another tooth at school today. It was in his pocket the whole ride home, and I think he’s more excited about the tooth fairy than anything. I’m out of small bills, by the way.
+4	home	I made a big pot of chili, so there’s plenty if your brother stops by. It’s in the fridge in the blue container. Heat it on the stove, it’s better than the microwave.
+4	home	If we’re hosting Thanksgiving, I think we need a bigger table. I’m happy to borrow one from Imani next door. It’s that or people eat on the couch.
+4	home	It’s been a long week and I’m wiped. I’d love a quiet night in, maybe a movie and takeout. Is that boring, or is it perfect?
+4	home	I fed the cat, but she’s acting like I didn’t. If she gives you the look, ignore it. It’s a trick, she’s had a full bowl.
+4	phone	Hi, it’s Ian. I’m calling about the bike you listed. Is it still available? If it is, I could come by this evening and take a look. Call me back at this number.
+4	phone	It’s Iris, I’m on my way but I’m running about fifteen minutes behind. The traffic on the bridge is awful. If you get there first, grab a table inside.
+4	phone	I’m calling to change an appointment. It’s under Isabel Ortiz, and it’s set for Tuesday. Is there anything on Thursday instead? Any time after lunch works for me.
+4	phone	I got your voicemail, sorry I missed you. I was in a meeting all morning. If you’re free after four, I’ll call you then. It sounds like good news.
+4	phone	Is this the front desk? I’m in room four twelve and the internet isn’t working. I’ve tried restarting it twice. If someone could come up, that would be great.
+4	phone	It’s me, I think you’re on mute. I can see you talking but I can’t hear a thing. Is your headset plugged in? Try leaving and joining again.
+4	phone	I’ll keep this short because I’m in line at the bank. I can pick the kids up today if you can do Thursday. Is that a deal? Text me if not.
+4	phone	If you’re hearing this, I’m probably on the plane already. I’ll land around nine your time. It’s a short flight, so I’ll call you from the airport.
+4	phone	It’s Imani from upstairs. I think a package of yours ended up at my door. It’s a big box, kind of heavy. I’m in all evening if you want to grab it.
+4	meet	I’m Ivy, I moved in across the hall last month. I keep meaning to introduce myself. If you ever need anything, even a cup of sugar, I’m right there.
+4	meet	It’s so good to see you. I can’t believe it’s been since Ian’s wedding. Is your family still in Indiana, or did they finally move closer?
+4	meet	I don’t know many people here, so I’m glad you said hi. I work with Isaac, I think he’s around here somewhere. Is this your first time at one of his parties?
+4	meet	It’s my first time at the dog park with this one. He’s still a puppy, so he’s a little wild. Is yours friendly? I’d love for them to play.
+4	meet	If you’re new to the building, the laundry room is in the basement. It’s busiest on Sundays, so I go on weeknights. I’m in four C if you need anything.
+4	meet	I think we met at the farmers market last fall. You were selling honey, weren’t you? It was incredible, I still think about it.
+4	meet	It’s funny, I almost didn’t come tonight. I’m glad I did, though. Is everyone here from the same running club, or is it a mix?
+4	work	I think the plan is good, but I’m worried about the timing. If the vendor is late again, we lose two weeks. Is there any way to build in a buffer?
+4	work	It’s a busy week, so I’ll be quick. The launch is still on for Thursday, and it’s in good shape. If anything changes, I’ll send a note to the group.
+4	work	I owe you an apology. I said I’d have the draft done yesterday, and it isn’t. It’ll be in your inbox by noon, I promise.
+4	work	Instead of four separate meetings, I’d like to try one longer one. It’s easier to keep everyone in the loop. If it doesn’t work, we’ll go back.
+4	work	I’m going to say no to this one, and I hope that’s all right. I’m already on three projects, and it wouldn’t be fair to anyone. Is there someone else who could take it?
+4	work	It’s the end of the quarter, so invoices are due Friday. If you have any receipts, send them to Ingrid today. I know it’s a pain, but it saves us a headache later.
+4	work	I’ve changed my mind on the color. I thought I wanted the green, but in the mockup it’s too dark. Is it possible to try the lighter one instead?
+4	work	Is anyone free to help me set up the room? It’s the big presentation at ten, and I need chairs moved. I’ll bring coffee for whoever shows up.
+4	work	It went really well, I think. The client asked a lot of questions, which is a good sign. Ian thinks they’ll sign by the end of the month.
+4	work	If I could have five minutes, I’d like to show you something. It’s a small idea, but I think it could save us a lot of time. Is now good, or after lunch?
+4	work	I’m sorry, I have to disagree. I don’t think the problem is the price, I think it’s the delivery time. If we fix that, it’ll sell.
+4	work	It’s Isaac’s last day on Friday, and we’re doing lunch for him. I’m collecting money for a gift, nothing big. If you want in, see me by Wednesday.
+4	shop	I’m looking for a gift for my sister. She’s into cooking, and I’m thinking maybe a nice knife or an iron pan. Is there anything you’d recommend under fifty?
+4	shop	I bought this here last week, and it’s already falling apart. I have the receipt. Is it possible to exchange it, or should I take a refund instead?
+4	shop	It’s a beautiful lamp, but I’m not sure it’ll fit in my car. Is delivery an option? If it’s not too much, I’d rather have it brought over.
+4	shop	I think this is the wrong price. The sign says it’s on sale, but it rang up full price. It isn’t a big deal, I’d only like it checked.
+4	shop	Is there a fitting room I can use? I’d like to try these on before I decide. If they don’t fit, I’ll put them back where I found them.
+4	shop	It’s my first time here, and it’s a little overwhelming. I need paint for a small bedroom, nothing fancy. Is there someone who can help me pick a color?
+4	shop	I’m in a bit of a hurry, so I’ll take it as is. Is there any chance I could skip the bag? I’ll carry it, it isn’t that heavy.
+4	order	I’ll have the chicken sandwich, and is it possible to get it on wheat? I’m also going to get an iced tea. If you have lemon, I’d love a slice.
+4	order	It’s my mom’s birthday, and it’s her first time here. If there’s any way to bring out a little dessert with a candle, I’d really appreciate it. I’ll pay for it, of course.
+4	order	I ordered the pasta, but I think this is the risotto. It looks great, honestly, but I’m allergic to mushrooms. Is it possible to swap it?
+4	order	Is it all right if we order in stages? I’m waiting on a friend, and she’s running late. I’ll start with an appetizer and an iced coffee for now.
+4	order	I think we’re ready. I’ll get the Italian sub, and he’ll have the soup. If it comes with bread, we’d love extra. It smells incredible in here.
+4	order	It’s for pickup under Ivan. I ordered online, I think about half an hour ago. If it isn’t ready, I’m happy to wait inside.
+4	help	I think I’m lost. I’m trying to find the hospital entrance on Ivy Street, and my phone keeps sending me in circles. Is it this way or the other?
+4	help	If you have a second, could you help me with this machine? It keeps rejecting my card, and I’m not sure if it’s the card or the machine. I’m already late.
+4	help	It’s my first time flying with a baby, and I have no idea what I’m doing. Is it all right to bring the stroller to the gate? I’d hate to check it.
+4	help	I locked my keys in the car, and it’s still running. I know, I know. Is there a number for a locksmith, or do you know anyone nearby?
+4	help	Is there anyone who can look at my sink? It’s been leaking under the cabinet for a week. I’ve put a bucket there, but it isn’t keeping up.
+4	help	I’m so sorry to bother you, but I think I dropped my ID in here. It’s a small card in a blue holder. If anyone turned it in, I’d be really grateful.
+4	doctor	It started about a week ago. It’s a sharp pain in my side, mostly after I eat. I’ve tried ibuprofen, but it isn’t really helping. Is it something serious?
+4	doctor	I’m here for my son, it’s his yearly checkup. He’s been healthy, but he’s been itching a lot at night. I think it might be his new laundry soap.
+4	doctor	If it’s possible, I’d like to get in this week. It isn’t an emergency, but my knee has been swelling up after I run. Is there anything on Friday?
+4	doctor	I think I’m due for a refill on my inhaler. It’s the same one I always get. Is it possible to send it to the pharmacy on Main instead of the one by my office?
+4	doctor	It feels better than it did, but it’s still sore. I’ve been icing it at night like you said. Is it fine to start walking on it again?
+4	out	It’s supposed to be gorgeous on Saturday, so I’m thinking the lake. I’ll bring the cooler and the chairs. If you bring snacks, I think we’re set.
+4	out	I’m in the third row behind home plate, it’s amazing. If you’re running late, I’ll hold your seat. It’s the bottom of the second, no score yet.
+4	out	If it’s too crowded, there’s a little Italian place around the corner. It isn’t fancy, but the pasta is incredible. I’ve been going there for years.
+4	out	It was the best trip I’ve taken in a long time. Iceland was cold, but it was so pretty I didn’t care. I’d go back in a heartbeat.
+4	out	Is anyone up for ice skating tonight? It’s free if you bring your own skates. I’m going around seven, and I’ll grab hot chocolate after.
+4	out	I can’t believe we got tickets. It sold out in an hour, and I was in the queue forever. If the weather holds, it’s going to be an incredible night.
+4	out	It’s our stop, I think. If not, it’s the next one. I’m pretty sure the museum is a block from the station, but I’ll check the map.
+4	out	I’d like to try the new place on Irving, if you’re in. It’s supposed to be great for brunch. Is eleven too late for you on Sunday?
+4	out	It took forever to find parking, but we’re finally in. I’m by the fountain near the entrance. If you can’t see me, I’m in the red coat.
+4	home	Is it bad that I ate the leftovers you were saving? I thought they were mine. If it helps, I’ll make it up to you with dinner out tonight.
+4	work	It isn’t perfect, but I think it’s good enough to send. If we keep tweaking it, we’ll miss the deadline. I’ll take the blame if they hate it.
+4	meet	It’s nice to meet you in person after all those video calls. I feel like I already know you. Is it weird that you’re taller than I pictured?
+4	phone	I’m in the car, so I’ll be quick. Is dinner still at seven? If it’s moved, text me, I’ll see it at the next light.

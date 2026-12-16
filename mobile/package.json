@@ -4,10 +4,12 @@
   "main": "expo-router/entry",
   "dependencies": {
     "@expo-google-fonts/fraunces": "^0.4.1",
+    "@expo-google-fonts/hanken-grotesk": "^0.4.3",
     "@expo-google-fonts/ibm-plex-mono": "^0.4.1",
     "@expo-google-fonts/source-sans-3": "^0.4.1",
     "@expo/metro-runtime": "~57.0.16",
     "@react-native-community/datetimepicker": "9.1.0",
+    "@shopify/react-native-skia": "2.6.2",
     "expo": "~57.0.26",
     "expo-constants": "~57.0.20",
     "expo-dev-client": "~57.0.19",

@@ -1,0 +1,686 @@
+0	help	Yes
+0	help	Yeah
+0	help	Yep
+0	home	Yard
+0	home	Yards
+0	shop	Yarn
+0	home	Yawn
+0	work	Year
+0	work	Years
+0	work	Yearly
+0	meet	Yearbook
+0	home	Yell
+0	shop	Yellow
+0	phone	Yesterday
+0	help	Yet
+0	out	Yield
+0	doctor	Yoga
+0	order	Yogurt
+0	order	Yolk
+0	meet	Young
+0	meet	Younger
+0	meet	Youngest
+0	phone	Your
+0	phone	Yours
+0	help	Yourself
+0	meet	Youth
+0	order	Yummy
+0	order	Yam
+0	order	Yams
+0	out	Yacht
+0	out	Yak
+0	out	Yelp
+0	order	Yeast
+0	shop	Yardstick
+0	order	Yucca
+0	order	Yuzu
+0	order	Yakitori
+0	order	Yellowtail
+0	home	Yuck
+0	meet	Youngster
+0	out	Yonkers
+0	out	York
+0	out	Yuma
+0	out	Yakima
+0	out	Yorktown
+0	out	Yellowstone
+0	out	Yukon
+0	out	Yosemite
+0	meet	Yolanda
+0	meet	Yusuf
+0	meet	Yuki
+0	meet	Yara
+0	meet	Yasmin
+0	meet	Yosef
+0	meet	Yuri
+0	meet	Yael
+0	meet	Yan
+0	meet	Yesenia
+0	meet	Yadira
+0	meet	Yates
+0	meet	Yoshi
+0	meet	Yaw
+0	meet	Yemi
+0	meet	Yusra
+0	phone	You
+0	phone	You’re
+0	phone	You’ll
+0	phone	You’ve
+0	phone	You’d
+0	work	Yearend
+0	home	Yawning
+0	order	Yogurts
+0	shop	Yoyo
+0	home	Yelling
+0	work	Yesterday’s
+0	home	Yardwork
+0	out	Yardley
+0	meet	Yasmine
+0	meet	Yancy
+0	doctor	Yellowish
+0	out	Youngstown
+0	order	Yolks
+0	order	Yogi
+0	meet	Yong
+0	meet	Yitzhak
+0	order	Yakisoba
+0	order	Yorkshire
+1	order	Yogurt parfait, please
+1	order	Yes, for here
+1	order	Yeah, to go
+1	order	Your soup special?
+1	order	Yellow curry, mild
+1	order	Yakitori, two skewers
+1	order	Yes, extra cheese
+1	order	Yes, that’s all
+1	order	Yuzu lemonade
+1	order	Yeah, the large
+1	order	Your house salad?
+1	order	You pick
+1	order	Yellowtail roll
+1	order	Yeah, no ice
+1	order	Yes, a refill
+1	order	Your best seller?
+1	order	Yogurt with honey
+1	shop	Yellow or blue?
+1	shop	Your return policy?
+1	shop	Yes, a bag
+1	shop	Yeah, the small
+1	shop	Yard sale finds
+1	shop	You have this?
+1	shop	Yours is cheaper
+1	shop	Yes, cash
+1	shop	Yellow tulips
+1	shop	Yoga mats?
+1	shop	Yes, a receipt
+1	shop	You take returns?
+1	shop	Your rewards card?
+1	shop	Yard tools?
+1	shop	Yardstick, please
+1	shop	Yeah, gift wrap
+1	out	Yonkers by noon
+1	out	Yes, let’s go
+1	out	Yard games later?
+1	out	Yellow light
+1	out	Yield ahead
+1	out	You’re driving
+1	out	You lead
+1	out	Yesterday’s game?
+1	out	Yearly picnic
+1	out	Yellowstone in June
+1	out	Yuma this weekend
+1	out	You coming?
+1	out	Your turn
+1	out	Yeah, sounds fun
+1	out	York Street exit
+1	out	Yacht club dinner
+1	meet	Yusuf, hi
+1	meet	Yuki, welcome
+1	meet	Your sister?
+1	meet	You look great
+1	meet	Yes, we’ve met
+1	meet	Yolanda’s son
+1	meet	Yeah, I remember
+1	meet	Younger brother
+1	meet	Your new place?
+1	meet	Yasmin from yoga
+1	meet	Yesenia’s friend
+1	meet	Your kids?
+1	meet	Yael, hey
+1	meet	Your accent’s lovely
+1	meet	Yuri from work
+1	meet	Yes, that’s me
+1	work	Yes, on it
+1	work	Your call
+1	work	Year end review
+1	work	Yesterday’s numbers
+1	work	Your draft’s great
+1	work	Yearly budget
+1	work	Your team’s next
+1	work	Yeah, sent it
+1	work	You’re up
+1	work	Yes, approved
+1	work	Year over year
+1	work	Your thoughts?
+1	work	You’ve got mail
+1	work	Yesterday’s meeting notes
+1	work	Your desk’s ready
+1	work	Yep, done
+1	work	You lead today
+1	work	Yeah, Friday works
+1	home	Yard looks great
+1	home	Yes, dinner’s ready
+1	home	Yellow towels
+1	home	Yard work Saturday
+1	home	You up?
+1	home	Your keys?
+1	home	You hungry?
+1	home	Yesterday’s leftovers
+1	home	Yes, I’m home
+1	home	Yawning already?
+1	home	Your shoes, please
+1	home	Yarn basket
+1	home	You first
+1	home	Yeah, I’m up
+1	doctor	Yes, it hurts
+1	doctor	Yearly physical
+1	doctor	Your insurance card?
+1	doctor	Yellow fever shot
+1	doctor	Yes, every morning
+1	doctor	Yoga helps
+1	doctor	Yesterday afternoon
+1	doctor	Your last visit?
+1	doctor	Yeah, a little
+1	doctor	Your left arm
+1	doctor	You’re all set
+1	doctor	Yearly flu shot
+1	doctor	Yes, twice daily
+1	doctor	Your results
+1	help	Yes, please
+1	help	Yeah, sure
+1	help	You okay?
+1	help	You need help?
+1	help	Your bag?
+1	help	Yes, this way
+1	help	Yep, right here
+1	help	You dropped this
+1	help	Your coat?
+1	help	Yes, of course
+1	help	You sure?
+1	help	Yeah, no problem
+1	help	Your turn next
+1	help	You lost?
+1	help	Yes, it’s open
+1	help	You first, please
+1	help	Your ticket?
+1	help	Yeah, follow me
+1	phone	Yes, speaking
+1	phone	Yeah, hi
+1	phone	You there?
+1	phone	Your appointment’s Tuesday
+1	phone	You called?
+1	phone	Your order’s ready
+1	phone	Yeah, tonight works
+1	phone	You free later?
+1	phone	Yesterday, around noon
+1	phone	Your package arrived
+1	phone	Yes, that’s right
+1	phone	You’re on speaker
+1	phone	Yolanda here
+1	phone	You still coming?
+1	order	Yams, please
+1	order	Yes, your pick
+1	order	Yolks runny
+1	shop	Your size?
+1	shop	Yarn sale?
+1	shop	Yes, your card
+1	out	Yoga Saturday?
+1	out	Your place?
+1	out	Yesterday’s hike
+1	meet	You remember Yuki?
+1	meet	Yes, your cousin
+1	meet	Yaw’s wife
+1	work	Your report, yes
+1	work	Yesterday, actually
+1	home	Yogurt or yams?
+1	home	Your yard’s lovely
+1	doctor	Yes, yesterday
+1	doctor	Your blood pressure
+1	help	Yes, you can
+1	help	Yeah, you’re close
+1	phone	Yes, you’re welcome
+1	phone	You called yesterday?
+1	phone	Yasmin, hello
+2	order	Yes, I’ll have the yellow curry
+2	order	Your soup of the day, what is it?
+2	order	Yeah, could you make it a large?
+2	order	Yogurt with granola and fresh berries, please
+2	order	You can put the dressing on the side
+2	order	Yams instead of fries, if you can
+2	order	Yesterday you had a lemon tart, any left?
+2	order	Yellowtail roll and a bowl of miso
+2	order	Yes, we’re ready, you can start with her
+2	order	Your iced tea, is that sweetened?
+2	order	Yeah, two coffees, one with oat milk
+2	order	You know what, make it two orders
+2	order	Yakitori sounds great, three skewers, please
+2	order	Yuzu soda for me, water for him
+2	order	Your burgers come with fries, right?
+2	order	Yes, the egg with the yolk runny
+2	order	Yeah, we’ll share a dessert, you choose
+2	order	You recommend the fish or the chicken?
+2	order	Yolanda, under Yolanda, for four people
+2	order	Your pastries, are they baked here?
+2	order	Yes, to go, and could you add napkins?
+2	order	Yeast rolls with the soup, please
+2	order	Yellow rice with the chicken, thank you
+2	order	You still serving breakfast, or is it lunch?
+2	order	Yeah, no onions on mine, please
+2	order	Yes, a refill would be great, thanks
+2	order	Your vegetarian options, which do you like?
+2	order	Yogurt parfait and a small black coffee
+2	order	You can split the check three ways?
+2	order	Yams and greens, and the cornbread too
+2	shop	Yellow ones are on sale, right?
+2	shop	Your return policy, how many days is it?
+2	shop	Yes, a bag would be great
+2	shop	Yeah, I’ll take the smaller one
+2	shop	Yarn and knitting needles, which aisle?
+2	shop	You wouldn’t have this in a medium?
+2	shop	Yoga mats are near the back, you said?
+2	shop	Yesterday it was cheaper, I think
+2	shop	Your rewards card, do you have one?
+2	shop	Yes, cash, and you can keep the change
+2	shop	You take returns without a receipt?
+2	shop	Yeah, gift wrap, it’s for my sister
+2	shop	Yellow tulips, a dozen, if you have them
+2	shop	Your sign says twenty off, right?
+2	shop	Yes, I found everything, thank you
+2	shop	You open on Sunday, or closed?
+2	shop	Yeah, could you check in the back?
+2	shop	Yardsticks are by the paint, aren’t they?
+2	shop	Your phone number for the receipt?
+2	shop	You need a bag for that?
+2	shop	Yes, please, a receipt in the bag
+2	shop	Yeah, that’s the one I wanted
+2	shop	Young kids’ shoes, what floor are those?
+2	out	Yonkers by noon if we leave now
+2	out	Your car or mine for the drive?
+2	out	Yes, let’s go, I’m starving
+2	out	Yard games after dinner, you in?
+2	out	You’re driving, I’ll handle the music
+2	out	Yoga in the park starts at nine
+2	out	Yesterday’s game went into overtime, you see it?
+2	out	Yellowstone in June, you think it’s crowded?
+2	out	You coming to the picnic Saturday?
+2	out	Your turn to pick the restaurant
+2	out	Yeah, that sounds fun, count me in
+2	out	York Street exit, then a left
+2	out	You know a good place for brunch?
+2	out	Yield to the bus, it’s pulling out
+2	out	Yesterday we walked all the way downtown
+2	out	You want to sit inside or out?
+2	out	Your hotel is close to the station?
+2	out	Yes, the museum’s free on Fridays
+2	out	Yeah, traffic’s terrible, we’ll be late
+2	out	Yuma is hot this time of year
+2	out	You ever been to Yosemite in winter?
+2	out	Yard sale on our block Saturday morning
+2	out	Young crowd tonight, the music’s loud
+2	meet	You must be Yara, I’ve heard so much
+2	meet	Yusuf, this is my friend from work
+2	meet	Yes, we met at your sister’s party
+2	meet	Yeah, I remember you, from the gym
+2	meet	Your new place, how are you liking it?
+2	meet	You two know each other already?
+2	meet	Yuki and I went to college together
+2	meet	Yolanda’s son, right? You’ve gotten so tall
+2	meet	Younger brother, or are you the oldest?
+2	meet	You look great, how have you been?
+2	meet	Yasmin from yoga, right? Nice to see you
+2	meet	Your accent, where are you from originally?
+2	meet	Yes, that’s me, nice to finally meet you
+2	meet	Yael, have you met my husband yet?
+2	meet	Yosef, good to see you again
+2	meet	Yeah, we’ve met, at the holiday party
+2	meet	You work with Yuri, don’t you?
+2	meet	Your kids are in my son’s class
+2	meet	Young people today, they all know each other
+2	meet	You’re the one who runs the bakery
+2	meet	Yemi, welcome, come in, grab a seat
+2	meet	Yes, I’m Dana, you must be Yan
+2	meet	Yeah, small world, how do you know Yaw?
+2	meet	Your dog is adorable, what’s his name?
+2	meet	You haven’t changed a bit, honestly
+2	work	Yes, I’m on it, you’ll have it today
+2	work	Your call, I’m fine either way
+2	work	Year end review is next week, you ready?
+2	work	Yesterday’s numbers came in, you see them?
+2	work	Your draft looks great, a few small notes
+2	work	Yearly budget is due on the fifteenth
+2	work	You free at two for a quick call?
+2	work	Your team’s up next in the meeting
+2	work	Yeah, I sent it this morning, check spam
+2	work	You’re up, the floor is yours
+2	work	Yes, it’s approved, you can go ahead
+2	work	Year over year, sales are up a lot
+2	work	Your thoughts on the new layout?
+2	work	You’ve got the client at three, right?
+2	work	Yesterday’s meeting notes are in the shared folder
+2	work	Your desk is ready, it’s by the window
+2	work	Yep, that’s done, what’s next?
+2	work	You lead the call today, I’ll take notes
+2	work	Your badge should be ready by Monday
+2	work	You mind covering my shift Saturday?
+2	work	Yes, I can stay late tonight
+2	work	Your manager signed off on it already
+2	work	Yesterday I talked to the client, they’re happy
+2	work	You’re doing the training on Thursday, right?
+2	work	Yeah, the printer’s jammed again, sorry
+2	work	Your expense report is missing a receipt
+2	home	Your turn to cook tonight, you remember?
+2	home	Yes, dinner’s ready, come and eat
+2	home	Yogurt’s in the fridge, top shelf
+2	home	Yard looks great, you mowed it yesterday?
+2	home	Yellow towels go in the guest bathroom
+2	home	You up? The coffee’s ready
+2	home	Yeah, I’ll get the door, you stay there
+2	home	You hungry? I can heat up the leftovers
+2	home	Yesterday’s leftovers are still good, I think
+2	home	Your room’s a mess, you know that?
+2	home	Yes, I’m home, I’m in the kitchen
+2	home	Yawning already? It’s only eight
+2	home	Yarn’s all over the floor again, the cat
+2	home	You first in the shower, I’ll wait
+2	home	Yeah, I’m up, give me five minutes
+2	home	You left the light on in the garage
+2	home	Yes, we’re out of milk again
+2	home	You want pancakes or eggs this morning?
+2	home	Yesterday the heat went out for an hour
+2	home	Young plants need water every day
+2	home	Your package came, it’s on the table
+2	home	You think we need a bigger couch?
+2	doctor	Yes, it hurts when I bend my knee
+2	doctor	Yearly physical, nothing new to report
+2	doctor	Your insurance card and a photo ID, please
+2	doctor	Your date of birth, please, for the chart
+2	doctor	Yes, I take it every morning with food
+2	doctor	Yoga has helped my back a lot, actually
+2	doctor	Yesterday afternoon it started, around three
+2	doctor	Your last visit was in March, right?
+2	doctor	Yeah, a little dizzy when I stand up
+2	doctor	Your left arm, please, and make a fist
+2	doctor	Yes, twice daily, morning and night
+2	doctor	Your results look normal, nothing to worry about
+2	doctor	You should rest it for a few days
+2	doctor	You can get dressed, I’ll be right back
+2	doctor	Your blood pressure is a little high today
+2	doctor	Yes, I’ve had this cough about a week
+2	doctor	You might feel a little pinch, okay?
+2	doctor	Your prescription is ready at the pharmacy
+2	doctor	Yeah, it’s worse in the morning, mostly
+2	doctor	Yesterday I felt fine, today not so much
+2	doctor	Your next appointment is in six months
+2	help	Yes, please, that would really help
+2	help	Yeah, sure, I can grab that for you
+2	help	You okay? You look a little lost
+2	help	You need help with those bags?
+2	help	Your bag is still on the seat
+2	help	Yes, this way, follow me
+2	help	Yep, the restroom is right here
+2	help	You dropped this, is it yours?
+2	help	Your coat, is it the blue one?
+2	help	You sure? I can walk you there
+2	help	Yeah, no problem, happy to help
+2	help	Your turn is next, they’ll call you
+2	help	You lost? The station’s that way
+2	help	Yes, it’s open until nine tonight
+2	help	You first, please, I’m not in a hurry
+2	help	Your ticket, do you have it handy?
+2	help	Yeah, follow me, it’s around the corner
+2	help	You can leave your bags here for now
+2	help	Yesterday they moved the office upstairs
+2	help	Your phone is ringing, I think
+2	help	You mind holding the door for me?
+2	help	Yes, you can pay at the front
+2	help	Yellow line goes downtown, you want that one
+2	phone	Yes, speaking, who’s calling?
+2	phone	Yeah, hi, sorry I missed your call
+2	phone	You there? I can barely hear you
+2	phone	Your appointment is Tuesday at ten
+2	phone	Yes, I got it, thanks for sending it
+2	phone	You called earlier? What’s going on?
+2	phone	Your order is ready for pickup
+2	phone	Yeah, tonight works, you want to come here?
+2	phone	You free later for a quick call?
+2	phone	Your package arrived, I put it inside
+2	phone	Yes, that’s right, the twelfth
+2	phone	You’re on speaker, everyone’s here
+2	phone	Yep, see you soon, drive safe
+2	phone	Yeah, call me back when you can
+2	phone	Yolanda here, returning your call from yesterday
+2	phone	You still coming tonight, or no?
+2	phone	Your table is ready whenever you arrive
+2	phone	Yes, I can hold, thank you
+2	phone	You have the wrong number, I think
+2	phone	Yeah, I’m on my way, ten minutes
+2	phone	You want me to pick you up?
+2	phone	Yesterday’s call got cut off, sorry about that
+2	phone	Yes, Friday at noon works for us
+2	phone	You sound busy, I’ll let you go
+2	order	Yes, and your cheesecake for dessert
+2	order	You have any soups without dairy?
+2	order	Yeah, the yogurt bowl with extra honey
+2	order	Your fries, are they cooked in peanut oil?
+2	order	Yams and rice on the side, thanks
+2	order	Yellow squash soup, a cup, not a bowl
+2	shop	Yes, your sale ends Sunday, right?
+2	shop	You carry this in a bigger size?
+2	shop	Yeah, your website said it was in stock
+2	shop	Yarn for a baby blanket, something soft
+2	shop	Your fitting rooms, where are they?
+2	shop	Yesterday I bought this, can I exchange it?
+2	out	Your favorite pizza place, is it still open?
+2	out	Yeah, we’re at the corner, you see us?
+2	out	You up for a long walk after lunch?
+2	out	Yesterday the line was out the door
+2	out	Yosemite next summer, you and me
+2	meet	You’re Yara’s cousin, aren’t you?
+2	meet	Your husband mentioned you’re a teacher
+2	meet	Yes, we went to the same high school
+2	meet	Yeah, you look really familiar, actually
+2	meet	Yesenia mentioned you moved here from Yakima
+2	meet	You and Yusuf should really meet
+2	work	Your presentation went really well, by the way
+2	work	Yes, you can use the big conference room
+2	work	Yeah, your team hit the target this year
+2	work	You’ll need your badge for the third floor
+2	work	Yesterday’s sales were the best all year
+2	home	Your sister’s coming for dinner, you know?
+2	home	Yes, you can have the last yogurt
+2	home	You left your umbrella in my car
+2	home	Yesterday you said you’d do the dishes
+2	doctor	Your knee looks better than last time
+2	doctor	Yes, you can go back to work Monday
+2	doctor	Yeah, your throat looks a little red
+2	doctor	You’ll feel better in a day or two
+2	doctor	Yearly bloodwork, do I need to fast?
+2	help	Yes, you’re in the right line
+2	help	Yeah, you can charge your phone there
+2	phone	Yeah, you’re breaking up, say that again?
+2	phone	You around this weekend? I’ll be in town
+3	order	Yes, I’ll have the yellow curry, and could you make it mild for me
+3	order	Yeah, could you make that a large, and add a yogurt parfait for my son
+3	order	You know what, we’ll take two of the specials and you can pick the sides
+3	order	Yams instead of fries, if you can, and a side salad with your house dressing
+3	order	Yesterday you had a lemon tart in the case, do you have any left today
+3	order	Your iced tea, is it sweet, or can you make one without any sugar
+3	order	Yellowtail roll for me, and your spicy tuna for my friend, plus two miso soups
+3	order	Yes, we’re ready to order, you can start with her while I decide
+3	order	You can put the dressing on the side, and yes, I’d love extra croutons
+3	order	Yeah, we’re going to share a dessert, so you choose your favorite one
+3	order	Yolanda, the table should be under Yolanda, for four people at seven thirty
+3	order	You still serving breakfast this late? I’d love the eggs with the yolks runny
+3	order	Yogurt with granola, and could you add a few of your fresh strawberries on top
+3	order	You can split the check three ways, right? Yeah, everyone’s paying for their own
+3	shop	Yellow ones are on sale this week, right? I saw your sign by the door
+3	shop	Your return policy, how many days do I have, and do you need the receipt
+3	shop	Yeah, I’ll take the smaller one, you were right, it fits the space much better
+3	shop	Yarn and knitting needles, which aisle would those be in? You moved things around
+3	shop	You wouldn’t have this in a medium, would you? I checked the whole rack
+3	shop	Yoga mats are near the back, you said? I walked right past them yesterday
+3	shop	Yesterday it was marked down twenty percent, are you still running that sale today
+3	shop	Yes, cash, and you can keep the change, thanks for your help with everything
+3	shop	Your sign says twenty off, but it rang up full price, could you check it
+3	shop	Yes, I found everything, thank you, and yes, I’d like a bag for these
+3	shop	Young kids’ shoes, what floor would those be on? You have so many floors
+3	out	Yonkers by noon if we leave now, so grab your coat and let’s go
+3	out	Your car or mine for the drive? Yours has more room for everyone’s bags
+3	out	Yes, let’s go get food, I’m starving, you pick the place this time
+3	out	Yard games after dinner, you in? We’ve got the whole backyard set up
+3	out	You’re driving, so I’ll handle the music, and yes, you get one song request
+3	out	Yoga in the park starts at nine, so bring your mat and some water
+3	out	Yesterday’s game went into overtime, did you see it? Your team almost had it
+3	out	Yellowstone in June, you think it’ll be crowded? We’re thinking about going this year
+3	out	You coming to the picnic Saturday? Yeah, bring your kids, there’ll be lots of food
+3	out	You know a good place for brunch around here? Yeah, somewhere with outdoor seating
+3	out	Your hotel is close to the station, right? You can walk there in ten minutes
+3	out	Yeah, traffic is terrible, we’ll be about twenty minutes late, save your seats
+3	out	Yuma is really hot this time of year, so you’ll want sunscreen and a hat
+3	out	You ever been to Yosemite in the winter? Yes, the snow makes it beautiful
+3	out	Yard sale on our block Saturday morning, you should come by and look around
+3	meet	You must be Yara, I’ve heard so much about you from your brother
+3	meet	Yeah, I remember you, from the gym, you’re always there early in the morning
+3	meet	Your new place, how are you liking it? You moved in last month, right
+3	meet	You two know each other already? Yeah, small world, we went to the same school
+3	meet	Yuki and I went to college together, and yes, she was always the smart one
+3	meet	Yolanda’s son, right? You’ve gotten so tall, I barely recognized you this year
+3	meet	Yasmin from yoga, right? It’s so nice to see you outside of class for once
+3	meet	Your accent is lovely, where are you from originally, if you don’t mind me asking
+3	meet	Yes, that’s me, it’s so nice to finally meet you after all your emails
+3	meet	You work with Yuri, don’t you? He talks about your team all the time
+3	meet	You’re the one who runs the bakery on the corner, your bread is the best
+3	meet	Yemi, welcome, come in and grab a seat, you’re right on time for dessert
+3	meet	Yeah, small world, how do you know Yaw? We used to work together years ago
+3	meet	You haven’t changed a bit, honestly, how long has it been, ten years
+3	work	Year end review is next week, are you ready, or do you need more time
+3	work	Yesterday’s numbers came in, did you see them? Your region is way ahead
+3	work	Yes, it’s approved, you can go ahead and order the supplies for your team
+3	work	Year over year, sales are up almost twenty percent, so your team should be proud
+3	work	Yesterday’s meeting notes are in the shared folder, you can add yours at the bottom
+3	work	You lead the call today, I’ll take notes, and yes, I’ll send them out after
+3	work	You mind covering my shift Saturday? Yeah, I’ll cover yours the next weekend
+3	work	Your manager already signed off on it, so you’re good to go ahead
+3	work	You can take the afternoon off tomorrow, you’ve earned it after this week
+3	work	Your expense report is missing a receipt, you’ll need it before we can pay you
+3	home	Your turn to cook tonight, you remember? Yeah, I bought everything yesterday
+3	home	Yes, dinner’s ready, come and eat before it gets cold, you two
+3	home	Yard looks great, did you mow it yesterday? You even trimmed the hedges
+3	home	You up? The coffee’s ready, and yes, I made enough for you this time
+3	home	Your keys are on the hook by the door, right where you always leave them
+3	home	Yeah, I’ll get the door, you stay there and finish your dinner
+3	home	You hungry? I can heat up the leftovers from yesterday, there’s plenty
+3	home	Your shoes, please, take them off at the door, I mopped the floors yesterday
+3	home	Yard work Saturday morning, and yes, you can help me with the leaves
+3	home	You left the light on in the garage again, and yes, I turned it off
+3	home	Your mom called, she wants you to call her back before nine tonight
+3	home	You want pancakes or eggs this morning? Your dad already had his coffee
+3	doctor	Yearly physical today, nothing new to report, but you wanted to check my blood work
+3	doctor	Yes, I take it every morning with food, like you told me last time
+3	doctor	Yoga has helped my back a lot, actually, you were right to suggest it
+3	doctor	Your left arm, please, and make a fist for me, you’ll feel a little pinch
+3	doctor	You’re all set, the front desk will book your next visit on your way out
+3	doctor	Your results look normal, so you can keep doing what you’re doing for now
+3	doctor	Your blood pressure is a little high today, you’ve been sleeping all right
+3	help	Yes, please, that would really help, you’re so kind for offering
+3	help	Yeah, sure, I can grab that for you, it’s on the top shelf, right
+3	help	You okay? You look a little lost, can I help you find something
+3	help	You need help with those bags? Yeah, let me get the door for you
+3	help	Your bag is still on the seat, you almost left it behind
+3	help	You sure? I can walk you there, it’s right on my way to the train
+3	help	Your turn is next, they’ll call your number from the window on the left
+3	help	You lost? The station’s that way, you’ll see it after the yellow building
+3	help	Yes, the library’s open until nine tonight, and you can use the computers until eight
+3	help	Your ticket, do you have it handy? You’ll need it to get through the gate
+3	help	Yeah, follow me, it’s around the corner, you can’t really see it from here
+3	help	You can leave your bags here while you look around, yes, they’ll be safe
+3	help	Yellow line goes downtown, you want that one, then switch at the next stop
+3	phone	Yes, speaking, who’s calling? Oh, you’re from the dentist, yes, I remember
+3	phone	Yeah, hi, sorry I missed your call, I was in the middle of a meeting
+3	phone	You there? I can barely hear you, are you on the train right now
+3	phone	Your appointment is Tuesday at ten, and you’ll want to come about fifteen minutes early
+3	phone	You called earlier? Yeah, I saw your missed call, what’s going on
+3	phone	Your package arrived this afternoon, I put it inside so you don’t have to worry
+3	phone	You’re on speaker, everyone’s here, so go ahead and tell us your news
+3	phone	Yolanda here, returning your call from yesterday about the apartment on York Street
+3	phone	You still coming tonight, or no? Your sister’s already here and asking for you
+3	phone	You want me to pick you up from the airport? Yeah, I’m free all afternoon
+3	order	Yes, the yogurt bowl, and could you add some of your granola
+3	order	You have anything without gluten? Yeah, my daughter can’t have it
+3	shop	Yesterday your website said this was in stock, is that still true
+3	shop	You carry this jacket in yellow? Your other store had one
+3	shop	Yeah, I’ll take two of these, your price is better than online
+3	out	Your favorite pizza place is closed, so you pick somewhere else tonight
+3	out	Yes, you can park on the street after six, it’s free then
+3	out	Yeah, we’re at the corner table, you’ll see us when you walk in
+3	meet	You’re Yara’s cousin, aren’t you? Yes, I recognize you from the wedding
+3	meet	Your husband mentioned you teach third grade, you must have your hands full
+3	meet	Yes, we went to the same high school, you were a year ahead of me
+3	work	Your presentation went really well, the client loved your last slide
+3	work	Yes, you can book the big conference room, it’s free all afternoon
+3	work	Yeah, your team hit the target this year, the bonus should come in March
+3	work	You’ll need your badge to get onto the third floor after six
+3	home	Your sister’s coming for dinner tonight, you remember, right? Yeah, she’s bringing pie
+3	home	Yes, you can have the last yogurt, but you’re buying more tomorrow
+3	home	You left your umbrella in my car yesterday, I’ll bring it by later
+3	doctor	Your knee looks better than last time, you’ve been doing the stretches, right
+3	doctor	Yes, you can go back to work on Monday, but take it easy all week
+3	doctor	Yeah, your throat looks a little red, you’ve had a fever too
+3	doctor	You’ll feel better in a day or two, and yes, keep drinking water
+3	help	Your stop is next, so you’ll want to move toward the door now
+3	help	Yes, you’re in the right line, they’ll call you up in a few minutes
+3	help	Yeah, you can charge your phone over there, by the yellow chairs
+3	help	You’re close, it’s two blocks up on your left, you can’t miss it
+3	phone	Your car is ready, you can pick it up anytime before six tonight
+3	phone	You around this weekend? Yeah, I’ll be in town, we should get lunch
+3	phone	Yeah, you’re breaking up, can you say that again? Your signal’s bad
+3	order	Yellow squash soup for me, and your grilled cheese for my son, please
+3	home	Yeah, your brother called, you should call him back before dinner
+3	work	Yesterday you mentioned a new client, are you meeting them this week
+4	order	Yes, we’re ready to order. I’ll have the yellow curry, mild, with brown rice. My friend wants your spicy noodles. And could you bring us two waters while you’re at it?
+4	order	Your menu says the soup changes daily. What do you have today? If it’s the tomato, I’ll take a bowl. If not, I’ll go with the yogurt bowl and a coffee.
+4	order	Yeah, we’d like to split the check, if you don’t mind. She had the salad and the tea. I had the burger. You can put the dessert on mine.
+4	shop	Yesterday I bought this sweater, and it’s a little too small. Do you have it in a large? If not, could I exchange it for the yellow one? I have the receipt right here.
+4	shop	Your sign says everything in this section is half off. This one rang up at full price. Could you check it for me? Yeah, it’s the blue one, from that rack by the door.
+4	shop	You helped me last week with the yoga mats, remember? I ended up loving the one you picked. Now my sister wants one too. Do you have any left in green?
+4	shop	Yes, I’d like to return this. It was a gift, so I don’t have a receipt. Would you be able to give me store credit? You can look it up by my phone number if that helps.
+4	out	Yard sale on our street this Saturday. You should come by early, the good stuff goes fast. My neighbor is selling a whole set of patio chairs. Bring your truck if you can.
+4	out	You still up for the hike tomorrow? The weather looks great. Yeah, I’ll pick you up around eight. Bring water and something to eat, it’s a long trail.
+4	out	Yesterday we drove out to the lake and had lunch on the dock. You would have loved it. It was quiet, the water was perfect. Next time, you’re coming with us.
+4	out	Yosemite is on our list for next summer. Have you been? Your photos from last year were amazing. Any tips on where to stay, or when to go to beat the crowds?
+4	meet	Yes, we’ve met before. It was at your cousin’s wedding, a couple of years ago. You were at the table by the dance floor. It’s so good to see you again.
+4	meet	Your daughter and mine are in the same class this year. They talk about each other all the time. We should get them together some weekend. Are you free next Saturday?
+4	meet	Yeah, I remember you. You were in my yoga class last spring. You always set up right by the window. Are you still going? I took a break for a few months.
+4	work	Yesterday’s numbers came in, and they look really good. Your team beat the target by almost ten percent. I want to mention it at the meeting on Friday. Is that all right with you?
+4	work	Your draft is great. I only have a few notes on the last section. You might want to cut the second chart, it says the same thing as the first. Otherwise, yes, send it out.
+4	work	You’ve been here a full year now. I wanted to say thank you. Your work on the new accounts has made a real difference. Let’s sit down next week and talk about your goals.
+4	work	Yes, I can cover your shift on Saturday. You owe me one, though. I might need you to take my Tuesday next month. Let me know if that works for you.
+4	home	Your mom called while you were out. She wants to know if you’re coming for dinner Sunday. I told her yes, but you should call her back to confirm. She sounded excited.
+4	home	You left the back door open again. The cat almost got out. Yeah, I know you were carrying groceries, but please check it next time. Your shoes are in the hallway too.
+4	home	Yogurt and fruit for breakfast, or do you want eggs? I’m making both, so you can pick. Your brother already had cereal. We need to leave in thirty minutes, so eat up.
+4	home	Yard needs a lot of work this spring. The fence is leaning, and the grass is patchy. You want to tackle it together this weekend? I’ll buy you lunch if you help.
+4	doctor	Your results came back, and everything looks normal. Your cholesterol is a little high, but it’s better than last year. Keep doing what you’re doing. We’ll check it again at your next visit.
+4	doctor	Yearly physical is due next month. Do you want to schedule it now? Your last one was in May. Yes, and we’ll do the blood work the same day, so don’t eat that morning.
+4	help	You look a little lost. Can I help you find something? Yes, the post office is that way, past the yellow building. You’ll see it on your right. It closes at five.
+4	help	Your bag is still on the seat. You almost left it. Yeah, no problem. I’ve done that more times than I can count. Have a good rest of your day.
+4	help	Yes, you’re in the right place. Take a number from the machine, and they’ll call you when it’s your turn. You can sit anywhere. It usually moves pretty fast.
+4	phone	Yes, this is Yolanda. I’m returning your call from yesterday about the apartment. Is it still available? I’d love to come see it this week, if you have any time.
+4	phone	You there? I can barely hear you. Yeah, I’m on the train. Let me call you back when I get off. Give me ten minutes. Your news sounds big, I want to hear all of it.
+4	phone	Your order is ready for pickup. We’re open until nine tonight. You’ll need your order number and a photo ID. If you can’t make it today, we’ll hold it until Friday.
+4	phone	Yeah, hi, it’s me. You called earlier? Sorry, I was in a meeting all morning. What’s going on? You sounded kind of rushed in your message.
+4	phone	You free this weekend? Yuki and I are planning a picnic in the park on Sunday. Bring your kids, there’ll be plenty of food. Yeah, around noon. I’ll text you the spot.
+4	order	Yes, a table for six, please. Your hostess said about twenty minutes. That’s fine, we’ll wait at the bar. Could you let us know when it’s ready? Our name is Young.
+4	work	You did a great job on the presentation. Yes, the client had a lot of questions, but you handled every one. I’d like you to lead the next call. Are you up for it?
+4	meet	Yasmin, this is my neighbor, Dana. Dana, Yasmin and I went to college together. Yes, a long time ago. You two would get along. You both love to garden.
+4	meet	You must be Yusuf. I’ve heard so much about you. Your sister says you moved here from Denver last month. How are you liking the city so far?
+4	shop	Yarn for a baby blanket, something soft and washable. My niece is due in June. Yes, the pale yellow is perfect. You think four skeins will be enough for a small one?

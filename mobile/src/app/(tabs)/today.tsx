@@ -1,132 +1,122 @@
+// Today. The size of the practice, one button, and the week's real thing.
+import { GlassView, isLiquidGlassAvailable } from "expo-glass-effect";
+import { useIsFocused } from "expo-router/react-navigation";
 import { useRouter } from "expo-router";
 import { useState } from "react";
-import { View } from "react-native";
-import { checkInDue, daysSoFar, daysThisWeek, practicedToday, suggestRung, warmUpLabel } from "@/plan";
+import { Platform, Pressable, Text, View } from "react-native";
+import { useCalm, useFlow, useFrame, useScene } from "@/flow";
+import { Big, Orb, Primary, Quiet, Say, Soft } from "@/flow-ui";
+import { checkInDue, COUNT, daysSoFar, daysThisWeek, practicedToday, suggestRung } from "@/plan";
 import { useStore } from "@/store";
-import { space, text, useTokens } from "@/theme";
-import { Block, Btn, GearButton, H, H2, Lab, Lede, LinkText, Muted, Row, Screen, Sheet, Top } from "@/ui";
+import { strongFace } from "@/theme";
+import { Btn, H2, LinkText, Row, Sheet } from "@/ui";
+import { Water } from "@/water/water";
+
+const GLASS = Platform.OS === "ios" && isLiquidGlassAvailable();
+
+// The bar above the tabs: one thing that isn't practice, one tap away.
+function Bar({ title, action, onPress, onTitle }: { title: string; action: string; onPress: () => void; onTitle: () => void }) {
+  const c = useFlow();
+  const f = useFrame();
+  const inside = (
+    <>
+      <Pressable accessibilityRole="button" onPress={onTitle} style={{ flex: 1, height: 54, justifyContent: "center" }}>
+        <Text numberOfLines={1} maxFontSizeMultiplier={1.2} style={{ fontSize: 17, color: c.ink }}>{title}</Text>
+      </Pressable>
+      <Pressable accessibilityRole="button" accessibilityLabel={`${action}: ${title}`} onPress={onPress} hitSlop={8} style={({ pressed }) => ({ height: 38, paddingHorizontal: 16, borderRadius: 19, backgroundColor: c.tint, justifyContent: "center", opacity: pressed ? 0.8 : 1 })}>
+        <Text maxFontSizeMultiplier={1.2} style={[strongFace, { fontSize: 15, color: c.dark ? "#062A31" : "#FFFFFF" }]}>{action}</Text>
+      </Pressable>
+    </>
+  );
+  const shape = { height: 54, borderRadius: 27, flexDirection: "row", alignItems: "center", gap: 10, paddingLeft: 20, paddingRight: 8 } as const;
+  return (
+    <View style={{ position: "absolute", left: f.x(21), right: f.x(21), top: f.y(751) - 54 }}>
+      {GLASS ? <GlassView glassEffectStyle="regular" style={shape}>{inside}</GlassView> : <View style={[shape, { backgroundColor: c.bar }]}>{inside}</View>}
+    </View>
+  );
+}
 
 export default function Today() {
   const router = useRouter();
-  const t = useTokens();
+  const c = useFlow();
+  const f = useFrame();
+  const calm = useCalm();
   const s = useStore((x) => x);
-  const [rough, setRough] = useState(false);
+  const here = useIsFocused();
+  const [easier, setEasier] = useState(false);
   const [resting, setResting] = useState(false);
+  const [real, setReal] = useState(false);
 
   const done = practicedToday(s);
+  const scene = useScene(done ? "done" : "today");
   const suggested = s.real ? null : suggestRung(s);
-  const top = <Top right={<GearButton onPress={() => router.push("/settings")} />} />;
-  const counted = <Muted style={{ marginTop: space.md }}>{daysSoFar(daysThisWeek(s))}</Muted>;
+  const n = s.sessionLines ?? 8;
+  const leave = (go: () => void) => () => {
+    setEasier(false);
+    go();
+  };
 
-  const real = s.real ? (
-    <Block tone="warm">
-      <Lab color={t.warm}>This week's real thing</Lab>
-      <H2 style={{ marginTop: 6 }}>{s.real.what}</H2>
-      {s.real.when.trim() ? <Muted style={{ marginTop: 2 }}>After I {s.real.when.trim()}</Muted> : null}
-      <View style={{ flexDirection: "row", gap: space.sm, marginTop: space.md }}>
-        <Btn title="Rehearse it" kind="secondary" style={{ flex: 1 }} onPress={() => router.push("/rehearse")} />
-        <Btn title="Report back" kind="secondary" style={{ flex: 1 }} onPress={() => router.push("/real/report")} />
-      </View>
-    </Block>
-  ) : suggested ? (
-    <Block tone="warm">
-      <Lab color={t.warm}>This week's real thing</Lab>
-      <H2 style={{ marginTop: 6 }}>{suggested.title}</H2>
-      <Btn
-        title="Set it up"
-        kind="secondary"
-        style={{ marginTop: space.md }}
-        onPress={() => router.push({ pathname: "/real/set", params: { rung: suggested.id } })}
-      />
-    </Block>
-  ) : null;
-
-  const checkIn = checkInDue(s) ? (
-    <View style={{ marginTop: space.sm }}>
-      <Row title="Your check-in" sub="Five short questions about the week" onPress={() => router.push("/checkin")} />
-    </View>
-  ) : null;
-
-  if (done) {
-    return (
-      <Screen top={top}>
-        <View style={{ paddingTop: 16 }}>
-          <H>That's today.</H>
-          <Lede>More later beats more now.</Lede>
-        </View>
-        {real}
-        {checkIn}
-        {counted}
-        <LinkText title="Something coming up?" onPress={() => router.push("/soon")} />
-      </Screen>
-    );
-  }
+  // The real thing comes first, then a check-in that's due, then something to try.
+  const bar = s.real
+    ? { title: s.real.what, action: "Rehearse", onPress: () => router.push("/rehearse"), onTitle: () => setReal(true) }
+    : checkInDue(s)
+      ? { title: "Your week in five questions", action: "Open", onPress: () => router.push("/checkin"), onTitle: () => router.push("/checkin") }
+      : suggested
+        ? { title: suggested.title, action: "Set up", onPress: () => router.push({ pathname: "/real/set", params: { rung: suggested.id } }), onTitle: () => router.push({ pathname: "/real/set", params: { rung: suggested.id } }) }
+        : null;
 
   return (
-    <Screen
-      top={top}
-      foot={
+    <View style={{ flex: 1, backgroundColor: c.bg }}>
+      <Water scene={scene} palette={c.water} calm={calm} />
+      <Soft wait={0}>
+        <Orb label="Settings" icon="settings" onPress={() => router.push("/settings")} left={322} top={60} />
+      </Soft>
+      {here ? (
+        <Big color={c.ink} size={84} top={100} calm={calm}>{done ? "That’s\ntoday" : `${COUNT[n] ?? n}\nlines`}</Big>
+      ) : null}
+      {done ? (
         <>
-          <Btn title="Start" onPress={() => router.push("/practice")} />
-          <View style={{ flexDirection: "row", gap: space.sm }}>
-            <Btn title="Can't talk here" kind="secondary" style={{ flex: 1 }} onPress={() => router.push("/quiet")} />
-            <Btn title="Rough day" kind="secondary" style={{ flex: 1 }} onPress={() => setRough(true)} />
-          </View>
+          <Say color={c.on} top={520} size={20} strong>{daysSoFar(daysThisWeek(s))}</Say>
+          <Quiet title="Say more anyway" onPress={() => setEasier(true)} top={566} color={c.on} />
         </>
-      }
-    >
-      <H>{s.reminderLine || "Five minutes."}</H>
-      <View style={{ marginTop: space.sm }}>
-        <Row n={1} title="Warm up" sub={warmUpLabel(s)} onPress={() => router.push("/practice")} />
-        <Row n={2} title="Practice out loud" sub="Say anything. I'll tell you what I heard." onPress={() => router.push({ pathname: "/practice", params: { free: "1" } })} />
-      </View>
-      {real}
-      {checkIn}
-      {counted}
-      <LinkText title="Something coming up?" onPress={() => router.push("/soon")} />
+      ) : (
+        <>
+          <Primary title="Start" onPress={() => router.push("/practice")} top={506} height={84} size={28} />
+          <Quiet title="Something easier" onPress={() => setEasier(true)} top={604} color={c.on} />
+        </>
+      )}
+      {bar ? <Bar {...bar} /> : null}
 
-      <Sheet visible={rough} onClose={() => setRough(false)}>
+      <Sheet visible={real && Boolean(s.real)} onClose={() => setReal(false)}>
+        <H2>{s.real?.what}</H2>
+        <Row title="Rehearse it" onPress={() => { setReal(false); router.push("/rehearse"); }} />
+        <Row title="Say how it went" onPress={() => { setReal(false); router.push("/real/report"); }} />
+      </Sheet>
+
+      <Sheet
+        visible={easier}
+        onClose={() => {
+          setEasier(false);
+          setResting(false);
+        }}
+      >
         {resting ? (
           <>
             <H2>Okay. See you tomorrow.</H2>
-            <Btn
-              title="Done"
-              style={{ marginTop: space.lg }}
-              onPress={() => {
-                setResting(false);
-                setRough(false);
-              }}
-            />
+            <Btn title="Done" style={{ marginTop: 22 }} onPress={() => { setResting(false); setEasier(false); }} />
           </>
         ) : (
           <>
-            <H2>Rough day?</H2>
-            <Lede style={[text.small, { marginBottom: 6 }]}>Pick what fits. None of these go on any record as a bad day.</Lede>
-            <Row
-              title="One minute out loud"
-              onPress={() => {
-                setRough(false);
-                router.push("/short");
-              }}
-            />
-            <Row
-              title="No-voice session"
-              onPress={() => {
-                setRough(false);
-                router.push("/quiet");
-              }}
-            />
-            <Row
-              title="Talk, no notes"
-              onPress={() => {
-                setRough(false);
-                router.push("/talk");
-              }}
-            />
-            <Row title="Nothing today" onPress={() => setResting(true)} />
+            <H2>{done ? "Say more" : "Something easier"}</H2>
+            {done ? <Row title="Another run" onPress={leave(() => router.push("/practice"))} /> : <Row title="One line" onPress={leave(() => router.push("/short"))} />}
+            <Row title="Say anything" onPress={leave(() => router.push({ pathname: "/practice", params: { free: "1" } }))} />
+            <Row title="No voice" onPress={leave(() => router.push("/quiet"))} />
+            <Row title="Talk, no notes" onPress={leave(() => router.push("/talk"))} />
+            {done ? null : <Row title="Nothing today" onPress={() => setResting(true)} />}
+            <LinkText title="Something coming up?" onPress={leave(() => router.push("/soon"))} />
           </>
         )}
       </Sheet>
-    </Screen>
+    </View>
   );
 }

@@ -1,0 +1,1837 @@
+0	order	Soup
+0	order	Salad
+0	order	Sandwich
+0	order	Salmon
+0	order	Sausage
+0	order	Spinach
+0	order	Strawberry
+0	order	Steak
+0	order	Sushi
+0	order	Salsa
+0	order	Sauce
+0	order	Soda
+0	order	Scone
+0	order	Sesame
+0	order	Cereal
+0	order	Celery
+0	order	Cinnamon
+0	order	Syrup
+0	order	Sundae
+0	order	Sorbet
+0	order	Sourdough
+0	order	Spaghetti
+0	order	Sirloin
+0	order	Scallops
+0	order	Sardines
+0	order	Salami
+0	order	Seltzer
+0	order	Samosa
+0	order	Stew
+0	order	Slaw
+0	order	Sprinkles
+0	order	Straw
+0	order	Sweet
+0	order	Spicy
+0	order	Small
+0	order	Side
+0	out	Seattle
+0	out	Sacramento
+0	out	Savannah
+0	out	Salem
+0	out	Scranton
+0	out	Sedona
+0	out	Syracuse
+0	out	Spokane
+0	out	Springfield
+0	out	Stamford
+0	out	Sarasota
+0	out	Cincinnati
+0	meet	Sam
+0	meet	Sarah
+0	meet	Sofia
+0	meet	Sanjay
+0	meet	Sergio
+0	meet	Simone
+0	meet	Stella
+0	meet	Steve
+0	meet	Stanley
+0	meet	Sandra
+0	meet	Samir
+0	meet	Sana
+0	meet	Seth
+0	meet	Silas
+0	meet	Sienna
+0	meet	Santiago
+0	meet	Celeste
+0	meet	Cecilia
+0	meet	Cindy
+0	meet	Cyrus
+0	meet	Cynthia
+0	meet	Sadie
+0	meet	Selena
+0	meet	Sunil
+0	meet	Suki
+0	meet	Soren
+0	home	Saturday
+0	home	Sunday
+0	work	September
+0	work	Server
+0	work	Secretary
+0	work	Scientist
+0	work	Stylist
+0	work	Supervisor
+0	work	Sailor
+0	work	Singer
+0	work	Surveyor
+0	work	Salary
+0	work	Signature
+0	work	Spreadsheet
+0	work	Slides
+0	work	Stapler
+0	work	Scanner
+0	work	Schedule
+0	work	Sales
+0	work	Seminar
+0	work	Supplies
+0	phone	Sorry
+0	phone	Sounds
+0	phone	Seriously
+0	phone	Someday
+0	phone	Soon
+0	phone	Sometimes
+0	phone	Seven
+0	phone	Sixty
+0	phone	Seventeen
+0	phone	Second
+0	phone	Sincerely
+0	phone	Certainly
+0	shop	Sweater
+0	shop	Socks
+0	shop	Sneakers
+0	shop	Scarf
+0	shop	Sandals
+0	shop	Suit
+0	shop	Sofa
+0	shop	Size
+0	shop	Sale
+0	shop	Sunscreen
+0	shop	Sponge
+0	shop	Soap
+0	shop	Scissors
+0	shop	Stroller
+0	shop	Suitcase
+0	shop	Stamps
+0	home	Sink
+0	home	Stove
+0	home	Stairs
+0	home	Ceiling
+0	home	Spoon
+0	home	Saucer
+0	home	Sleep
+0	home	Snack
+0	home	Sunset
+0	home	Sunny
+0	out	Snow
+0	out	Storm
+0	out	Summer
+0	out	Spring
+0	out	Sky
+0	out	Street
+0	out	Station
+0	out	Subway
+0	out	Stadium
+0	out	City
+0	out	Center
+0	out	Circle
+0	out	Swim
+0	out	Swing
+0	help	Stuck
+0	help	Stop
+0	help	Start
+0	help	Steps
+0	help	Sign
+0	help	Seat
+0	help	Spare
+0	help	Spot
+0	help	Stay
+0	help	Send
+0	doctor	Stomach
+0	doctor	Sneeze
+0	doctor	Stitches
+0	doctor	Sore
+0	doctor	Sprain
+0	doctor	Splinter
+0	doctor	Sunburn
+0	doctor	Sinus
+0	doctor	Cyst
+0	doctor	Stethoscope
+0	meet	Sweetheart
+0	meet	Sister
+0	meet	Son
+0	meet	Sibling
+0	meet	Stranger
+0	shop	Store
+0	work	School
+0	work	Studio
+0	home	Sleepy
+0	order	Sip
+0	order	Slice
+1	phone	Sounds good
+1	phone	See you soon
+1	phone	Same here
+1	phone	Sorry about that
+1	phone	Sorry, say again?
+1	phone	Say that again?
+1	phone	So sorry
+1	phone	Speak soon
+1	phone	Send it over
+1	phone	Sent it
+1	phone	Sounds perfect
+1	phone	Seven works
+1	phone	Saturday morning?
+1	phone	Sunday is better
+1	phone	Some other time
+1	phone	Second thought, no
+1	phone	See you Sunday
+1	phone	See you there
+1	phone	Still there?
+1	phone	Sorry, wrong number
+1	phone	Six fifteen
+1	phone	Seventy dollars?
+1	phone	Sixty minutes
+1	phone	Spell that?
+1	phone	Same time tomorrow?
+1	phone	Sooner is better
+1	phone	Silly question
+1	phone	Sign me up
+1	order	Small coffee, please
+1	order	Soup and salad
+1	order	Side salad
+1	order	Steak, medium rare
+1	order	Salmon, please
+1	order	Sparkling water
+1	order	Still water, please
+1	order	Sourdough toast
+1	order	Spicy, please
+1	order	Separate checks
+1	order	Split it?
+1	order	Sesame bagel
+1	order	Seltzer with lime
+1	order	Sausage pizza
+1	order	Spinach wrap
+1	order	Strawberry shortcake
+1	order	Sweet tea
+1	order	Soy milk
+1	order	Salt, please
+1	order	Some napkins?
+1	order	Samosas to start
+1	order	Sushi for two
+1	order	Sorbet for dessert
+1	order	Sandwich to go
+1	order	Small fries
+1	order	Scrambled eggs
+1	order	Sunny side up
+1	order	Steamed rice
+1	order	Sweet potato fries
+1	order	Same as her
+1	order	Second round?
+1	order	Cinnamon roll
+1	order	Celery sticks
+1	order	Cereal and milk
+1	order	Six wings
+1	order	Seven tacos
+1	order	Salsa verde
+1	order	Sesame chicken
+1	order	Slice of pepperoni
+1	order	Sauce is great
+1	order	Skip the onions
+1	order	Splash of cream
+1	meet	Sam, right?
+1	meet	Sarah’s friend
+1	meet	So nice
+1	meet	Small world
+1	meet	Sit anywhere
+1	meet	Sit with us
+1	meet	Seat taken?
+1	meet	See you around
+1	meet	Say hi
+1	meet	Saturday night?
+1	meet	Since when?
+1	meet	Sounds fun
+1	meet	Seems nice
+1	meet	Seth says hi
+1	meet	Stella’s here
+1	meet	Sanjay’s cousin
+1	meet	Simone, hi
+1	meet	So, how’s work?
+1	meet	Seen this place?
+1	meet	Started in March
+1	meet	Seventh grade, maybe
+1	meet	Super nice
+1	meet	Cindy’s sister
+1	work	Sent the file
+1	work	Saved it
+1	work	Sign here
+1	work	Sign off?
+1	work	Status update
+1	work	Staff meeting
+1	work	Second draft
+1	work	Slides are ready
+1	work	Schedule a call
+1	work	Sales numbers
+1	work	Same deadline?
+1	work	Seems fine
+1	work	Sounds right
+1	work	Start Monday
+1	work	Starting now
+1	work	Seen the email?
+1	work	Spreadsheet’s updated
+1	work	Several questions
+1	work	Sync later?
+1	work	See attached
+1	work	Stay on mute
+1	work	Screen share?
+1	work	Supply closet
+1	work	Signed and sent
+1	work	Sick day
+1	work	Sales call
+1	work	Swap shifts?
+1	shop	Size medium
+1	shop	Size ten
+1	shop	Smaller size?
+1	shop	Something cheaper?
+1	shop	Still on sale?
+1	shop	Sales tax?
+1	shop	Sold out?
+1	shop	Store hours?
+1	shop	Sneakers, size nine
+1	shop	Socks are where?
+1	shop	Seems pricey
+1	shop	Silver one, please
+1	shop	Simple is fine
+1	shop	Second floor
+1	shop	Self checkout
+1	shop	Scan this?
+1	shop	Save the receipt
+1	shop	Store credit
+1	shop	Suits are where?
+1	shop	Sunscreen, please
+1	shop	Spare batteries?
+1	shop	Set of four
+1	shop	Sofa cushions
+1	help	Spare a minute?
+1	help	Something’s wrong
+1	help	Stuck again
+1	help	Screen froze
+1	help	Sink is leaking
+1	help	Seat number?
+1	help	Subway map?
+1	help	Sign in where?
+1	help	Someone help?
+1	help	Spell it out?
+1	help	Sixth floor, please
+1	help	Stop here, please
+1	help	Second exit?
+1	help	Saw it online
+1	help	Save my spot?
+1	help	Sorry, which way?
+1	help	Service desk?
+1	help	Seriously stuck
+1	help	Seems broken
+1	help	Several times
+1	doctor	Sore throat
+1	doctor	Stomach ache
+1	doctor	Since Sunday
+1	doctor	Since last week
+1	doctor	Sprained ankle
+1	doctor	Sinus pressure
+1	doctor	Second opinion
+1	doctor	Some swelling
+1	doctor	Seasonal allergies
+1	doctor	Same as before
+1	doctor	Sneezing a lot
+1	doctor	Sleeping badly
+1	doctor	Side effects?
+1	doctor	Sign the form?
+1	doctor	Seven days?
+1	doctor	Sunburn, mostly
+1	doctor	Still sore
+1	home	Sleep well
+1	home	Sweet dreams
+1	home	See you tonight
+1	home	Sink’s full
+1	home	Set the table
+1	home	Sit down
+1	home	Supper’s ready
+1	home	Sunday dinner
+1	home	Saturday chores
+1	home	Save me some
+1	home	So tired
+1	home	Somebody’s home
+1	home	Stove’s on
+1	home	Sounds lovely
+1	home	Sleep in
+1	home	Sofa’s comfy
+1	out	Snow day
+1	out	Sunny out
+1	out	Stormy tonight
+1	out	Subway’s late
+1	out	Six stops
+1	out	Seats left?
+1	out	Second row
+1	out	Sunset walk?
+1	out	Swim later?
+1	out	Sold out again
+1	out	Section B
+1	out	Stadium gate
+1	out	Street parking
+1	out	Station’s closed
+1	out	Seattle next week
+1	out	Summer plans?
+1	out	Same spot?
+1	out	So crowded
+1	out	Spring break
+1	out	City bus
+1	out	Center aisle
+1	out	Cinema tonight?
+1	out	Sidewalk sale
+2	phone	So what time works for you, Sam?
+2	phone	Sorry, can you say that again?
+2	phone	Sounds good, see you at six
+2	phone	See you Saturday at the station
+2	phone	Sam said to call you back
+2	phone	Sent you a text a second ago
+2	phone	Still waiting on that callback, sorry
+2	phone	Seven thirty is perfect, see you soon
+2	phone	Seriously, thank you so much for this
+2	phone	Sorry, the signal keeps cutting out
+2	phone	Say hi to your sister for me
+2	phone	Sarah here, returning your call from Sunday
+2	phone	Second time calling, still no answer
+2	phone	So sorry, I’ll call you back
+2	phone	Sounds like Saturday it is, then
+2	phone	Sixty dollars sounds about right to me
+2	phone	Seventeen is the suite number, by the way
+2	order	Steak salad with the dressing on the side
+2	order	Some extra sauce would be great, thanks
+2	order	Small soup and a side salad, please
+2	order	Spicy is fine, the spicier the better
+2	order	Salmon for me and steak for her
+2	order	Sorry, could I see the dessert menu?
+2	order	Sausage and peppers on a sub roll
+2	order	Sounds great, I’ll have the same
+2	order	Second coffee, same as the first
+2	order	Sweet tea, no ice, and some lemon
+2	order	Strawberry pancakes with a side of bacon
+2	order	Seats for six at seven, please
+2	order	Salt and pepper on the side
+2	order	Soy latte, small, extra hot
+2	order	Sushi platter for two and miso soup
+2	order	Six garlic knots and a small salad
+2	order	Something light, maybe soup and bread
+2	order	Scrambled eggs, sourdough toast, and some fruit
+2	order	Sundae with sprinkles for my son
+2	order	Seltzer with a slice of lime
+2	order	Cinnamon roll and a small coffee
+2	order	Salads come with soup, right?
+2	order	Samosas sound good to start with
+2	meet	So nice to finally see you
+2	meet	Sam, this is my sister Sofia
+2	meet	Sarah and I went to school together
+2	meet	Sit anywhere you like, seats are open
+2	meet	Saved you a seat by the door
+2	meet	Since when do you live in Salem?
+2	meet	Simone is the one in the scarf
+2	meet	Stella said you love soccer
+2	meet	Sanjay started here in September
+2	meet	Seems like everyone’s here, let’s sit
+2	meet	Sorry I’m late, the subway stopped
+2	meet	Somebody said you’re from Seattle
+2	meet	See you at Sadie’s on Saturday?
+2	meet	Santiago, good to see you again
+2	meet	Selena’s party is next Saturday night
+2	meet	Sounds like you had a great summer
+2	meet	Seven of us are coming, so far
+2	meet	Celeste and Sam are old friends
+2	meet	Cecilia, have you met my son?
+2	meet	Cindy’s sister is staying with us
+2	meet	Say hello to Silas, my neighbor
+2	meet	Some of us are getting supper after
+2	meet	Super glad you could stop by
+2	meet	Started a new job last September, actually
+2	meet	So what’s new with you since spring?
+2	meet	Sunil, sit next to Sarah
+2	work	So the slides are ready to send
+2	work	Sent the spreadsheet to Sam this morning
+2	work	Sales were up a little last season
+2	work	Status update coming in a second
+2	work	Second draft is saved in the shared folder
+2	work	Someone from sales will follow up soon
+2	work	Sign the last page and send it back
+2	work	Stand up starts at nine sharp, sorry
+2	work	Seems like the server is down again
+2	work	Starting Monday, Sarah takes over the account
+2	work	See the summary at the top
+2	work	Sorry, I’m still on another call
+2	work	Sounds good, send it when it’s set
+2	work	Supplies are in the second cabinet
+2	work	Several clients asked about the same thing
+2	work	Sanjay can cover my shift on Sunday
+2	work	Simone’s team owns the sales report
+2	work	Since Friday, sales have picked up
+2	work	Stop by my desk sometime this afternoon
+2	work	Start with the second slide, please
+2	work	Still waiting on the signed contract
+2	work	Seven people signed up for the seminar
+2	work	Swap shifts with me on Saturday?
+2	work	Scan it and send me a copy
+2	work	Schedule is posted by the staff room
+2	work	Sorry, my screen froze for a second
+2	work	Sync with Seth before the client call
+2	work	September is our busiest sales month
+2	work	Certain parts of the report still need sources
+2	shop	So does this come in a smaller size?
+2	shop	Sorry, where are the socks and sweaters?
+2	shop	Sneakers in a size nine, please
+2	shop	Still on sale, or did it end?
+2	shop	Seems a little pricey for a scarf
+2	shop	Someone said these were on sale
+2	shop	Self checkout is down, so I’ll wait
+2	shop	Suits are upstairs on the second floor
+2	shop	Sunscreen and some sunglasses, please
+2	shop	Sold out of the small ones already?
+2	shop	Simple silver frame, nothing fancy
+2	shop	Something similar in a darker color?
+2	shop	Seven fifty for the set seems fair
+2	shop	Size ten fits, but the sleeves are long
+2	shop	Socks are three pairs for six dollars
+2	shop	Stamps and a small box, please
+2	shop	Sorry, I think this scanned twice
+2	shop	Sofa delivery on Saturday, if possible
+2	shop	Sixty dollars for the suitcase is steep
+2	shop	Cereal and some soup cans, that’s it
+2	shop	Celery, spinach, and some strawberries
+2	help	Sorry to bother you, but I’m stuck
+2	help	Something’s wrong with my sink again
+2	help	Screen went black and stayed that way
+2	help	Seat number is on the side, right?
+2	help	Subway map says this stop is closed
+2	help	Sign in keeps saying my password is wrong
+2	help	Someone stole my seat, sort of
+2	help	Sixth floor, please, the service desk
+2	help	Stop here, the second house on the left
+2	help	Saw your sign about the spare room
+2	help	Sent you a message, still no reply
+2	help	Save my spot in line for a second?
+2	help	Sorry, which way is the station?
+2	help	Seems like the screen won’t start up
+2	help	Smoke alarm keeps beeping every second
+2	help	Sorry, is this the stop for Seventh Street?
+2	help	Second exit or the side door?
+2	help	Somebody said you could help me sort this
+2	help	Swipe card stopped working this morning
+2	help	Storage unit seven, is it this side?
+2	help	Steps to sign up seem confusing
+2	help	Street signs here are so hard to see
+2	doctor	Sore throat since Sunday, and some coughing
+2	doctor	Stomach has been upset for six days
+2	doctor	Sprained my ankle on the stairs
+2	doctor	Some swelling on the side of my knee
+2	doctor	Seasonal allergies, same as last spring
+2	doctor	Sleeping badly since September, honestly
+2	doctor	Side effects seem mild so far
+2	doctor	Sign this form and sit down, please
+2	doctor	Seven days of these, then stop
+2	doctor	Sunburn is still sore to the touch
+2	doctor	Stitches come out in about seven days
+2	doctor	Since the surgery, it’s been sore
+2	doctor	Sneezing nonstop since we got the cat
+2	doctor	Sorry, which side was it again?
+2	doctor	Splinter is stuck deep in my thumb
+2	doctor	Something in my eye since Saturday
+2	home	So what should we have for supper?
+2	home	Set the table, supper’s almost ready
+2	home	Sit down, I’ll start the coffee
+2	home	Saturday chores first, then we’ll see
+2	home	Save me some soup for later
+2	home	So tired, I’m sleeping early tonight
+2	home	Socks belong in the basket, sweetheart
+2	home	Stove is still on, can you see?
+2	home	Sunday dinner at your sister’s, remember?
+2	home	Sleep in tomorrow, it’s Saturday
+2	home	Someone left the side door open
+2	home	Sofa is so comfortable, I could stay here
+2	home	Sorry, I ate the last scone
+2	home	Sounds like the dryer stopped
+2	home	Spare sheets are in the second drawer
+2	home	Supper’s at six, so don’t be late
+2	home	Silas wants spaghetti again, surprise
+2	home	Ceiling fan is making that sound again
+2	out	Snow day, so school is closed
+2	out	Sunny and seventy, perfect for a walk
+2	out	Subway’s running late, so I’ll take a cab
+2	out	Six stops and then we switch lines
+2	out	Seats left for the Saturday show?
+2	out	Second row, center seats, if you have them
+2	out	Sunset walk sounds lovely, say seven?
+2	out	Sold out again, so let’s try Sunday
+2	out	Section seven is on the south side
+2	out	Stadium gates open at six, I think
+2	out	Street parking is free on Sundays
+2	out	Station’s closed, so we’ll walk instead
+2	out	Seattle is so pretty in the summer
+2	out	Summer plans are still up in the air
+2	out	Same spot as last time, by the stage?
+2	out	So crowded, let’s find somewhere else
+2	out	Spring break in Savannah sounds amazing
+2	out	Sidewalk sale on Seventh Street this Saturday
+2	out	Cinema on Second Street has a late show
+2	out	Swim at the lake, then a snack?
+2	out	Sitting outside is so nice today
+2	out	Storm’s coming, so let’s head back soon
+2	out	Sedona was stunning, especially at sunset
+2	phone	Something came up, so can we switch days?
+2	phone	Saturday suits me better, if that’s all right
+2	phone	Sunday afternoon is free, say around six?
+2	phone	Send the address and I’ll see you soon
+2	phone	Six is a bit soon for me
+2	phone	Since you asked, sign me up
+2	phone	Sorry, you’re breaking up, say it again?
+2	phone	Somebody named Simone left you a message
+2	phone	Steve’s calling about the second invoice
+2	phone	Selena wanted to see if you’re still coming
+2	phone	Sounds like a plan, see you Sunday
+2	phone	So should I stop by around seven?
+2	phone	Sorry, you said the sixth or seventh?
+2	phone	Set a time and I’ll be there, Sam
+2	order	Sounds delicious, I’ll try the salmon special
+2	order	Sauce on the side, and some extra napkins
+2	order	Soup of the day, is it split pea?
+2	order	Steak sandwich, no sauce, side of slaw
+2	order	Small sweet potato fries for the table
+2	order	Same salad as last time, please, Sam
+2	order	Second slice, same as before
+2	order	Spaghetti with sausage, and a side salad
+2	order	Strawberry lemonade and a small soda
+2	order	Sorry, is the sushi fresh today?
+2	order	Sourdough or seeded rye, either is fine
+2	order	Sirloin, medium, with sautéed spinach
+2	order	Sorbet and some strong coffee to finish
+2	order	Scallops sound good, are they seared?
+2	order	Seven of us, so maybe a bigger table?
+2	meet	Sam and Sofia are coming at seven
+2	meet	So you’re the famous Stella, nice
+2	meet	Sarah’s told me so much about you
+2	meet	Sit by me, there’s a spare seat
+2	meet	So glad you said yes to Saturday
+2	meet	Seems like you know everyone here, Seth
+2	meet	Simone and Sergio live on our street
+2	meet	See you at the soccer game Sunday?
+2	meet	Sounds like Seattle suits you well
+2	meet	Sadie’s sister says hello, by the way
+2	meet	Since college, we’ve stayed in touch
+2	meet	Sorry, I forgot your name, Sam? Sarah?
+2	meet	Stop by sometime, we’re on Second Street
+2	meet	Seven years since we last saw each other
+2	work	So the client signed, see the email
+2	work	Sales call at six, so I’ll step out
+2	work	Send the slides to Sam before lunch
+2	work	Sorry, the spreadsheet was saved wrong
+2	work	Supervisor said to sort these by Friday
+2	work	Same team, same goals, new season
+2	work	Seth will send the schedule by Sunday
+2	work	Sarah’s out sick, so I’m covering
+2	work	Seminar starts at seven, so set an alarm
+2	work	Secretary said the suite is on six
+2	work	Stella has the sales figures from September
+2	work	Spreadsheet’s updated, see the second tab
+2	work	Some slides still need the new logo
+2	work	Sounds like the client wants something simpler
+2	work	Second quarter sales look solid so far
+2	work	Scheduling the review for sometime next week
+2	work	Since Sam left, his desk is open
+2	work	Stapler’s in the supply closet, second shelf
+2	work	Sorry, my sound cut out, say again?
+2	work	Sent the summary to the whole staff
+2	work	Seems the scanner is jammed again
+2	work	Status is the same as yesterday, sorry
+2	shop	So the smaller size is sold out?
+2	shop	Sweater looks great, but is it soft?
+2	shop	Sizes run small, so go one up
+2	shop	Store closes at six on Sundays, right?
+2	shop	Sunglasses are on the second rack
+2	shop	Scarves are on sale this week, see?
+2	shop	Sorry, can I see the silver one?
+2	shop	Sandals for summer, size seven, please
+2	shop	Suitcase with spinner wheels, something sturdy
+2	shop	Sixty is steep, is there something cheaper?
+2	shop	Seven dollars for soap seems like a lot
+2	shop	Sponges and some dish soap, please
+2	help	Sorry, the sink in my unit is leaking
+2	help	Something is stuck in the slot
+2	help	Station staff said to ask you
+2	help	Six forty bus, does it stop here?
+2	help	Somebody said this office sorts parking passes
+2	help	Screen says my session expired, sorry
+2	help	Sign up page keeps sending me back
+2	help	Sorry, my suitcase is stuck in the door
+2	help	Stairs or elevator to the second floor?
+2	help	Service light came on this Saturday
+2	help	Set up takes so long, is that normal?
+2	help	Sorry, I can’t see the sign from here
+2	doctor	Soreness started on the left side, Saturday
+2	doctor	Stomach pain comes and goes, since Sunday
+2	doctor	Sleep has been spotty for several weeks
+2	doctor	Sinus infection, same as last September
+2	doctor	Some stiffness in my shoulder since spring
+2	doctor	Splint stays on for six weeks
+2	doctor	Seasonal stuff, I think, like sneezing
+2	doctor	Second dose is due on Saturday
+2	doctor	Sorry, is the sample cup in the bathroom?
+2	doctor	Since last summer, my knee feels stiff
+2	doctor	Scrape on my shin still stings a bit
+2	doctor	Sunscreen every day, so it doesn’t happen again
+2	doctor	Stinging stopped, but the swelling stayed
+2	home	So who’s picking up Silas from school?
+2	home	Supper is spaghetti and salad, sound good?
+2	home	Sarah’s sleeping over on Saturday, okay?
+2	home	Sorry, I spilled soup on the sofa
+2	home	Sunday is cleaning day, so start upstairs
+2	home	Stove takes a second to start
+2	home	Sink is clogged, see if it drains
+2	home	Some sandwiches are in the fridge for you
+2	home	Stay up a bit, the show starts soon
+2	home	Sun is so bright in the kitchen
+2	home	Set the alarm for six, please
+2	home	Seems quiet, is everyone sleeping?
+2	home	Save the leftovers for Sunday lunch
+2	out	Sunday brunch at the spot on Seventh?
+2	out	Six of us are going skating Saturday
+2	out	Seattle in September is so pretty
+2	out	Snow is supposed to start tonight
+2	out	Stadium seats are so steep up here
+2	out	Sunset at the pier, say eight?
+2	out	Sidewalks are slick, so step carefully
+2	out	Second show starts at seven fifteen
+2	out	Summer concert series starts next Saturday
+2	out	Seats are open on the south side
+2	out	Swimming at the city pool sounds fun
+2	out	So many people on the street today
+2	out	Strolling through the city is so relaxing
+2	out	Spring flowers in Savannah are stunning
+2	out	Cinema seats are so comfortable now
+2	out	Street fair on Saturday, want to see it?
+2	out	Stop at the store on the way, Sam?
+3	phone	Sorry, I missed your call, so I’m calling you back as soon as I can
+3	phone	Sam said you might have some time on Saturday to go over the lease
+3	phone	Sounds good to me, so let’s say six at the place on Second Street
+3	phone	Since the store is closed Sunday, can we push it to Monday instead?
+3	phone	Somebody from the school called and said Silas left his sweater in the gym
+3	phone	See if Sarah can come too, since she knows the area so well
+3	phone	Sorry, the signal is spotty here, so I’ll step outside and call you back
+3	phone	Seven sounds great, and I’ll send you the address in a second
+3	phone	Simone wanted me to see if the order shipped yet, since it’s been six days
+3	phone	Selena says the show starts at seven, so we should leave by six
+3	phone	So I talked to the landlord, and he said the sink gets replaced Saturday
+3	phone	Steve left a message saying the samples arrived safe and sound this morning
+3	phone	Some days I’m so swamped that I forget to check my messages at all
+3	phone	Sixty minutes is fine for the session, so book me for Saturday morning
+3	phone	Second time I’ve called today, so I’m hoping someone can see my account
+3	phone	Seriously, you saved me, I had no idea the store sold those
+3	order	Small coffee with some steamed milk, and a slice of the lemon cake
+3	order	Steak salad for me, and my son wants the spaghetti with sausage
+3	order	Soup of the day sounds good, but is it spicy at all?
+3	order	Salmon with rice, and can I swap the salad for steamed spinach?
+3	order	Sesame chicken, steamed dumplings, and some spring rolls for the table, please
+3	order	Strawberry shortcake sounds amazing, so we’ll split one and get two spoons
+3	order	Sushi rolls for the table, plus miso soup and a seaweed salad
+3	order	Something sweet but not too heavy, maybe the sorbet or a small sundae
+3	order	Sauce on the side, please, since my sister is sensitive to spice
+3	order	Sourdough toast, scrambled eggs, and a side of sausage, that’s all
+3	order	Same as last Saturday, the steak sandwich and a small side salad
+3	order	Sparkling water for the table, and see if they still have the special
+3	meet	So nice to see you, Sarah, it’s been since last summer at least
+3	meet	Sam and I met at school, and we’ve stayed close ever since
+3	meet	Seems like half the street showed up for Sadie’s party on Saturday
+3	meet	Stella said you’re from Seattle, so you must love all this rain
+3	meet	Sit wherever you like, and save a seat for Seth, he’s coming soon
+3	meet	Sorry I’m late, the subway sat in the station for twenty minutes
+3	meet	Santiago, this is my sister Sofia, she moved to the city in September
+3	meet	Since you’re new on the street, stop by sometime and say hello
+3	meet	Some of us are going for sushi after, so you should come along
+3	meet	Sounds like you and Sanjay have a lot in common, you both love soccer
+3	meet	Selena and Silas are getting married next September in Savannah
+3	meet	Seventh grade was the last time I saw you, so this is wild
+3	meet	Celeste sent me a picture of you two at the summer fair
+3	meet	Cecilia, say hi to Sam, he sits next to me at work
+3	work	So the slides are saved in the shared folder, second one from the top
+3	work	Sales were strong in September, so we should set higher goals for spring
+3	work	Send me the spreadsheet when it’s set and I’ll sign off by six
+3	work	Sarah’s taking over the Seattle account starting Monday, so loop her in
+3	work	Status update is that the server is stable and the site is back up
+3	work	Sorry, I was on mute, so say the second part again
+3	work	Staff meeting is set for Thursday at six, in the small conference room
+3	work	Someone from security will stop by to set up your badge this afternoon
+3	work	Since the client signed, we can start scheduling the first sessions
+3	work	Seth asked if we could swap shifts on Saturday so he can see his son
+3	work	Some of the numbers in the sales sheet don’t match the summary
+3	work	Start with the second slide, since the first one is still a draft
+3	work	Supervisor said the schedule for September goes out sometime next week
+3	work	Signed contract is in your inbox, so see if anything looks strange
+3	work	Stella’s team set a record for sales this season, so let’s celebrate
+3	work	Seems like the scanner on the sixth floor stopped working again
+3	work	Sanjay will sit in on the call, since he knows the system best
+3	work	Seven people signed up for the seminar, so we still have some seats
+3	work	Sorry for the slow reply, my inbox has been swamped since Sunday
+3	work	Supplies for the office party are in the storage room, second shelf
+3	shop	So does this sweater come in a smaller size, or is that it?
+3	shop	Sorry, I bought these sneakers on Saturday and the sole is already splitting
+3	shop	Socks and sweaters are on sale this week, so stock up while you can
+3	shop	Store hours on Sunday are shorter, so stop by before six
+3	shop	Some of the scarves are still on sale, see the sign by the stairs
+3	shop	Size seven fits, but the strap on the side seems a little stiff
+3	shop	Sales tax is extra, so the total comes to sixty something
+3	shop	Save your receipt, since returns need it within sixty days
+3	shop	Self checkout is down, so the staff said to see the second register
+3	shop	Seems like the sofa we wanted is sold out until September
+3	shop	Simple silver ring, size six, and can you set it in a small box?
+3	shop	Something like this suitcase, but sturdier and in a softer color
+3	shop	Sunscreen is on the second aisle, next to the sunglasses and the sandals
+3	shop	Spare batteries and some string lights, that should be everything
+3	shop	Sorry, the price on the shelf said seven, but it scanned at nine
+3	help	Sorry to bother you, but my screen froze and the system won’t restart
+3	help	Something is leaking under the sink, so could someone come see it soon?
+3	help	Subway map says this stop is closed, so which station should I use?
+3	help	Sign in keeps failing, so can you send me a reset link?
+3	help	Somebody said the service desk was on the second floor, is that right?
+3	help	Seat number seventeen is on my ticket, but someone is sitting in it
+3	help	Stuck at the station, since the train stopped, so can you pick me up?
+3	help	Sorry, could you spell the street name, since I can’t see the sign?
+3	help	Save my seat for a second, I’m getting some water
+3	help	Smoke alarm in the second bedroom keeps beeping, so can someone stop by?
+3	help	Since the storm, the side gate won’t stay closed at all
+3	help	Sorry, I think I’m lost, is this the stop for Seventh Street?
+3	help	Sixth floor, please, I’m here to see someone in suite six ten
+3	help	Seems like my card stopped working, so can you see what’s wrong?
+3	help	Storage unit seventeen, the code they sent me doesn’t seem to work
+3	doctor	Sore throat started on Sunday, and since then I’ve had some swelling
+3	doctor	Stomach has been upset for six days, so I stopped eating spicy food
+3	doctor	Sprained my ankle on the stairs Saturday, and it’s still swollen and sore
+3	doctor	Sinus pressure is worst in the morning, and I sneeze so much in spring
+3	doctor	Since the surgery, the scar is healing, but the side still feels stiff
+3	doctor	Some days I sleep seven hours, and some days I sleep six at most
+3	doctor	Second dose is on Saturday, so should I skip the morning coffee?
+3	doctor	Sorry, I forgot to say I’m also taking something for my sinuses
+3	doctor	Stitches should come out in seven days, so schedule a visit for then
+3	doctor	Seasonal allergies seem worse this year, since my eyes sting all the time
+3	doctor	Sunburn from Saturday is still sore, and some of it started to peel
+3	doctor	Side effects so far are mild, some sleepiness and a sour stomach
+3	doctor	Splinter in my thumb since Sunday, and I can’t seem to get it out
+3	doctor	Soreness in my shoulder started when I switched to a standing desk
+3	home	So what should we make for supper, soup or spaghetti and salad?
+3	home	Sink is full again, so someone should start the dishes soon
+3	home	Set the table for six, since Sarah and Sam are staying for supper
+3	home	Saturday is for chores, so start with the stairs and the sofa
+3	home	Sorry, I ate the last scone, but there’s some cereal in the cupboard
+3	home	Sleep in on Sunday, since we don’t have to be anywhere until seven
+3	home	Silas left his socks on the stairs again, so someone could slip
+3	home	Stove is still on, so see if the soup is starting to boil
+3	home	Spare sheets are in the second drawer, since the sofa bed needs some
+3	home	Seems like the heat stopped working upstairs, so I’ll call someone Monday
+3	home	Supper’s at six, so stop at the store for some salad stuff
+3	home	Somebody left the side door open and the cat slipped outside again
+3	home	Sofia’s sleeping over on Saturday, so set up the sofa bed for her
+3	home	Sun comes in so strong in the morning, so let’s get some shades
+3	out	Snow day tomorrow, so the schools are closed and the subway is slow
+3	out	Sunny and seventy on Saturday, so let’s sit outside somewhere for lunch
+3	out	Six stops on this line, then we switch to the south train
+3	out	Seats for the Sunday show are sold out, so let’s see Saturday
+3	out	Stadium gates open at six, so we should leave the house by five
+3	out	Street parking is free on Sundays, so we can save some money
+3	out	Seattle was so pretty, we spent the whole summer on the water
+3	out	Summer plans are still up in the air, but we might see Savannah
+3	out	Sunset walk on the beach sounds perfect, so say around seven?
+3	out	Sidewalk sale on Second Street this Saturday, so bring some cash
+3	out	Storm is supposed to start soon, so let’s head back to the station
+3	out	Swimming at the city pool, then sandwiches in the park sounds great
+3	out	Second row seats in the center section, so we’ll see everything
+3	out	Cinema on Seventh has a late show, so we could still see it
+3	out	Spring break in Sedona was stunning, especially the sunsets and the stars
+3	out	Somebody said the street fair is on Saturday, so let’s stop by
+3	phone	Sorry, Steve, I’m stepping into a meeting, but I’ll call you at six
+3	phone	Sunday works for the walkthrough, as long as we start before seven
+3	phone	Somebody named Sergio called about the sublet and said he’d stop by Saturday
+3	order	Sorry, we asked for still water, but this one seems to be sparkling
+3	order	Sandwiches for six, sliced in half, and a side of salad for each
+3	order	Spicy tuna roll, salmon roll, and some edamame with sea salt, please
+3	meet	Sounds like you two should sit together, since you both love sailing
+3	meet	Sergio said he saw you at the station last Sunday, small world
+3	work	Seems the slides Sam sent are the old version, can you send the new set?
+3	work	Since sales slowed in the summer, the team is setting simpler targets
+3	work	Sign up for a slot on the schedule, since seats for the session are limited
+3	shop	Sneakers in size nine, please, and see if you have some sport socks too
+3	shop	Seventy for the scarf seems steep, so is there a sale coming soon?
+3	help	Sorry, the self checkout says to see staff, and no one seems to be around
+3	help	Station attendant said the second elevator is out, so where are the stairs?
+3	doctor	Sleeping is hard since the move, and some nights I’m up until six
+3	doctor	Stiffness in my back starts as soon as I sit for several hours
+3	home	Sarah says supper smells amazing, so set an extra plate for her
+3	home	Saturday morning we should sort the closet and see what we can sell
+3	out	Seats on the second level have a great view, so let’s sit there
+3	out	Sunday brunch on Seventh Street sounds good, so save me a seat
+3	work	Sales calls start at seven, so set your status to busy until noon
+3	phone	Seriously, Sam, you should see the sunset from the roof right now
+3	order	Small salad to start, then the salmon, and save room for something sweet
+3	meet	Sadie and Sam are hosting a small supper on Saturday, so you should come
+3	home	Someone should sweep the stairs before the guests start showing up at six
+3	out	Seattle in the spring is so rainy, but the city still looks stunning
+3	help	Sorry, the sign says the side entrance is closed, so is there another door?
+3	doctor	Since Saturday I’ve had a stuffy nose and a sore spot on my throat
+3	shop	Sorry, these sandals are a size too small, so can I swap them?
+3	work	Starting next season, sales and support sit together on the second floor
+3	phone	Sorry to call so late, but did you see the score of the soccer game?
+3	meet	So, Stella, how are things since you started the new job in September?
+3	out	Six of us are seeing the show at seven, so we should grab seats soon
+4	phone	Sorry I missed you earlier, I was stuck on the subway. Saturday still works for me, so let’s say seven at the usual spot. Send me a text if anything changes.
+4	phone	Sam, it’s Sarah. I’m calling about the sofa you posted. Is it still for sale? I could stop by Sunday afternoon to see it, if that suits you.
+4	phone	So here’s the situation. The store sent the wrong size, and the return window closes on Saturday. Can someone set up a pickup before then? I’d really appreciate it.
+4	phone	Sounds like we’re all set for Sunday. I’ll bring the salad and some sparkling water. See you around six, and say hi to Stella for me.
+4	phone	Sorry, the signal keeps cutting out. I’m stepping outside for a second. Can you say the address again? I think you said Seventh Street, but I’m not sure.
+4	phone	Somebody from your office called and said my order shipped. It’s been seven days, and I still haven’t seen it. Could you send me the tracking number?
+4	order	Small coffee with oat milk, please, and a slice of the cinnamon cake. Actually, make it two slices. My sister is meeting me here in a second.
+4	order	So we’re a group of six. Could we sit outside, if there’s space? We’ll start with some salsa and chips, and the soup of the day for the table.
+4	order	Steak sandwich for me, no sauce, and a side salad. My son wants the spaghetti with sausage. Can we also see the dessert menu when you get a second?
+4	order	Sushi for two, please, plus the seaweed salad and some miso soup. Is the spicy salmon roll very spicy? My friend is sensitive to heat.
+4	order	Same as last Saturday, if you remember. A sesame bagel, toasted, with cream cheese, and a small coffee. Sorry, could you add some sugar packets too?
+4	order	Separate checks, please. She had the soup and salad, and I had the sirloin. We’ll also split the strawberry shortcake, so put that on mine.
+4	meet	So nice to finally meet you. Sam talks about you all the time. He said you two met at school in Seattle and have stayed close since.
+4	meet	Sorry I’m late. The subway sat at the station forever. Is this seat taken? I’ll sit here so I can see the stage. What did I miss so far?
+4	meet	Stella, this is Santiago, he started on our team in September. Santiago, Stella runs the sales side. You two should sit down sometime and swap notes.
+4	meet	Since you’re new to the street, stop by on Sunday. We’re having a small cookout around six. Bring Sofia and the kids, there will be plenty of food.
+4	meet	Seems like everyone is here except Seth. He texted that he’s stuck in traffic. Let’s sit down and start with some snacks, and save him a seat.
+4	meet	Simone, it’s been so long. You look great. Are you still living in Salem? I saw on social media that you started a small catering business. That’s so exciting.
+4	work	So the client signed the contract this morning. Sarah is setting up the first session for Monday. Send her your availability, and she’ll sort out the schedule.
+4	work	Sales were solid in September, but we slipped in the second half. Let’s sit down Thursday and see what changed. Bring the spreadsheet and some ideas.
+4	work	Sorry, I was on mute. What I said was that the slides are saved in the shared folder. Start with the second one, since the first is still a draft.
+4	work	Staff meeting is moving to six on Thursday. Someone from security will stop by to talk about the new sign in system. Snacks will be in the small kitchen.
+4	work	Seth asked to swap shifts on Saturday, since his son has a soccer game. I said yes, so I’ll be in Sunday instead. Can you update the schedule?
+4	work	Since Sam is out sick, Stella will cover his calls. Send any questions her way. She has the summary from last week, so she should be all set.
+4	shop	So I bought this sweater on Saturday, and the seam on the sleeve is already splitting. Could I swap it for another one in the same size? I still have the receipt.
+4	shop	Sorry, do you have these sneakers in a size nine? The ones on the shelf are all sevens. If not, could you see if another store has them in stock?
+4	shop	Socks are three for six dollars, and the scarves are on sale too. I picked up some for my sister. Should we stop by the shoe store next, or are you tired?
+4	shop	Store closes at six on Sundays, so we should go soon. I need sunscreen, sandals, and some snacks for the trip. Let’s start at the store on Second Street.
+4	shop	Seems a little steep for a suitcase. Is there something similar that’s a bit cheaper? I mostly need something sturdy with spinner wheels for short trips.
+4	help	Sorry to bother you, but the sink in my unit has been leaking since Saturday. There’s water under the cabinet now. Could someone stop by soon to see it?
+4	help	Something is wrong with my account. Every time I sign in, it sends me back to the start. I’ve tried several times. Can you see what’s going on?
+4	help	Seat seventeen is on my ticket, but someone is sitting there. I don’t want to make a scene. Could you see if there’s a mix up with the seats?
+4	doctor	Sore throat started on Sunday, and since then it’s gotten a little worse. Some swelling on the left side too. I’ve been sleeping badly and sipping soup all day.
+4	doctor	So the sprain is still sore after six days. It swells by the afternoon, especially if I stand a lot. Should I stay off it, or start some stretches?
+4	doctor	Since the spring, my sinuses have been acting up. I sneeze so much in the mornings. Someone said it could be seasonal. Should I try something stronger?
+4	home	So what should we have for supper? I could make soup and a salad, or spaghetti with sausage. Silas will want spaghetti, so maybe that settles it.
+4	home	Saturday is cleaning day. Start with the stairs and the sofa, and I’ll take the sink and the stove. After that, let’s sit outside and have some snacks.
+4	home	Sorry, I spilled some soup on the sofa. I think it’ll come out with soap and a sponge. Sit somewhere else for a second while I see what I can do.
+4	out	Snow is supposed to start tonight, so the schools might close. If they do, let’s sleep in and go sledding in the afternoon. Sounds fun, right?
+4	out	Sunny and seventy on Saturday. Should we see the street fair on Second Avenue? Then maybe sushi and a sunset walk by the water. Sounds like a perfect day to me.
+4	out	Seats for the Sunday show sold out, so I got us seats for Saturday at seven. Second row, center section. Stop by my place at six and we’ll walk over together.
+4	out	Seattle was so beautiful. We spent several days by the water and saw the sunset every night. Next summer, I’d love to see Spokane and some of the smaller towns.
+4	help	Sorry, I’m a little turned around. Is this the stop for Seventh Street? My screen went black, so I can’t see the map. Should I stay on this train or switch?
+4	order	Sorry, I think the kitchen sent the wrong plate. I ordered the salmon with steamed spinach, and this seems to be the steak. Whenever you get a second is fine.
+4	work	Seems the server went down again around seven. Support says it should be stable soon. Save your work often today, and sorry for the hassle, everyone.
+4	doctor	Since Saturday I’ve had a stiff neck. It’s sore on the right side, especially when I sit at my desk. Should I see someone, or is it something that settles on its own?
+4	phone	Saturday is my sister’s birthday, so I’m planning a small surprise dinner. Can you save the date? I’ll send the details soon. Seven o’clock, somewhere on Second Street.
+4	meet	So this is Sunil, my old roommate from school. He’s in the city for the weekend. Sunil, say hi to everyone. Sit anywhere, there’s plenty of space.
+0	order	Smoothie
+0	order	Seafood
+0	order	Scallion
+0	order	Squash
+0	order	Sprouts
+0	order	Stuffing
+0	order	Snapper
+0	order	Swordfish
+0	order	Satay
+0	order	Saltines
+0	order	Sunflower
+0	order	Soba
+0	order	Salt
+0	order	Spices
+0	order	Sauerkraut
+0	out	Scottsdale
+0	out	Stockton
+0	out	Salinas
+0	out	Somerville
+0	out	Sitka
+0	out	Seoul
+0	out	Sydney
+0	out	Singapore
+0	out	Stockholm
+0	out	Sicily
+0	out	Spain
+0	out	Sweden
+0	out	Scotland
+0	meet	Sophie
+0	meet	Scott
+0	meet	Stacy
+0	meet	Sasha
+0	meet	Sonia
+0	meet	Sabrina
+0	meet	Sebastian
+0	meet	Stefan
+0	meet	Susan
+0	meet	Sally
+0	meet	Saul
+0	meet	Sandeep
+0	work	Student
+0	work	Surgeon
+0	work	Sculptor
+0	work	Soldier
+0	work	Salesperson
+0	work	Staff
+0	work	System
+0	work	Support
+0	work	Success
+0	work	Subject
+0	home	Supper
+0	home	Smile
+0	home	Story
+0	home	Stuff
+0	home	Sock
+0	home	Spill
+0	home	Switch
+0	shop	Sell
+0	shop	Sold
+0	shop	Stock
+0	shop	Style
+0	shop	Square
+0	help	Search
+0	help	Signal
+0	help	Steady
+0	doctor	Swollen
+0	doctor	Stiff
+0	doctor	Stretch
+0	out	Season
+0	out	South
+0	out	Stage
+0	out	Star
+0	phone	Cell
+0	phone	Certain
+0	meet	Surprise
+0	help	Strange
+0	home	Sticky
+1	home	Socks on, buddy
+1	home	Sit, Biscuit
+1	home	Stay, good dog
+1	home	Seatbelts, everyone
+1	home	Someone’s cranky
+1	home	Snack first?
+1	home	Story time
+1	home	Sink’s clogged again
+1	home	Smells amazing
+1	home	Sounds like thunder
+1	home	Seconds, anyone?
+1	home	Sleep tight
+1	home	Stop that, please
+1	home	Sit up straight
+1	home	Swept the porch
+1	home	Sounds about right
+1	home	Silverware’s clean
+1	home	Saturday cleanup
+1	home	Sunday sauce
+1	home	Sock drawer
+1	home	Spare key?
+1	home	Sold the car
+1	home	Settled in yet?
+1	home	Stairs are slippery
+1	home	Sippy cup
+1	home	Science project
+1	home	Spelling test tomorrow
+1	home	Sibling stuff
+1	phone	Sorry, bad signal
+1	phone	Speaker’s off
+1	phone	Saw your message
+1	phone	Still at work
+1	phone	Stuck in traffic
+1	phone	Something came up
+1	phone	Seven sounds good
+1	phone	Some other day?
+1	phone	Second line ringing
+1	phone	Sorry, battery’s low
+1	phone	See my text?
+1	phone	Send the address
+1	phone	Stopping by later
+1	phone	Swing by tonight?
+1	phone	So what happened?
+1	phone	Seriously? Wow
+1	phone	Sister’s calling
+1	phone	Sunday works
+1	phone	Six thirty, then
+1	phone	Sorry, who’s this?
+1	phone	Signal’s gone
+1	meet	Seen you before
+1	meet	Sit by me
+1	meet	So good, thanks
+1	meet	Sounds familiar
+1	meet	Sorry, your name?
+1	meet	Sasha’s roommate
+1	meet	Super cute dog
+1	meet	Since college
+1	meet	Somewhere warm
+1	meet	Soccer mom, mostly
+1	meet	Staying long?
+1	meet	Sitting together?
+1	meet	Seventh floor, right?
+1	meet	Six years now
+1	meet	Sweet, see you
+1	meet	Say cheese
+1	meet	Sounds like fun
+1	work	Sounds doable
+1	work	Sent for review
+1	work	Signed off
+1	work	Still drafting
+1	work	Slides attached
+1	work	Second pass done
+1	work	See slide four
+1	work	Status meeting moved
+1	work	Small update
+1	work	Six people confirmed
+1	work	Set for Tuesday
+1	work	Sorry, you’re muted
+1	work	Seems solid
+1	work	Sign up sheet
+1	work	Scrap that idea
+1	work	Same page?
+1	work	Starting fresh
+1	work	Sold three today
+1	work	Sales are up
+1	work	Sticky note
+1	work	Server’s down
+1	work	Send the invite
+1	work	Say more?
+1	work	Sounds reasonable
+1	work	Seventy percent done
+1	work	Sooner, if possible
+1	shop	Self checkout, please
+1	shop	Second aisle
+1	shop	Sweater’s too tight
+1	shop	Seasonal stuff?
+1	shop	Seems too small
+1	shop	Store brand’s fine
+1	shop	Stocked out?
+1	shop	Six of these
+1	shop	Small bag, please
+1	shop	Send it home?
+1	shop	Same in blue?
+1	shop	Seems sturdy
+1	shop	Sizes run small
+1	shop	Spring sale
+1	shop	Sample, please?
+1	shop	Scratched already
+1	shop	Seven ninety nine?
+1	shop	Some help here?
+1	shop	Soap aisle?
+1	shop	Single or double?
+1	shop	Silver or gold?
+1	help	Steps are icy
+1	help	Something’s beeping
+1	help	Seat belt’s stuck
+1	help	Spare tire?
+1	help	Stopped working
+1	help	Sign’s confusing
+1	help	Sorry, lost again
+1	help	Smoke alarm’s chirping
+1	help	Sockets don’t work
+1	help	Sprinkler’s broken
+1	help	Seems jammed
+1	help	Sweep that up?
+1	help	Second floor restroom?
+1	help	Sidewalk’s closed
+1	doctor	Sore since Monday
+1	doctor	Stiff neck
+1	doctor	Scratchy throat
+1	doctor	Sleepy all day
+1	doctor	Swollen knee
+1	doctor	Six weeks?
+1	doctor	Sit here?
+1	doctor	Sleeve up?
+1	doctor	Stomach’s better
+1	doctor	Seems worse today
+1	doctor	Stairs hurt
+1	doctor	Stitches out?
+1	doctor	Second dose?
+1	doctor	Sun allergy
+1	doctor	Skin’s dry
+1	doctor	Started Tuesday
+1	doctor	Swallowing hurts
+1	doctor	Sinus again
+1	doctor	Sample cup?
+1	doctor	Sounds normal?
+1	doctor	Sneezing nonstop
+1	doctor	Soreness mostly
+1	order	Small fries, please
+1	order	Salad instead?
+1	order	Seconds on bread?
+1	order	Sub roll, please
+1	order	Same, but larger
+1	order	Six to go
+1	order	Smoothie, no banana
+1	order	Seafood platter
+1	order	Sixteen ounce
+1	order	Super spicy
+1	order	Swap the fries?
+1	order	Seven tacos, please
+1	order	Skim milk
+1	order	Sesame noodles
+1	order	Steak tacos
+1	order	Spring rolls
+1	order	Stir fry, please
+1	order	Sour cream, extra
+1	order	Seat outside?
+1	order	Something sweet
+1	order	Some ketchup?
+1	order	Split three ways
+1	order	Strawberry, please
+1	order	Simple is good
+1	order	Sundae, two spoons
+1	out	Sunny all week
+1	out	Snowing again
+1	out	Seventy degrees
+1	out	Sticky out there
+1	out	Soaked through
+1	out	Storm’s coming
+1	out	Sun’s out
+1	out	Slippery steps
+1	out	Ski weekend?
+1	out	Surf’s up
+1	out	Sold out show
+1	out	Sunrise hike?
+1	out	Saturday market
+1	out	Soccer game tonight
+1	out	Season tickets
+1	out	Score’s tied
+1	out	Second half
+1	out	Stretch first
+1	out	Sand everywhere
+1	out	Seaside town
+1	out	Scenic route
+1	out	Summer camp
+1	out	Sightseeing tomorrow
+1	out	Sold me already
+1	out	Stopover in Seattle
+1	out	Seats together?
+1	out	Seen the trailer?
+1	out	Smells like rain
+1	out	Sleeping bag
+1	out	Sunset at seven
+1	out	Speeding ticket
+1	out	Swimming later
+1	out	Sounds so fun
+1	out	Steep hill
+1	out	Soup weather
+1	out	Sweater weather
+1	work	Sick kid, sorry
+1	home	Sunday nap
+1	home	Seen my keys?
+1	home	Sweet potato night
+1	phone	Sorry, you there?
+1	meet	Sushi sometime?
+1	order	Sweetened, please
+1	out	Saving for Spain
+1	work	Sprint planning
+1	work	Story points
+1	meet	Seems like ages
+1	phone	Silent mode
+1	home	Summer’s over
+1	home	Saturday pancakes
+1	home	Supper’s at six
+1	out	Six miles today
+1	out	Scored twice
+1	out	Sat in traffic
+1	meet	Since when, Sophie?
+1	work	Sales pitch
+1	shop	Suit fits great
+1	help	Seems lost
+1	order	Spinach, not kale
+1	home	Snow boots
+1	home	Sledding later?
+2	home	Sorry, the dog ate your sandwich
+2	home	Stop teasing your sister, please
+2	home	Sophie lost another tooth at school today
+2	home	Spaghetti again, or should I order something?
+2	home	Sorry, I forgot to set the alarm
+2	home	Stay in bed, it’s still dark out
+2	home	Smells like something’s burning in the oven
+2	home	Sink’s been dripping since last night
+2	home	Sorry about the mess, we’re still unpacking
+2	home	Sophie wants a sleepover this Saturday
+2	home	Snow day, so the kids are home
+2	home	Seems like the dryer stopped halfway again
+2	home	So the landlord said he’d send someone Tuesday
+2	home	Sticky notes on the fridge, see them?
+2	home	Scrub the pan, don’t soak it
+2	home	Salt’s in the second cabinet on the left
+2	home	Simmer the sauce for at least twenty minutes
+2	home	Spent all Sunday reorganizing the garage
+2	phone	Sorry, you cut out, say that again?
+2	phone	So that’s a yes for Sunday?
+2	phone	Sophie’s mom called about the school play
+2	phone	Set a reminder so you don’t forget
+2	phone	Send me a picture of the sink
+2	phone	Seven or eight, whichever suits you
+2	phone	Sorry, wrong Sam, I meant the other one
+2	phone	Supposedly they’ll send someone by four
+2	phone	So what did the landlord say?
+2	phone	Sent it twice, so check your spam
+2	meet	Seems like everyone brought a salad
+2	meet	So you’re the famous Sophie
+2	meet	Sorry we’re late, the sitter was late
+2	meet	Seventh floor, so we’re basically neighbors
+2	meet	Stop, you look exactly like your sister
+2	meet	Sasha and I play soccer on Sundays
+2	meet	Something about you seems so familiar
+2	meet	Say hi to Scott for me
+2	meet	Sorry, is anyone sitting here?
+2	meet	Seems like a sweet guy, honestly
+2	meet	Sorry, I spilled on your sleeve
+2	meet	Seriously, this party is so much fun
+2	meet	Sophie says you’re a great cook
+2	meet	Stick around, we’re ordering pizza soon
+2	meet	Sounds like you’ve been busy since summer
+2	meet	Sorry, I thought you were someone else
+2	work	Sorry, can you see my screen now?
+2	work	Seems like we’re missing a slide
+2	work	So to sum up, we’re on schedule
+2	work	Sounds like we need a second meeting
+2	work	Still waiting on sign off from legal
+2	work	Sales had their best month since spring
+2	work	So what’s the next step here?
+2	work	Six people are out sick this week
+2	work	Swapped my shift with Stacy on Sunday
+2	work	Start with the summary, then the numbers
+2	work	Sorry, you lost me, go back a slide?
+2	work	Spent the morning answering support tickets
+2	work	Sounds like a question for Sebastian
+2	work	Some of these numbers seem off
+2	work	Sign in with your staff email
+2	work	Started a new spreadsheet for this
+2	work	Seems like the system is slow today
+2	work	Sales team lunch on Thursday, sign up
+2	work	Sorry, I’m going to have to say no
+2	work	Sounds fine, send the invite
+2	shop	So is this the sale price?
+2	shop	Sorry, do you have this in small?
+2	shop	Sold out online, so I came in
+2	shop	Saw these on sale last week
+2	shop	Size up or size down?
+2	shop	Soft, but is it scratchy?
+2	shop	Seven dollars for socks, seriously?
+2	shop	Sorry, this scanned at the wrong price
+2	shop	Sent it back since it didn’t fit
+2	shop	Save me a few of the small ones
+2	shop	Sweater weather, so I need a new one
+2	shop	Seems cheaper at the store across the street
+2	help	Sorry, my card won’t scan
+2	help	Something’s wrong with my seat, it won’t tilt
+2	help	Sorry, which stop is closest to the stadium?
+2	help	Somebody took my suitcase by mistake
+2	help	Stuck behind a truck, so I’ll be late
+2	help	Sorry, is the elevator out of service?
+2	help	Sorry, could you hold my spot in line?
+2	help	Seat’s broken, could I switch?
+2	help	Still no hot water since Sunday
+2	help	Sorry, where’s the nearest subway station?
+2	help	Sorry, does this bus stop at Seventh?
+2	home	Sit, and you’ll get a snack
+2	home	Somehow the cat got into the storage closet
+2	home	Saturday is laundry day, so no excuses
+2	home	Since when do you like spinach?
+2	home	Somebody keeps turning the heat up to seventy
+2	home	Supper’s almost ready, so go wash up
+2	home	Save the box, since we might return it
+2	home	Sunday we’re seeing your grandma, remember
+2	home	Since you cooked, I’ll clean up, so sit
+2	home	Slice the onions super thin, like this
+2	home	Sounds like the neighbors are having some party
+2	home	Somehow we’re out of coffee again, seriously
+2	phone	Sent you the link, did you see it?
+2	phone	Saw your voicemail, so what’s up?
+2	phone	Sounds like you’re in a tunnel or something
+2	phone	Spell your last name for me, slowly?
+2	phone	Sorry, I sent that to the wrong person
+2	phone	Saying yes before I second guess it
+2	phone	Seriously, call me as soon as you land
+2	phone	Somebody picked up and said nothing
+2	meet	So how do you know the host, Sophie?
+2	meet	Sorry, I’m terrible with names, say it again?
+2	meet	Sit anywhere you see a seat
+2	meet	Sounds like you two have met somewhere before
+2	meet	So what do you do on Saturdays?
+2	meet	Saw you at the gym on Sunday, right?
+2	meet	Sweet dog, so what’s her name?
+2	meet	So how was the first date, seriously?
+2	meet	Stacy, this is my roommate, Sanjay
+2	meet	Something tells me you teach science
+2	work	So the client wants it by Saturday
+2	work	Someone’s unmuted, so I can hear typing
+2	work	Send me your notes after the session
+2	work	Since nobody objected, let’s say that’s settled
+2	work	Sorry, I had the wrong time zone set
+2	work	Seems the budget is tighter than we said
+2	work	Sorry, my camera won’t start
+2	work	Saw your comments, so I’ll update the draft
+2	work	Sticking with the original plan, so no surprises
+2	work	So far the feedback seems positive
+2	work	Sorry to cut in, quick question for Sebastian
+2	work	Somebody booked the room right over our session
+2	work	Sorry, I double booked myself again, seriously
+2	work	So I’ll take this one offline with Scott
+2	work	Sooner is better, but Friday seems fine
+2	shop	Seems a bit snug in the shoulders
+2	shop	Some of these signs are marked wrong
+2	shop	Sorry, is this line for returns or sales?
+2	shop	Somebody left their cart in the snack aisle
+2	help	Smoke detector keeps going off since this morning
+2	help	Some kid seems lost, is there a desk?
+2	help	Seems like my screen froze again
+3	home	Seen the remote? I swear it was on the sofa
+3	home	Sorry, my roommate is on a call, so give us a sec
+3	home	Sorry, I ate the leftovers, so I’ll buy some more
+3	phone	Still waiting on the plumber, so I’m stuck here
+3	meet	Same building, different floors, so we’ve seen each other
+3	work	Save your questions for the end, so we stay on time
+3	shop	Spending way too much here, as usual, so stop me
+2	out	Seats by the window, if they’re still open
+2	out	So the flight’s delayed until six
+2	out	Security line is super long today
+2	out	Some guy took my seat on the train
+2	out	Sunscreen first, then we swim
+2	out	Spent the whole summer in Spain
+2	out	Seattle was sunny the entire time, somehow
+2	out	Sorry, is this seat taken by someone?
+2	out	Saw the sunrise from the hotel balcony
+2	out	Six hours on the bus, so I slept
+2	out	Stop at the next rest stop, please
+2	out	Seems like it might snow tonight
+2	out	Sun’s supposed to come out this afternoon
+2	out	Snowed so much the schools closed
+2	out	Sweating already, and it’s barely seven
+2	out	Storm knocked out the power on our street
+2	out	Sixty degrees in December, so strange
+2	out	Score’s six to four, second half
+2	out	Season opener is Sunday, are you going?
+2	out	Seats behind the dugout, so close
+2	out	Swim team meets at six sharp
+2	out	Stretch before you start running, seriously
+2	out	Somebody scored right before halftime
+2	out	Sold my old bike to a student
+2	out	Sounds like a good movie, so I’m in
+2	out	Seven bucks for popcorn, seriously?
+2	out	Second time seeing this show, still great
+2	out	Seats are in section six, row C
+2	out	So many people at the street fair
+2	out	Sunday hike, if the weather holds, sound good?
+2	out	Saturday at the lake, so bring a towel
+2	out	Sidewalk is still icy, so step carefully
+2	out	Skating rink opens next Saturday
+2	out	Somewhere warm sounds so good right now
+2	out	Saving up for a trip to Seoul
+2	out	Stayed at a small inn by the sea
+2	out	Some friends are coming to visit in spring
+2	out	Sold out, so we’ll try next week
+2	home	Saving a little each month for summer
+2	home	Six hundred for rent, so not bad
+2	work	Salary talks are set for September
+2	shop	Sales tax wasn’t on the sticker, so surprise
+2	home	Splitting the bill four ways seems fair
+2	home	Seventy dollars for a haircut, seriously
+2	home	Saved enough for a new sofa, finally
+2	home	Subscription renewed itself, so I’m cancelling it
+2	home	Spent less this month, so that’s something
+2	home	Six bucks for a coffee is steep
+2	home	School starts the second week of September
+2	home	Spelling test on Friday, so study tonight
+2	home	Sophie’s teacher sent another note home
+2	home	Signed the permission slip, it’s in your backpack
+2	home	So how was school, anything fun?
+2	home	Sit down and start your homework, please
+2	home	Study group meets at the library on Sundays
+2	work	Semester ends soon, so finals are coming
+2	home	Signed up for a pottery class on Saturdays
+2	home	Started knitting a scarf for my sister
+2	home	Sewing club meets every second Tuesday
+2	out	Some of my best photos are from Spain
+2	home	Seeds are in, so now we wait
+2	home	Spent the afternoon in the garden, so relaxing
+2	home	Sourdough starter smells strange, is that normal?
+2	home	Simple soup tonight, since it’s cold
+2	home	Sauté the garlic first, then the spinach
+2	home	Sorry, the cake sank in the middle
+2	home	Save me a slice, I’ll be late
+2	help	Screen on my laptop cracked, so now what?
+2	help	Sink is draining so slowly, any ideas?
+2	help	Seems the outlet stopped working since the storm
+2	help	Squeaky door again, so grab the oil
+2	help	Stove clicks but won’t light, so strange
+2	help	Sorry, someone dented my car in the lot
+2	help	Spare key is under the second flowerpot
+2	help	Swapped the battery, still nothing
+2	help	Started making a sound since Sunday
+2	help	Sticker says it’s still under warranty
+2	help	Service guy said Saturday, sometime after noon
+2	phone	Sam says running late, save him a seat
+2	phone	Sophie texted, she says she’s outside
+2	phone	Says here the package was signed for
+2	phone	Says sorry, she can’t make it Saturday
+2	phone	Saw this and thought of you, so silly
+2	phone	Some photos from the trip, see attached
+2	phone	Sister texted, the baby’s here, so sweet
+2	phone	Saturday still good? Say the word
+2	phone	Stuck at the dentist, so start without me
+2	phone	Sorry, can’t talk, in a seminar
+2	phone	Stopping at the store, so need anything?
+2	phone	Seven still works, see you then
+2	phone	Spoke to Sal, so it’s settled
+2	phone	Sending the address now, so look out
+2	phone	Sorry again about Sunday, I owe you
+2	meet	So I said no, and that was that
+2	meet	Seriously, you have to hear this story
+2	meet	So we’re lost, and it starts pouring
+2	meet	Silly, but I still sleep with socks on
+2	meet	Some days I miss living in the city
+2	meet	See, that’s where I see it differently
+2	meet	Sorry, I can’t, I’ve got something Saturday
+2	meet	Second thought, sure, I’ll come along
+2	meet	Scratch that, let’s stay in instead
+2	meet	So I changed my mind, sorry
+2	meet	Sounds great in theory, but I’m not sold
+2	meet	Seems fair, so let’s split it
+2	meet	Seriously, I don’t mind, so pick one
+2	meet	Sorry, my sense of direction is terrible
+2	meet	So the elevator is slow today
+2	meet	Sixth floor? Same as me
+2	meet	Seems busy this morning, so many people
+2	meet	Sunny again, so that’s nice
+2	meet	Same coffee as yesterday, I see
+2	meet	So the party’s at Sasha’s place
+2	meet	Six people so far, so bring snacks
+2	meet	Starts at seven, but come whenever
+2	meet	Snacks are in the kitchen, so help yourself
+2	meet	So glad you could make it, Stefan
+2	meet	Someone put on the same song again
+2	meet	Sit with us, we saved a chair
+2	meet	Sorry I picked such a loud spot
+2	meet	So what’s your sign, I’m kidding
+2	meet	Second date, so that went well
+2	meet	See you Saturday, then?
+2	meet	Seen the new place on Second Street?
+2	meet	Seems like a sweet couple
+2	meet	So we met at a soccer game
+2	work	Starting with a quick summary of the quarter
+2	work	Second slide shows the sales by state
+2	work	Skip ahead to the last slide, please
+2	work	Some context before we start
+2	work	Sorry, I’ll stop sharing for a second
+2	work	Sounds like your internet is struggling
+2	work	Sorry, there’s a siren outside my window
+2	work	Seems I lost you there for a second
+2	work	Stay on, I’ll send the link again
+2	work	So everyone can see the screen?
+2	work	Sign the timesheet before you leave, Sophie
+2	work	Swap the second and third sections
+2	work	So I’m out Friday, so plan around me
+2	work	Sorry, I can’t take that on this sprint
+2	work	Supervisor said six is fine
+2	work	Some extra hands would help on Saturday
+2	work	Sent the final version, so we’re set
+2	work	Schedule looks solid, so let’s start
+2	work	Sales call ran long, so I’m late
+2	work	Several of us are going for sandwiches
+2	work	Standup is at nine, so keep it short
+2	work	Sorry, someone’s at my door, one second
+2	work	Stepping away, back in six minutes
+2	work	Seems Sam already answered that one
+2	work	Spent the weekend on this, so be nice
+2	shop	Sorry, I changed my mind, I’ll skip it
+2	shop	Second pair is half off, so sure
+2	shop	Saw it cheaper online, so price match?
+2	shop	Sorry, I have a coupon somewhere
+2	shop	Soap and some sponges, then we’re set
+2	shop	Steel or cast iron, which do you suggest?
+2	shop	Sizes are so different at this store
+2	shop	Scarves are on sale, see the sign?
+2	shop	Seat cushions come in sets of six
+2	shop	Sturdy, but is it safe for kids?
+2	shop	Spatula and some silicone mats, please
+2	shop	Sorry, the scanner says invalid coupon
+2	shop	Seems like a steal for the price
+2	order	Seltzer for the table, please, with some lime
+2	order	Soup of the day, is it spicy?
+2	order	Sauce on the side, so it stays crisp
+2	order	Sorry, I ordered the small, not the large
+2	order	Sesame noodles for me, and some dumplings
+2	order	Split the fries with me, Sasha?
+2	order	Some extra salsa, if you have it
+2	order	Sorry, this steak is a bit rare
+2	order	Sounds good, I’ll have the same salad
+2	order	Seven of us, so can we push tables?
+2	order	Still deciding, so give us a second
+2	order	Six wings and a side of slaw
+2	order	Sweet tea, and sweeten it a lot
+2	order	Spicy chicken sandwich, no pickles, please
+2	order	Sorry, the soup came out cold
+2	order	Swap the rice for a side salad?
+2	order	Sorry, is the salmon wild or farmed?
+2	order	Sub the sourdough for wheat, please
+2	order	Small latte, and some sugar on the side
+2	order	Second round of drinks, sodas all around
+2	order	Sushi platter for six, for pickup at seven
+2	order	Sorry, we’re still waiting on our salads
+2	doctor	Sore throat since Saturday, and it’s worse
+2	doctor	Started the antibiotic on Sunday
+2	doctor	So should I stop the other pills?
+2	doctor	Sleeping better since we switched the dose
+2	doctor	Seems like my ankle is still swollen
+2	doctor	Stomach’s been upset since that seafood
+2	doctor	Second time this month, so I came in
+2	doctor	Sit on the table, sleeve up, please
+2	doctor	Sorry, can we schedule a follow up?
+2	doctor	Skin gets so dry in the winter
+2	doctor	Sinus pressure, mostly around my eyes, sometimes
+2	doctor	Sorry, my son needs a school form signed
+2	doctor	Stretching helps, but my back is still stiff
+2	doctor	Seems better, but still sore at night
+2	doctor	Sorry, which pharmacy should I send it to?
+2	doctor	Sneezing since spring, every single year
+2	doctor	Sunburn on my shoulders, so painful
+3	home	Science fair is Saturday, so help me with the poster
+3	phone	Sent, so let me know when you see it
+3	work	Scroll down a bit, so we see the total
+3	shop	Sorry, can I set this here for a second?
+2	out	Saw a fox in the park on Sunday
+2	phone	So did the check clear, or still pending?
+2	home	Stir in the cheese at the end, slowly
+2	home	Salt the water before the spaghetti goes in
+2	home	Second batch of cookies came out so good
+2	help	Some tiles came loose since the storm
+2	phone	So yeah, call me when you see this
+2	phone	Sorry, wrong chat, so ignore that
+2	meet	Sorry, I see it a little differently
+2	meet	Sounds nice, but I’ll sit this one out
+2	work	Somebody brought cupcakes, so stop by the kitchen
+2	meet	Sorry, I’m so bad at these games
+2	meet	So this is our first date, sort of
+2	work	So what does this mean for sales?
+2	work	Sorry, my cat sat on the keyboard
+2	work	So the printer is stuck again, surprise
+2	work	So who’s taking notes this session?
+2	shop	Sold me on the silver one, honestly
+2	order	Seats at the counter seem fine, thanks
+2	order	So what’s good here, seriously?
+2	order	Separate bags for each order, so it’s simple
+2	doctor	So the results came back the same?
+2	order	Sorry, could we see the specials again?
+2	home	Sink’s full of dishes, so somebody help
+2	home	Sophie, stop splashing your brother
+2	home	Somebody’s been in the snacks again
+2	home	Sorry, the sitter can’t come Saturday
+2	home	Stay off the couch, Scout, seriously
+2	home	Scout chewed up my sneakers again
+2	home	Seems the hamster escaped, so check the closet
+2	home	Sunday mornings are for sleeping in, sorry
+2	home	Smells like the dog rolled in something
+2	home	Sat on my glasses again, so that’s great
+2	home	Some leaves are clogging the gutter, see?
+2	home	Saw the new neighbors moving in on Saturday
+2	home	Snowblower’s in the shed, so help yourself
+2	home	So the roommate meeting is at six
+2	home	Sorry, I used your shampoo, I’ll buy some
+2	home	Split the groceries, since we both eat them
+2	home	Sorry, I’m having some friends over Saturday
+2	home	Somebody left the stove on all afternoon
+2	home	Stop leaving your stuff in the sink, Sam
+2	home	Sunday dinner at my sister’s, so dress nice
+2	home	Strap him into the car seat, please
+2	home	Sippy cup is in the side pocket
+2	home	Soccer cleats are too small again, seriously
+2	home	Sorry, the cat sleeps on that side
+2	home	Spent the day painting the spare room
+2	home	Second coat of paint goes on Saturday
+2	home	Screws are in the small drawer, see?
+2	out	Soaked, since I forgot my umbrella again
+2	out	Sun’s setting so early these days
+2	out	Sleet this morning, so the roads are slick
+2	out	Sunny and seventy, so perfect weather
+2	out	Snow’s supposed to stick this time
+2	out	Six inches of snow, so we’re staying put
+2	out	Sorry, we’re lost, is this Second Avenue?
+2	out	Seats are assigned, so no saving spots
+2	out	Sold the tickets, since I can’t go
+2	out	Ski lift line is so long today
+2	out	Sand in my shoes, so worth it
+2	out	Sailed around the bay on Saturday
+2	out	Surfing lessons in San Diego, so fun
+2	out	Saw the sea lions down at the pier
+2	out	Stars are so bright out here
+2	out	Sleeping in a tent sounds fun to you?
+2	out	Swimming pool closes at sundown
+2	out	Spotted a deer in the backyard, so close
+2	out	Scored a goal in the second half, finally
+2	out	Season’s over, so now we rest
+3	home	Sorry, our tree dropped some branches on your side
+3	home	Sorry, I promised my son we’d see a movie
+3	home	Sleepover at Sasha’s, so pick her up at nine
+3	home	Sweater’s in the dryer, so give it a second
+3	home	Sanded the shelf, so now it’s ready to stain
+3	home	So the dog got into the trash again, and now there’s stuff all over the kitchen
+3	home	Sophie says she’s not sleepy, but she’s been yawning since seven
+3	home	Somebody left a sock in the dryer, and now it squeaks every time it spins
+3	home	Sorry the place is a mess, the kids had some friends over this afternoon
+3	home	Since you’re up, could you see if the sitter sent a text?
+3	home	Stop slamming the door, your sister is still asleep upstairs
+3	home	Sam keeps saying he’s full, but somehow there’s always room for dessert
+3	home	Saturday morning we’re cleaning the garage, so set an alarm, everyone
+3	home	Seems like the cat sleeps all day and runs around the house all night
+3	home	Supper is at six, so stay close and don’t start a new game
+3	home	Sorry, I said I’d do the dishes, so leave them in the sink
+3	home	Scout sits so nicely for treats, but the second you say bath, he’s gone
+3	home	Somebody keeps eating my yogurt, and I’m starting to suspect my roommate
+3	home	So the landlord finally sent someone, and the sink seems to be working now
+3	home	Sorry about the noise on Saturday, my son had some friends over for his birthday
+3	home	Since we share the driveway, could you let me know when you’re having people over?
+3	home	Saw your cat sitting on our porch again, so I gave her some water
+3	home	Sure, but can we split the cost of the new couch since we both use it?
+3	home	Some recipes say to sear the steak first, but I usually skip that step
+3	home	Simmer it slowly for an hour, and stir it every so often so it doesn’t stick
+3	home	Start the rice first, since it takes the longest, then we’ll do the salmon
+3	home	Seriously, this soup is so good, you have to send me the recipe
+3	home	Sorry, I burned the toast again, so we’re having cereal for breakfast
+3	home	Six eggs, some milk, a little sugar, and that’s pretty much the whole recipe
+3	home	So the shelf I put up last Sunday fell down in the middle of the night
+3	home	Some of the screws were stripped, so I went to the store for new ones
+3	home	Spent all Saturday painting the bathroom, and it still needs a second coat
+3	home	Seems like every time I mow the lawn, it starts to rain the second I’m done
+3	home	Sorry I’m so late, the subway sat in the tunnel for twenty minutes
+3	home	Sasha wants a snake for her birthday, and I said we’ll see, so now she won’t stop asking
+3	home	Sunday is family dinner at my sister’s, so we should bring something sweet
+3	home	School pictures are on Thursday, so set out his nice shirt the night before
+3	home	Spelling words are on the fridge, so quiz her a few times this week
+3	home	Science homework is due Monday, and she still hasn’t started the poster
+3	phone	So I’m standing at the store, and they’re out of the stuff you asked for
+3	phone	Sorry, I saw you called, but I was in a session until six
+3	phone	Saw the message from the school, so I’ll pick Sophie up early today
+3	phone	Seems like the signal drops every time I step into the kitchen, sorry
+3	phone	Sorry, can I call you back in a second, someone’s at the door
+3	phone	Sent you the photos from Sunday, so tell me which ones you like
+3	phone	Said I’d call when I landed, so here I am, safe and sound
+3	phone	So my sister just called, and she says the baby is coming this week
+3	phone	Somebody from the city called about the parking permit, so call them back
+3	phone	Stuck at the station since the train is delayed, so start dinner without me
+3	phone	Sorry, I was in the shower, so what did you say about Saturday?
+3	phone	Since you’re already out, could you stop by the store and grab some salt?
+3	phone	Hey, Sam here, I’m outside, so come down whenever you see this
+3	phone	Says here the delivery is set for Saturday, sometime between six and nine
+3	phone	Sorry to call so late, but I wanted to see how your interview went
+3	phone	Six missed calls from my sister, so something is definitely going on
+3	phone	Sophie, it’s your mom, so call me as soon as you see this
+3	phone	So the plumber says he can’t come until Sunday, so we’re stuck for now
+3	phone	Sorry, I hung up by accident, so where were we with the schedule?
+3	phone	Still at the doctor, so I’ll text you as soon as I’m out
+3	meet	So we’re standing in line, and it starts pouring, and nobody has an umbrella
+3	meet	So this guy sits down next to me and starts telling me his life story
+3	meet	Seriously, the same thing happened to my sister last summer in Seattle
+3	meet	Sorry, I see your point, but I still think we should wait until spring
+3	meet	Sounds like a great plan, but I’m going to sit this one out
+3	meet	Sorry, I said yes earlier, but something came up, so I can’t make it
+3	meet	So I changed my mind, and I think I’ll come along on Saturday after all
+3	meet	Second thought, let’s skip the movie and see if the café is still open
+3	meet	See, I would have said the same thing, but then I saw the price
+3	meet	So the elevator stops on every single floor this morning, apparently
+3	meet	Seems like the whole building is going to the same party on Saturday
+3	meet	Sixth floor, please, and sorry, I think my bag is on your foot
+3	meet	So how long have you lived in the building, since last summer?
+3	meet	Sorry, I’m Stefan, I moved into the apartment across from yours on Sunday
+3	meet	So glad you came, there are snacks in the kitchen, so help yourself
+3	meet	Some of us are going to play cards later, so stick around if you want
+3	meet	Sorry, I spilled my soda on your sofa, let me get some paper towels
+3	meet	Sasha said you two met at school, so how long ago was that?
+3	meet	So for our first date, I took her to see the sunset by the river
+3	meet	Seriously, I had such a nice time tonight, so let’s do this again soon
+3	meet	Sorry I was late, I spent ten minutes looking for a parking spot
+3	meet	So what made you move to the city, was it work or something else?
+3	meet	Somebody told me you used to live in Spain, so what was that like?
+3	meet	Since we’re both new here, we should see if anyone wants to grab lunch
+3	meet	So I told the joke, and the whole table went silent for a second
+3	meet	Some people say this place has the best tacos in the city, but I’m not sold
+3	work	So before we start, can everyone see my screen, or should I send the slides?
+3	work	Sorry, I think you’re on mute, so we missed the first part of that
+3	work	Seems like we lost Sophie, so let’s give her a second to rejoin
+3	work	Second slide shows our sales since spring, and as you can see, they’re steady
+3	work	So the summary is simple, we’re on schedule and slightly under budget
+3	work	Sorry, I need to stop sharing for a second, something popped up on my screen
+3	work	Start with the summary, since that’s what the client will see first
+3	work	Some of these numbers seem high, so let’s double check them before Sunday
+3	work	Sorry to say no, but my schedule is full until the second week of September
+3	work	Since the client signed, we can start on the first phase next Monday
+3	work	So I talked to Scott, and he says the system update is set for Saturday
+3	work	Sales are up six percent since last quarter, so that’s solid news
+3	work	Sorry, I had to step out, so did I miss anything important?
+3	work	Seems the server went down again, so support is looking into it
+3	work	So we disagree on this one, and that’s fine, let’s see what the data says
+3	work	Sorry, I don’t think I can take on another project this season
+3	work	Stacy, can you send the summary to the whole team so everyone sees it?
+3	work	Some of the staff asked about switching to a four day schedule in summer
+3	work	Sorry, my kid is home sick, so I’ll be on camera off today
+3	work	Sent the slides an hour ago, so let me know if something seems off
+3	work	So what I’m hearing is we need six more weeks, is that right?
+3	work	Sounds like we all agree, so let’s set a date and start
+3	work	Sorry, I can’t stay past six tonight, since I have to pick up my son
+3	shop	So I bought this sweater on Saturday, and it shrank the first time I washed it
+3	shop	Sorry, do you have the same shoes in a smaller size somewhere in the back?
+3	shop	Since it’s still under the return window, could I swap it for something else?
+3	shop	Seems like everything I like is sold out, so I’ll come back next week
+3	shop	Sorry, the sign says sixty percent off, but it scanned at full price
+3	shop	Some of the screws were missing from the box, so could I get a replacement set?
+3	shop	So I changed my mind about the sofa, since it won’t fit through our door
+3	shop	Sorry, is there someone who can help me with the sizes on these suits?
+3	shop	Spent so much last time, so I’m sticking to the list today, I swear
+3	shop	Saw these speakers online for less, so could you match that price?
+3	help	Sorry, I’m lost, is this the right stop for the science museum?
+3	help	Somebody left a bag on the seat, so should I tell the station staff?
+3	help	Sorry to bother you, but my car won’t start and I’m stuck in the lot
+3	help	Smoke alarm keeps going off, so could someone from the building come see?
+3	help	Since this morning, the sink in my apartment hasn’t stopped leaking
+3	help	Sorry, my suitcase is stuck in the overhead bin, could you help me pull it?
+3	help	So my laptop screen went black, and now it won’t turn on at all
+3	help	Seems my card was charged twice, so could someone look at my statement?
+3	help	Sorry, is there a safe place to leave my stroller while I’m inside?
+3	order	So we’ll start with the spinach dip, and then see how hungry we are
+3	order	Sorry, I think this is someone else’s order, since I asked for salmon
+3	order	Six of us, so could we sit outside, since it’s so nice today?
+3	order	Some extra sauce for the table, and could we see the dessert menu?
+3	order	Spicy tuna roll, a seaweed salad, and some miso soup, please
+3	order	Sorry, we’ve been sitting for a while, so could we order soon?
+3	order	Sounds great, so I’ll have the steak, medium, with a side salad
+3	order	Since it’s her birthday, could you bring the sundae with a candle in it?
+3	order	Sorry, can I switch to the soup, since the salad has nuts?
+3	order	So is the sauce spicy, or is it more on the sweet side?
+3	doctor	So the swelling went down since Sunday, but it’s still sore when I stand
+3	doctor	Sorry, I’ve been sneezing since spring, and the allergy pills stopped helping
+3	doctor	Since starting the new medicine, I’ve been sleeping so much better at night
+3	doctor	Sore throat started on Saturday, and now my sinuses feel stuffed up too
+3	doctor	Sorry, could you send the prescription to the pharmacy on Second Street?
+3	doctor	So should I stay home from school, or is it safe for her to go?
+3	doctor	Seems like the stitches are healing, but the skin around them is still sore
+3	doctor	Some days my back is fine, and some days I can barely sit
+3	out	So we’re halfway up the trail, and suddenly it starts to snow
+3	out	Sunny all week, so let’s see if we can get seats at the beach Saturday
+3	out	Seats in section six are sold out, so we’ll sit up in the second deck
+3	out	Saw the sunset from the ferry, and seriously, it was so worth the trip
+3	out	Since the storm, the subway has been running slow on the east side
+3	out	So the flight was canceled, and the next seat they have is on Sunday
+3	out	Stayed in a small town outside Seville, and the food was so good
+3	out	Second half was so much better, since they finally started passing the ball
+3	out	Sorry, we’re looking for the stadium, is it past the second light?
+3	out	So the forecast says sun all weekend, but I still packed a sweater
+3	out	Some friends and I are going skiing in December, so you should come
+3	out	Six miles on Saturday, so I’m still sore, but it felt so good
+3	out	Sorry, the seats are assigned, so you’ll have to sit in the second row
+3	out	Spent the summer in Scotland, and it rained almost every single day
+3	out	So I saw a sea turtle on the beach, and it was so close to me

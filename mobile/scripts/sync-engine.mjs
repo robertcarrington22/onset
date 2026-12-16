@@ -9,7 +9,7 @@ const from = path.join(here, "..", "..", "server");
 const to = path.join(here, "..", "src", "engine", "shared");
 
 fs.mkdirSync(to, { recursive: true });
-for (const name of ["analyze.mjs", "targets.mjs", "profile.mjs", "copy-rules.mjs", "reply.mjs", "face.mjs", "lines.mjs", "advice.mjs", "scenes.mjs"]) {
+for (const name of ["analyze.mjs", "targets.mjs", "profile.mjs", "copy-rules.mjs", "reply.mjs", "face.mjs", "lines.mjs", "advice.mjs", "scenes.mjs", "checkin.mjs", "wins.mjs"]) {
   const body = fs.readFileSync(path.join(from, name), "utf-8");
   fs.writeFileSync(
     path.join(to, name),

@@ -1,0 +1,916 @@
+0	out	Oak
+0	order	Oat
+0	order	Oats
+0	order	Oatmeal
+0	order	Oatmilk
+0	out	Ocean
+0	work	October
+0	meet	Odd
+0	out	Odds
+0	work	Offer
+0	work	Office
+0	help	Officer
+0	meet	Often
+0	home	Oil
+0	meet	Okay
+0	home	Old
+0	order	Olive
+0	order	Olives
+0	order	Omelet
+0	home	On
+0	shop	Online
+0	meet	Only
+0	home	Onto
+0	shop	Open
+0	home	Opener
+0	out	Opera
+0	phone	Operator
+0	meet	Opinion
+0	shop	Option
+0	shop	Options
+0	order	Orange
+0	out	Orbit
+0	out	Orchard
+0	out	Orchestra
+0	order	Order
+0	meet	Ordinary
+0	shop	Organic
+0	home	Organize
+0	work	Origin
+0	shop	Original
+0	out	Orlando
+0	meet	Oscar
+0	meet	Ought
+0	shop	Ounce
+0	home	Our
+0	home	Ours
+0	out	Out
+0	out	Outdoor
+0	out	Outdoors
+0	home	Outlet
+0	work	Outline
+0	out	Outside
+0	shop	Oval
+0	out	Over
+0	work	Overall
+0	out	Overnight
+0	work	Overtime
+0	shop	Owe
+0	out	Owl
+0	home	Own
+0	work	Owner
+0	out	Ox
+0	doctor	Oxygen
+0	order	Oyster
+0	order	Oysters
+0	out	Ohio
+0	out	Oklahoma
+0	out	Oregon
+0	out	Omaha
+0	out	Oakland
+0	out	Ottawa
+0	out	Oslo
+0	meet	Olivia
+0	meet	Oliver
+0	meet	Owen
+0	meet	Omar
+0	meet	Olga
+0	meet	Otis
+0	meet	Opal
+0	meet	Ophelia
+0	meet	Odessa
+0	meet	Ozzie
+0	meet	Obvious
+0	meet	Occasion
+0	meet	Occur
+0	phone	Offline
+0	meet	Offhand
+0	doctor	Ointment
+0	order	Okra
+0	out	Olympics
+0	meet	Omit
+0	work	Onboard
+0	work	Ongoing
+0	out	Onward
+0	doctor	Optician
+0	meet	Optimist
+0	shop	Orchid
+0	order	Oregano
+0	home	Organizer
+0	work	Orientation
+0	home	Ornament
+0	out	Ostrich
+0	out	Otter
+0	work	Outcome
+0	shop	Outfit
+0	meet	Outgoing
+0	out	Outing
+0	work	Outlook
+0	work	Output
+0	out	Outsider
+0	work	Outstanding
+0	out	Overcast
+0	shop	Overcoat
+0	work	Overdue
+0	home	Overflow
+0	work	Overhead
+0	work	Overlap
+0	out	Overlook
+0	out	Overpass
+0	shop	Overpriced
+0	shop	Oversized
+0	work	Overview
+0	order	Oolong
+0	order	Orzo
+0	out	Oxford
+0	meet	Oh
+0	meet	Or
+0	home	Off
+0	shop	Object
+0	work	Objective
+0	meet	Observe
+0	work	Obstacle
+0	work	Obtain
+0	work	Occupation
+0	meet	Octopus
+0	out	Offside
+0	work	Officially
+0	home	Oily
+0	meet	Older
+0	meet	Oldest
+0	out	Olympic
+0	work	Operate
+0	doctor	Operation
+0	work	Opportunity
+0	meet	Opposite
+0	meet	Optimistic
+0	shop	Optional
+0	work	Orders
+0	out	Organ
+0	work	Organized
+0	work	Organization
+0	out	Outer
+0	out	Outfield
+0	work	Outreach
+0	shop	Outlets
+0	meet	Outrageous
+0	work	Outsource
+0	out	Overboard
+0	home	Overcooked
+0	work	Overdo
+0	work	Overseas
+0	home	Oversleep
+0	meet	Overthink
+0	meet	Owing
+0	work	Ownership
+0	doctor	Orthodontist
+0	doctor	Optometrist
+0	doctor	Outpatient
+0	doctor	Orthopedic
+0	doctor	Ointments
+0	doctor	Oral
+1	meet	Oh, nice
+1	meet	Oh, really?
+1	meet	Oh, hi
+1	meet	Oh, thanks
+1	meet	Oh, wow
+1	meet	Oh, no
+1	meet	Oh, perfect
+1	meet	Oh, right
+1	meet	Oh, gotcha
+1	meet	Oh, totally
+1	phone	Oh, it’s you
+1	meet	Oh, I see
+1	meet	Oh, good point
+1	phone	Oh, hold on
+1	shop	Oh, that’s cute
+1	meet	Okay, sure
+1	meet	Okay, deal
+1	meet	Okay, great
+1	work	Okay, sounds good
+1	phone	Okay, bye
+1	work	Okay, on it
+1	order	Okay, perfect
+1	work	Okay, noted
+1	phone	Okay, talk soon
+1	meet	Okay, fair enough
+1	order	Okay, that’s all
+1	work	Okay, I’m in
+1	home	Okay, one sec
+1	order	Order up
+1	order	Order for Olivia
+1	order	Order for Owen
+1	order	Order number twelve
+1	order	Orange juice, please
+1	order	Orange chicken, please
+1	order	Oat milk, please
+1	order	Oatmeal with berries
+1	order	Olive oil only
+1	order	Omelet, no cheese
+1	order	Oolong tea, please
+1	order	Oysters for two
+1	order	Orzo salad, please
+1	order	Our usual, please
+1	order	Our check, please
+1	order	Over easy, please
+1	order	Over medium
+1	order	Only water, thanks
+1	order	On the side
+1	order	Olives on top
+1	order	Oregano on everything
+1	order	Order to go
+1	order	Online order pickup
+1	order	Order for Oscar
+1	out	Out of curiosity
+1	out	Out front
+1	out	Out back
+1	out	Out tonight?
+1	out	Outside table, please
+1	out	Outdoors is nicer
+1	out	Outside is fine
+1	out	Over there
+1	out	Over here
+1	out	Over the bridge
+1	out	On the left
+1	out	On the right
+1	out	On my way
+1	out	On our way
+1	out	Only a block
+1	out	Only ten minutes
+1	out	Open late?
+1	out	Open on Sundays?
+1	out	Our table’s ready
+1	out	Our flight’s delayed
+1	out	Off to Ohio
+1	out	Oakland this weekend
+1	out	Oregon in October
+1	out	Ocean view, please
+1	out	Outdoor seating?
+1	out	Overcast again
+1	out	Overnight trip
+1	work	Out of office
+1	work	Out sick today
+1	work	Out until Monday
+1	work	On a call
+1	work	On it now
+1	work	On my list
+1	work	On track
+1	work	On schedule
+1	work	On second thought
+1	work	Only one question
+1	work	Open to ideas
+1	work	Office hours
+1	work	Office closed today
+1	work	Overtime again
+1	work	Overdue invoice
+1	work	Over budget
+1	work	Overall, good
+1	work	Our team’s ready
+1	work	Our call moved
+1	work	Our client’s here
+1	work	Owen’s on it
+1	work	Olivia’s out today
+1	work	Omar sent it
+1	work	Oscar’s in charge
+1	work	Offer accepted
+1	work	Orientation is Monday
+1	work	Onboarding starts Tuesday
+1	work	Outline attached
+1	work	Off the record
+1	work	Ongoing issue
+1	work	Online meeting
+1	work	Old version
+1	phone	On hold again
+1	phone	On speaker now
+1	phone	Only voicemail
+1	phone	Operator, please
+1	phone	Oh, Owen, hi
+1	phone	Olga calling back
+1	phone	Out of range
+1	phone	Office line, please
+1	phone	Our call dropped
+1	phone	On the phone
+1	phone	Off the phone
+1	phone	Okay, call me
+1	phone	Overseas call
+1	phone	Ohio area code
+1	phone	Otis here
+1	phone	Omar speaking
+1	phone	Olivia, hi
+1	shop	On sale?
+1	shop	Only one left
+1	shop	Only this one?
+1	shop	Open box?
+1	shop	Original price?
+1	shop	Organic only
+1	shop	Out of stock
+1	shop	Out of milk
+1	shop	Overpriced, honestly
+1	shop	Oversized fits
+1	shop	Our receipt’s here
+1	shop	Orange one, please
+1	shop	Oval mirror
+1	shop	Olive green
+1	shop	Online only?
+1	shop	Order online?
+1	shop	Ounce of saffron
+1	shop	Outlet mall
+1	shop	Off the rack
+1	shop	Old stock
+1	shop	Open late tonight?
+1	shop	Own brand?
+1	shop	On this card
+1	help	Oh, thank goodness
+1	help	Out of gas
+1	help	Out of battery
+1	help	Over here, please
+1	help	On the floor
+1	help	Open the door?
+1	help	Officer, excuse me
+1	help	Out of luck
+1	help	Overflowing sink
+1	help	Odd noise
+1	help	Oil light’s on
+1	help	Old charger
+1	help	Online form?
+1	help	Okay, show me
+1	help	Ouch, careful
+1	help	Opener, anyone?
+1	home	Our place?
+1	home	Our dog’s out
+1	home	Out of coffee
+1	home	Out of towels
+1	home	On the counter
+1	home	On the couch
+1	home	On the stove
+1	home	Off to bed
+1	home	Oatmeal again?
+1	home	Orange peels everywhere
+1	home	Open a window
+1	home	Old photos
+1	home	Our anniversary
+1	home	Over dinner
+1	home	Overslept again
+1	home	Owen’s asleep
+1	home	Olivia’s home
+1	home	Oscar ate it
+1	home	Our neighbors
+1	home	Out the door
+1	doctor	Office visit
+1	doctor	Ointment twice daily
+1	doctor	Only at night
+1	doctor	Only sometimes
+1	doctor	Over the counter
+1	doctor	Ouch, right there
+1	doctor	Oral, not cream
+1	doctor	Open slots?
+1	doctor	Orthopedic clinic
+1	doctor	Our pediatrician
+1	doctor	Out of refills
+1	doctor	Off my feet
+1	doctor	Old injury
+1	doctor	On antibiotics
+1	doctor	Online portal
+1	doctor	Optometrist appointment
+1	doctor	Orthodontist on Friday
+1	doctor	Older records
+1	doctor	On a waitlist
+1	doctor	Overdue checkup
+1	doctor	Office closes when?
+1	doctor	Oh, that helps
+1	doctor	Okay, thank you
+2	order	Our seats are upstairs, on the left
+2	order	Order for Olivia, oat milk latte
+2	order	Orange juice, only a small one
+2	order	Oatmeal with honey, on the side
+2	order	Olive oil on the salad, please
+2	order	Over easy, with toast on the side
+2	order	Only one coffee, the other is tea
+2	order	Our table of four is ready, I think
+2	order	Okay, I’ll go with the omelet
+2	order	Oh, could I add an order of fries?
+2	order	Order of olives for the table, please
+2	order	Our server said it’s on the house
+2	order	Out of the two, which one’s better?
+2	order	Oysters on ice, a dozen for us
+2	order	Orzo salad, or is that sold out?
+2	order	Okay if we order at the counter?
+2	order	Oh, I ordered mine with no onions
+2	order	Our pizza’s out of the oven, finally
+2	order	Only if it’s on the menu today
+2	order	Orange chicken, or the one with sesame
+2	order	Online order for Owen, it’s paid
+2	order	Over ice, with a splash of orange
+2	order	Our order’s been out for a while
+2	order	Okay, and one of those cookies too
+2	order	Oregano on top, or on the side?
+2	order	Ordering for the office, about twelve of us
+2	order	Oh, sorry, I ordered the other one
+2	order	Our kids will share an order of nuggets
+2	order	Omar wants his on the rare side
+2	order	Owen’s having the oatmeal, I’m having eggs
+2	order	Open faced, with the onions on top
+2	order	Okay, could we get our check?
+2	order	Only half the ice, if that’s okay
+3	order	Out of curiosity, is the soup hot or cold?
+2	order	Orders over twenty get free delivery, right?
+2	order	Oat milk, or almond if you’re out
+2	order	Order number forty, is that ours?
+2	order	Oh, this is on the wrong order
+2	order	Our friends are coming, hold off on ordering
+2	phone	On my way out, I’ll call you back
+2	phone	Oh, I think you’re on mute
+2	phone	Okay, I’ll hold on for a second
+2	phone	Only calling to check on the order
+2	phone	Office hours are over, I’m afraid
+2	phone	Operator, I need the main office
+2	phone	Owen, it’s Olga, call me when you’re out
+2	phone	On second thought, can we talk on Monday?
+2	phone	Oh, you’re breaking up on my end
+2	phone	Okay, I’ve got it on my calendar
+2	phone	Our number changed, I’ll text the new one
+2	phone	Out of the office until October
+2	phone	Olivia’s on the other line, can you hold?
+2	phone	Oh, sorry, I called the old number
+2	phone	Order status, is that the right option?
+2	phone	Odd question, but is the office open Saturday?
+2	phone	Okay, talk to you on Thursday
+2	phone	On the phone with Omar, one moment
+2	phone	Our appointment’s on the calendar for noon
+2	phone	Oh, hang on, I’m on the train
+2	phone	Oscar from the office, returning your call
+2	phone	Otis said to call about the order
+2	phone	Oh, you’re in Oregon now? That’s great
+2	phone	Okay, put me on speaker for a minute
+2	phone	Our office is on the fourth floor
+2	phone	Open the link I sent, it’s on there
+2	phone	Order a car for me, I’m out front
+2	phone	Oh, that’s odd, it showed you offline
+2	phone	Okay, I’ll be on the line at two
+2	meet	Oh, you’re Olivia, I’ve heard so much
+2	meet	Owen, this is my old roommate Omar
+2	meet	Oh, we met at the office party
+2	meet	Okay, I’ll grab us a couple of drinks
+2	meet	Only been here a month, I’m from Ohio
+2	meet	Originally from Oregon, but I love it here
+2	meet	Out of everyone here, I only know Oscar
+2	meet	Oh, I love your coat, is it old?
+2	meet	Odd how we keep running into each other
+2	meet	Okay, so how do you know Olga?
+2	meet	On the weekends, I’m usually out hiking
+2	meet	Ophelia, this is Otis, from my office
+2	meet	Oh, you live on Oak Street too?
+2	meet	Our dogs seem to like each other
+2	meet	Only met him once, but he seemed nice
+2	meet	Oscar’s the one in the orange shirt
+2	meet	Old friends of mine, they’re over there
+3	meet	On a scale of one to ten, how tired are you?
+2	meet	Odessa, this is Owen, he’s on our team
+2	meet	Okay, we have to do this more often
+3	meet	Out of all the parties, this one’s the best
+2	meet	Olga, I don’t think you’ve met Omar
+2	work	On it, I’ll have it over by noon
+2	work	Okay, I’ll update the outline tonight
+2	work	Out of office until Monday, Owen is covering
+2	work	Office is closed on the holiday, right?
+2	work	Oh, I forgot to open the attachment
+2	work	Order more paper, we’re almost out
+2	work	Our client’s on the line, hop on
+2	work	Over budget again, so let’s talk options
+2	work	Onboarding is on Tuesday at nine
+2	work	Olivia’s out, so I’m on her calls today
+2	work	Okay, so what’s our plan for October?
+2	work	Open to other ideas if you have them
+2	work	Our team owns the onboarding docs now
+2	work	Overtime on Saturday, is that optional?
+2	work	On second thought, let’s hold off on that
+2	work	Oscar owns that project, ask him
+3	work	Old version is on the drive, not the new one
+2	work	Out of curiosity, who signed off on this?
+2	work	Only Omar has access to the account
+2	work	Offer letter’s out, waiting on a reply
+3	work	Our office moves to the sixth floor in October
+2	work	Overdue invoices are on my list today
+2	work	Okay, I’m hopping off, talk soon
+2	work	Oh, the outline’s in our shared folder
+3	work	Owen is out on Friday, so plan around it
+3	work	Our goal is to open the office by spring
+2	work	Ops wants the orders out by five
+2	work	Overview slide first, then the options
+2	work	Okay, let’s take this offline
+3	work	Only two of us on the call so far
+2	work	Outreach went out this morning to our list
+2	work	Orientation for the new hires is on Monday
+2	work	Our numbers are up over last year
+2	work	Officially, it starts on the first of October
+2	work	Out sick today, I’ll be online later
+2	work	Olga signed off on the order this morning
+2	work	Opportunity like this doesn’t come often
+2	work	Owner of the account is out today
+2	shop	On sale, or is that the old price?
+3	shop	Only one left, or is there more in back?
+2	shop	Oh, this is the one I wanted
+3	shop	Out of stock online, is it on the shelf?
+2	shop	Open box items, are they on sale too?
+2	shop	Okay, I’ll take the orange one
+2	shop	Organic eggs, or are those all gone?
+2	shop	Oversized fits are on the other rack
+2	shop	Original price was over fifty, right?
+2	shop	Olive oil, which aisle is that on?
+2	shop	Oh, does this come in other colors?
+2	shop	Order it online and pick up in store?
+2	shop	Our old blender broke, so we need one
+2	shop	Outlet mall’s open until nine on Saturdays
+2	shop	Only paying with cash today, is that okay?
+2	shop	Okay, could you hold this one for me?
+2	shop	Oval or round, which one looks better?
+2	shop	Our kitchen needs a new can opener
+2	shop	On the top shelf, the orange box
+2	shop	Over by the registers, on the end cap
+2	shop	Out of curiosity, when’s the next sale?
+2	shop	Olivia said you’d have the old style
+2	shop	Okay, ring it up on this card
+2	shop	Odd size, but it fits our window
+2	shop	Organizer bins, are they on aisle six?
+2	shop	Oh, the tag says it’s on clearance
+2	help	Our car broke down on the highway
+2	help	Out of gas, is there a station close?
+2	help	Oh, could you help me open this?
+2	help	Okay, I’m lost, where’s the office?
+2	help	Officer, our car got towed, I think
+2	help	Oil light came on, is that serious?
+3	help	Our power’s out, is it out on your street?
+2	help	Old charger stopped working, have you got one?
+2	help	Over here, I think it’s stuck on something
+2	help	Oh, I dropped my keys over the edge
+2	help	Online form won’t load, is there another option?
+2	help	Our sink is overflowing, who do we call?
+2	help	Okay, show me one more time, slowly
+2	help	Out of battery, can I borrow a charger?
+2	help	Owen, could you hold the other end?
+2	help	Oh, is this the line for the office?
+2	help	Our flight got canceled, what are our options?
+2	help	Oh, thank you, I owe you one
+2	help	Okay if I leave this here overnight?
+2	help	Out of ideas, what would you do?
+2	doctor	Office called, our appointment is on Tuesday
+2	doctor	On my left side, it aches often
+2	doctor	Ointment twice a day, or only once?
+2	doctor	Our pediatrician is out until October
+2	doctor	Out of refills, can you call one in?
+2	doctor	Orthodontist appointment is on Friday at four
+2	doctor	Open slots on Monday or Tuesday?
+2	doctor	Okay, and how often should I take it?
+2	doctor	Our daughter has a checkup on Thursday
+2	doctor	Off my feet for a week, or longer?
+2	doctor	Oral medicine, or is there a cream option?
+2	doctor	Oh, is the office closed on Fridays?
+2	doctor	Orthopedic office is on the second floor
+3	doctor	On a scale of one to ten, maybe a four
+2	doctor	Older records are at my old doctor’s office
+2	home	On the counter, next to the oranges
+2	home	Out of coffee, add it to our list
+2	home	Oh, I left the oven on
+2	home	Okay, who ate the other half?
+2	home	Only one towel left, can you do laundry?
+2	home	Owen’s asleep on the couch again
+2	home	Our anniversary is on Saturday, remember?
+2	home	Over dinner, let’s talk about our trip
+2	home	Oscar ate the leftovers, of course
+2	home	Overslept again, I’m out the door
+2	home	On Sundays we order pizza, it’s our thing
+2	home	Oh, the dog got out again
+2	home	Out of milk, and out of eggs
+2	home	Our lease is up in October
+2	home	Orange peels all over the table, really?
+2	home	Oatmeal or eggs for breakfast?
+2	home	Oh, did you order a package?
+2	home	Our heat’s been off all morning
+2	home	Okay, lights out, it’s late
+2	home	Over the weekend, let’s paint the office
+2	home	Outside light’s out, we need a bulb
+2	out	Over there, by the old oak tree
+2	out	Orlando’s hot in October, but not awful
+2	out	Out tonight, or staying in?
+2	out	Outside table, if one opens up
+2	out	Okay, I’ll meet you out front
+2	out	Oh, look, the ocean’s right there
+2	out	Only a block from our hotel
+2	out	Open late on Fridays, I think
+2	out	Off to Ohio for the long weekend
+2	out	Oakland’s only twenty minutes over the bridge
+2	out	Oregon in October is the best
+2	out	Our seats are on the other side
+2	out	Outdoor concert’s on, rain or shine
+2	out	Overnight bus, or should we fly?
+2	out	Oh, this is our stop, let’s go
+2	out	Ocean view or garden view, for our room?
+2	out	Only open on weekends, unfortunately
+2	out	Our friends are out back on the patio
+2	out	Old town is over that way
+2	out	On Saturday, we’re going to the orchard
+2	out	Okay, which way to the ocean?
+3	out	Out of everything we saw, I loved the opera
+2	out	Oh, the line’s out the door
+2	out	Our tickets are on my phone
+2	out	Overcast again, but I’m still going out
+2	out	Orchard picking on Sunday, are you in?
+2	out	Oscar knows an old diner off the highway
+2	out	Owen’s meeting us over at the park
+2	phone	Our call dropped, it’s me again, Olga
+3	phone	Overseas calls cost a lot, so I’ll email our office
+2	meet	Oh, that’s so funny, our kids too
+2	meet	Over the summer, we should get dinner out
+2	meet	Okay, it was great to meet you, Omar
+3	meet	Oh, wait, didn’t you work over on Oak Street?
+3	meet	Oh, I didn’t recognize you without our old crew
+2	meet	Our last name is the same, how odd
+2	work	Our meeting got moved to Thursday at one
+2	work	Only a few more slides, then I’m off
+2	work	Overall, our numbers look solid this quarter
+2	work	On the whole, I think it went okay
+2	work	Ongoing issues with the login, I’ll own it
+2	work	Oh, could you add me onto that thread?
+2	work	On Monday, I’m working from our other office
+2	shop	Oh, I’ll need a bag for our things
+2	shop	Overpriced for what it is, only my opinion
+2	help	Only the front door is open, I think
+2	help	Opening this jar is impossible, any options?
+2	doctor	Only at night, it keeps me up often
+2	doctor	Over the counter stuff only helps a little
+2	doctor	Okay, so I’ll come back in October?
+2	doctor	Online portal says our results are in
+2	doctor	Old injury, it flares up off and on
+2	doctor	Overdue for a checkup, or so I’m told
+3	doctor	Only a little sore, nothing out of the ordinary
+2	doctor	Optometrist says I need new glasses, or contacts
+2	doctor	Our insurance changed, here’s our new card
+2	doctor	Okay, I’ll take it with food, or after?
+2	doctor	Ouch, that’s the spot, on the outside
+2	home	Our neighbors are having a party out back
+2	home	Open a window, it’s stuffy in our room
+2	home	Olivia’s home, she’s up in her old room
+2	home	Off the couch, the dog’s only allowed outside
+2	out	On the left, past the old coffee shop
+2	order	Okay, so what’s on the specials board?
+2	order	Order for Omar, a turkey club on rye
+2	order	Our appetizers came out cold, sorry to say
+2	order	Oh, is the orange cake made here?
+2	order	Out of the specials, what’s your favorite?
+3	order	Over rice or over noodles, what do you suggest?
+2	order	Okay, and our friend wants the oatmeal cookie
+2	order	Our order’s for pickup, under Ophelia
+2	phone	Oh, I’m so sorry, is this the office?
+2	phone	Okay, so our meeting is on for Friday?
+2	phone	Only reachable on my cell until October
+2	phone	Our internet’s out, so call my cell
+2	phone	On my end it says the order shipped
+3	meet	Oh, you’re the one who organized all of this?
+2	meet	Our families should get together over the holidays
+2	meet	Okay, now I owe you a coffee
+2	meet	Omar and I worked in the same office
+2	meet	Often, we meet up on Sundays for brunch
+3	work	Okay, I’ll own the outline, you take the slides
+2	work	Our office manager is out on leave
+3	work	Online training is due by the end of October
+2	work	Oh, I think I sent the old file
+2	work	Over the next month, we’ll onboard two people
+3	work	Our biggest order of the year ships on Friday
+2	work	Okay, that’s all on my side
+2	shop	Open on Sundays, or only on weekdays?
+3	shop	Our order was supposed to be ready at one
+2	shop	Okay, I’ll go with the other size
+2	shop	Oh, these are on sale, I’ll take two
+2	shop	Olive green or orange, what do you think?
+2	help	Oh, sorry, are you the one on duty?
+2	help	Our tire’s flat, is there a shop open?
+2	help	Our dog got out, have you seen her?
+2	doctor	Oh, the office moved to the other building?
+3	doctor	Our son has a cough, it’s been on and off
+2	doctor	Okay, should I book the follow up online?
+2	doctor	Only on weekends, or during the week too?
+2	home	Oh, our package came, it’s on the porch
+2	home	Okay, I’m off to bed, lock up
+2	home	Our fridge is making that odd noise again
+3	home	Only the oat milk is open, use that one
+2	home	Oh, is that our neighbor at the door?
+3	out	Oh, look, our old apartment is right over there
+2	out	Okay, let’s head out, it’s getting late
+2	out	Outdoor movie on the lawn, bring a blanket
+2	work	Old version is on the drive
+2	work	Owen is out on Friday
+2	shop	Only one left on the shelf?
+2	shop	Out of stock online, oddly
+2	help	Our power’s out on the whole block
+2	help	Olga, watch our bags for a sec?
+2	doctor	Out of town, so sooner is better
+2	home	Old photos are on the top shelf
+2	out	Out of everything, the opera was my favorite
+2	order	Oh, dressing on the side, please
+2	order	Our order’s for pickup, the name’s Owen
+2	order	Over rice, or over greens?
+2	work	Online training is due in October
+2	shop	Our order should be ready at one
+2	help	Okay, walk me through it once more
+2	doctor	Our son’s cough is on and off
+2	home	Only the oat milk is open
+2	out	Only open until nine, so hurry
+2	order	Okay, an order of wings for the table
+2	order	Oat milk in mine, or oat cream
+2	phone	Oh, is Oscar on today?
+2	phone	Okay, I’ll be online in five
+2	meet	Oh, you’re Owen, the one from Ohio
+2	work	Our office opens at eight on Mondays
+2	work	Okay, I’ll own the next steps
+2	shop	Only the orange ones are on sale?
+2	shop	Oh, do you open early on Saturday?
+2	help	Our basement flooded overnight, any ideas?
+2	doctor	Office opens at eight, or nine?
+2	home	Oh, our power came back on
+2	home	Our cat’s out on the fire escape
+2	out	Off to the orchard on Saturday
+2	out	Oh, our table’s open now
+2	out	Our train’s on time, for once
+3	order	Our order was supposed to be out a while ago, is it on its way?
+3	order	Okay, I’ll have the omelet with onions and peppers, and orange juice on the side
+3	order	Only a small coffee for me, but our friend over there wants the large
+3	order	Oh, I think this is the order for the other table, not ours
+3	order	Our server said the oysters are only on the menu on Fridays
+3	order	Out of the two pastas, which one is better, the orzo or the other one?
+3	order	Okay, we’re ready to order, or at least I think we are
+3	order	Our usual, please, two coffees and an order of toast for the table
+3	order	Oh, is it possible to order off the lunch menu this early?
+3	order	Order for Olivia, I paid online, so it should be all set
+3	order	Olive oil and vinegar on the side, if you have them, thank you
+3	order	Our pizza came out with olives on it, but we ordered it without
+3	order	Okay, so the soup of the day is the one with orzo, right?
+3	phone	Oh, hi, I’m calling about our order, it hasn’t shown up yet
+3	phone	Our office is closed on Monday, so call me on my cell instead
+3	phone	Okay, I’ve got you on speaker, Omar and Olga are on too
+3	phone	Only calling to say I’m on my way, I’ll be there by one
+3	phone	Out of the office today, but I’m online if you need anything
+3	phone	Oh, sorry, I think I called the old number, is Owen still at this one?
+3	phone	Okay, so our call is on Thursday at one, I’ll send an invite
+3	phone	Oscar asked me to call about the offer, is now an okay time?
+3	phone	Only reachable on my cell this week, the office phones are out
+3	phone	Our appointment is on the calendar for October, could we move it up?
+3	phone	Olivia from our office gave me your number, I hope that’s okay
+3	meet	Oh, you’re Owen, Olivia told me you’d be here tonight
+3	meet	Originally from Ohio, but I’ve been out here for over ten years
+3	meet	Our office is on the floor above yours, I see you on the elevator
+3	meet	Oh, you know Oscar too, how do you two know each other?
+3	meet	Often we do dinner on Sundays, you should come over sometime
+3	meet	Our first apartment was on this block, so it’s odd being back here
+3	meet	Opal is the one in the corner, over by the window, come meet her
+3	meet	Out of everyone here, you’re the only one I’ve met before
+3	work	On second thought, let’s hold off on the order until Owen is back
+3	work	Our numbers are up over last quarter, so the outlook is good
+3	work	Okay, I’ll update the outline and get it over to you by one
+3	work	Out of office on Friday, so Olivia is on point for the client
+3	work	Only a couple of open items left, then we’re ready to send it off
+3	work	Our client in Ohio wants to move the call to October
+3	work	Oh, I think the old version is the one on the shared drive
+3	work	Overall, I’m okay with the plan, but I have one or two questions
+3	work	Onboarding starts on Monday, so the office needs to be ready by then
+3	work	Our team owns the outline, and Omar’s team owns the slides
+3	work	Okay, so who’s taking notes on the call, or should I?
+3	work	Overtime on Saturday is optional, but let me know if you’re in
+3	work	Our offer went out on Tuesday, and we’re waiting on an answer
+3	work	Only Oscar has access to the account, so I’ll ask him to log on
+3	work	Okay, let’s take this offline and talk it over after the meeting
+3	work	Orders over a hundred need approval from our office manager first
+3	work	Olga’s out on leave, so I’m covering her accounts for now
+3	shop	Our old blender broke, so I’m looking for one that’s on sale
+3	shop	Okay, I’ll take the oval one, could you wrap it for me?
+3	shop	Out of curiosity, is this on sale, or is that the original price?
+3	shop	Our kitchen needs an opener and a few other things, where’s that aisle?
+3	shop	Oversized coats are on the other rack, over by the window
+3	shop	Our order was for pickup at one, is it out yet?
+3	shop	Olive oil and oregano, are they on the same aisle or a different one?
+3	shop	Okay, I’ll think it over and maybe come back on Saturday
+3	help	Oh, sorry to bother you, but is the office open on Sundays?
+3	help	Our power’s out, is it out on your side of the street too?
+3	help	Oil light came on in the car, is it okay to keep driving?
+3	help	Only for a minute, could you keep an eye on our bags?
+3	help	Online form keeps timing out, is there another option for this?
+3	help	Okay if I leave this here overnight, or is that a problem?
+3	help	Opening this is impossible, do you have an opener or other tool?
+3	doctor	Office called and said our appointment is on Tuesday, is that right?
+3	doctor	Only at night, it keeps me up, often until one or two
+3	doctor	Our pediatrician is out until October, is there someone else on staff?
+3	doctor	Out of refills, so could you call one in to our pharmacy?
+3	doctor	Oh, I forgot my card, but it’s on my phone, is that okay?
+3	doctor	Okay, and how often should I take it, or only when it hurts?
+3	doctor	Our daughter has a checkup on Thursday, could we move it to one?
+3	doctor	Orthopedic office is on the other side of the building, on two
+3	doctor	Overdue for a checkup, so I’d like to book one in October
+3	doctor	Oh, is the office open on Saturdays, or only during the week?
+3	home	On the counter, next to the oranges, or maybe in the other bag
+3	home	Out of coffee and oat milk, so add those to our list
+3	home	Oh, I left the oven on, could you turn it off for me?
+3	home	Okay, who ate the other half of my sandwich, honestly?
+3	home	Only a few boxes left, then our office is officially set up
+3	home	Our anniversary is on Saturday, so I’m thinking we go out
+3	home	Owen’s asleep on the couch, so keep it down, okay?
+3	home	Oh, the dog got out again, is the gate open?
+3	home	Orange peels all over the table again, who’s on cleanup?
+3	out	Okay, I’ll meet you out front of the theater at one
+3	out	Oh, look, the ocean’s right there, only a block from our hotel
+3	out	Open late on Fridays, so we could go out after work
+3	out	Off to Ohio for the long weekend, our first trip in ages
+3	out	Oakland is only twenty minutes over the bridge, if traffic is okay
+3	out	Outdoor concert’s on tonight, rain or shine, are you in or out?
+3	out	Oh, this is our stop, let’s get off before the doors close
+3	out	On Saturday, we’re going to the orchard, our kids love it
+3	out	Okay, which way to the ocean, is it over that hill?
+3	out	Only open on weekends, so let’s go on Saturday morning
+3	order	Oat milk in the latte, please, and one of the oatmeal cookies on the side
+3	order	Over easy on the eggs, and the toast on the side, if that’s okay
+3	order	Only if it’s no trouble, could our table move over to a booth?
+3	phone	On the voicemail you mentioned an order, is it the one from October?
+3	phone	Our connection keeps dropping, so I’ll call you back on the office line
+3	phone	Oh, you’re out in Oregon, I forgot, is it too early to talk?
+3	phone	Okay, I’ll stay on hold, but only for ten more minutes or so
+3	meet	Only moved here in October, so I’m still figuring out our neighborhood
+3	meet	Over the summer, our group should all get together out on the lake
+3	meet	Omar and I go way back, we grew up on the same street in Ohio
+3	meet	Oh, it’s so good to see you, it’s been over a year, or more
+3	meet	Oh, I’ve heard so much about you, only good things, from our whole office
+3	work	Office supplies are low, so I’ll put in an order on our account
+3	work	Oh, could you send over the latest numbers once you’re off the call?
+3	work	Opportunities like this don’t come often, so our team should go for it
+3	work	On the whole, the launch went okay, other than the login issue
+3	shop	Online it says it’s in stock, but it’s not on the shelf, oddly
+3	shop	Organic eggs are out again, any idea when our order comes in?
+3	shop	Oh, I think this rang up at the old price, or maybe the other one
+3	help	Our car broke down on the highway, is there a tow company open now?
+3	help	Okay, I’m lost, could you point me toward the main office, or the front desk?
+3	help	Our sink is overflowing, and I can’t find the shutoff, is it on the outside?
+3	doctor	Over the counter stuff only helps a little, or only for an hour
+3	doctor	Online portal says our results are in, could you go over them?
+3	home	Our neighbors are having people over, so it might be loud out back
+3	home	Our lease is up in October, so we should decide on the other place
+3	home	Okay, I’ll do the dishes if you take out the trash, or vice versa
+3	out	Our flight’s delayed, so we’re grabbing food over by our gate
+3	order	Oh, sorry, I ordered the oatmeal, but this looks like the omelet
+3	order	Our friends are on their way, so could we hold off on ordering?
+3	order	Only one of us wants dessert, so a single order of the orange cake
+3	phone	Oh, it’s Owen, our order shipped to the old address, can you help?
+3	meet	Okay, so you’re the one who organized all of this, it’s outstanding
+3	meet	Our office party is on Friday, you should come over, it’s open to everyone
+3	work	Oh, I sent the old file by mistake, the new one is on the drive
+3	work	Our biggest order of the year ships out on Friday, so all hands on deck
+3	shop	Oh, these are on sale, so I’ll take two of the orange ones
+3	help	Our tire’s flat, is there a shop open on Sunday out this way?
+3	doctor	Our son’s cough has been on and off for over a week now
+3	doctor	Okay, should I book the follow up online, or do it here at the office?
+3	home	Oh, our package came, it’s out on the porch, could you bring it in?
+3	out	Our friends are meeting us at the outdoor bar on the corner of Oak
+3	out	Okay, let’s head out, it’s getting late, and our train is at one
+4	order	Okay, I think we’re ready. I’ll have the omelet with onions, and our friend wants the oatmeal. Could we also get an order of toast for the table? Oh, and two orange juices.
+4	order	Our order came out a little off. We asked for the pasta without olives, but there are olives all over it. It’s only a small thing, but could you take it back?
+4	order	Only one of us is eating, so a single order of the noodles is plenty. Oh, and could I get an iced oolong tea? Our table is the one over by the window.
+4	order	Order for Owen, it should be ready by now. I placed it online about an hour ago. Oh, and I added an extra order of fries at the last minute. Is that on there?
+4	order	Oh, sorry, one more thing. Could I get the dressing on the side? Our last order came with way too much. Otherwise, everything was great, thank you.
+4	phone	Oh, hi, it’s Olga from the office. I’m calling about our order from October. It still hasn’t shown up, and our tracking number isn’t working. Could you look into it for me?
+4	phone	Okay, I’m on my way out, so I only have a minute. Our meeting is on Thursday at one. If anything changes, call me on my cell, not the office line.
+4	phone	Our call keeps dropping, so I’m going to try you on the other number. If that doesn’t work, I’ll send over an email. Okay, talk to you in a minute.
+4	phone	Oscar asked me to call about the offer. Is now an okay time? It’ll only take a minute or two. If not, I can call back once you’re out of your meeting.
+4	phone	Oh, you’re out in Oregon this week? I forgot about the time. I’m sorry for calling so early. Our office opens at eight here, so I’m on the early side.
+4	meet	Oh, you’re Owen. Olivia told me you’d be here. I’m Omar, I work with her over at the office on Oak Street. It’s nice to finally put a face to the name.
+4	meet	Only moved here in October, so I’m still learning our neighborhood. If you know any good places to eat, I’m all ears. Oh, and is that bakery on the corner any good?
+4	meet	Okay, I have to ask, how do you know our host? I only know a few people here. Oscar invited me, but he’s over in the other room talking to everyone.
+4	meet	Originally I’m from Ohio, but I’ve been out here for over ten years. Our whole family moved when I was in high school. Where are you from, originally?
+4	work	On it. I’ll have the outline over to you by one. Our numbers from October are in, so I’ll add those too. If anything’s off, let me know and I’ll update it.
+4	work	Our client in Ohio wants to move the call. They’re only free on Thursday, so I said okay. Owen is out that day, so Olivia will be on the call instead.
+4	work	Okay, so here’s our plan. Omar owns the outline, I’ll do the slides, and Olga will look over the numbers. If we’re on track, we send it out on Friday.
+4	work	Out of office on Friday, but I’ll be online in the morning. If our order comes in, could someone check it over? Oscar knows where everything goes.
+4	work	Overall, I think the launch went well. Other than the login issue, our customers seemed happy. On Monday, let’s go over what we’d change for the next one.
+4	work	Oh, before I forget, our office is closed on the holiday. Only the front desk will be open. If you need anything over the long weekend, email me or Owen.
+4	work	Onboarding starts on Monday, so our team needs to be ready. The new hire is from Oregon, and she’s only been in town a week. Could someone show her around the office?
+4	shop	Oh, does this come in other colors? I like the shape, but orange isn’t really our style. If there’s one in olive or gray, I’ll take it. Otherwise, I’ll keep looking.
+4	shop	Our old blender finally broke, so I’m looking for one that’s on sale. Only something simple, nothing fancy. Oh, and is there a warranty on any of these?
+4	shop	Okay, I’ll take the oval mirror and the orange lamp. Could you wrap the mirror? It’s a gift for our neighbors. Oh, and could I get a gift receipt too?
+4	shop	Only paying with cash today, is that okay? Our card isn’t working for some reason. Oh, and if you have a bag, I’d love one. I’m on foot, so it’s a long walk.
+4	help	Our car broke down on the highway, about a mile out of town. Is there a tow company open on Sunday? Our phone is on low battery, so I only have a few minutes.
+4	help	Oh, sorry to bother you. I’m lost, and our hotel is supposed to be on Ocean Avenue. Is it over this way, or did I get off at the wrong stop?
+4	help	Our sink is overflowing, and I can’t find the shutoff. Is it under the counter or out in the hall? Okay, I’ll grab towels. Could you call the office?
+4	help	Okay if I leave our bags here for an hour? We’re only going out to get lunch. Our flight is at six, so we’ll be back long before then.
+4	help	Oh, I dropped my keys over the railing. They’re on the ledge, only a few feet down. Is there a way to get to them, or do I need to call someone?
+4	doctor	Our son has had a cough, on and off, for over a week. It’s mostly at night. He’s okay during the day, but it keeps him up. Should we bring him in?
+4	doctor	Okay, so I take it twice a day, once in the morning and once at night. Should I take it with food or on an empty stomach? Oh, and is it okay to drive?
+4	doctor	Out of refills on my prescription, so I wanted to see if you could call one in. Our pharmacy is the one on Oak Street. Oh, and I’ll need a new card on file.
+4	home	Oh, I left the oven on. Could you turn it off for me? I’m already out the door. Our dinner is in there, so only take it out if it’s done.
+4	home	Our anniversary is on Saturday. I was thinking we go out somewhere nice, or maybe order in and stay home. Only if you’re up for it. Okay, what do you think?
+4	home	Okay, who ate the other half of my sandwich? It was on the counter, wrapped up. Oh, wait, was it the dog? Our dog has been on the counter again, hasn’t he?
+4	home	Our lease is up in October, so we should decide soon. I like our place, but the other one is closer to the office. Only problem is it’s a little over our budget.
+4	home	Out of coffee and oat milk again. Could you add them to our list? Oh, and we’re low on olive oil too. I’ll go to the store on my way home tonight.
+4	out	Okay, I’ll meet you out front of the theater. Our seats are on the other side, over by the exit. Oh, and I already have our tickets on my phone.
+4	out	Off to Ohio for the long weekend. It’s our first trip in ages. We’re only going for three days, but I’m so excited. Our friends have a place out on the lake.
+4	out	Oh, look, the ocean’s right there. Our hotel is only a block away. Okay, let’s drop our bags off and come back out. I want to get in the water before it’s dark.
+4	out	Oscar knows an old diner off the highway. It’s open all night, and the pie is outstanding. Okay, it’s a little out of the way, but it’s worth it. Our treat.
+4	doctor	Only at night, it aches. During the day, I’m fine, or at least it’s not as bad. Over the counter stuff helps a little, but only for an hour or two.
+4	work	Our offer went out on Tuesday. Olga thinks we’ll hear back by Friday, or Monday at the latest. If they say yes, onboarding could start in October. Okay, fingers crossed.
+4	meet	Oh, it’s so good to see you. It’s been over a year, or maybe two. Our old office feels like forever ago. Are you still out in Oakland, or did you move?
+4	phone	Okay, so our order shipped to the old address. Is there any way to change it once it’s out? Our new place is only a few blocks over, on Orchard Street.
+4	out	Our train’s on time, for once. Okay, so we get off at the second stop, and the museum is only a short walk from there. Oh, and it’s open until eight tonight.

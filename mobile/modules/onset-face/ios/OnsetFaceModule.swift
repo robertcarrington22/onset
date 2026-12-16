@@ -59,6 +59,18 @@ public class OnsetFaceModule: Module {
       return reader?.collected() ?? ["keys": FaceReader.keys, "rows": [[Double]]()]
     }.runOnQueue(.main)
 
+    // Hands over this line's readings and starts counting again for the next one,
+    // with the camera still running.
+    AsyncFunction("next") { () -> [String: Any] in
+      let empty: [String: Any] = ["keys": FaceReader.keys, "rows": [[Double]]()]
+      guard let session = self.session, let before = self.reader else { return empty }
+      let reader = FaceReader(start: CACurrentMediaTime())
+      session.delegate = reader
+      session.delegateQueue = reader.queue
+      self.reader = reader
+      return before.collected()
+    }.runOnQueue(.main)
+
     AsyncFunction("cancel") { () in
       self.end()
     }.runOnQueue(.main)

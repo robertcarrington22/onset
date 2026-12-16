@@ -43,27 +43,32 @@ public class OnsetMicModule: Module {
       try session.setCategory(.playAndRecord, mode: .measurement, options: options)
       try session.setActive(true)
 
-      let url = FileManager.default.temporaryDirectory
-        .appendingPathComponent("onset-\(UUID().uuidString).wav")
-      let settings: [String: Any] = [
-        AVFormatIDKey: Int(kAudioFormatLinearPCM),
-        AVSampleRateKey: 16000,
-        AVNumberOfChannelsKey: 1,
-        AVLinearPCMBitDepthKey: 16,
-        AVLinearPCMIsFloatKey: false,
-        AVLinearPCMIsBigEndianKey: false,
-      ]
-      let next = try AVAudioRecorder(url: url, settings: settings)
-      guard next.record() else {
-        throw Exception(name: "RecordFailed", description: "The microphone didn't start.")
-      }
+      let (next, url) = try self.record()
       self.recorder = next
       self.recordingURL = url
       return url.absoluteString
     }.runOnQueue(.main)
 
+    // The line in Practice listens only while something is being recorded.
+    AsyncFunction("showLine") { () in
+      if self.recorder != nil { Waveform.shared.start() }
+    }.runOnQueue(.main)
+
+    // Ends one line's file and starts the next without the microphone ever closing,
+    // so someone can carry straight on into the next line.
+    AsyncFunction("next") { () throws -> String? in
+      let ended = self.recordingURL?.absoluteString
+      let before = self.recorder
+      let (recorder, url) = try self.record()
+      before?.stop()
+      self.recorder = recorder
+      self.recordingURL = url
+      return ended
+    }.runOnQueue(.main)
+
     AsyncFunction("stop") { () -> String? in
       guard let current = self.recorder, let url = self.recordingURL else { return nil }
+      Waveform.shared.stop()
       current.stop()
       self.recorder = nil
       self.recordingURL = nil
@@ -105,13 +110,45 @@ public class OnsetMicModule: Module {
       self.stopPlayback()
     }.runOnQueue(.main)
 
+    View(VoiceLineView.self) {
+      Prop("usual") { (view: VoiceLineView, usual: Double) in
+        view.usual = usual
+      }
+      Prop("color") { (view: VoiceLineView, color: UIColor) in
+        view.color = color
+      }
+      AsyncFunction("measured") { (view: VoiceLineView) -> Double in
+        view.measured
+      }
+    }
+
     OnDestroy {
+      Waveform.shared.stop()
       self.recorder?.stop()
       self.player?.stop()
     }
   }
 
+  private func record() throws -> (AVAudioRecorder, URL) {
+    let url = FileManager.default.temporaryDirectory
+      .appendingPathComponent("onset-\(UUID().uuidString).wav")
+    let settings: [String: Any] = [
+      AVFormatIDKey: Int(kAudioFormatLinearPCM),
+      AVSampleRateKey: 16000,
+      AVNumberOfChannelsKey: 1,
+      AVLinearPCMBitDepthKey: 16,
+      AVLinearPCMIsFloatKey: false,
+      AVLinearPCMIsBigEndianKey: false,
+    ]
+    let next = try AVAudioRecorder(url: url, settings: settings)
+    guard next.record() else {
+      throw Exception(name: "RecordFailed", description: "The microphone didn't start.")
+    }
+    return (next, url)
+  }
+
   private func dropRecording() {
+    Waveform.shared.stop()
     recorder?.stop()
     recorder?.deleteRecording()
     recorder = nil

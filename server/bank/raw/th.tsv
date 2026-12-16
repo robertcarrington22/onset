@@ -1,0 +1,918 @@
+0	phone	The
+0	phone	That
+0	phone	This
+0	phone	These
+0	phone	Those
+0	phone	They
+0	phone	Them
+0	phone	Their
+0	phone	Theirs
+0	phone	There
+0	phone	Then
+0	phone	Than
+0	phone	Though
+0	phone	Thus
+0	phone	Themselves
+0	work	Therefore
+0	work	Think
+0	work	Thinking
+0	work	Thought
+0	meet	Thoughtful
+0	meet	Thank
+0	meet	Thanks
+0	meet	Thankful
+0	home	Thanksgiving
+0	shop	Thing
+0	shop	Things
+0	order	Three
+0	order	Thirteen
+0	order	Thirty
+0	order	Third
+0	work	Thousand
+0	work	Thursday
+0	doctor	Thumb
+0	out	Thunder
+0	out	Thunderstorm
+0	order	Thick
+0	order	Thin
+0	order	Thirsty
+0	out	Thorn
+0	work	Thorough
+0	shop	Thread
+0	out	Threw
+0	out	Throw
+0	out	Thrill
+0	meet	Thrilled
+0	out	Thriller
+0	work	Thrive
+0	doctor	Throat
+0	out	Throne
+0	help	Through
+0	work	Throughout
+0	shop	Thermos
+0	home	Thermostat
+0	doctor	Thermometer
+0	out	Theater
+0	out	Theme
+0	work	Theory
+0	work	Thesis
+0	doctor	Thigh
+0	shop	Thimble
+0	out	Thistle
+0	shop	Thrift
+0	shop	Thrifty
+0	home	Thump
+0	home	Thud
+0	meet	Theo
+0	meet	Thea
+0	meet	Thad
+0	meet	Thelma
+0	meet	Theodore
+0	meet	Thornton
+0	meet	Thurman
+0	meet	Thaddeus
+0	meet	Thalia
+0	meet	Theodora
+0	meet	Thayer
+0	meet	Thorne
+0	meet	Thatcher
+0	meet	Thane
+0	home	Thaw
+0	out	Thicket
+0	work	Thinker
+0	home	Threshold
+0	help	Throttle
+0	work	Thumbnail
+0	shop	Thermal
+0	order	Thirteenth
+0	order	Thirtieth
+0	work	Thousandth
+0	order	Thirds
+0	out	Thrown
+0	out	Throwback
+0	out	Thrilling
+0	work	Thriving
+0	meet	Thumbs
+0	work	Thumbtack
+0	order	Thinner
+0	order	Thicker
+0	order	Thirst
+0	out	Thorny
+0	work	Thoroughly
+0	meet	Thoughts
+0	meet	Thanked
+0	work	Thinks
+0	home	Thingamajig
+0	order	Thighs
+0	out	Thermals
+0	doctor	Thickness
+0	order	Thinly
+0	out	Thoroughfare
+0	shop	Thrifted
+0	shop	Thrifting
+0	out	Theaters
+0	out	Themed
+0	work	Themes
+0	work	Theories
+0	work	Thinkers
+0	meet	Thirties
+0	work	Thousands
+0	out	Throws
+0	out	Throwing
+0	out	Thrills
+0	home	Thursdays
+0	meet	Thankfully
+0	meet	Thanking
+0	home	Thawing
+0	home	Thawed
+0	work	Thesaurus
+0	order	Thinnest
+0	order	Thickest
+0	home	Thermostats
+0	meet	Thirtyish
+0	doctor	Throbbing
+0	out	Thundering
+0	out	Thunderclap
+0	out	Thatch
+0	home	Thankless
+0	doctor	Thirstier
+0	work	Thumbprint
+0	work	Thoughtfully
+0	order	Thicken
+0	order	Thickened
+0	order	Thinned
+0	home	Thinning
+0	out	Thunderstorms
+0	work	Thumbtacks
+0	shop	Threads
+0	out	Thrillers
+0	home	Throwaway
+0	meet	Thumbs-up
+0	meet	Thoughtfulness
+0	out	Theatrical
+0	out	Thorns
+0	out	Thruway
+0	doctor	Throats
+1	phone	Thanks for calling
+1	phone	That works
+1	phone	That’s fine
+1	phone	That’s perfect
+1	phone	That’s right
+1	phone	That makes sense
+1	phone	Thursday works
+1	phone	Thursday at three?
+1	phone	Three o’clock?
+1	phone	Thanks so much
+1	phone	Thanks again
+1	phone	Thank you
+1	phone	There you are
+1	phone	Then what?
+1	phone	They called back
+1	phone	They said yes
+1	phone	They’re closed
+1	phone	This is Theo
+1	phone	This is Thea
+1	phone	That’s the one
+1	phone	That’s so kind
+1	phone	That’s all
+1	phone	That sounds great
+1	phone	Thirty minutes?
+1	phone	Third time today
+1	phone	Think so
+1	phone	Thought so
+1	phone	Thanks for holding
+1	phone	That’s a relief
+1	phone	There’s a delay
+1	phone	They’re on it
+1	phone	This afternoon?
+1	phone	Thursday morning, then
+1	phone	Thanks, bye
+1	order	This one, please
+1	order	That one there
+1	order	Three tacos
+1	order	Thin crust, please
+1	order	Thick cut fries
+1	order	Thirteen dollars?
+1	order	That’s everything
+1	order	That’s it, thanks
+1	order	Thanks, that’s all
+1	order	The usual
+1	order	The special, please
+1	order	The chicken, please
+1	order	The soup today?
+1	order	Three coffees
+1	order	Thirty wings
+1	order	Third one down
+1	order	Those look good
+1	order	These two
+1	order	Thousand island, please
+1	order	Then dessert
+1	order	Then the check
+1	order	The burger, medium
+1	order	The salmon, please
+1	order	The big one
+1	order	The small one
+1	order	Thick shake
+1	order	Thighs or wings?
+1	order	That sounds tasty
+1	order	Thanks, it’s perfect
+1	order	Then a coffee
+1	order	Three forks, please
+1	order	The bill, please
+1	meet	That’s my brother
+1	meet	That’s Theo
+1	meet	This is Thad
+1	meet	There she is
+1	meet	There he is
+1	meet	There you go
+1	meet	They’re here
+1	meet	They’re my neighbors
+1	meet	Thanks for coming
+1	meet	That’s so funny
+1	meet	That’s wild
+1	meet	The pleasure’s mine
+1	meet	Thelma, hello
+1	meet	Thaddeus, welcome
+1	meet	Thalia, hi
+1	meet	That’s my cousin
+1	meet	Those two
+1	meet	They live nearby
+1	meet	Thirty years
+1	meet	Then we moved
+1	meet	Thursday book club
+1	meet	That’s amazing
+1	work	That’s done
+1	work	That’s on me
+1	work	Thanks, team
+1	work	The deadline’s Thursday
+1	work	The meeting’s moved
+1	work	The report’s ready
+1	work	The client called
+1	work	Third quarter
+1	work	Thirty slides
+1	work	Three new hires
+1	work	Thursday’s call
+1	work	Think it over
+1	work	Thinking about it
+1	work	Thoughts on this?
+1	work	There’s a typo
+1	work	They signed
+1	work	They approved it
+1	work	This week
+1	work	This Thursday
+1	work	Then send it
+1	work	Thorough work
+1	work	That’s the plan
+1	work	Thanks for flagging
+1	work	Through Friday
+1	work	Thirty days
+1	work	That’s a wrap
+1	shop	That one’s nice
+1	shop	These in black?
+1	shop	Those boots
+1	shop	The blue one
+1	shop	The price?
+1	shop	Thirty percent off?
+1	shop	Three for ten
+1	shop	Thick socks
+1	shop	Thin gloves
+1	shop	That’s too much
+1	shop	That’s a deal
+1	shop	This fits
+1	shop	These are great
+1	shop	Thermos, please
+1	shop	Thread and needles
+1	shop	The fitting room?
+1	shop	The receipt, please
+1	shop	Thrift store finds
+1	shop	Thanks for helping
+1	shop	There’s a stain
+1	shop	They’re sold out?
+1	shop	Thirteen fifty
+1	help	This way?
+1	help	That way?
+1	help	Through here?
+1	help	Through the door?
+1	help	The exit?
+1	help	The bathroom?
+1	help	The elevator?
+1	help	There’s a leak
+1	help	This is broken
+1	help	That’s stuck
+1	help	The door’s locked
+1	help	The light’s out
+1	help	Third floor, please
+1	help	This doesn’t work
+1	help	The screen froze
+1	help	The heat’s off
+1	help	That’s my seat
+1	help	Then left?
+1	help	The next stop?
+1	help	The front desk?
+1	doctor	Throat hurts
+1	doctor	Thumb’s swollen
+1	doctor	Three days now
+1	doctor	The left side
+1	doctor	The right knee
+1	doctor	This spot here
+1	doctor	Thursday’s appointment
+1	doctor	Thermometer says normal
+1	doctor	Throbbing headache
+1	doctor	These pills?
+1	doctor	Thanks, doctor
+1	doctor	The results?
+1	home	That’s enough
+1	home	That’s dinner
+1	home	Thanks, love
+1	home	The dishes
+1	home	The laundry’s done
+1	home	The dog’s out
+1	home	There’s leftovers
+1	home	This weekend?
+1	home	Thanksgiving at ours?
+1	home	The thermostat’s broken
+1	home	Throw it out
+1	home	Thaw the chicken
+1	home	Theo’s home
+1	home	Thea’s room
+1	home	They’re upstairs
+1	home	Then bed
+1	home	That smells good
+1	home	These are clean
+1	home	Those are mine
+1	out	That’s the place
+1	out	There’s a line
+1	out	The park?
+1	out	The theater
+1	out	The beach
+1	out	Thunder again
+1	out	Thunderstorm coming
+1	out	Three tickets
+1	out	Third row
+1	out	Thursday night?
+1	out	This Saturday?
+1	out	That was fun
+1	out	That was close
+1	out	There’s parking
+1	out	The train’s here
+1	out	Through the tunnel
+1	out	Thirty minutes away
+1	out	The game’s on
+1	out	They won
+1	out	Those seats
+1	out	Then home
+1	phone	That’s true
+1	phone	That’s great news
+1	phone	Thursday, then
+1	meet	Thrilled you came
+1	meet	Thanks, you too
+1	work	Thanks, that helps
+1	work	That’s tight
+1	shop	Thinner ones?
+1	shop	That’s my size
+1	help	This bag’s heavy
+1	help	That’s not mine
+1	home	That’s the doorbell
+1	home	Thanks for dinner
+1	out	That’s our bus
+1	out	There’s the car
+1	out	Thunder’s close
+1	order	Thanks, looks great
+1	doctor	That’s helpful
+1	order	Three waters
+1	home	This is nice
+2	phone	Thanks for calling, this is Theo speaking
+2	phone	That works for me, see you Thursday
+2	phone	That’s fine, then let’s do three o’clock
+2	phone	Thursday at three is perfect for them
+2	phone	There’s a delay, so they’ll call tomorrow
+2	phone	They said the package is on the way
+2	phone	This is Thea from the front office
+2	phone	That makes sense, thanks for explaining that
+2	phone	Then we’ll see you on Thursday morning
+2	phone	Thirty minutes should be enough for that call
+2	phone	Third time calling, is anyone there today?
+2	phone	Thanks for holding, I have the details now
+2	phone	That’s a relief, thank you so much
+2	phone	There’s a problem with the last order
+2	phone	They want to know if Thursday works
+2	phone	This afternoon is better for me, thanks
+2	phone	Think you could call back after three?
+2	phone	Thought I’d check in about the lease
+2	phone	Thad left a message about the car
+2	phone	Thelma wants to know about Thanksgiving dinner
+2	phone	The appointment moved to Thursday at ten
+2	phone	The number on the website didn’t work
+2	phone	Those dates should work for the trip
+2	phone	Thanks, I’ll pass that along to them
+2	phone	That sounds great, let’s do it then
+2	phone	Thursday is the only day I’m free
+3	order	This one, please, with the sauce on the side
+2	order	That’s everything, thanks, the check when you can
+2	order	Thick cut fries for the table, please
+2	order	The usual, and a coffee for them
+2	order	The chicken sandwich, and they’ll have the soup
+2	order	Those wings look great, three orders, please
+2	order	These two for here, that one to go
+2	order	Then the cheesecake, if there’s any left
+2	order	The burger, medium, with the cheddar on top
+2	order	The salmon for me, thanks so much
+2	order	That sounds tasty, I’ll try that then
+2	order	Thanks, the food looks amazing tonight
+2	order	Thirty wings for the party, the spicy ones
+2	order	Thousand island on the side, please
+2	order	Three forks, please, we’re sharing the cake
+3	order	They’ll have the pasta, and I’ll have the steak
+2	order	Then a coffee and the dessert menu
+2	order	There’s a nut allergy at the table, thanks
+2	order	This is perfect, thanks for the recommendation
+2	order	That’s the one I had last time
+2	order	Thin slices of the roast beef, please
+2	order	Theo wants the kids menu, the chicken tenders
+2	order	Thea will have the same as me
+2	meet	That’s my brother over there by the door
+2	meet	This is Thad, my roommate from college
+2	meet	There she is, the birthday girl herself
+2	meet	They’re here, finally, let’s start the party
+2	meet	They’re my neighbors from the third floor
+2	meet	Thanks for coming all this way tonight
+2	meet	Thanks for having us, the house is lovely
+2	meet	That’s so funny, I grew up there too
+2	meet	Thelma, this is my husband, Theo
+2	meet	Thaddeus, welcome to the neighborhood
+2	meet	Thalia runs the bakery on the corner
+2	meet	That’s my cousin, the one from Denver
+2	meet	Those two have been friends for thirty years
+2	meet	These are my kids, they’re a handful
+2	meet	Third time we’ve met at one of these
+2	meet	This is my partner, they work in design
+2	meet	The more the merrier, pull up a chair
+2	meet	Theo says you play tennis on Thursdays
+2	meet	They’ve been married for thirty years now
+2	meet	Thanks for the invite, this is great
+2	meet	Thornton is the one with the beard
+2	work	That’s done, I sent it this morning
+2	work	That’s a good point, let’s think about that
+2	work	Thanks for the update on the client
+2	work	The deadline is Thursday at five
+2	work	The meeting moved to three this afternoon
+2	work	The report’s ready, it’s in the shared folder
+2	work	The client called about the third invoice
+2	work	Third quarter numbers look better than expected
+2	work	Thirty slides seems like a lot for them
+2	work	Three new hires start on Thursday
+2	work	There’s a typo on the third slide
+2	work	They signed the contract this morning, finally
+2	work	They approved the budget for the whole year
+2	work	Then send it to the team for review
+2	work	That’s the plan for the third quarter
+2	work	Thanks for flagging that, I missed it
+2	work	The numbers look good, nice work on this
+2	work	Through Friday, I’m out of the office
+2	work	Thirty days to finish the whole project
+2	work	That’s a wrap for today, thanks everyone
+2	work	The printer on the third floor is jammed
+2	work	Theo is leading the meeting on Thursday
+2	work	Thea will send the notes after the call
+2	work	Thad has the files from the last project
+2	work	The new system goes live on Thursday
+2	work	These changes need sign off from the team
+2	work	Thursday works better for the whole team
+2	work	Thinking we should push the launch a week
+2	work	Thorough review of the contract, please, before Thursday
+2	shop	Those boots in the window, how much?
+2	shop	The blue one, not the gray one
+2	shop	The price tag says thirty, is that right?
+2	shop	Thirty percent off the whole store today?
+2	shop	Three for ten on the socks, right?
+2	shop	Thick socks for winter, the wool ones
+2	shop	These are great, but are they on sale?
+2	shop	Thermos that keeps coffee hot all day
+2	shop	Thrift store finds are the best, honestly
+2	shop	There’s a stain on this one, sorry
+2	shop	Thirteen fifty for the candle seems steep
+2	shop	The other store has these for less
+2	shop	Thea picked out the green sweater for me
+2	shop	Then I’ll take the cheaper one, thanks
+2	shop	Thinner gloves for driving, if you have them
+2	shop	This store has the best prices in town
+2	help	This way to the train, or that way?
+2	help	Through here to the parking garage?
+2	help	The exit is past the elevators, right?
+2	help	The bathroom is on the third floor?
+2	help	There’s a leak under the kitchen sink
+2	help	The light’s out in the hallway again
+2	help	Third floor, please, thanks so much
+2	help	Thanks for the help, I was totally lost
+2	help	This doesn’t work, the screen keeps freezing
+2	help	They lost my bag on the flight
+2	help	That’s my seat, I think, row thirteen
+2	help	Then left at the light, or right?
+2	help	The front desk is through those doors?
+2	help	Theo can help you carry that upstairs
+2	help	There’s no water coming out of the tap
+2	doctor	Throat hurts when I swallow, since Thursday
+2	doctor	Thumb is swollen from the car door
+2	doctor	The left side hurts more than the right
+2	doctor	That’s where it hurts the most
+2	doctor	Thirsty all the time, is that normal?
+2	doctor	Throbbing headache since this morning
+2	doctor	These pills, do I take them with food?
+2	doctor	Thanks, doctor, that helps a lot
+2	doctor	Then a follow up in three weeks?
+2	doctor	The results came back, and they’re normal
+2	home	Thanks, love, that was so sweet of you
+2	home	The dishes can wait until the morning
+2	home	The laundry’s done, it’s on the bed
+2	home	There’s leftovers in the fridge from Thursday
+2	home	This weekend, let’s clean out the garage
+2	home	Thanksgiving at our place this year, okay?
+2	home	The thermostat is broken again, it’s freezing
+2	home	Throw that out, it’s been there for weeks
+2	home	Thaw the chicken for dinner tomorrow
+2	home	The kids are asleep, finally, thank goodness
+2	home	Theo’s home, I heard the door
+2	home	They’re upstairs doing their homework
+2	home	These are clean, put them in the drawer
+2	home	Those are mine, the blue socks
+2	home	The garbage goes out on Thursday night
+2	home	This couch is the comfiest thing we own
+2	out	That’s the place I was telling you about
+2	out	The park is packed on the weekends
+2	out	The theater is three blocks that way
+2	out	The beach was perfect this morning
+2	out	Thunderstorm coming, let’s get back to the car
+2	out	Three tickets for the seven o’clock show
+2	out	Third row seats, those are great
+2	out	That was so much fun, thanks for this
+2	out	That was close, we almost missed the train
+2	out	There’s parking behind the theater
+2	out	Through the tunnel and then left
+2	out	Thirty minutes away, if there’s no traffic
+3	out	The game’s on at the bar down the street
+2	out	Those seats were the best in the house
+3	out	Theo and Thea are meeting us at the park
+2	out	The museum is free on Thursday nights
+2	out	There’s a farmers market on Thursdays
+2	out	That restaurant has the best view in town
+2	out	Thanks for driving, that was a long trip
+2	out	The hike was harder than they said
+2	phone	They’re closed today, but open on Thursday
+2	phone	These calls take forever, thanks for waiting
+2	phone	The best time to reach them is mornings
+3	phone	Thanks for the message, I got it this morning
+2	phone	That’s the number they gave me, I think
+3	phone	There’s a voicemail from the landlord, by the way
+2	phone	Thursday at noon, does that work for them?
+2	phone	Then I’ll text you the address, thanks
+2	phone	Think the office is open on the weekend?
+2	phone	They asked if you could come in Thursday
+2	phone	That’s the third time they’ve called today
+2	phone	Thanks, that’s all I needed to know
+2	phone	Thea’s phone is off, so try the office
+2	phone	The doctor’s office called about Thursday
+2	order	Three tacos and a side of rice, thanks
+2	order	That’s all for now, thanks
+3	order	This is the third time they got it wrong
+2	order	Then could we get the check, please?
+2	order	The kids want the pizza, thin crust
+2	order	Thanks, could we get more napkins over there?
+2	order	That cake looks amazing, is it the chocolate?
+3	order	These fries are cold, could they warm them up?
+2	order	The soup and half a sandwich, thanks
+2	order	Theo likes the noodles, so get him those
+2	order	Thirty minutes for takeout, that’s fine
+2	order	The table by the window, if that’s free
+2	order	They make the best bagels in the city
+3	meet	That’s Theo, he’s the one I told you about
+2	meet	Thanks for the flowers, they’re beautiful
+2	meet	There’s a seat over there by the window
+2	meet	The party is in the back, through there
+2	meet	They moved here from Ohio three years ago
+2	meet	Then you must know my sister, Thalia
+2	meet	Thelma and Thad are the ones hosting tonight
+2	meet	The kids are playing in the yard, there
+2	meet	Theodore, have you met them yet?
+3	meet	Thirty people came, that’s way more than we thought
+2	meet	That’s such a nice thing to say, thanks
+2	meet	They brought the dessert, that’s the pie there
+2	meet	Thrilled you could make it, Thelma
+2	meet	This neighborhood is the best, honestly
+2	work	That’s the last thing on my list today
+2	work	The client wants the draft by Thursday
+2	work	There’s a call at three with the vendor
+3	work	They need the numbers by the end of the day
+2	work	This project is taking longer than we thought
+2	work	Then we’ll review it together on Thursday
+2	work	Think the team can finish by then?
+2	work	Theo sent the file to the whole team
+3	work	Those reports are due at the end of the month
+2	work	Thursday works for the review, thanks
+2	work	Third draft is in the folder now
+2	work	Thirty people signed up for the training
+2	work	The badge reader by the door is broken
+3	work	There’s coffee in the kitchen on the third floor
+3	work	Thoughts on the proposal before I send it to them?
+2	work	Three people asked about the same thing today
+2	shop	That’s the one I want, thanks
+2	shop	This sweater is softer than the other one
+3	shop	These are on sale, the sign says thirty off
+2	shop	Those are the last ones in the store
+3	shop	Thanks, could you hold this for me at the register?
+2	shop	They had it online, but the store’s out
+2	shop	Thea wants the same thing in red
+2	shop	Then I’ll come back on Thursday for it
+2	shop	Three of these, and one of those, please
+2	shop	That price is better than the other store
+2	shop	This bag is perfect for the trip, thanks
+2	help	That door is locked, is there another way?
+2	help	This is the third floor, right?
+2	help	The elevator isn’t working, where are the stairs?
+2	help	There’s water on the floor in the hallway
+2	help	Thanks, I couldn’t find the exit anywhere
+2	help	Then do I turn left or right there?
+2	help	Those stairs go to the parking lot?
+2	help	Theo locked himself out of the car again
+2	help	The bus didn’t stop, is there another one?
+2	help	Think you could hold the door for me?
+2	help	The alarm keeps going off in the hallway
+2	doctor	The pain started on Thursday night
+2	doctor	This is the worst my back has been
+2	doctor	That’s the third headache this week
+2	doctor	Thanks for fitting me in this morning
+2	doctor	These drops sting a little, is that normal?
+2	doctor	Three times a day, with food, then?
+3	doctor	The cough is better, but the throat still hurts
+2	doctor	They said the results take three days
+2	doctor	Throat feels better since the new medicine
+2	home	That’s the last of the milk, sorry
+2	home	This is the best soup you’ve ever made
+2	home	The kids are watching a movie in there
+2	home	There’s a package on the porch for you
+2	home	Thanks for doing the dishes, that was nice
+2	home	Then we’ll leave around three, okay?
+2	home	They’re coming over for dinner Thursday
+2	home	Thea wants pancakes, so I’ll make them
+2	home	This house is so quiet when they’re gone
+2	home	Those towels are clean, take them upstairs
+2	home	Think we need more coffee for the week?
+2	home	Throw the towels in the dryer, please
+2	home	Theo is asleep on the couch again
+2	out	That’s the best pizza in the whole city
+2	out	This park is so pretty in the fall
+2	out	The tickets are on my phone, I think
+3	out	There’s a great view from the top of the hill
+2	out	They’re playing the songs from their first album
+2	out	Then we’ll walk to the river after dinner
+2	out	Thursday is the best night for the market
+2	out	Those clouds look like thunder, let’s head in
+2	out	The trail is closed past the third bridge
+2	out	Theo knows the owner of that restaurant
+2	out	That show was better than the first one
+2	phone	That’s the best news all week
+2	phone	Thanks, I’ll tell them tonight
+2	phone	They can call me after three
+2	phone	This is the number they gave me
+2	phone	Then Thursday it is, thanks
+2	phone	Thea said the house is theirs now
+2	order	The pasta for them, the steak for me
+2	order	That one, the thin crust, thanks
+2	order	Three waters for the table, thanks
+2	order	The fries are great, thanks
+2	order	These are the best tacos in town
+2	order	Then the pie, with ice cream
+2	meet	That’s Thelma, the host, over there
+2	meet	Thea moved here from Texas this year
+2	meet	Thanks, I love that jacket, though
+2	meet	They’re the nicest neighbors on the block
+2	meet	This is Thaddeus, the new guy
+2	meet	There’s food in the kitchen, help yourself, though
+2	work	The draft is done, thanks to them
+2	work	There’s a typo in the third line
+2	work	They want the slides by Thursday
+2	work	That meeting could’ve been an email, though
+2	work	Theo’s team owns the third project
+2	work	Then we’ll talk on Thursday morning
+2	work	Thanks, the client loved the design
+2	shop	This one’s cheaper than the other
+2	shop	That’s the last one in my size
+2	shop	These run big, so go smaller than that
+2	shop	The candles are three for twenty
+2	shop	Thanks, that’s everything for today
+2	help	That’s the wrong address on the package
+2	help	This key doesn’t open the back door
+2	help	There’s no signal in the basement
+2	help	The light in the bathroom is out
+2	help	Thanks, that’s exactly what I needed
+2	doctor	The throat is still sore, though
+2	doctor	This medicine makes me thirsty
+2	doctor	That’s the spot, right there
+2	doctor	The swelling went down by Thursday
+2	doctor	Then rest and fluids, that’s it?
+2	home	That’s the third time the dog escaped
+2	home	The car needs gas before Thursday
+2	home	There’s pizza in the oven for them
+2	home	Thanks for picking up the kids
+2	home	Those plants need water every three days
+2	home	This rug looks great in the hall
+2	out	That’s the bus, run
+2	out	The view from there is amazing
+2	out	They’re open late on Thursdays
+2	out	This trail is longer than I thought
+2	out	There’s the restaurant, on the corner there
+2	out	Theo saved us seats near the front
+3	phone	Thanks for calling back, I think the problem is with the third payment
+3	phone	That works for me, so let’s meet at the theater on Thursday at three
+3	phone	They said the package left the warehouse, so it should be there by Thursday
+3	phone	This is Theo from the front desk, there’s a delivery here for you
+3	phone	There’s a delay on the train, so I’ll be there in thirty minutes
+3	phone	Then let’s move it to Thursday, since they can’t make it this week
+3	phone	That’s the third time they’ve called today, so I should probably answer them
+3	phone	Thea wanted me to tell you that the dinner is on Thursday now
+3	phone	Those times are fine, but the morning works better than the afternoon
+3	phone	Thanks so much for the help, I’ll let them know you said that
+3	phone	Think you could call the office before three and ask about the forms?
+3	phone	Thursday is the only day this week that I have the whole afternoon free
+3	phone	They want to know if the three of us can come in together
+3	phone	That sounds great, thank you, I’ll see the two of you on Thursday
+3	order	This one, please, with the dressing on the side and a side of fries
+3	order	They’ll have the pasta, and I’ll have the steak with the thick cut fries
+3	order	That’s too spicy for me, so I’ll try the chicken instead, thanks
+3	order	The soup sounds good, but is there any dairy in the broth?
+3	order	Thanks, the food was great, could we get the check when you have a second?
+3	order	There’s a nut allergy at the table, so could you check the dessert?
+3	order	These fries are cold, so could the kitchen make them again, thanks?
+3	order	The kids want the chicken tenders, and the two of us will share the nachos
+3	order	Then we’ll have the cheesecake and three spoons, if that’s all right
+3	order	Theo wants the thick shake, and Thea wants the thin mint ice cream
+3	order	That table by the window looks great, is it free for the three of us?
+3	order	The waiter said the fish is fresh today, so I think I’ll try that
+3	meet	This is Thea, she moved in next door on Thursday, so be nice
+3	meet	Thea and I go way back, we met in the third grade
+3	meet	Thanks for saving us a table, that’s so thoughtful of you both
+3	meet	Thirty people came, that’s way more than they thought would show up
+3	meet	They moved here from Texas three years ago, and they love it
+3	meet	Thelma and Thad are hosting, so thank them on the way out
+3	meet	Then you must know my sister, Thalia, she worked there for three years
+3	meet	Theodore, have you met them yet? They’re the new couple on the third floor
+3	meet	The party moved to the back yard, so head through there and grab a drink
+3	meet	There’s someone over there I think you’d really like, come on
+3	meet	That’s such a nice thing to say, thank you, I made the pie myself
+3	meet	Thrilled you could make it, Thelma, the kids have been asking about you
+3	meet	Thaddeus works with my brother, so they see each other every Thursday
+3	meet	This neighborhood is the best, and the people here are so friendly
+3	work	Thanks for the update, so the client wants the draft by Thursday?
+3	work	The meeting moved to three, so I’ll send the agenda before then
+3	work	They signed the contract this morning, so the project starts on Thursday
+3	work	Those numbers don’t match the ones from last week, so let’s check them again
+3	work	Theo is leading the meeting on Thursday, so send him your notes by then
+3	work	Thea will send the notes after the call, along with the three action items
+3	work	This week is packed, but Thursday afternoon might work for the three of us
+3	work	Thoughts on the new design before we send it to the client on Thursday?
+3	work	Third quarter numbers look better than we thought, so thank the sales team
+3	work	Then send it to the team, and they can review it before Thursday
+3	work	Thirty days to finish the project, so let’s break it into three phases
+3	work	Thursday works better for the team, since half of them are out on Friday
+3	work	Thad has the files from the last project, so ask him for those
+3	work	The new system goes live on Thursday, so there may be some delays
+3	work	These changes need sign off from the team before we send them out
+3	work	Think we can finish the report by Thursday if the three of us split it?
+3	shop	That one’s nice, do you have it in blue, or is this the only color?
+3	shop	The shoes run small, so try the bigger size and then the smaller one
+3	shop	There’s a hole in this one, so do you have another in the back?
+3	shop	Thirty dollars is more than I wanted to spend, so I’ll think about it
+3	shop	The line is long, so I think I’ll try the self checkout over there
+3	shop	Those boots in the window, how much are they, and do they come in black?
+3	shop	Thanks for helping me find my size, the other store didn’t have them
+3	shop	This sweater is softer than the other one, so I think I’ll take this
+3	shop	They had it online, but the store’s out, so could they order it for me?
+3	shop	Thea wants the same thing in red, so could you check if there’s another?
+3	shop	Then I’ll come back on Thursday, since that’s when the new shipment comes in
+3	shop	Three of these and one of those, please, and could they go in separate bags?
+3	shop	That price is better than the other store, so I’ll take two of them
+3	help	This way to the train, or is it through those doors over there?
+3	help	Those boxes are heavy, so could you lend a hand getting them up the stairs?
+3	help	There’s water on the floor in the hallway, and I think it’s from the ceiling
+3	help	They told me to ask at the front desk, but there’s nobody there
+3	help	This form is confusing, so can you help me with the third page?
+3	help	Theo locked himself out of the car again, so can you bring the spare key?
+3	help	The elevator isn’t working, so where are the stairs to the third floor?
+3	help	That door is locked, so is there another way into the building from here?
+3	help	Thanks, I couldn’t find the exit anywhere, this place is a maze
+3	doctor	The pain started on Thursday night, and it’s been throbbing since then
+3	doctor	The cough is better, but the throat still hurts when I swallow, though
+3	doctor	Thea has a fever, so we’ll need the earlier slot if there’s one open
+3	doctor	That’s the third headache this week, and they’re getting worse in the mornings
+3	doctor	These drops sting a little, is that normal, or should I stop taking them?
+3	doctor	They said the results take three days, so should I call on Thursday?
+3	doctor	Thumb is swollen from the car door, and I can’t bend it at the joint
+3	doctor	Three times a day with food, then come back in three weeks, right?
+3	doctor	This is the worst my back has been, and it started on Thursday
+3	doctor	Thanks for fitting me in, I know the schedule is packed this week
+3	doctor	Then I’ll book the follow up for Thursday, if that time is still open
+3	home	The heat is on, but it’s still cold in here, so check the thermostat
+3	home	There’s leftovers in the fridge from Thursday, so help yourself to those
+3	home	Thanksgiving is at our place this year, so think about what they should bring
+3	home	Those towels are clean, so take them upstairs and put them in the closet
+3	home	Theo is asleep on the couch again, so throw a blanket over him
+3	home	They’re coming over for dinner on Thursday, so think about what we should make
+3	home	Thaw the chicken for tomorrow, and then we can make the thing from Thursday
+3	home	The garbage goes out Thursday night, so don’t forget to take it to the curb
+3	home	This house is so quiet when they’re gone, I think I like it though
+3	home	Then bed, no arguing, it’s late and there’s school in the morning
+3	home	Thanks for doing the dishes, that was so thoughtful of you tonight
+3	out	That’s the place I was telling you about, the one with the great view
+3	out	There’s a line, but it moves fast, and the food is worth the wait
+3	out	The theater is three blocks that way, so we should leave in ten minutes
+3	out	Thunderstorm coming, so let’s get back to the car before the rain starts
+3	out	Three tickets for the seven o’clock show, and are there seats together?
+3	out	That was so much fun, thanks for the idea, let’s do this again soon
+3	out	That was close, we almost missed the train, thank goodness they held the doors
+3	out	There’s parking behind the theater, but it fills up fast on Thursdays
+3	out	Thirty minutes away if there’s no traffic, so let’s leave around three
+3	out	Those seats were the best in the house, thank you so much for the tickets
+3	out	Theo and Thea are meeting us at the park, then we’ll get dinner
+3	out	The museum is free on Thursday nights, so let’s go after work this week
+3	out	There’s a farmers market on Thursdays, so let’s get the fruit there
+3	out	This park is so pretty in the fall, and the trails are quieter then
+3	out	Thursday night trivia at the place down the street, are the three of you in?
+3	phone	Thanks for holding, I have the details here, and the order shipped on Thursday
+3	phone	They’re closed on the weekend, but they open at three on Thursday
+3	phone	Theo asked me to call about the lease, since he’s stuck at the office
+3	phone	The best time to reach them is the morning, before the office gets busy
+3	order	Thursday is taco night here, so let’s get the special and three lemonades
+3	order	The three of us will split the large pizza, thin crust, half and half
+3	order	That’s everything, thanks, and could you bring the check with the coffee?
+3	meet	There you are, we thought you got lost on the way over here
+3	meet	The host is the one in the green, that’s Thelma, she’s the best
+3	meet	They’ve been married thirty years, and they still hold hands at the theater
+3	work	The client called about the third invoice, so they want a copy by Thursday
+3	work	There’s a call at three with the vendor, so let’s prep before then
+3	work	Those reports are due at the end of the month, so start them this week
+3	work	Thanks for covering for me yesterday, that was a big help with the client
+3	shop	That’s the one I want, but is there a smaller size in the back?
+3	shop	These are the last ones in the store, so think fast if you want them
+3	shop	The fitting room is through there, and there’s a three item limit
+3	help	The bus didn’t stop, so is there another one that goes to the theater?
+3	help	This is the third floor, right, or did I get off on the wrong one?
+3	help	The alarm keeps going off in the hallway, so can someone check the panel?
+3	help	There’s no water coming out of the tap, and the toilet won’t fill either
+3	doctor	Those drops helped my eyes, so should I keep using them through the weekend?
+3	doctor	Theo needs his checkup before school starts, so is there anything this Thursday?
+3	doctor	Thirsty all the time, and I’m tired, so should they test my blood sugar?
+3	home	There’s a package on the porch, I think it’s the thing you ordered Thursday
+3	home	Thea wants pancakes, so I’ll make them, then we can head to the park
+3	out	This trail is longer than I thought, so let’s turn back at the third bridge
+3	out	The view from there is amazing, especially at sunset, so bring the camera
+3	out	They’re open late on Thursdays, so we can go after the theater lets out
+3	out	Thanks for driving, that was a long trip, and the traffic was terrible
+3	out	Those clouds look like thunder, so let’s head in before the storm hits
+3	out	The beach is packed, so let’s try the other one, it’s three miles that way
+3	phone	That makes sense, thanks for explaining, I’ll pass that along to them tonight
+3	work	That’s on me, I’ll take care of it, and then I’ll send them the update
+3	meet	Thanks for having us, the house is lovely, and thank you for the flowers
+4	phone	Thanks for calling back. The package was supposed to arrive on Thursday, but there’s no sign of it. They said it shipped, though. Could you check the tracking for me?
+4	phone	This is Theo from the front office. There’s a delivery here for you, and they need a signature. Think you could come down before three? Thanks so much.
+4	phone	That works for me. Let’s meet at the theater on Thursday at seven. I’ll get the tickets tonight. Then we can grab dinner after the show, if you’re up for that.
+4	phone	Thea wanted me to tell you the dinner moved to Thursday. They couldn’t get the table on Friday. Is that still okay for the two of you? Let me know by tonight.
+4	phone	There’s a delay on the train, so I’ll be there in about thirty minutes. Start without me, though. Tell them I’m on the way, and order me the usual.
+4	phone	That’s the third time they’ve called today. I think it’s about the lease. Could you call them back for me? The number is on the fridge, by the calendar.
+4	order	The soup and a half sandwich for me, thanks. They’ll have the pasta and the salad. And could we get three waters? That’s all for now, thanks so much.
+4	order	This is the third time they got my order wrong. I asked for the chicken, not the fish. Could the kitchen try again? Thanks, I know it’s busy tonight.
+4	order	Thin crust pizza with mushrooms and olives, please. Then the wings, the spicy ones. That should be enough for the three of us. Thanks, that sounds great.
+4	order	Thanks, everything was delicious. Could we see the dessert menu? Theo has been talking about the cheesecake all day. Then the check, whenever you have a moment.
+4	order	There’s a nut allergy at the table, so could you check the dessert for us? Thea really wants the chocolate cake. If that’s safe, we’ll take three slices.
+4	meet	This is Thea. She moved in next door on Thursday. Thea, these are my friends from the theater group. They’re the best, I promise. Sit with us.
+4	meet	Thanks for having us. The house is lovely, and thank you for the flowers on the table. They’re beautiful. Where should we put the pie? It’s still warm.
+4	meet	Thrilled you could make it. The kids have been asking about you all week. There’s food in the kitchen, so help yourself. Then come find us in the back.
+4	work	Thanks for the update. So the client wants the draft by Thursday? That’s tight, but I think we can do it. Let’s split it into three parts and check in tomorrow.
+4	work	The meeting moved to three this afternoon. I’ll send the agenda before then. There are three things we need to cover, so please read the notes first. Thanks, everyone.
+4	work	They signed the contract this morning. That’s great news for the team. The project starts on Thursday, so let’s meet tomorrow to plan the first three weeks.
+4	work	Third quarter numbers look better than we thought. Thank the sales team for that. Then let’s think about the targets for next year. Thursday works for that talk.
+4	work	This week is packed for me. Thursday afternoon might work, though. Then we can go through the whole plan together. Does three o’clock work for the two of you?
+4	shop	That one’s nice. Do you have it in blue? The size is perfect, but the color isn’t really me. Thanks for checking. I’ll look around while you do that.
+4	shop	These are on sale, right? The sign says thirty percent off. Then the total should be less than this. Could you check the price again? Thanks so much.
+4	shop	There’s a hole in this sweater. I think it was there when I bought it. Could I swap it for another one? I have the receipt here. Thanks for the help.
+4	shop	Those boots in the window, how much are they? They look like the ones I’ve been searching for. Do they come in black? Then I’ll take them in a nine.
+4	help	This way to the train, or is it through those doors? The signs are confusing. Thanks, I’m running late, and the train leaves in three minutes.
+4	help	The door’s locked, and I left my key inside. Is there a spare at the front desk? The landlord said there might be one. Thanks, I’m on the third floor.
+4	help	There’s water on the floor in the hallway. I think it’s coming from the ceiling. Could someone take a look? Then I’ll move my things out of the way.
+4	help	The machine took my card and won’t give it back. That’s the only card I have with me. Is there someone who can open it? Thanks, I’ll wait right here.
+4	doctor	The pain started on Thursday night. It’s been throbbing since then, mostly on the left side. Then it moved to my back. Should I be worried about that?
+4	doctor	That’s the third headache this week. They’re worse in the morning. I’ve been drinking more water, though. Should I try something different, or come back on Thursday?
+4	doctor	Thea has had a fever for three days. She’s tired and thirsty all the time. The thermometer said one oh two this morning. Can we see the doctor today?
+4	doctor	These drops sting a little. Is that normal? Then my eyes feel better after an hour or so. Should I keep using them through the weekend, or stop now?
+4	home	That’s dinner, everyone. Wash your hands and come to the table. Theo, put the phone away. Thea, thanks for setting the table. Then we’ll have the pie.
+4	home	The heat is on, but it’s still cold in here. Think the thermostat is broken again? I’ll call the landlord on Thursday. Then we can get a space heater.
+4	home	Thanksgiving is at our place this year. Think about what they should bring. Thea makes the best stuffing, so ask her for that. Then we’ll need pies, too.
+4	home	There’s leftovers in the fridge from Thursday. Help yourself to those. Then put the dishes in the sink. I’ll take care of them in the morning, thanks.
+4	out	That was so much fun. Thanks for the idea. The show was better than I thought it would be. Let’s do this again soon, maybe next Thursday?
+4	out	There’s a farmers market on Thursdays in the park. They have the best fruit and fresh bread. Then we can walk by the river. Does that sound good to you?
+4	out	Thunderstorm coming, so let’s get back to the car. The trail is muddy, though, so watch your step. Then we’ll grab something warm on the way home.
+4	out	The museum is free on Thursday nights. Think we could go after work? They have a new exhibit on the third floor. Then dinner at that place on the corner.
+4	out	Those seats were the best in the house. Thank you so much for the tickets. The band was amazing. Then the encore, wow. That was a great night.
+4	out	Theo and Thea are meeting us at the park around three. Then we’ll get dinner by the water. That place has the best view in town, and they have great fries.
+4	work	There’s a typo on the third slide, and the date on the last one is off. Could you change those? Then send the deck to the client. Thanks for catching the others.
+4	help	This form is confusing. The third page asks for the same thing as the first. Then there’s a box with no label. Could you walk me through it? Thanks so much.
+4	home	This weekend, let’s clean out the garage. There are things in there we haven’t touched in three years. Then we can take them to the thrift store on Thursday.
+4	shop	Thanks for holding these for me. The store across town didn’t have them in my size. That’s the third place I’ve tried. Then I saw your sign in the window.

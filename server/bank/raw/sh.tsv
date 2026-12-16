@@ -1,0 +1,697 @@
+0	shop	Shop
+0	out	Show
+0	meet	Share
+0	shop	Shirt
+0	shop	Shoes
+0	shop	Shorts
+0	work	Shift
+0	work	Ship
+0	work	Shipping
+0	work	Shipment
+0	home	Shower
+0	home	Shelf
+0	home	Shut
+0	home	Shape
+0	order	Sharp
+0	out	Shade
+0	order	Shake
+0	home	Shed
+0	home	Sheet
+0	out	Shell
+0	out	Shine
+0	doctor	Shot
+0	out	Shout
+0	home	Shovel
+0	order	Shrimp
+0	order	Shredded
+0	shop	Shrink
+0	meet	Shrug
+0	meet	Shy
+0	out	Shuttle
+0	shop	Shawl
+0	out	Shortcut
+0	out	Sheep
+0	shop	Shiny
+0	shop	Shampoo
+0	order	Sherbet
+0	order	Shallots
+0	order	Shawarma
+0	order	Shortbread
+0	order	Shortcake
+0	out	Shanghai
+0	out	Shreveport
+0	out	Sheboygan
+0	meet	Sharon
+0	meet	Shawn
+0	meet	Shelby
+0	meet	Shirley
+0	meet	Sheila
+0	meet	Shane
+0	meet	Shanice
+0	meet	Shreya
+0	meet	Shira
+0	meet	Shaun
+0	meet	Shelly
+0	meet	Sharif
+0	meet	Shonda
+0	meet	Shivani
+0	meet	Shiloh
+0	meet	Shamika
+0	meet	Sheldon
+0	shop	Shopper
+0	shop	Shopping
+0	doctor	Shoulder
+0	doctor	Shin
+0	doctor	Shivering
+0	doctor	Shaky
+0	shop	Shoelace
+0	work	Shredder
+0	home	Shutters
+0	home	Shuffle
+0	work	Shortage
+0	work	Shareholder
+0	work	Shortlist
+0	phone	Shall
+0	phone	She
+0	phone	Should
+0	phone	Shush
+0	help	Shelter
+0	help	Shaken
+0	order	Sharing
+0	order	Shellfish
+0	doctor	Shallow
+0	home	Sheepdog
+0	work	Showroom
+0	out	Shore
+0	out	Shoreline
+0	out	Shining
+0	help	Shipped
+0	work	Shipper
+0	shop	Shoebox
+0	phone	Shocked
+1	order	Shrimp tacos, please
+1	order	Share a pizza?
+1	order	Shake, vanilla
+1	order	Shredded chicken
+1	order	Short stack
+1	order	Shrimp fried rice
+1	order	Sherbet, two scoops
+1	order	Shepherd’s pie
+1	order	Shawarma wrap
+1	order	Shortbread cookies
+1	order	Shaved ice
+1	order	Sharp cheddar
+1	order	Shallot dressing
+1	order	Shareable plates?
+1	order	Shells and cheese
+1	order	Shrimp cocktail
+1	order	Shake it up
+1	order	Short rib, please
+1	order	Shellfish allergy
+1	order	Shared table okay
+1	phone	Should be fine
+1	phone	She’s not here
+1	phone	Shall I hold?
+1	phone	She’ll call you
+1	phone	Shocking, honestly
+1	phone	Shipping update
+1	phone	Sharon speaking
+1	phone	Shane here
+1	phone	She said yes
+1	phone	Shortly, I hope
+1	phone	Should work
+1	phone	She left already
+1	phone	Sharp at noon
+1	meet	Shake hands
+1	meet	Shawn, right?
+1	meet	She’s my sister
+1	meet	Shy at first
+1	meet	Shirley’s son
+1	meet	Sheila from upstairs
+1	meet	Shanice, hi
+1	meet	Shreya’s here
+1	meet	Shira’s husband
+1	meet	Shared a cab
+1	meet	Shelly says hi
+1	meet	Sharif, welcome back
+1	meet	Shonda’s friend
+1	meet	She seems nice
+1	meet	Shall we sit?
+1	meet	Shivani, hello
+1	meet	Sheldon’s cousin
+1	meet	Shamika, finally
+1	work	Shift starts soon
+1	work	Shipping delays
+1	work	Shipment arrived
+1	work	Shared drive
+1	work	Shared calendar
+1	work	Short meeting
+1	work	Short notice, sorry
+1	work	Should be done
+1	work	Show me
+1	work	Show and tell
+1	work	Shut down early
+1	work	Shredder’s jammed
+1	work	Shortlist ready
+1	work	Shift swap?
+1	work	Shipping label
+1	work	Share your screen
+1	work	Shorter version?
+1	work	Shelf stocked
+1	work	Sharon approved it
+1	work	Showroom’s open
+1	shop	Shirt in medium
+1	shop	Shoes on sale?
+1	shop	Shoe size nine
+1	shop	Shorts for summer
+1	shop	Shampoo and soap
+1	shop	Shopping bag?
+1	shop	Shipping is free?
+1	shop	Shiny one, please
+1	shop	Shoelaces, black
+1	shop	Shrink wrapped
+1	shop	Shawl or scarf?
+1	shop	Shoebox, please
+1	shop	Shade of blue?
+1	shop	Shop’s closing
+1	shop	Shirt’s too big
+1	shop	Shower gel
+1	help	Shuttle stop?
+1	help	Shut the door?
+1	help	Should I wait?
+1	help	Show me how?
+1	help	Shower’s leaking
+1	help	Shipping address?
+1	help	Shortcut, maybe?
+1	help	Shades won’t close
+1	help	Shut it off
+1	help	Shall I sign?
+1	help	Shipped yet?
+1	help	Shaky connection
+1	help	Shovel the walk?
+1	doctor	Shoulder pain
+1	doctor	Shin splints
+1	doctor	Shortness of breath
+1	doctor	Shaky hands
+1	doctor	Shot today?
+1	doctor	Shivering all night
+1	doctor	Sharp pain
+1	doctor	Shoulder’s stiff
+1	doctor	Should I fast?
+1	doctor	Shower after?
+1	doctor	Sharp twinge
+1	home	Shoes off, please
+1	home	Shut the window
+1	home	Shower’s free
+1	home	Shower first
+1	home	Sheets are clean
+1	home	Shelf is crooked
+1	home	Shed’s unlocked
+1	home	She’s asleep
+1	home	Should we order?
+1	home	Shall we eat?
+1	home	Show starts soon
+1	home	Shopping list
+1	home	Shutters are open
+1	out	Shuttle’s here
+1	out	Shore is packed
+1	out	Shade over there
+1	out	Shells everywhere
+1	out	Shortcut through here
+1	out	Shopping downtown?
+1	out	Sheep farm
+1	out	Shanghai next spring
+1	out	Should we walk?
+1	out	Shall we go?
+1	out	Sharp left here
+1	out	Shady spot
+1	out	Shining today
+1	out	Sheboygan trip
+1	out	Shore walk?
+1	out	Show tickets
+1	out	Shuttle bus
+1	phone	She’s coming
+1	phone	She’s busy
+1	phone	Shawn called
+1	phone	Shelby’s phone
+1	phone	Shipping confirmed
+1	meet	She’s lovely
+1	meet	Shared friends
+1	work	Shift’s over
+1	work	Shipping today
+1	work	Should be ready
+1	shop	Shirts are where?
+1	shop	Shoes too tight
+1	shop	Short sleeves?
+1	help	Shower’s cold
+1	help	Shuttle time?
+1	doctor	Should I rest?
+1	doctor	Shoulder again
+1	home	Shelf’s full
+1	out	Shuttle’s late
+1	out	Show’s sold out
+1	out	Shore’s windy
+1	order	Shrimp skewers
+1	order	Shared dessert?
+2	order	Shrimp tacos for me, no cilantro
+2	order	Should we share a pizza tonight?
+2	order	Shake, vanilla, with whipped cream on top
+2	order	Shredded chicken salad, dressing on the side
+2	order	Short stack and a coffee, please
+2	order	Shrimp fried rice and two egg rolls
+2	order	Sherbet for the kids, two cups
+2	order	Shepherd’s pie sounds perfect on a cold day
+2	order	Shawarma plate with extra garlic sauce
+2	order	Shall we get dessert to share?
+2	order	Sharp cheddar on the burger, please
+2	order	Shellfish allergy, so no shrimp in mine
+2	order	Short rib special, is there any left?
+2	order	Shaved ice with the mango syrup, please
+2	order	Shortbread cookies to go, a dozen
+2	order	Sharing plates work best for groups, right?
+2	order	Shrimp cocktail to start, then the steak
+2	order	She wants hers well done, thanks
+2	order	Shake and fries for the road, please
+2	order	Should I order for both of us?
+2	order	Shaun is paying tonight, so go wild
+2	order	Shelby’s having the shrimp pasta again
+2	order	Shallot vinaigrette on the side, please
+2	order	Shared table is fine with us
+2	phone	She’s not here right now, sorry
+2	phone	Should I call you back later?
+2	phone	Shall I put you on hold?
+2	phone	She’ll call you back this afternoon
+2	phone	Sharon speaking, how can I help?
+2	phone	Shane here, returning your call
+2	phone	She said yes to the offer
+2	phone	Shipping update came through this morning
+2	phone	Should be there in ten minutes
+2	phone	She left the office an hour ago
+2	phone	Sharp at noon, don’t be late
+2	phone	Shelby, can you hear me now?
+2	phone	Shawn wanted me to pass along a message
+2	phone	Shirley’s line is busy, want to hold?
+2	phone	Sheila called about the shipment, twice
+2	phone	Shanice is out until Monday, sorry
+2	phone	Shreya says the show is sold out
+2	phone	Shira will text you the address
+2	phone	Shelly asked if you’re still coming Friday
+2	phone	Sharif says the shop closes at six
+2	phone	Should we meet at the shop instead?
+2	phone	She sounded happy about the news
+2	phone	Shocking, I never saw that coming
+2	phone	Shortly after lunch works for me
+2	meet	Shake hands with my brother, Leo
+2	meet	Shawn, this is my friend Ana
+2	meet	She’s my sister, the younger one
+2	meet	Shelby and I share an office
+2	meet	Shy at first, but she warms up
+2	meet	Shirley’s son plays on my team
+2	meet	Sheila lives in the apartment upstairs
+2	meet	Shanice, it’s so good to see you
+2	meet	Shreya is the one in the green dress
+2	meet	Shira and her husband run a bakery
+2	meet	Shared a cab with him from the airport
+2	meet	Shelly says hi, she couldn’t make it
+2	meet	Sharif, welcome back from your trip
+2	meet	Shonda and I went to school together
+2	meet	She seems really nice, honestly
+2	meet	Shall we grab a table outside?
+2	meet	Shivani moved here from Chicago last year
+2	meet	Sheldon is my cousin on my mom’s side
+2	meet	Shamika told me all about you
+2	meet	Should we introduce them to each other?
+2	meet	Shaun knows everyone at this party
+2	meet	She works with me at the shop
+2	meet	Sharon’s husband is the chef here
+2	meet	Shane and I share a love of baseball
+2	meet	She brought her famous shortbread again
+2	work	Shift starts at seven, so be on time
+2	work	Shift change is at four today
+2	work	Shipping delays are hitting everyone this week
+2	work	Shipment arrived, but two boxes are missing
+2	work	Shared drive has the latest version
+2	work	Should we move the meeting to Tuesday?
+2	work	Short meeting today, I promise
+2	work	Short notice, but can you cover Friday?
+2	work	Show me what you have so far
+2	work	Shut down your computer before you leave
+2	work	Shredder is jammed again, sorry
+2	work	Shortlist of candidates is in your inbox
+2	work	Shift swap with Maria on Saturday?
+2	work	Shipping labels are printed and ready
+2	work	Share your screen so we can see
+2	work	Shorter version of the report, please
+2	work	Shelves in aisle four need restocking
+2	work	Sharon approved the budget this morning
+2	work	Showroom opens at ten on weekdays
+2	work	She’s leading the client call today
+2	work	Shawn is out on leave until March
+2	work	Shelby wants the numbers by Friday
+2	work	Shirley handles all the shipping questions
+2	work	Shane is the new shift lead
+2	work	Shall we start with the agenda?
+2	work	Shanice sent the slides to the client
+2	work	Shreya’s team ships the update tomorrow
+2	work	Should I loop in the sales team?
+2	work	Shipping costs went up again this quarter
+2	work	Shortage of staff on the weekend shift
+2	shop	Shirt in a medium, if you have one
+2	shop	Shoes on sale are in the back
+2	shop	Shoe size nine, maybe nine and a half
+2	shop	Shorts for summer, something light
+2	shop	Shampoo and conditioner, the big bottles
+2	shop	Shopping bag for an extra ten cents?
+2	shop	Shipping is free over fifty dollars, right?
+2	shop	Shiny one in the window, please
+2	shop	Shoelaces in black, the long kind
+2	shop	Shrink wrapped, so I can’t open it
+2	shop	Shelf on the left, near the register
+2	shop	Shade of blue that’s a little darker?
+2	shop	Shop’s closing in ten minutes, sorry
+2	shop	Shirt’s too big, do you have a small?
+2	shop	Shower gel and some face wash, please
+2	shop	Should I try it on first?
+2	shop	She wants the same shoes in red
+2	shop	Short sleeves or long, which is better?
+2	shop	Shelby says this shop has the best deals
+2	shop	Shipping takes about a week, I think
+2	shop	Shall I wrap it as a gift?
+2	shop	Shiny shoes for the wedding, size ten
+2	shop	Shawn picked out the gray sweater
+2	shop	Sheets in a queen size, cotton
+2	shop	Shopping cart has a wobbly wheel
+2	help	Shuttle stop is where, exactly?
+2	help	Shut the door behind you, please
+2	help	Should I wait here or inside?
+2	help	Show me how this machine works?
+2	help	Shelf is too high, can you reach it?
+2	help	Shower in my room is leaking
+2	help	Shipping address is wrong on my order
+2	help	Shortcut to the station, is there one?
+2	help	Shades in the office won’t close
+2	help	Shut it off at the wall, then restart
+2	help	Shall I sign here or there?
+2	help	Shipped yet, or still processing?
+2	help	Shaky connection, can you repeat that?
+2	help	Shovel the walk before the mail comes?
+2	help	She needs a hand with her bags
+2	help	Shawn knows how to reset the router
+2	help	Sharon can help you at the next desk
+2	help	Should I bring my ID with me?
+2	help	Shelby lost her keys somewhere in here
+2	help	Sheet music fell behind the piano
+2	help	Shuttle driver said to ask at the desk
+2	help	Shirt got caught in the door, sorry
+2	doctor	Shoulder pain started about a week ago
+2	doctor	Shin splints from running, I think
+2	doctor	Shortness of breath when I climb stairs
+2	doctor	Shaky hands in the morning, mostly
+2	doctor	Shot today or next visit?
+2	doctor	Shivering all night, then I felt fine
+2	doctor	Sharp pain on the right side
+2	doctor	Shoulder is stiff when I wake up
+2	doctor	Should I fast before the blood test?
+2	doctor	Shower after, or wait a day?
+2	doctor	Shot hurt a bit, but I’m okay
+2	doctor	She needs a note for gym class
+2	doctor	Should I keep taking the old pills?
+2	doctor	Shin is bruised from the soccer game
+2	doctor	Sharp twinge when I lift my arm
+2	doctor	Shelby’s appointment is at two thirty
+2	doctor	Shaun’s due for his yearly checkup
+2	home	Shoes off at the door, please
+2	home	Shut the window, it’s freezing in here
+2	home	Shower is free if you want it
+2	home	Sheets are clean and folded on the bed
+2	home	Shelf in the hall is crooked again
+2	home	Shed is unlocked, grab the rake
+2	home	Shovel is in the garage by the door
+2	home	She’s asleep, so keep it down
+2	home	Should we order in tonight?
+2	home	Shall we eat on the porch?
+2	home	Show starts at eight, grab some snacks
+2	home	Shopping list is on the fridge
+2	home	Shutters need a new coat of paint
+2	home	Shelby wants pancakes for breakfast again
+2	home	Shawn left his shirt on the couch
+2	home	She’s making shepherd’s pie for dinner
+2	home	Should I start the laundry now?
+2	home	Shower curtain needs a wash, honestly
+2	home	Shoes by the door, not on the rug
+2	home	Shelly is coming over for dinner Sunday
+2	home	Shane fell asleep watching the show
+2	home	Share the remote, you two
+2	out	Show starts at eight, let’s eat first
+2	out	Shuttle is here, grab your bags
+2	out	Shore is packed on the weekends
+2	out	Shade over there, under the big tree
+2	out	Shells are everywhere on this beach
+2	out	Shortcut through the park saves ten minutes
+2	out	Shopping downtown on Saturday, want to come?
+2	out	Sheep farm up the road sells cheese
+2	out	Shanghai is on my list for next spring
+2	out	Should we walk or take the bus?
+2	out	Shall we head out around six?
+2	out	Sharp left at the next light
+2	out	Shady spot by the lake looks perfect
+2	out	Shining all day, perfect beach weather
+2	out	Show tickets are on my phone
+2	out	Shuttle bus leaves every half hour
+2	out	She found a great spot by the water
+2	out	Shawn is meeting us at the theater
+2	out	Shelby wants to see the new show downtown
+2	out	Shops on Main Street close early Sundays
+2	out	Shore walk at sunset sounds lovely
+2	out	Shreya booked the table for seven
+2	out	Should we bring chairs to the concert?
+2	out	Shirley’s driving, so we’re all set
+2	out	Shira says the market opens at nine
+2	out	Sheboygan is pretty in the summer
+2	out	Shreveport was hot, but we loved it
+2	phone	She’s running late, start without her
+2	phone	Should I leave a message for her?
+2	phone	Shipping confirmation says Thursday, is that right?
+2	phone	Shelby will be back in an hour
+2	phone	Sharon, I’ll put you through now
+2	order	Shrimp skewers for the table, please
+2	order	Shake it well before you pour it
+2	order	She’d like the shrimp, no butter
+2	order	Shepherd’s pie for two, and two shakes
+2	order	Shaved parmesan on the salad, please
+2	meet	Shelby, this is Ann from accounting
+2	meet	Sharif and Shira are old friends
+2	meet	Shake off the rain and come in
+2	meet	Shawn’s band is playing here tonight
+2	work	Shipment for the Ohio shop goes out today
+2	work	Should I share the doc with the team?
+2	work	Shelves in the back need to be cleared
+2	work	Shorter hours on Friday, starting next week
+2	work	She’s out sick, so I’m covering her shift
+2	work	Shane wants to show us the new system
+2	shop	Shirts are two for thirty this week
+2	shop	Shoes too tight, a half size up?
+2	shop	Short sleeve shirts are by the window
+2	shop	Shampoo for curly hair, do you carry it?
+2	shop	Shopping for a gift for my sister
+2	help	Shower is cold again this morning
+2	help	Shuttle time to the airport, please?
+2	help	Shut the gate behind you, the dog runs
+2	help	Shelf collapsed in the pantry, can you help?
+2	help	She can’t find her shuttle ticket
+2	doctor	Should I rest it for a few days?
+2	doctor	Shoulder again, same as last time
+2	doctor	Shortness of breath only at night
+2	doctor	She’s had a cough for a week now
+2	home	Shoes on, let’s go, we’re late
+2	home	Shower’s running, so I’ll be a minute
+2	home	Shake the rug out on the porch
+2	home	She loves the new sheets, by the way
+2	out	Shuttle’s late again, let’s grab a cab
+2	out	Show’s sold out, so let’s try tomorrow
+2	out	Shore’s windy, bring a sweater
+2	out	Shops along the water open at ten
+2	out	She wants to see the shore at sunrise
+2	out	Shells and sea glass all over the sand
+2	out	Sharon knows a shortcut to the beach
+2	order	Should we order the shrimp to share?
+2	work	Shredded the old files, all of them
+2	meet	Shonda’s kids are the same age as mine
+2	phone	Shirley’s out, but she’ll be back at three
+2	shop	Shiny boots in the window, are they leather?
+3	order	Shrimp tacos for me, and she’ll have the shawarma plate with extra sauce
+3	order	Should we share the shrimp platter, or is that too much for two of us?
+3	order	Shake, vanilla, and a short stack of pancakes for my son, please
+3	order	Shellfish allergy at the table, so please make sure there’s no shrimp in hers
+3	order	She wants the shepherd’s pie, and I’ll have the short rib special
+3	order	Shall we get the shortbread cookies to share, or does everyone want their own?
+3	order	Shredded chicken tacos, and could you put the sharp cheddar on the side?
+3	order	Sherbet for the kids, and she’ll have a coffee, no sugar, thanks
+3	order	Shrimp fried rice for the table, and should we get a few egg rolls too?
+3	order	Shaun is treating tonight, so she says we should try the shrimp special
+3	order	Shelby asked for her shake without whipped cream, but this one has it
+3	order	Sharing plates are great, so let’s get the shrimp and the short ribs
+3	order	Short rib sounds great, but should I get it with fries or a salad?
+3	order	Shaved ice with mango for her, and a chocolate shake for me, please
+3	phone	She’s not at her desk right now, but she should be back shortly
+3	phone	Shipping update says Thursday, but she needs the package by Wednesday at the latest
+3	phone	Sharon speaking, and yes, I can check on that shipment for you right now
+3	phone	Shane called about the shift on Saturday, so you should call him back
+3	phone	Shelby says the show is sold out, so we should look for another night
+3	phone	Shirley left a message about the shop, she wants to know if it’s open Sunday
+3	phone	Sheila, it’s me, I’m outside the shop, should I come in or wait?
+3	phone	Shanice is out until Monday, so should I have someone else call you back?
+3	phone	Shreya wanted to share some news, so she said to call her tonight
+3	phone	Shira will text the address, but the shop is right by the shuttle stop
+3	phone	Shelly asked if we should bring anything, so I said some shortbread
+3	phone	Sharif says the shop closes at six, so we should leave soon
+3	phone	Shall I put you on hold while I check the shipping status?
+3	meet	Shelby and I share an office, so she knows all my bad habits
+3	meet	Shy at first, but once she gets to know you, she never stops
+3	meet	Sheila lives upstairs, and she makes the best shortbread in the building
+3	meet	Shanice, it’s been forever, you should come by the shop sometime this week
+3	meet	Shreya is the one in green, she works with Shawn at the bank
+3	meet	Shira and her husband run the bakery, and she’s the one who bakes everything
+3	meet	Shared a cab with Shane from the airport, and we haven’t stopped laughing since
+3	meet	Sharif, welcome back, how was your trip, and should we grab lunch soon?
+3	meet	Shonda and I went to school together, and she still owes me a shake
+3	meet	She seems really nice, so should we invite her to the show on Friday?
+3	meet	Shall we grab a table outside, or would you rather sit in the shade?
+3	meet	Shivani moved here last year, and she’s already shown me all the best shops
+3	meet	Sheldon is my cousin, and he’s the one who taught me how to cook shrimp
+3	work	Shift starts at seven, so she needs the schedule by tomorrow morning
+3	work	Shipping delays are hitting everyone, so should we tell the client now?
+3	work	Shipment arrived this morning, but she says two of the boxes are missing
+3	work	Short meeting today, I promise, and then you should be free for lunch
+3	work	Short notice, but could you cover her shift on Friday afternoon?
+3	work	Show me what you have so far, and we’ll share it with the team
+3	work	Shortlist of candidates is in your inbox, so share your thoughts by Friday
+3	work	Shift swap with Maria on Saturday is fine, as long as she says yes
+3	work	Shipping labels are printed, so should I start packing the orders now?
+3	work	Sharon approved the budget, so we should start ordering the new shelves
+3	work	Shelby wants the numbers by Friday, so she can share them at the meeting
+3	work	Shane is the new shift lead, so ask him if you have questions
+3	work	She sent the slides to the client, but should we share them with sales too?
+3	work	Shreya’s team ships the update tomorrow, so expect a short delay on support
+3	work	Shelves in aisle four need restocking before the morning shift starts
+3	work	Shorter hours on Friday, so the shop closes at three this week
+3	shop	Shirt in a medium, please, and should I try on the shorts too?
+3	shop	Shoes on sale are in the back, but she says the sizes are limited
+3	shop	Shipping is free over fifty, so should I add the shampoo to my cart?
+3	shop	Shiny one in the window, please, and could you show me the gold one too?
+3	shop	Shelf on the left has the cheaper shampoo, but she likes this one better
+3	shop	Shop closes in ten minutes, so should I come back tomorrow for the shoes?
+3	shop	She wants the same shoes in red, size eight, if you have them
+3	shop	Short sleeves for summer, but she says the shirts run a little small
+3	shop	Shelby says this shop has the best prices, so we should come here more
+3	shop	Shall I wrap it as a gift, or would you like a shopping bag instead?
+3	shop	Shiny shoes for the wedding, size ten, and maybe a shirt to match
+3	shop	Shopping for a gift for my sister, and she loves anything with shells
+3	shop	Sheets in a queen size, and do you have the matching shams too?
+3	help	Should I wait here for the shuttle, or is there a better stop?
+3	help	Show me how this machine works, since she always does it for me
+3	help	Shelf is too high for me, so could you reach that shampoo for me?
+3	help	Shipping address is wrong on my order, so it shipped to my old place
+3	help	Shortcut to the station, is there one, or should I stay on Main Street?
+3	help	Shades in the office won’t close, and the sun is shining right on my screen
+3	help	Shall I sign here, or should she sign since the account is in her name?
+3	help	Shipped yet, or is it still processing, since she needs it by Friday?
+3	help	She needs a hand with her bags, so could you help her to the shuttle?
+3	help	Shawn knows how to reset the router, so should I call him?
+3	help	Sharon can help you at the next desk, she handles all the shipping questions
+3	doctor	Shoulder pain started a week ago, and it’s sharp when I lift my arm
+3	doctor	Shin splints from running, so should I stop or run shorter distances?
+3	doctor	Shortness of breath when I climb stairs, and sometimes my hands get shaky
+3	doctor	Shot today or next visit, and should she get one too?
+3	doctor	Shivering all night, and then she felt fine by the morning
+3	doctor	Should I fast before the test, and is a short walk okay?
+3	doctor	Shower after the procedure, or should I wait until the next day?
+3	doctor	She needs a note for gym class, since she hurt her shoulder last week
+3	doctor	Shin is bruised from the soccer game, and she says it’s still sore
+3	doctor	Shelby’s appointment is at two thirty, so should I bring her straight from school?
+3	home	Shoes off at the door, please, she just cleaned the floors this morning
+3	home	Shut the window, it’s freezing, and should we turn up the heat?
+3	home	Shower is free, so go ahead, and there are clean towels on the shelf
+3	home	Sheets are clean and folded, so should I make up the guest bed?
+3	home	Shelf in the hall is crooked again, so should I get the drill?
+3	home	Shed is unlocked, so grab the shovel and clear the front walk
+3	home	She’s asleep, so keep it down, and shut the door when you go out
+3	home	Should we order in tonight, or should I make shrimp and rice?
+3	home	Shopping list is on the fridge, and she added shampoo at the bottom
+3	home	Shelby wants pancakes again, so I’ll make a short stack for her
+3	home	Shawn left his shirt on the couch, and his shoes are in the hall
+3	home	She’s making shepherd’s pie for dinner, so should I pick up dessert?
+3	home	Shelly is coming over Sunday, so should we make the shrimp pasta?
+3	out	Show starts at eight, so should we eat first or after the show?
+3	out	Shuttle is here, so grab your bags and she’ll meet us at the gate
+3	out	Shore is packed on weekends, so should we go early Saturday morning?
+3	out	Shade over there, under the big tree, should we sit there instead?
+3	out	Shells are everywhere on this beach, so she’s filling up her bag
+3	out	Shortcut through the park saves ten minutes, so should we take it?
+3	out	Shopping downtown on Saturday, and she wants to stop at the shoe shop
+3	out	Sheep farm up the road sells cheese, so should we stop on the way?
+3	out	Should we walk or take the shuttle, since it’s a short trip anyway?
+3	out	Shall we head out around six, so we can find parking near the show?
+3	out	Shady spot by the lake looks perfect, so she’s setting up the blanket
+3	out	Show tickets are on my phone, so should I send you yours now?
+3	out	She found a great spot by the water, so we should head over soon
+3	out	Shawn is meeting us at the theater, so she saved him a seat
+3	out	Shelby wants to see the new show, and she says it’s short
+3	out	Shops on Main Street close early Sundays, so we should go before five
+3	out	Shore walk at sunset sounds lovely, so should I bring a sweater?
+3	out	Shreya booked the table for seven, so she says we should leave by six thirty
+3	meet	Shirley’s son plays shortstop on my team, and he’s honestly the best one we have
+3	work	Shared drive has the newest version, and she asked that nobody make copies
+3	work	Shut your computer down before you leave, she said the update runs overnight
+3	help	Shuttle stop moved last week, so where should I wait for the next one?
+3	help	Shut the gate behind you, please, she says the dog keeps slipping out
+3	order	Shall I bring the shrimp out first, or would she like everything together?
+3	phone	She called twice this morning about the shipment, and she sounded a little worried
+3	meet	She and her husband just bought the old shop on the corner of Main
+3	work	Shane said the shipment is short three boxes, and he’s calling the warehouse now
+3	shop	Shoelaces keep coming undone on these shoes, so she wants a different pair
+3	home	She shoveled the whole driveway before breakfast, and then she made us pancakes
+3	out	Shelly and Shira rented a little shack by the shore for the long weekend
+3	doctor	She’s been shivering on and off since Tuesday, and her shoulder aches too
+3	order	She’d like the shrimp salad, no onions, and a sparkling water with lime
+4	order	Shrimp tacos for me, please, and she’ll have the shawarma plate. Should we get something to share for the table? Maybe the shortbread for dessert, if there’s room.
+4	order	She has a shellfish allergy, so please make sure there’s no shrimp in her dish. I’ll have the short rib special. Could we also get two shakes, one vanilla and one chocolate?
+4	order	Shall we share the shrimp platter? It looks huge. Then she can have the shepherd’s pie, and I’ll have a salad. Sound good to everyone? Great, let’s order.
+4	order	Shaun is treating tonight, so order whatever you want. She says the shrimp here is amazing. I’m going to try the short rib, and maybe a shake after.
+4	phone	She’s not at her desk right now, but she should be back shortly. Shall I take a message? Or I can put you through to Sharon, who handles shipping.
+4	phone	Shane, it’s me. I’m calling about the shift on Saturday. Should I come in at seven, or is the later shift better for you? Call me back when you can.
+4	phone	Shipping update says Thursday, but she needs it by Wednesday. Is there any way to speed it up? I’m happy to pay a little more for faster shipping.
+4	phone	Shelby, the show is sold out on Friday. Should we try Saturday instead? I can get tickets now if you say yes. Let me know soon, they’re going fast.
+4	phone	Shirley left a message about the shop. She wants to know if it’s open on Sunday. Should I call her back, or do you want to handle it?
+4	phone	Sharif says the shop closes at six, so we should leave soon. Should I pick you up, or do you want to meet there? Either works for me.
+4	meet	Sheila lives upstairs. She makes the best shortbread in the whole building. She brings some down every holiday. Should we invite her to dinner on Sunday?
+4	meet	Shanice, it’s been forever. You look great. Should we grab a coffee sometime this week? I want to hear all about the new job and the shop.
+4	meet	Shira and her husband run the bakery on Main. She’s the one who bakes everything. Shall we stop by on the way home? Their bread is so good.
+4	meet	She seems really nice. Should we invite her to the show on Friday? Shelby said she loves live music. I’ll ask her before she leaves tonight.
+4	work	Shift starts at seven tomorrow, so she needs the schedule tonight. Shane, could you send it out before you leave? Thanks. Short meeting at nine, then we start.
+4	work	Shipping delays are hitting everyone this week. Should we tell the client now, or wait until Friday? I’d rather share the news early. She’ll appreciate the heads up.
+4	work	Shipment arrived this morning, but she says two boxes are missing. Shane is calling the warehouse now. Should we hold the orders until we know more?
+4	work	Short notice, I know, but could you cover her shift on Friday? Her son is sick. She said she’ll take your Sunday shift in return. Let me know.
+4	work	Sharon approved the budget for the new shelves. Should we order them today? She wants them in before the holiday rush. Shane can help set them up.
+4	work	Show me what you have so far. Then we’ll share it with the team on Thursday. She asked for a shorter version, so let’s cut the last few slides.
+4	shop	Shirt in a medium, please. And should I try the shorts too? She says they run a little small. If they fit, I’ll take both. Thanks so much.
+4	shop	Shoes on sale are in the back, but she says the sizes are limited. Should I check online? Shipping is free over fifty, so I might order a pair.
+4	shop	Shiny one in the window, please. Could you show me the gold one too? She’s going to a wedding next month, and she wants something special.
+4	shop	Shopping for a gift for my sister. She loves anything with shells. Shall I look at the jewelry, or do you have something for the house?
+4	help	Shipping address is wrong on my order. It shipped to my old place. Should I contact the post office, or can you send it again? She moved too.
+4	help	Shades in the office won’t close, and the sun is shining right on my screen. Should I put in a ticket? Shane said someone could take a look.
+4	doctor	Shoulder pain started about a week ago. It’s sharp when I lift my arm. Should I keep using it, or rest it? She said ice might help.
+4	doctor	Shortness of breath when I climb the stairs. It started last month. Should I be worried? She told me to see someone before it gets worse.
+4	doctor	Shin splints again, from running. Should I stop for a while, or run shorter distances? She said new shoes might help. What do you think?
+4	home	Shoes off at the door, please. She cleaned the floors this morning. Should we eat in the kitchen? Shelby set the table already, so let’s sit down.
+4	home	Shut the window, it’s freezing. Should we turn up the heat? She’s been shivering all night. I’ll make some tea and grab an extra blanket.
+4	home	Shed is unlocked, so grab the shovel. The snow is deep this morning. She wants the walk cleared before the mail comes. I’ll make breakfast after.
+4	home	Shelly is coming over on Sunday. Should we make the shrimp pasta? She loved it last time. I’ll pick up shrimp and some bread on Saturday.
+4	out	Show starts at eight. Should we eat before or after? She wants to try the new place by the theater. Shall we meet there around six thirty?
+4	out	Shore is packed on weekends, so we should go early. She found a shady spot last time near the rocks. Bring sunscreen and some snacks to share.
+4	out	Shopping downtown on Saturday. She wants to stop at the shoe shop and the bookstore. Should we have lunch there too? I know a great spot.
+4	out	Shall we walk or take the shuttle? It’s a short trip. She says the shuttle comes every half hour. Walking might be faster, and it’s a nice day.
+4	out	Shelby and Shawn rented a little cabin by the shore. They asked if we want to come for the weekend. Should we go? It sounds like so much fun.
+4	meet	Shawn, this is my sister. She moved here from Ohio last week, and she doesn’t know anyone yet. Show her around a little, would you? She loves good coffee shops.
+4	help	Shelf in the pantry collapsed last night. Cans are all over the floor. Should I call the landlord, or can you send someone? She says the brackets look loose.
+4	work	Shane wants to show us the new shipping system on Monday. It should save us a lot of time. She asked that everyone bring a laptop and a short list of questions.

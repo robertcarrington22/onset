@@ -3,3 +3,5 @@ dist
 .env
 data
 eval/real
+design/concepts/flow.gen.cjs
+__pycache__

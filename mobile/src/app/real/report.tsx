@@ -39,6 +39,7 @@ export default function ReportBack() {
       happened: happened || undefined,
       meant: meant || undefined,
       why: why || undefined,
+      predicted: real.predicted.trim() || undefined,
     };
     update((s) => ({
       reports: [...s.reports, report],

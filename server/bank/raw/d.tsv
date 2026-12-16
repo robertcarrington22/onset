@@ -1,0 +1,918 @@
+0	order	Donut
+0	order	Dumplings
+0	order	Dessert
+0	order	Dinner
+0	order	Dip
+0	order	Dates
+0	order	Duck
+0	order	Dal
+0	order	Dill
+0	order	Dough
+0	order	Danish
+0	order	Decaf
+0	order	Dressing
+0	order	Drumstick
+0	order	Doughnut
+0	order	Dumpling
+0	order	Deli
+0	order	Diner
+0	order	Drink
+0	order	Drizzle
+0	order	Dash
+0	order	Dozen
+0	order	Double
+0	order	Dinnertime
+0	order	Dragonfruit
+0	order	Daikon
+0	order	Dosa
+0	order	Dijon
+0	order	Dolma
+0	order	Delivery
+0	order	Dine
+0	order	Dish
+0	order	Dairy
+0	shop	Dress
+0	shop	Denim
+0	shop	Diapers
+0	shop	Detergent
+0	shop	Duvet
+0	shop	Doormat
+0	shop	Drawer
+0	shop	Dresser
+0	shop	Desk
+0	shop	Drill
+0	shop	Dustpan
+0	shop	Dryer
+0	shop	Dishwasher
+0	shop	Discount
+0	shop	Deal
+0	shop	Dollar
+0	shop	Dime
+0	shop	Debit
+0	shop	Deposit
+0	shop	Display
+0	shop	Department
+0	shop	Delivered
+0	shop	Dark
+0	home	Door
+0	home	Doorbell
+0	home	Driveway
+0	home	Deck
+0	home	Den
+0	home	Dining
+0	home	Dishes
+0	home	Dust
+0	home	Dog
+0	home	Daughter
+0	home	Dad
+0	home	Daddy
+0	home	Doll
+0	home	Dinosaur
+0	home	Duckling
+0	home	Doghouse
+0	home	Daisy
+0	home	Daffodil
+0	home	Dandelion
+0	home	Dishrag
+0	home	Drapes
+0	home	Doorknob
+0	home	Downstairs
+0	home	Decor
+0	out	Downtown
+0	out	Drive
+0	out	Dock
+0	out	Dam
+0	out	Desert
+0	out	Dunes
+0	out	Ditch
+0	out	Detour
+0	out	Dance
+0	out	Diving
+0	out	Dodgeball
+0	out	Destination
+0	out	Departures
+0	out	Dawn
+0	out	Dusk
+0	out	Daylight
+0	out	Drizzly
+0	out	Distance
+0	meet	Dallas
+0	meet	Denver
+0	meet	Detroit
+0	meet	Dayton
+0	meet	Durham
+0	meet	Duluth
+0	meet	Dover
+0	meet	Denmark
+0	meet	Dublin
+0	meet	Delhi
+0	meet	Dakar
+0	meet	Dana
+0	meet	David
+0	meet	Diego
+0	meet	Deepa
+0	meet	Darnell
+0	meet	Daniela
+0	meet	Dev
+0	meet	Destiny
+0	meet	Dmitri
+0	meet	Dolores
+0	meet	Duncan
+0	meet	Dorothy
+0	meet	Dante
+0	meet	Daisuke
+0	meet	Dina
+0	meet	Derek
+0	meet	Delia
+0	meet	Damon
+0	meet	Darius
+0	meet	December
+0	work	Deadline
+0	work	Draft
+0	work	Data
+0	work	Dashboard
+0	work	Demo
+0	work	Design
+0	work	Developer
+0	work	Designer
+0	work	Director
+0	work	Dentist
+0	work	Driver
+0	work	Dispatcher
+0	work	Decorator
+0	work	Dean
+0	work	Document
+0	work	Download
+0	work	Database
+0	work	Docket
+0	work	Due
+0	work	Duties
+0	help	Definitely
+0	help	Delighted
+0	help	Done
+0	help	Different
+0	help	Doable
+0	help	Decent
+0	help	Delicious
+0	help	Directions
+0	help	Down
+0	help	Dry
+0	help	Dial
+0	help	Drop
+0	help	Drag
+0	help	Dig
+0	help	Decide
+0	help	Deliver
+0	doctor	Doctor
+0	doctor	Dose
+0	doctor	Dental
+0	doctor	Dizzy
+0	doctor	Diet
+0	doctor	Drops
+0	doctor	Dermatologist
+1	order	Dinner for two
+1	order	Decaf, please
+1	order	Dessert menu?
+1	order	Dumplings to go
+1	order	Donut and coffee
+1	order	Diet soda
+1	order	Double espresso
+1	order	Dozen donuts
+1	order	Deli sandwich
+1	order	Duck, medium rare
+1	order	Dal and rice
+1	order	Dill pickles
+1	order	Dark roast
+1	order	Dine in
+1	order	Drive through
+1	order	Delivery, please
+1	order	Dates and cheese
+1	order	Dinner rolls
+1	order	Diner breakfast
+1	order	Danish, please
+1	order	Dosa for two
+1	order	Do you deliver?
+1	order	Drizzle of honey
+1	order	Dijon, not yellow
+1	order	Dairy free?
+1	order	Done, thanks
+1	phone	Don’t hang up
+1	phone	Dana here
+1	phone	David, hi
+1	phone	Did you call?
+1	phone	Driving right now
+1	phone	Dropping off soon
+1	phone	Down the street
+1	phone	Done for today
+1	phone	Definitely tomorrow
+1	phone	Doable, sure
+1	phone	Deal, see you
+1	phone	Dinner at eight?
+1	phone	Dial me in
+1	phone	Dropped the call
+1	phone	Deepa, hey
+1	phone	Does Tuesday work?
+1	phone	Details by email
+1	phone	Downstairs in five
+1	meet	Darnell, welcome
+1	meet	Daniela, hello
+1	meet	Destiny’s sister
+1	meet	Dmitri, right?
+1	meet	Dallas, originally
+1	meet	Denver, mostly
+1	meet	Detroit born
+1	meet	Delighted, really
+1	meet	Dolores, hi there
+1	meet	Duncan’s friend
+1	meet	Dina, long time
+1	meet	Derek from work
+1	meet	Damon, meet Dana
+1	meet	Darius, hey
+1	meet	Doing well, you?
+1	meet	Dinner sometime?
+1	meet	Dante’s cousin
+1	meet	Daisuke, welcome back
+1	work	Deadline’s Friday
+1	work	Draft is ready
+1	work	Data looks off
+1	work	Dashboard’s updated
+1	work	Demo at two
+1	work	Design review
+1	work	Due today
+1	work	Done and sent
+1	work	Double check it
+1	work	Download the file
+1	work	Delayed again
+1	work	Decision by Monday
+1	work	Department meeting
+1	work	Document’s shared
+1	work	Docs are updated
+1	work	Dial in now
+1	work	Day off Friday
+1	work	Director’s here
+1	work	Database is down
+1	work	Deliverables list
+1	work	Duties changed
+1	work	Deck is done
+1	work	Did it send?
+1	shop	Discount code?
+1	shop	Debit, please
+1	shop	Dress in blue
+1	shop	Darker shade?
+1	shop	Diapers, size three
+1	shop	Detergent, unscented
+1	shop	Duvet cover
+1	shop	Dish soap
+1	shop	Dollar store
+1	shop	Doormat, please
+1	shop	Dresser drawers
+1	shop	Delivery date?
+1	shop	Display model?
+1	shop	Deposit required?
+1	shop	Drill bits
+1	shop	Dustpan and broom
+1	shop	Denim jacket
+1	shop	Discounted already?
+1	help	Door’s stuck
+1	help	Down the hall
+1	help	Directions, please
+1	help	Drop me here
+1	help	Don’t push
+1	help	Dig it out
+1	help	Drag it over
+1	help	Dial the number
+1	help	Double knot it
+1	help	Dry it off
+1	help	Driver’s side
+1	help	Dropped my keys
+1	help	Duck your head
+1	help	Don’t drop it
+1	help	Downstairs, please
+1	help	Do you mind?
+1	help	Dim the lights
+1	help	Doorbell’s broken
+1	doctor	Doctor’s office
+1	doctor	Dentist at ten
+1	doctor	Dose is daily
+1	doctor	Dizzy spells
+1	doctor	Diet changes
+1	doctor	Dental cleaning
+1	doctor	Dermatologist referral
+1	doctor	Dry cough
+1	doctor	Daily vitamins
+1	doctor	Doing better
+1	doctor	Down two pounds
+1	doctor	Drink more water
+1	doctor	Double the dose?
+1	home	Dinner’s ready
+1	home	Dishes are done
+1	home	Do your homework
+1	home	Dust the shelves
+1	home	Doorbell’s ringing
+1	home	Dad’s home
+1	home	Don’t forget lunch
+1	home	Dryer’s done
+1	home	Drapes are open
+1	home	Dinner’s at six
+1	home	Daughter’s asleep
+1	home	Deck needs paint
+1	home	Dishwasher’s full
+1	home	Driveway’s icy
+1	home	Den’s a mess
+1	home	Doll house
+1	home	Dinosaur pajamas
+1	out	Downtown tonight?
+1	out	Drive or walk?
+1	out	Dinner out?
+1	out	Detour ahead
+1	out	Dance class
+1	out	Dock at noon
+1	out	Daytrip Saturday
+1	out	Dunes at sunset
+1	out	Dog park
+1	out	Drop me off
+1	out	Diving lessons
+1	out	Departures board
+1	out	Dress warm
+1	out	Dawn hike
+1	out	Dinner reservations
+1	out	Don’t be late
+1	out	Dodgeball league
+1	out	Dessert after?
+1	out	Denver trip
+1	out	Dallas next week
+1	out	Double date?
+1	out	Drizzly day
+1	order	Dressing, separate
+1	order	Dipping sauce?
+1	order	Dark chocolate
+1	order	Daily special?
+1	order	Deep dish
+1	order	Diced onions
+1	order	Dumplings, steamed
+1	phone	Dad, call back
+1	phone	Did it ring?
+1	phone	Dinner’s on me
+1	phone	Driving, hold on
+1	phone	Damon, hi
+1	phone	Delia here
+1	meet	Dev, hello
+1	meet	Delia, welcome
+1	meet	Derek’s wife
+1	meet	Dina’s neighbor
+1	meet	Dancing later?
+1	meet	Durham, actually
+1	work	Due by noon
+1	work	Draft two
+1	work	Data’s in
+1	work	Deadline moved
+1	work	Demo went well
+1	shop	Dark wash denim
+1	shop	Dining set
+1	shop	Dish towels
+1	help	Doors are locked
+1	help	Dog got out
+1	help	Dial nine first
+1	help	Down here
+1	doctor	Dosage, please?
+1	doctor	Dizzy again
+1	doctor	Daily dose
+1	home	Dinner, everyone
+1	home	Doors locked?
+1	home	Dog’s fed
+1	out	Dance tonight?
+1	out	Dayton bound
+1	out	Dinner downtown
+1	out	Dock’s open
+2	order	Dinner for two, by the door, please
+2	order	Decaf with a donut, please
+2	order	Dessert menu, and do you have decaf?
+2	order	Dumplings to go, a dozen, please
+2	order	Do you deliver to this address?
+2	order	Double cheeseburger, but don’t add onions
+2	order	Dressing on the side, and diced tomatoes
+2	order	Dozen donuts for the office, assorted
+2	order	Deli sandwich on dark rye, please
+2	order	Duck is delicious here, definitely get it
+2	order	Dal and rice, and a side of dosa
+2	order	Do the dumplings come with dipping sauce?
+2	order	Dark roast, and do you have oat milk?
+2	order	Dine in, please, a table for Dana
+2	order	Delivery takes how long, do you know?
+2	order	Diet soda and the daily special
+2	order	Drizzle the dressing, don’t drown it
+2	order	Dairy free dessert, do you have one?
+2	order	Dates wrapped in bacon, definitely one order
+2	order	Dinner rolls for the table, double order
+2	order	Danish and a decaf to go
+2	order	Diner breakfast, eggs done over easy
+2	order	Do you do half orders of dumplings?
+2	order	Deep dish for the table, divided in two
+2	order	Drop the check whenever you’re done
+2	order	Dessert to share, with two spoons, maybe dates
+2	order	Donuts are fresh, done this morning?
+2	order	Double espresso, and a dash of milk
+2	order	Dinner was delicious, do you do catering?
+2	order	Did you say the deli closes at ten?
+2	phone	Don’t hang up, I’m digging for a pen
+2	phone	Dana here, did you get my message?
+2	phone	David, I’m driving, call you back in ten
+2	phone	Did you call earlier? I didn’t see it
+2	phone	Dropping off the documents around two
+2	phone	Done for the day, finally, dinner later?
+2	phone	Definitely tomorrow, I’ll double check the time
+2	phone	Doable, but the deadline is pretty tight
+2	phone	Deal, I’ll see you downtown at six
+2	phone	Dinner at eight, does that work for Dev?
+2	phone	Dropped the call, sorry, bad signal downtown
+2	phone	Deepa says the delivery is delayed again
+2	phone	Does Tuesday work, or do you need Wednesday?
+2	phone	Dad, did you remember the doctor’s appointment?
+2	phone	Downstairs in five, don’t leave without me
+2	phone	Diego wanted to discuss the dates
+2	phone	Did the driver find the building okay?
+2	phone	Darnell can drop it off on Monday
+2	phone	Don’t forget dinner at Destiny’s on Sunday
+2	phone	Doing a delivery, can I call you back?
+2	phone	Dinner is done, come down when you’re ready
+2	phone	Did you decide on the date yet?
+2	phone	Delia, it’s David, did I wake you?
+2	phone	Damon dropped by, he’s downstairs now
+2	phone	Doctor’s office called, they need a different day
+2	phone	Drop me a text when you’re downtown
+2	phone	Definitely don’t need to do it today
+2	phone	Dinner reservations are done, seven o’clock
+2	meet	Darnell, this is my daughter, Dana
+2	meet	Daniela and I did our degrees together
+2	meet	Dev, delighted, I’ve heard a lot about you
+2	meet	Destiny’s my sister, she dragged me here
+2	meet	Dmitri, did you drive all the way down?
+2	meet	Dolores does the best desserts, try one
+2	meet	Dinner sometime? We’d definitely love to have you
+2	meet	Doing well, how about you, Delia?
+2	meet	Damon, meet Dana, she’s a designer downtown
+2	meet	Didn’t we meet at Diego’s birthday dinner?
+2	meet	Dante’s my cousin, he drove me here
+2	meet	Daisuke, welcome back, how was the drive?
+2	meet	Delighted you could do it, Dorothy
+2	meet	Definitely the best dinner party all year
+2	meet	Dog people? Our dog’s named Daisy
+2	meet	Do you dance? The band’s about to start
+2	meet	Deepa’s the one who designed the invitations
+2	meet	Dorothy’s daughter is in my dance class
+2	meet	Don’t think we’ve met, I’m Dev
+2	meet	Durham’s where we lived during grad school
+2	meet	Dinner was delicious, did you do it all?
+2	meet	Derek and Dina are driving up from Dayton
+2	meet	Did you come down from Detroit for this?
+2	meet	Destiny designed this whole deck, isn’t it beautiful?
+2	meet	Duluth is cold, but the people are delightful
+2	meet	Diego plays drums in a band downtown
+2	meet	Doesn’t feel like ten years, does it?
+2	work	Deadline is Friday, don’t let it drift
+2	work	Data looks different from last month’s dashboard
+2	work	Dashboard is down, Dev is digging into it
+2	work	Demo is at two, don’t be late
+2	work	Design review moved to Wednesday, double booked
+2	work	Due today, but I’ll do my best
+2	work	Done and delivered to the client this morning
+2	work	Double check the dates before you send it
+2	work	Download the deck from the shared drive
+2	work	Delayed again, the data didn’t come in
+2	work	Decision on the budget is due Monday
+2	work	Department meeting is down the hall today
+2	work	Document is shared, do you have access?
+2	work	Drop the draft in the chat, please
+2	work	Day off Friday, so I’ll do it Thursday
+2	work	Director is dropping by at noon today
+2	work	Database is down, don’t deploy anything
+2	work	Deliverables are due by the end of day
+2	work	Duties are divided between Deepa and Dev
+2	work	Did the draft go out to Dana?
+2	work	Daniela’s doing the demo for the new client
+2	work	Developers need the designs by Thursday
+2	work	Don’t delete the old dashboard yet
+2	work	Dates on the docket don’t match
+2	work	Downstairs conference room is double booked again
+2	work	Diego drafted the deal, Darnell is reviewing it
+2	work	Desk move is Monday, don’t leave anything behind
+2	work	Dashboard numbers dropped, did something change?
+2	work	Delivery date depends on the design sign off
+2	work	Did anyone grab the donuts for the meeting?
+2	work	Different approach, but definitely worth a try
+2	shop	Discount code didn’t work, do you know why?
+2	shop	Debit, please, and do you need my ID?
+2	shop	Dress in blue, but a different size
+2	shop	Darker shade of denim, do you have one?
+2	shop	Diapers, size three, the double pack
+2	shop	Duvet cover for a double bed, please
+2	shop	Dish soap and a dozen dish towels
+2	shop	Doormat for the deck, something durable
+2	shop	Deal of the day is the dining set?
+2	shop	Delivery date for the desk, do you know?
+2	shop	Display model, is that discounted?
+2	shop	Deposit is due today, or at delivery?
+2	shop	Drill bits are down this aisle, right?
+2	shop	Dustpan and broom, the deluxe set
+2	shop	Denim jacket in dark wash, a medium
+2	shop	Did the dress come in a different color?
+2	shop	Do you deliver on the weekend, by chance?
+2	shop	Dollar off if I download the app?
+2	shop	Dryer sheets and detergent, both on sale
+2	shop	Dining chairs come in a different wood?
+2	shop	Discounted already, or does it go down more?
+2	shop	Decent price, but do you do price matching?
+2	shop	Department for dresses is downstairs?
+2	shop	Diapers and wipes, do you do a bundle?
+2	shop	Dark chocolate, the bar with the dates
+2	shop	Did you deliver my order yesterday?
+2	shop	Does this come in a darker color?
+2	shop	Desk lamp, the one on display
+2	shop	Double check the price, it rang up different
+2	shop	Doorbell camera, do you install those?
+2	shop	Dozen eggs and a dozen donuts, please
+2	help	Directions to downtown, do you have a map?
+2	help	Drop me here, the door is right there
+2	help	Don’t push it, drag it to the side
+2	help	Do me a favor and hold the door?
+2	help	Dig out the driveway before dinner, please
+2	help	Drag the desk down the hall for me
+2	help	Dial the number, I don’t have my phone
+2	help	Dry it off with the dish towel
+2	help	Dropped my keys down the drain, any ideas?
+2	help	Duck your head, the doorway is low
+2	help	Don’t drop it, it’s delicate
+2	help	Downstairs, please, the delivery is in the den
+2	help	Do you mind if I sit down here?
+2	help	Deliver it to the back door, please
+2	help	Doorbell is broken, so do knock
+2	help	Did you see which direction the dog went?
+2	help	Do you know where the dentist’s office is?
+2	help	Drive me downtown? My car’s in the shop
+2	help	Don’t forget to lock the door behind you
+2	help	Do you need a hand with the dishes?
+2	help	Don’t stand there, the deck is wet
+2	help	Daniela, do you have a spare charger?
+2	help	Did the delivery guy leave a note?
+2	doctor	Dentist at ten, then back to my desk
+2	doctor	Dose is daily, don’t double up
+2	doctor	Diet changes, do those really make a difference?
+2	doctor	Drops in each eye, twice a day
+2	doctor	Dental cleaning, due every six months
+2	doctor	Dermatologist referral, do I need one?
+2	doctor	Dry cough for about ten days
+2	doctor	Daily vitamins, do I keep taking them?
+2	doctor	Doing better, the dizziness is down
+2	doctor	Due for a checkup, do you have Thursday?
+2	doctor	Drink more water during the day, definitely
+2	doctor	Double the dose, or keep it the same?
+2	doctor	Doctor will be down in a minute
+2	doctor	Don’t drive for a day after this
+2	doctor	Dentist said my gums look decent
+2	doctor	Doctor wants to see you in December
+2	doctor	Dosage is on the label, don’t skip any
+2	doctor	Dry skin on my hands, especially in December
+2	doctor	Do you take my insurance? I didn’t check
+2	doctor	Discomfort is down, but it’s still there
+2	doctor	Doctor recommended a different diet
+2	doctor	Dentist appointment for my daughter, Destiny
+2	doctor	Deep cleaning on Tuesday, at the dentist
+2	home	Dinner’s ready, come down, everyone
+2	home	Dishes are done, do you want dessert?
+2	home	Dog needs a walk, do you have time?
+2	home	Do your homework before dinner, please
+2	home	Dust the shelves in the den today
+2	home	Doorbell’s ringing, did you order delivery?
+2	home	Dad’s home, dinner in ten minutes
+2	home	Don’t forget your lunch on the desk
+2	home	Down for a nap, don’t wake her
+2	home	Dryer’s done, do you mind folding?
+2	home	Drapes are down for cleaning, sorry
+2	home	Dinner’s at six, don’t be late
+2	home	Daughter’s asleep, do keep it down
+2	home	Dog’s in the yard, digging again
+2	home	Dishwasher’s full, did you run it?
+2	home	Driveway’s icy, do be careful
+2	home	Den’s a mess, do you mind tidying?
+2	home	Don’t leave dishes in the sink
+2	home	Did you feed the dog this morning?
+2	home	Doors are locked, did you set the alarm?
+2	home	Dinosaur pajamas are in the dryer
+2	home	Dad, the drain is clogged again
+2	home	Don’t track mud on the dining room rug
+2	home	Daisies on the deck need water
+2	home	Dinner’s leftovers are in the fridge, dig in
+2	home	Doing laundry today, do you have anything?
+2	home	Dog bed goes downstairs, by the door
+2	home	Did anyone see my daughter’s doll?
+2	home	Dad’s doing the dinner tonight, so brace yourself
+2	out	Downtown tonight? Dinner and maybe dancing
+2	out	Drive or walk, it’s not that far downtown
+2	out	Detour ahead, the bridge is down
+2	out	Dock at noon, don’t forget the drinks
+2	out	Daytrip on Saturday, do you want to drive?
+2	out	Dunes at sunset are definitely worth it
+2	out	Dog park is down by the river
+2	out	Deli on the corner does great sandwiches
+2	out	Drop me off at the door, I’ll walk
+2	out	Departures board says we’re delayed again
+2	out	Dress warm, it’s drizzly downtown today
+2	out	Dawn hike, do you want to do it?
+2	out	Dinner reservations are at eight, downtown
+2	out	Down by the river, the dock is open
+2	out	Don’t be late, the doors close at seven
+2	out	Dodgeball league starts Tuesday, do you want in?
+2	out	Denver trip is definitely on for December
+2	out	Dallas next week, then Durham the week after
+2	out	Double date with Dev and Dana Friday?
+2	out	Drizzly day, but the drive is beautiful
+2	out	Diner downtown does breakfast all day
+2	out	Doors open at six, do you have tickets?
+2	out	Driving down to Dayton for the day
+2	out	Did you get directions to the dock?
+2	out	Don’t forget sunscreen, the dunes get hot
+2	out	Diving lessons on Sunday, down at the lake
+2	out	Dinner by the water, does that sound good?
+2	out	Dog friendly patio, definitely bring Daisy
+2	out	Downtown parking is a disaster today
+2	order	Did the dumplings come out yet?
+2	order	Don’t need a bag, dining in
+2	order	Dijon dressing, on the side, please
+2	order	Dill dip with the veggie plate
+2	order	David wants the duck, I’ll do dal
+2	order	Double decaf, dash of cream
+2	order	Dessert’s on David tonight
+2	order	Dinner menu, or the daily specials?
+2	order	Dates and dark chocolate for dessert
+2	order	Do you have a dinner deal?
+2	phone	Details are in the doc, don’t stress
+2	phone	Dial in, the code’s in the doc
+2	phone	Daniela’s out, do you need her?
+2	phone	Do you have a minute, Dana?
+2	phone	Driving to Denver, I’ll drop out sometimes
+2	phone	Dinner’s delayed, does nine still work?
+2	phone	Done with the doctor, heading downtown
+2	phone	Didn’t catch that, do you mind repeating?
+2	meet	Darius moved here from Dublin in December
+2	meet	Dev and Deepa are dating, didn’t you know?
+2	meet	Delighted, Dolores, do sit down
+2	meet	Did Diego drag you here too?
+2	meet	Dinner at our place, do you eat fish?
+2	work	Daniela’s desk is free, do you want it?
+2	work	Do you have a minute for the deal?
+2	work	Data’s done, the deck is next
+2	work	Don’t send the draft until Dev signs off
+2	work	Due date is December first, definitely
+2	work	Demo’s delayed, the data’s incomplete
+2	work	Did Dana do the dashboard update?
+2	work	Draft three is done, don’t edit two
+2	work	Director wants the deck by dinner
+2	shop	Detergent, the big unscented bottle, double pack
+2	shop	Dresses are downstairs, past the denim
+2	shop	Do you have this desk in dark wood?
+2	shop	Diapers on sale, a dollar off each
+2	shop	Duvet and a doormat, delivered Tuesday?
+2	shop	Discount applies to the dining chairs, too?
+2	shop	Did the dryer come with a door?
+2	shop	Don’t double bag it, it’s fine
+2	help	Do these drops go in daily?
+2	help	Dog’s down the street, do you see him?
+2	help	Dad, drive me to the dentist?
+2	help	Don’t drop the dishes, they’re delicate
+2	help	Drag the dresser down, I’ll do the door
+2	help	Dig the deck chairs out of the shed
+2	help	Do you mind dropping this downstairs?
+2	doctor	Did the doctor send the dosage?
+2	doctor	Dull pain, daily, down my side
+2	doctor	Do I take these during dinner?
+2	doctor	Dentist did a decent job, it doesn’t hurt
+2	doctor	Doctor said to drink more during the day
+2	doctor	Dizzy during the drive down, is that normal?
+2	doctor	Do I need a different dentist?
+2	home	Dinner’s done, do the dishes, please
+2	home	Did you dust the dining room?
+2	home	Do the laundry, then dinner, deal?
+2	out	Drive downtown, or do the train?
+2	out	Dinner at the diner, do you mind?
+2	out	Dog park, then donuts, done deal
+2	out	Dunes are definitely windy today
+2	out	Did you drive, or did Dana drop you?
+2	out	Dock’s down the road, don’t miss the turn
+2	out	Dance floor’s open, do you dance?
+3	order	Dinner for two, please, and do you have a table by the door?
+3	order	Decaf with a donut, and do you have any dairy free milk today?
+3	order	Dumplings to go, a dozen, and don’t forget the dipping sauce, please
+3	order	Do you deliver to this address, or does it have to be downtown?
+3	order	Double cheeseburger, but don’t add onions, and do the fries extra crispy
+3	order	Dozen donuts for the office, and do you have a box with dividers?
+3	order	Duck is delicious here, so definitely get it, and don’t skip dessert
+3	order	Dal and rice for me, and David will do the dosa with extra chutney
+3	order	Do the dumplings come steamed or fried, and do they have pork in them?
+3	order	Dark roast, decaf, and do you have any day old pastries on discount?
+3	order	Delivery takes how long tonight? We’d like dinner done before the game
+3	order	Did the kitchen do the dish without dairy? My daughter can’t have it
+3	order	Dinner rolls for the table, and do you do a half order of dates?
+3	order	Don’t need a bag, we’ll eat the donuts in the car on the drive
+3	order	Diner breakfast for two, eggs done over easy, and a double side of toast
+3	phone	Don’t hang up, I’m digging through my bag for a pen to write it down
+3	phone	Dana here, did you get the documents I dropped off on Tuesday?
+3	phone	David, I’m driving, so I’ll call you back in ten when I’m downtown
+3	phone	Did you call earlier? I didn’t see it until I got done with dinner
+3	phone	Dropping off the documents around two, so do you mind leaving the door open?
+3	phone	Done for the day, finally, do you want to do dinner downtown later?
+3	phone	Definitely tomorrow, but I’ll double check the time and text you the details
+3	phone	Doable, but the deadline is pretty tight, so don’t expect it before Thursday
+3	phone	Dinner at eight works, does that time do it for Dev and Deepa too?
+3	phone	Dropped the call, sorry, the signal downtown is terrible during the day
+3	phone	Deepa says the delivery is delayed again, so don’t wait for it tonight
+3	phone	Does Tuesday work for the dentist, or do you need a different day?
+3	phone	Dad, did you remember the doctor’s appointment? It’s down on the calendar for ten
+3	phone	Diego wanted to discuss the dates for the trip, do you have a minute?
+3	phone	Darnell can drop off the desk on Monday, does the morning work for you?
+3	phone	Don’t forget dinner at Destiny’s on Sunday, she’s doing a big dish of lasagna
+3	phone	Damon dropped by while you were out, and he left the drill by the door
+3	meet	Daniela and I did our degrees together, and now we work down the hall
+3	meet	Dev, delighted to finally meet you, Deepa talks about you all the time
+3	meet	Destiny’s my sister, and she dragged me down here for the dance tonight
+3	meet	Dmitri, did you drive all the way down from Detroit for the party?
+3	meet	Dallas, originally, but I’ve been in Denver for about a decade, so it’s home
+3	meet	Do you two know each other? Dina, this is Derek, he does design downtown
+3	meet	Dolores does the best desserts, so definitely try the date bars before they’re gone
+3	meet	Dinner sometime would be great, do you and Diego eat out much on weekends?
+3	meet	Damon, meet Dana, she’s the designer I told you about, the one with the dog
+3	meet	Didn’t we meet at Diego’s birthday dinner, the one down by the docks?
+3	meet	Daisuke, welcome back, how was the drive down from Duluth this time?
+3	meet	Definitely the best dinner party I’ve been to, did you do all the cooking?
+3	meet	Dog people? Our dog’s named Daisy, and she definitely runs the house
+3	meet	Deepa’s the one who designed the invitations, didn’t they turn out great?
+3	meet	David does all the cooking, and I do the dishes, it’s a decent deal
+3	meet	Derek and Dina drove down from Dayton, and they’re staying until Sunday
+3	meet	Doesn’t feel like ten years since we did that drive across the desert, does it?
+3	work	Deadline is Friday, so don’t let the draft drift past Wednesday, please
+3	work	Data looks different from last month, did someone change the dashboard filters?
+3	work	Dashboard is down again, and Dev is digging into the database right now
+3	work	Demo is at two, don’t be late, the director is definitely coming this time
+3	work	Due today, but I’ll do my best to have it done before dinner
+3	work	Double check the dates before you send the deck, the last draft had a typo
+3	work	Download the deck from the shared drive, and don’t edit the original document
+3	work	Delayed again, the data didn’t come in from the Denver office until noon
+3	work	Dial into the call with the code in the doc, and don’t forget to mute
+3	work	Day off Friday, so I’ll do the report Thursday and drop it in the folder
+3	work	Director is dropping by at noon today, so do tidy up the desks a bit
+3	work	Database is down, so don’t deploy anything until Dev gives the all clear
+3	work	Deliverables are due by end of day, and the client definitely won’t wait
+3	work	Duties are divided between Deepa and Dev until Daniela is back next week
+3	work	Developers need the designs by Thursday, or the deadline definitely slips
+3	shop	Discount code didn’t work at checkout, do you know if it’s expired already?
+3	shop	Debit, please, and do you need to see my ID for the delivery?
+3	shop	Dress in blue, but do you have it in a different size, maybe a medium?
+3	shop	Darker shade of denim, do you have one, or is this the darkest you do?
+3	shop	Diapers, size three, the double pack, and do you have the wipes on deal?
+3	shop	Duvet cover for a double bed, and do the pillowcases come with it?
+3	shop	Doormat for the deck, something durable that doesn’t fade in the sun
+3	shop	Dresser drawers stick on this one, do you have a different one in the back?
+3	shop	Delivery date for the desk, do you know if it’ll be done by December?
+3	shop	Display model is dented, so does that mean it’s discounted a bit more?
+3	shop	Deposit is due today, or do I pay the rest when it’s delivered?
+3	shop	Drill bits are down this aisle, right, or did they move them to the back?
+3	shop	Did the dress come in a different color? My daughter doesn’t like the red
+3	shop	Do you deliver on the weekend, by chance? I don’t drive during the week
+3	shop	Dryer sheets and detergent are both on sale, so I’ll definitely do a double order
+3	shop	Decent price, but do you do price matching with the store down the street?
+3	shop	Department for dresses is downstairs, right, past the dining tables?
+3	shop	Double check the price, please, it rang up different from the tag on display
+3	help	Down the hall, then the door on the right, and don’t mind the dog
+3	help	Directions to downtown, please, do I take the second road or the third?
+3	help	Drop me here, please, the door is right there, I don’t mind the walk
+3	help	Don’t push the desk, drag it, or the legs will dig into the floor
+3	help	Do me a favor and hold the door while I drag the dresser down
+3	help	Dig out the driveway before dinner, the delivery truck comes at dawn
+3	help	Dropped my keys down the drain by the door, do you have any ideas?
+3	help	Duck your head, the doorway down to the den is pretty low
+3	help	Don’t drop it, the dish is delicate, and it was my dad’s
+3	help	Did you see which direction the dog went? He darted down the street
+3	help	Don’t forget to lock the door behind you, and do turn off the dryer
+3	help	Do you need a hand with the dishes, or should I dry the dog instead?
+3	help	Dad, do you have a ladder I could borrow? The drapes are stuck again
+3	help	Drop the box by the door, and I’ll deal with it when I’m done
+3	doctor	Doctor’s office, hi, I’d like to book a different day for my daughter’s appointment
+3	doctor	Diet changes do make a difference, so definitely try cutting down on salt
+3	doctor	Drops in each eye, twice a day, and don’t drive right after you do them
+3	doctor	Dermatologist referral, do I need one from you, or can I book it directly?
+3	doctor	Dry cough for about ten days now, and it’s definitely worse during the night
+3	doctor	Doing better since the last visit, the dizziness is down, and I’m sleeping more
+3	doctor	Did the lab send the results down yet, or do I need to call them?
+3	doctor	Don’t drive for a day after this, so do arrange a ride home
+3	doctor	Dull ache, mostly at the end of the day, and it doesn’t go down overnight
+3	doctor	Doctor wants to see you in December, so do book before you leave
+3	doctor	Dosage is on the label, so don’t skip any days, even if you feel better
+3	doctor	Dry skin on my hands every December, do you recommend a different cream?
+3	home	Dinner’s ready, come down, and don’t bring your phone to the dining table
+3	home	Dishes are done, do you want dessert now or after the dog’s walk?
+3	home	Dog needs a walk, do you have time, or should I do it after dinner?
+3	home	Do your homework before dinner, please, and don’t leave it on the desk
+3	home	Dust the shelves in the den today, the dust is driving me crazy
+3	home	Doorbell’s ringing, did you order delivery? I didn’t do it
+3	home	Dad’s home, so dinner’s in ten minutes, do wash your hands
+3	home	Don’t forget your lunch on the desk, and do take a jacket today
+3	home	Down for a nap, so don’t wake her, and don’t let the dog bark
+3	home	Dryer’s done, do you mind folding the towels and the dish rags?
+3	home	Dinner’s at six, don’t be late, your dad’s doing his famous dumplings
+3	home	Dishwasher’s full, did you run it, or do I need to do that?
+3	home	Driveway’s icy this morning, so do be careful when you drive to work
+3	home	Den’s a mess, do you mind tidying it before your dad’s friends drop by?
+3	home	Don’t leave dishes in the sink, the dog keeps trying to lick them
+3	home	Did you feed the dog this morning, or did Dana do it?
+3	home	Doors are locked, did you set the alarm, or do you want me to?
+3	home	Daisies on the deck need water, they’re drooping in the heat today
+3	out	Downtown tonight? Dinner, and maybe dancing at that place down by the docks
+3	out	Drive or walk, it’s not that far downtown, and parking is a disaster
+3	out	Dinner out tonight, do you have a place in mind, or should I decide?
+3	out	Detour ahead, the bridge is down, so we’ll do the drive the long way
+3	out	Dance class is on Wednesday at the studio downtown, do you want to come?
+3	out	Daytrip on Saturday, do you want to drive, or should I do it this time?
+3	out	Dunes at sunset are definitely worth the drive, so don’t forget a jacket
+3	out	Dog park is down by the river, and Daisy definitely loves it there
+3	out	Departures board says we’re delayed again, so do you want to get dinner?
+3	out	Dress warm, it’s drizzly downtown today, and the wind off the docks is cold
+3	out	Dawn hike tomorrow, do you want to do it, or is that too early?
+3	out	Denver trip is definitely on for December, so do book your days off
+3	out	Double date with Dev and Dana on Friday, dinner and then dessert downtown?
+3	out	Driving down to Dayton for the day, do you need anything dropped off?
+3	out	Did you get directions to the dock, or do you want me to drive?
+3	out	Dinner by the water, does that sound good, or do you want the diner?
+3	order	Dressing on the side, please, and do the diced tomatoes instead of croutons
+3	order	Dine in, please, and do you mind doing two different checks for us?
+3	order	Dessert to share, the dark chocolate one, and do bring two spoons
+3	order	Do you have a dish without dairy? My daughter can’t do milk at all
+3	phone	Did the driver find the building, or do I need to go down?
+3	phone	Dial me in, please, I don’t have the code for the department call
+3	phone	Do you mind if Dana drops by during dinner to pick up the drill?
+3	meet	Darnell, this is my daughter, Dana, she recently started at the design school
+3	meet	Dinner was delicious, Dolores, do you do this every December?
+3	meet	Didn’t know you did marathons, Deepa, how do you find the time?
+3	work	Draft is done, do you want to see it before the director does?
+3	work	Decision on the budget is due Monday, so do the review this weekend
+3	work	Don’t delete anything from the drive until Dev does the backup tonight
+3	work	Data from Denver is delayed, so the dashboard won’t be done today
+3	shop	Do you have a dresser in dark wood that doesn’t cost a fortune?
+3	shop	Dining table, the display one, does it come with the chairs or not?
+3	shop	Did my delivery get delayed? It was due Tuesday, and it didn’t come
+3	help	Door is stuck again, do you mind giving it a push from the deck side?
+3	help	Do you mind if I sit down here? My daughter is at the dentist
+3	help	Drag the dog bed down to the den, and don’t wake the dog
+3	doctor	Dentist at ten, then I’ll drive downtown and be at my desk by noon
+3	doctor	Dizzy spells when I stand up, but they don’t last, does that matter?
+3	doctor	Dose is daily, so don’t double up if you miss a day
+3	doctor	Double the dose, or do we wait until the doctor decides on Tuesday?
+3	doctor	Does the doctor do video visits, or do I need to come down?
+3	home	Dog dragged the doormat down the driveway again, do you mind getting it?
+3	home	Don’t do the dishes tonight, I’ll do them first thing in the morning
+3	out	Dinner downtown, then a drive down to the dunes, does that sound good?
+3	out	Did Dev and Dana decide on the date for the daytrip yet?
+4	order	Dinner for two, please. Do you have a table that isn’t by the door? It gets drafty there. And could we see the dessert menu now, so we can plan ahead?
+4	order	Dozen donuts for the office, please. Do you do a mixed box? Half glazed, half chocolate, if that’s doable. And a decaf for me, with a dash of milk.
+4	order	Dumplings to go, the pork ones. Do they come with dipping sauce? Also, my daughter can’t do dairy. Does the fried rice have any butter in it?
+4	order	Delicious, thank you. Do you do catering? My dad’s birthday is in December, and he’d definitely love the duck. We’d need enough for about twenty people.
+4	phone	Dana here, did you get my message? I’m dropping off the documents around two. If nobody’s at the desk, do you mind if I leave them by the door?
+4	phone	David, I’m driving, so this has to be quick. Dinner is still on for eight, but Deepa can’t come. Do you want to invite someone else, or keep it the two of us?
+4	phone	Did you call earlier? I didn’t see it until I was done with dinner. If it’s about the dog, he’s fine now. The doctor said it was something he ate.
+4	phone	Doctor’s office called and they need a different day. Do you mind driving me Thursday instead? It’s downtown, the same place as last time. Should be done by noon.
+4	meet	Darnell, this is my daughter, Dana. She started at the design school downtown this fall. Dana, Darnell is the one who did all the drawings in our living room.
+4	meet	Dallas, originally, but I’ve been in Denver about a decade. My dad still lives down there. I drive down for the holidays, mostly for his cooking.
+4	meet	Didn’t we meet at Diego’s birthday dinner? The one down by the docks? You were telling everyone about your trip to Dublin. Did you ever go back?
+4	meet	David does all the cooking, and I do the dishes. It’s a decent deal, honestly. Tonight he did the duck, and Dolores brought dessert. Dig in, there’s plenty.
+4	work	Deadline is Friday, so don’t let the draft drift. Dev has the data, Deepa has the design, and I’ll do the deck. Let’s do a quick check in Wednesday to see where we are.
+4	work	Dashboard is down again. Dev is digging into it now. Don’t deploy anything until he gives the all clear. I’ll drop an update in the channel when it’s back.
+4	work	Demo is at two, don’t be late. The director is definitely coming this time. Double check that the data is up to date, and download the deck before the call.
+4	work	Day off Friday, so I’ll do the report Thursday. If anything comes up, Daniela is covering my desk. Don’t hesitate to call me if it’s urgent, though.
+4	work	Developers need the designs by Thursday, or the deadline slips. Dana, do you think that’s doable? If not, tell me today and we’ll figure out a different plan.
+4	shop	Discount code didn’t work at checkout. It says it’s expired, but the email said December. Do you mind taking a look? It’s ten dollars off the dresser.
+4	shop	Delivery date for the desk, do you know it yet? We’re moving in December, so we’d need it done before then. Do you deliver on weekends, by chance?
+4	shop	Diapers, size three, the double pack. And do you have the wipes on deal too? My daughter goes through them fast. I’d do a dozen packs if the price is decent.
+4	shop	Do you have this dress in a different color? My daughter doesn’t like the red. She’d definitely do the dark blue, or maybe the green, if you have it in a medium.
+4	shop	Display model is dented on the side. Does that mean it’s discounted? I don’t mind the dent, it’ll be against the wall anyway. Do you do delivery for it?
+4	help	Door is stuck again. Do you mind giving it a push from your side? The deadbolt is fine, I think it’s the damp. Every December it does this.
+4	help	Dropped my keys down the drain by the door. Do you have a magnet or anything? I’d rather not dig through the whole thing. My dad had a trick for this.
+4	help	Do me a favor and hold the door while I drag the dresser down. It’s heavy, and the doorway is tight. Don’t let the dog out, he’ll dash straight for the street.
+4	help	Did you see which direction the dog went? He darted down the street a minute ago. He’s small and brown, his name is Duke. Do you mind helping me look?
+4	help	Dig out the driveway before dinner, please. The delivery truck comes early tomorrow, and the driver can’t do the hill if there’s ice. I’ll do the deck after.
+4	doctor	Dizzy spells, mostly when I stand up. They don’t last long, but they’ve been happening daily. Do you think it’s the new dose? It started about the same time.
+4	doctor	Drops in each eye, twice a day. Don’t drive right after you do them, your vision will be blurry for a few minutes. Do call if the redness doesn’t go down.
+4	doctor	Dry cough for about ten days. It’s definitely worse at night. I don’t have a fever, and I’m drinking plenty of water. Do you think I need anything for it?
+4	doctor	Doing better since the last visit. The dizziness is down, and I’m sleeping more. The doctor said to keep the same dose until December, then we’d decide.
+4	doctor	Dentist appointment for my daughter, Destiny, please. She’s due for a cleaning. Do you have anything on a Saturday? During the week is difficult with school.
+4	home	Dinner’s ready, come down. Don’t bring your phone to the dining table, please. Your dad did the dumplings tonight, so be nice about them, even if they’re a bit different.
+4	home	Dog needs a walk. Do you have time before dinner, or should I do it? He dug up the daisies again, so maybe take him to the dog park instead of the yard.
+4	home	Dishes are done, finally. Do you want dessert now, or after the dog’s walk? There’s a dark chocolate cake in the fridge. Don’t tell your dad, he’s on a diet.
+4	home	Den’s a mess. Do you mind tidying it before your dad’s friends drop by? Dust the desk, put the dog toys in the basket, and don’t forget the dishes on the table.
+4	out	Downtown tonight? Dinner first, then maybe dancing at that place down by the docks. Dev and Dana are coming. Do you want me to drive, or should we take the train?
+4	out	Daytrip on Saturday, if the weather holds. We’ll drive down to the dunes and do a picnic. Do you want to come? Bring the dog, Daisy would love it.
+4	out	Dawn hike tomorrow, do you want to do it? We’d leave at five and be done by nine. Dress warm, it’s definitely cold at the top before the sun comes up.
+4	out	Denver trip is definitely on for December. Do book your days off soon. We’ll drive down, stay with my dad, and do dinner downtown on the last night.
+4	out	Detour ahead, the bridge is down. We’ll have to do the drive the long way, through Dayton. It adds about twenty minutes. Do you need to stop for anything?
+4	order	Did the kitchen get our order? We’ve been waiting a while, and we have a dinner reservation downtown at eight. If it’s busy, we don’t mind doing it to go.
+4	meet	Do you two know each other? Dina, this is Derek. He does design for a firm downtown. Derek, Dina recently moved here from Dayton. You’d definitely get along.
+4	home	Driveway’s icy this morning, so do be careful. Drive down the hill in low gear. I’ll do the salt when I get home, but don’t wait for me if you need to leave.
+4	phone	Don’t hang up, I’m digging for a pen. Okay, go ahead. The delivery is Tuesday, during the day? And do they need someone at the door to sign for it?
+4	work	Daniela is doing the demo for the new client on Thursday. Do send her your notes by Tuesday. She’ll do a dry run on Wednesday, so drop by if you can.

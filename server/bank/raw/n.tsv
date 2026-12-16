@@ -1,0 +1,936 @@
+0	meet	Nina
+0	meet	Noah
+0	meet	Nadia
+0	meet	Nathan
+0	meet	Nora
+0	meet	Nikhil
+0	meet	Naomi
+0	meet	Nasser
+0	meet	Ngozi
+0	meet	Nolan
+0	meet	Nicole
+0	meet	Nick
+0	meet	Nadine
+0	meet	Neil
+0	meet	Nia
+0	meet	Nico
+0	meet	Nate
+0	meet	Nell
+0	meet	Norma
+0	meet	Nam
+0	meet	Nikki
+0	meet	Nestor
+0	meet	Natasha
+0	meet	Nigel
+0	meet	Nayeli
+0	meet	Neighbor
+0	meet	Nice
+0	meet	Nickname
+0	meet	Newcomer
+0	meet	Nephew
+0	meet	Niece
+0	out	Nashville
+0	out	Newark
+0	out	Norfolk
+0	out	Naples
+0	out	Napa
+0	out	Nantucket
+0	out	Newport
+0	out	Norwalk
+0	out	Nebraska
+0	out	Nevada
+0	out	Niagara
+0	out	Norman
+0	out	Natick
+0	out	Nyack
+0	out	North
+0	out	Nature
+0	out	Nighttime
+0	out	Nearby
+0	out	Neighborhood
+0	out	Noon
+0	out	November
+0	out	Navy
+0	out	Nowhere
+0	out	Narrow
+0	order	Noodles
+0	order	Nachos
+0	order	Nuts
+0	order	Nutmeg
+0	order	Nectarine
+0	order	Nougat
+0	order	Naan
+0	order	Nori
+0	order	Nuggets
+0	order	Napkin
+0	order	Napkins
+0	order	Neapolitan
+0	order	Niçoise
+0	shop	Nail
+0	shop	Needle
+0	shop	Net
+0	shop	Notebook
+0	shop	Necklace
+0	shop	Nightgown
+0	shop	Nightlight
+0	shop	Nozzle
+0	shop	Knob
+0	shop	Knife
+0	shop	Knitting
+0	shop	Knapsack
+0	shop	Nylon
+0	shop	Novel
+0	shop	Newspaper
+0	shop	Nickel
+0	shop	Nameplate
+0	work	Nurse
+0	work	Nanny
+0	work	Notary
+0	work	Navigator
+0	work	Network
+0	work	Notes
+0	work	Notice
+0	work	Number
+0	work	Numbers
+0	work	Names
+0	work	Negotiate
+0	work	Newsletter
+0	work	Nonprofit
+0	work	Nightshift
+0	work	Nominee
+0	work	Notify
+0	work	Noted
+0	work	Next
+0	home	Nap
+0	home	Nest
+0	home	Nursery
+0	home	Noise
+0	home	Nook
+0	home	Nightstand
+0	home	Neat
+0	home	Knock
+0	home	Knit
+0	home	Knot
+0	home	Gnome
+0	home	Nibble
+0	home	Nesting
+0	home	Nightly
+0	help	No
+0	help	Not
+0	help	Now
+0	help	Need
+0	help	New
+0	help	Never
+0	help	Nothing
+0	help	Nobody
+0	help	Nearly
+0	help	Neither
+0	help	Natural
+0	help	Normal
+0	help	Nifty
+0	help	Nimble
+0	help	Noble
+0	help	Nosy
+0	help	Neutral
+0	help	Nine
+0	help	Nineteen
+0	help	Ninety
+0	help	Ninth
+0	help	Nod
+0	help	Nope
+0	help	Name
+0	help	Knowledge
+0	help	Know
+0	help	Knew
+0	help	Knight
+0	help	Nudge
+0	help	Nugget
+0	help	Naive
+0	doctor	Neck
+0	doctor	Nose
+0	doctor	Knee
+0	doctor	Knuckle
+0	doctor	Nausea
+0	doctor	Numb
+0	doctor	Nerve
+0	doctor	Nutrition
+0	doctor	Nails
+0	doctor	Nostril
+0	doctor	Nasal
+1	meet	Nice meeting you
+1	meet	Nice place
+1	meet	Nina, hi
+1	meet	Noah’s friend
+1	meet	New here?
+1	meet	Nice shoes
+1	meet	Nice jacket
+1	meet	Nobody I know
+1	meet	Never met him
+1	meet	Next weekend?
+1	meet	Nice seeing you
+1	meet	Not much, you?
+1	meet	Not bad, you?
+1	meet	Nope, first time
+1	meet	Neighbor from upstairs
+1	meet	Nadia’s sister
+1	meet	Nathan, right?
+1	meet	Name’s Nora
+1	meet	Now I remember
+1	meet	Nephew of Nick
+1	meet	Nearly forgot you
+1	meet	New in town
+1	meet	Next time, then
+1	order	Noodles, please
+1	order	Nachos to share
+1	order	No onions
+1	order	No ice, please
+1	order	No cheese
+1	order	Nine pieces
+1	order	Napkins, please
+1	order	Nuggets and fries
+1	order	Not too spicy
+1	order	Not too sweet
+1	order	Next, please
+1	order	Nothing else, thanks
+1	order	Nonfat milk
+1	order	Noodle soup
+1	order	Nice and hot
+1	order	Nachos, extra cheese
+1	order	No nuts, please
+1	order	Need a straw
+1	order	Number seven, please
+1	order	New menu?
+1	phone	Not now
+1	phone	Now’s fine
+1	phone	Nina speaking
+1	phone	Number, please?
+1	phone	No answer
+1	phone	Need a minute
+1	phone	Name, please?
+1	phone	Nobody picked up
+1	phone	Next Tuesday?
+1	phone	Nine works
+1	phone	Noon is better
+1	phone	Not sure yet
+1	phone	Nice to hear
+1	phone	Now? Sure
+1	phone	Never got it
+1	phone	Nope, still here
+1	phone	Noted, thanks
+1	phone	Need your number
+1	phone	New number, sorry
+1	work	Nearly done
+1	work	Next steps?
+1	work	Need approval
+1	work	Need more time
+1	work	New hire
+1	work	Next quarter
+1	work	Not yet
+1	work	Notes attached
+1	work	Nothing urgent
+1	work	Numbers look good
+1	work	Noon meeting
+1	work	No updates
+1	work	Nice work
+1	work	Network’s down
+1	work	Night shift
+1	work	Not my call
+1	work	Need a hand?
+1	work	New project
+1	work	Nailed it
+1	work	Nine sharp
+1	shop	Nothing today, thanks
+1	shop	Need a bag
+1	shop	Not my size
+1	shop	Nice color
+1	shop	Next size up?
+1	shop	Newer model?
+1	shop	No receipt
+1	shop	Nearly sold out?
+1	shop	Navy blue?
+1	shop	Necklaces, where?
+1	shop	Notebooks on sale?
+1	shop	Need batteries
+1	shop	Nails and screws
+1	shop	Nonstick pans?
+1	shop	Nothing smaller?
+1	shop	Need a cart
+1	shop	Name brand?
+1	help	Need help?
+1	help	Need a ride?
+1	help	Not at all
+1	help	No problem
+1	help	No worries
+1	help	Never mind
+1	help	Nearly there
+1	help	Next door
+1	help	Nobody’s home
+1	help	Not quite
+1	help	Nice of you
+1	help	Now, please
+1	help	Need directions
+1	help	Nothing works
+1	help	Need a pen
+1	help	Not that one
+1	help	Nope, other way
+1	help	Name tag?
+1	help	Noise complaint
+1	home	Nap time
+1	home	Night, sweetie
+1	home	Night, everyone
+1	home	Nobody’s up yet
+1	home	Not tonight
+1	home	Need anything?
+1	home	Nice and warm
+1	home	New sheets
+1	home	Noisy neighbors
+1	home	Nine o’clock bedtime
+1	home	Not my turn
+1	home	Now, please, kids
+1	home	Knock first
+1	home	Newspaper’s here
+1	home	Night light on
+1	home	Nice and quiet
+1	doctor	Neck pain
+1	doctor	Not much
+1	doctor	Nearly a week
+1	doctor	Nose bleeds
+1	doctor	Knee pain
+1	doctor	Numb fingers
+1	doctor	Nausea, mostly
+1	doctor	No allergies
+1	doctor	Normal, I think
+1	doctor	Not really
+1	doctor	Never before
+1	doctor	Nights are worse
+1	doctor	New prescription
+1	doctor	Nothing helps
+1	out	Next stop
+1	out	Next exit
+1	out	North side
+1	out	Nice view
+1	out	Near the park
+1	out	Night out?
+1	out	Noon train
+1	out	Nashville trip
+1	out	New restaurant
+1	out	Not far
+1	out	Nice weather
+1	out	No parking
+1	out	Nine blocks
+1	out	Newport this weekend?
+1	out	Night market
+0	shop	Nectar
+0	shop	Nightlights
+0	work	Newsroom
+0	work	Navigation
+0	work	Nametag
+0	help	Nonstop
+0	help	Nightfall
+0	help	Notion
+0	help	Nonsense
+0	help	Numeral
+0	help	Nursing
+1	meet	Nadine, welcome
+1	meet	Neat, very cool
+1	meet	Next round’s mine
+1	meet	Noah, my cousin
+1	meet	Not from here
+1	meet	New neighbors?
+1	meet	Never been better
+1	meet	Nice party
+1	order	Naan bread, please
+1	order	No mayo
+1	order	Nothing fried
+1	order	Nuts on top
+1	order	No whipped cream
+1	order	Neat, thanks
+1	order	Noodles, extra spicy
+1	phone	Need to go
+1	phone	Not this week
+1	phone	No signal here
+1	phone	Next Monday works
+1	phone	Nice talking, bye
+1	phone	Name’s Neil
+1	phone	Number’s on file
+1	phone	Nope, wrong number
+1	work	Next meeting?
+1	work	Not my department
+1	work	Need sign off
+1	work	Notes from Nina
+1	work	Nothing new
+1	work	Network outage
+1	work	New deadline
+1	work	Nearly finished
+1	shop	Nice fabric
+1	shop	No thanks
+1	shop	Nothing for me
+1	shop	Need it today
+1	shop	Not on sale?
+1	shop	Nail polish?
+1	shop	Net bags?
+1	help	No idea
+1	help	Not a clue
+1	help	Need a lift?
+1	help	Nobody knows
+1	help	Not here
+1	help	Nearly fell
+1	help	Nice catch
+1	help	Now what?
+1	home	Nap later?
+1	home	New rug
+1	home	Nights are cold
+1	home	Not now, honey
+1	home	Nice dinner
+1	home	Noodles again?
+1	doctor	Not sleeping
+1	doctor	Nothing serious?
+1	doctor	Neck’s stiff
+1	doctor	Nose is stuffy
+1	doctor	Knee feels better
+1	out	Nice day out
+1	out	Nobody’s here
+1	out	Next bus?
+1	out	Northbound, please
+1	out	Not crowded
+1	out	Nature walk?
+1	out	Night game tonight
+2	order	No onions, and no cheese, please
+2	order	Nachos for the table, nice and hot
+2	order	Nothing spicy for her, she’s nine
+2	order	Noodle soup, and naan on the side
+2	order	Need a few more napkins, please
+2	order	Now I’m not sure, I need a minute
+2	order	Next time I’ll try the noodles
+2	order	Nine nuggets and a side of fries
+2	order	No nuts in this, right? Nina’s allergic
+2	order	Nonfat milk, if you have it now
+2	order	Naan or rice? Naan, please
+2	order	New on the menu? Nice, I’ll try it
+2	order	Number four, no pickles, please
+2	order	Not sure, what do you normally get?
+2	order	Nice and crispy, the fries, not soggy
+2	order	Now that I think of it, no salad
+2	order	Nothing else for now, thanks
+2	order	No dressing, I’m not a fan
+2	order	Napkins and a knife, please
+2	order	Noah wants the noodles, no sauce
+2	order	Nicole’s order is the next one, I think
+2	order	Not the chicken, the noodle bowl
+2	order	Normally I get it with no sugar
+2	order	Never had naan before, is it good?
+2	order	Nice spot, how new is this place?
+2	order	No rice, but extra noodles, please
+2	order	Nearly forgot, a coffee for Nate, too
+2	order	Nutmeg on the latte, that’s nice
+2	order	No tomatoes on mine, not a fan
+2	order	Neat, the nachos come with guac?
+2	phone	Nina, it’s Nathan, are you free?
+2	phone	No, not yet, I’ll know by noon
+2	phone	Number’s changed, I’ll send you the new one
+2	phone	Next Tuesday at nine works for me
+2	phone	Noon is better, if that’s not a problem
+2	phone	Nice to hear from you, Nora
+2	phone	Name’s Neil, I’m calling about the notice
+2	phone	Not sure I have the right number
+2	phone	New number, sorry, it’s Nadia
+2	phone	No signal here, I’ll call you at noon
+2	phone	Need your number, mine got deleted
+2	phone	Next week is no good for me
+2	phone	Now I know why nobody answers there
+2	phone	Nice talking, I’ll let you know tonight
+2	phone	Never mind, I found the number online
+2	phone	Noah, can you hear me now?
+2	phone	No answer at the office, any other number?
+2	meet	Nice to meet you, I’m Nina
+2	meet	Nice meeting you, Noah, see you soon
+2	meet	New here? I’m Nadia, from next door
+2	meet	Nathan, right? We met in November
+2	meet	Never met him, but I know his name
+2	meet	Nobody I know is here yet
+2	meet	Nice shoes, are they new?
+2	meet	Name’s Nora, nice to know you
+2	meet	Now I remember, you know Nick
+2	meet	Nephew of Neil, nice to meet you
+2	meet	Next weekend, then, if you’re not busy
+2	meet	Neighbor from upstairs, I’m Nam
+2	meet	Not bad, nothing new with me
+2	meet	Nikhil, this is my neighbor, Naomi
+2	meet	Noah and I go way back, nursery school
+2	meet	Now I know who Nina was talking about
+2	meet	Natasha is new to the neighborhood
+2	meet	Not from here originally, I’m from Nashville
+2	meet	New job, new city, it’s a lot
+2	meet	Nice to put a name to the face
+2	meet	Nolan, I think you know Nadine
+2	meet	Neat, you know Nico from work, too?
+2	work	Need the numbers by noon, if possible
+2	work	Next steps are in the notes
+2	work	Not yet, I’ll know by tonight
+2	work	New hire starts next Monday, Nina
+2	work	Nothing urgent, but I need a minute
+2	work	Noted, I’ll send the new draft
+2	work	Network’s down, nobody can log in
+2	work	Nearly done with the notes, nine minutes
+2	work	Numbers look good, nice work, Noah
+2	work	Need more time on the new project
+2	work	Noon meeting moved to next week
+2	work	Not my call, ask Nathan
+2	work	Nobody’s owned this, need a name
+2	work	New deadline is the ninth, not the fourth
+2	work	Next quarter, not now, we need budget
+2	work	Nice job on the newsletter, Nadia
+2	work	Need approval before we send anything new
+2	work	No updates since Monday, nothing new
+2	work	Normally Nick handles this, not me
+2	work	Notes attached, nothing major to note
+2	work	Now that the numbers are in, next steps?
+2	work	Night shift needs more nurses next week
+2	work	Need a hand with the new system?
+2	work	Not sure the numbers add up here
+2	work	Nonprofit client wants a new proposal
+2	work	Nora needs the notes before noon
+2	work	Negotiations went well, nearly done
+2	work	No one has the key, need a spare
+2	shop	Nothing today, thanks, I’m browsing now
+2	shop	Need a bag, nothing fancy
+2	shop	Not my size, need the next one up
+2	shop	Nice color, is it new this season?
+2	shop	Newer model? Not this one, the next
+2	shop	No receipt, but I need to return this
+2	shop	Nearly sold out? Nice, I’ll take two
+2	shop	Navy blue, not black, if you have it
+2	shop	Necklaces near the front, I think
+2	shop	Notebooks on sale now? Nice
+2	shop	Need batteries, nine volt, please
+2	shop	Nails and screws in aisle nine?
+2	shop	Nonstick pans, not too pricey?
+2	shop	Name brand or not, I need a knife
+2	shop	Nice fabric, is it washable now?
+2	shop	New shoes for my nephew, size nine
+2	shop	No thanks, I don’t need a bag
+2	shop	Nail polish in a nice nude color
+2	shop	Net bags near the produce, right?
+2	shop	Need it today, not next week
+2	shop	Nothing for me, I’m with Nina
+2	help	Need help with that? I’ve got it now
+2	help	Need a ride? I’m not going far
+2	help	Not at all, no trouble
+2	help	No problem, I know the way
+2	help	Never mind, I found it now
+2	help	Nearly there, one more block north
+2	help	Next door, the one with the new roof
+2	help	Nobody’s home, I knocked twice
+2	help	Not quite, a little to the left now
+2	help	Need directions to the nearest station
+2	help	Nothing works, the screen’s not on
+2	help	Need a pen, mine’s not working
+2	help	Not that one, the next one over
+2	help	Nope, other way, north from here
+2	help	Name tag says Nora, ask her
+2	help	Noise is coming from next door
+2	help	No idea where the nearest bank is
+2	help	Not a clue, I’m new here too
+2	help	Need a minute? I can wait now
+2	help	Nobody knows where the key went
+2	help	Nearly fell, the floor is wet near here
+2	help	Nice catch, I nearly dropped it
+2	help	Need a lift to the next town?
+2	help	Knock on the next door, they know
+2	help	Know where the nearest pharmacy is?
+2	doctor	Neck pain, nearly every night
+2	doctor	Not much, but my knee is sore
+2	doctor	Nearly a week, nothing has helped
+2	doctor	Nose bleeds, mostly at night
+2	doctor	Knee pain when I kneel down
+2	doctor	Numb fingers in the morning, now and then
+2	doctor	Nausea, mostly after I eat at night
+2	doctor	No allergies that I know of
+2	doctor	Normal, I think, but not sure
+2	doctor	Never had this before, now it’s every day
+2	doctor	New prescription, not working yet
+2	doctor	Nothing helps, not even ice
+2	doctor	Not sleeping much, nine hours would be nice
+2	doctor	Neck’s stiff, I can’t turn my head now
+2	doctor	Nose is stuffy, nonstop, for weeks
+2	doctor	Knee feels better, but not normal yet
+2	doctor	Need a note for work, if that’s possible
+2	doctor	Next appointment, is noon on Monday okay?
+2	doctor	Nurse said I need a new form
+2	doctor	No fever, but my neck hurts
+2	home	Nap time, nobody make noise
+2	home	Night, everyone, no more TV now
+2	home	Nobody’s up yet, it’s not even nine
+2	home	Not tonight, I need to sleep
+2	home	New sheets on the bed, nice
+2	home	Noisy neighbors again, nine at night
+2	home	Nothing in the fridge, need groceries
+2	home	Nine o’clock bedtime, no arguments
+2	home	Not my turn, it’s Noah’s night
+2	home	Now, please, kids, not in a minute
+2	home	Knock first, I need some privacy
+2	home	Newspaper’s here, any news?
+2	home	Night light on, no monsters, I promise
+2	home	Nice and quiet, now that they’re asleep
+2	home	Nap later? Not now, I’m busy
+2	home	New rug looks nice in here
+2	home	Nights are cold, need another blanket
+2	home	Not now, honey, I’m on a call
+2	home	Nice dinner, thanks, I needed that
+2	home	Noodles again? Nina made them last night
+2	home	Nobody touched the cake, I know it
+2	out	Next stop is ours, get ready now
+2	out	Next exit, then north for a mile
+2	out	North side of the park, near the fountain
+2	out	Nice view from up here at night
+2	out	Near the park, the new place
+2	out	Night out? Nice, I need one
+2	out	Noon train, not the nine o’clock
+2	out	Nashville trip next month, I can’t wait
+2	out	New restaurant near the station, let’s go
+2	out	Not far, nine blocks north
+2	out	Nice weather, nobody’s inside today
+2	out	No parking near here, nothing at all
+2	out	Newport this weekend? Nice
+2	out	Night market is open now
+2	out	Nice day out, need sunscreen
+2	out	Next bus is in nine minutes
+2	out	Northbound, please, to Newark
+2	out	Not crowded tonight, nice
+2	out	Nature walk near the lake?
+2	out	Night game tonight, need tickets
+2	out	Never been to Naples, is it nice?
+2	out	Nina knows a nice spot near the river
+2	out	Now the line’s not too long
+2	out	Nearly noon, are you hungry yet?
+2	order	Nobody told us about the new special
+2	order	Need this to go, I’m late now
+2	order	Nothing on the side, not hungry enough
+2	order	Next one’s on me, no arguing
+2	order	Nachos and noodles, an odd combo, I know
+2	order	Not the large, the normal size, please
+2	order	Now, could we get the check? No dessert
+2	order	New to this place, what’s nice here?
+2	order	Noodles were nice, any chance of a box?
+2	order	Nearly done, no need to clear yet
+2	phone	Nobody answered, so I’m calling now again
+2	phone	Nothing urgent, call me when you know more
+2	phone	Nine o’clock tomorrow, if that’s not too early
+2	phone	Need the address, can you text it now?
+2	phone	Nice of you to call, I needed that
+2	phone	Neil’s not in, can I take a note?
+2	phone	Not the right department? Who do I need?
+2	phone	Now I’m on hold again, no surprise
+2	meet	Not much, how about you? Anything new?
+2	meet	Nice jacket, is it new?
+2	meet	Never seen so many people here at night
+2	meet	Nana, this is my friend Nell
+2	meet	Not sure we’ve met, I’m Neil
+2	meet	Night, everyone, it was so nice meeting you
+2	work	Nine sharp tomorrow, not a minute late
+2	work	New laptop’s here, but nothing’s installed
+2	work	Nothing on my calendar until next week
+2	work	No news from the client, nothing at all
+2	work	Not sure the new process is working
+2	work	Nick needs the slides by tonight
+2	work	Now’s not a good time, need ten minutes
+2	work	Network team says it’s nearly back up
+2	work	No meetings on Friday, nice, I need that
+2	work	Notes from the call, nothing too surprising
+2	work	Need someone to cover the night shift
+2	work	Not ready yet, I need until noon
+2	shop	Need a cart, my hands are full now
+2	shop	Nice, they have the new ones now
+2	shop	Need this in a nine, not a ten
+2	shop	Never shopped here before, nice place
+2	shop	Nightstands are in the next aisle, I think
+2	help	Nice of you to stop, I needed help
+2	help	Not sure how this works, need a hand?
+2	help	Nobody here knows the password, do you?
+2	help	Know a good mechanic near here?
+2	help	Knock if you need anything, I’m next door
+2	help	Next time, call me, no need to wait
+2	help	Not a problem, I’m not in a hurry
+2	doctor	Nothing serious, I hope, I need to know
+2	doctor	Not sure if it’s normal, my knee clicks
+2	doctor	Nausea comes and goes, mostly at night
+2	doctor	Need a refill, I’m nearly out now
+2	doctor	New symptoms since Monday, nothing major
+2	doctor	Nurse took my temperature, normal, she said
+2	doctor	Noticed a rash on my neck last night
+2	doctor	Not much pain now, nearly gone
+2	home	Nice and warm in here now, finally
+2	home	Need anything from the store? I’m out now
+2	home	No phones at the table, not tonight
+2	home	Nobody ate the last cookie? Not likely
+2	home	Night, kids, no more screens now
+2	home	Nice job on the dishes, Noah
+2	home	Noah’s napping, so not too loud
+2	home	Nothing on TV tonight, need a new show
+2	home	Next weekend we need to clean the garage
+2	out	Never been this far north, it’s nice
+2	out	Not many people here, nice and quiet
+2	out	Need to grab cash, any machine near here?
+2	out	Nobody parks here at night, it’s nice
+2	out	Now the rain’s stopped, nice
+2	out	Nearly missed our stop, nice save
+2	out	Not sure which way, north or south?
+2	out	Nights out are rare now, I need this
+3	order	Not too spicy, please, my niece is nine and she’s never had curry
+3	order	Nachos for the table, and a noodle bowl for me, no cilantro, please
+3	order	Need a few more napkins, and maybe a knife, the noodles are pretty long
+3	order	Now that I know the naan is homemade, I need another order of it
+3	order	No onions, no cheese, and no tomato, I know, I’m not easy
+3	order	Nothing for me yet, I’m waiting on Nina, she’ll be here in nine minutes
+3	order	Next time I’m here, I’m trying the noodles, they look so nice
+3	order	Nine nuggets for the kids, and nothing too greasy for me, if possible
+3	order	New on the menu? Nice, I need something new, I always get the same thing
+3	order	Number four, no pickles, and could I get the fries nice and crispy?
+3	order	Normally I get the noodle soup, but now I’m thinking about the nachos
+3	order	Not the chicken, sorry, the noodle bowl, and no peanuts, my nephew’s allergic
+3	order	Nearly forgot, a coffee for Nate, too, nothing in it, he takes it black
+3	order	No dressing on the salad, and no croutons either, I’m not a fan
+3	order	Nicole’s order is next, I think, the noodle soup and the naan
+3	order	Never had naan before, is it nice with the curry or on its own?
+3	phone	Nina, it’s Nathan, are you free now, or should I call back near noon?
+3	phone	No, not yet, I’ll know by noon, and I’ll call you the minute I hear
+3	phone	Need to change my appointment to next week, if that’s not a problem for you
+3	phone	Number’s changed, I’ll text you the new one now so you have it
+3	phone	Next Tuesday at nine works for me, and if not, Wednesday at noon is fine
+3	phone	Never got your message, my phone’s been acting up, now I need a new one
+3	phone	Name’s Neil, I’m calling about the notice on my door last night
+3	phone	Not sure I have the right number, is this the office for Doctor Nguyen?
+3	phone	No signal here, so I’ll call you at noon when I’m near the station
+3	phone	Nice talking to you, Nora, I’ll let you know tonight about the new plan
+3	phone	No answer at the office, is there another number I need to try?
+3	meet	Nathan, right? I think we met in November, at Nora’s birthday dinner
+3	meet	Never met him, but I know his name, Noah talks about him nonstop
+3	meet	Nobody I know is here yet, so it’s nice to see a friendly face
+3	meet	Now I remember, you know Nick, you two worked together near Newark
+3	meet	Neighbor from upstairs, I’m Nam, nice to finally meet you in person
+3	meet	Not bad, nothing new with me, but I hear you have a new job
+3	meet	Natasha is new to the neighborhood, so I told her she needs to meet you
+3	meet	Not from here originally, I grew up near Norfolk, but I’ve been here nine years
+3	meet	New job, new city, it’s a lot, but everyone’s been really nice so far
+3	meet	Nice to put a name to the face, I’ve seen your notes in every meeting
+3	meet	Nolan, I think you know Nadine, she’s the one who planned tonight
+3	meet	Neat, you know Nico from work, too? It’s a small world, isn’t it?
+3	work	Need the numbers by noon, if possible, the client wants them before the meeting
+3	work	Next steps are in the notes, and I need everyone to sign off by Monday
+3	work	Not yet, I’ll know by tonight, the client said they need a little more time
+3	work	New hire starts next Monday, and Nina is going to show her around
+3	work	Nothing urgent, but I need a minute with you before the noon call
+3	work	Network’s down again, nobody can log in, and IT says it’s not an easy one
+3	work	Numbers look good, nice work, Noah, the new plan is really paying off
+3	work	Need more time on the new project, I don’t think we can make the ninth
+3	work	Noon meeting moved to next week, so now we have some time to prepare
+3	work	Nobody’s owned this yet, so I need a name by tonight, any volunteers?
+3	work	New deadline is the ninth, not the fourth, so we have nearly a week more
+3	work	Nice job on the newsletter, Nadia, I’ve never seen so many people open it
+3	work	Normally Nick handles the numbers, but he’s out, so I need you on this
+3	work	Now that the numbers are in, let’s talk next steps, no long meetings, please
+3	work	Night shift needs two more nurses next week, can anyone cover a few nights?
+3	work	Not sure the numbers add up here, can you take another look before noon?
+3	work	Nora needs the notes before noon, so if you have anything new, send it now
+3	shop	Nothing today, thanks, I’m browsing now, but I might need help in a minute
+3	shop	Navy blue, not black, if you have it, my niece is very particular
+3	shop	Need batteries for the remote, the nine volt kind, not the small round ones
+3	shop	Nails and screws are in aisle nine, near the tools, I think
+3	shop	Nonstick pans, nothing too fancy, I need one for a new apartment
+3	shop	Need a bag, nothing fancy, a normal one is fine, and no receipt, thanks
+3	shop	New shoes for my nephew, size nine, and nothing with laces, he’s not there yet
+3	shop	Not on sale? The sign near the front says it’s nearly half off
+3	shop	Need it today, not next week, do you have any in the back now?
+3	help	Need a ride? I’m heading north, and it’s not far out of my way
+3	help	Nearly there, one more block north, then it’s the next door on the left
+3	help	Nobody’s home, I knocked twice, and nothing, do you know when they’ll be back?
+3	help	Need directions to the nearest station, my phone is nearly out of battery
+3	help	Nothing works, the screen’s not on, and I need to print this by noon
+3	help	Not that one, the next one over, the one with the new sign on it
+3	help	Nope, wrong way, north is back that way, near the big building
+3	help	No idea where the nearest bank is, but the man at the newsstand might know
+3	help	Not a clue, I’m new here too, but let’s ask someone at the next corner
+3	help	Nobody knows where the key went, so now we need to call the landlord
+3	help	Know where the nearest pharmacy is? I need something for my niece
+3	doctor	Neck pain, nearly every night, and now it’s starting during the day too
+3	doctor	Nearly a week now, and nothing has helped, not ice, not rest, nothing
+3	doctor	Nose bleeds, mostly at night, maybe twice a week, is that normal?
+3	doctor	Nausea, mostly after I eat at night, and it’s not getting any better
+3	doctor	No allergies that I know of, but I’ve never been tested, so I’m not sure
+3	doctor	Never had this before, and now it’s nearly every day, what do you think?
+3	doctor	New prescription, but it’s not working yet, is that normal for the first week?
+3	doctor	Knee feels better, but not normal yet, I still can’t run on it at all
+3	home	Nap time, nobody make noise, I need him to sleep for an hour at least
+3	home	Night, everyone, no more TV now, we have an early morning tomorrow
+3	home	Nobody’s up yet, it’s not even nine, so I’ll make breakfast now
+3	home	Noisy neighbors again, nine at night on a Tuesday, I need earplugs
+3	home	Nothing in the fridge, so we need groceries, or we’re ordering noodles again
+3	home	Not my turn, it’s Noah’s night to do the dishes, I did them last night
+3	home	Now, please, kids, not in a minute, I need you at the table now
+3	home	Night light on, no monsters, I promise, now close your eyes and sleep
+3	home	Nice and quiet now that they’re asleep, need anything before I sit down?
+3	home	New rug looks nice in here, now we need new curtains to match
+3	out	Next exit, then north for a mile, and it’s near the big gas station
+3	out	North side of the park, near the fountain, I’ll be there by noon
+3	out	Nice view from up here at night, you can see nearly the whole city
+3	out	Night out? Nice, I need one, I haven’t been out in nearly a month
+3	out	Noon train, not the nine o’clock, I need the extra sleep this time
+3	out	Nashville trip next month, I can’t wait, I’ve never been, have you?
+3	out	New restaurant near the station, it’s supposed to be nice, let’s go next week
+3	out	Not far, only nine blocks north, we can walk if it’s not too cold
+3	out	No parking near here, nothing at all, so we need to find a garage
+3	out	Night market is open now, and it’s only open on nights in November
+3	out	Never been to Naples, is it nice? We’re thinking about it next summer
+4	order	Not too spicy, please, my niece is nine and she’s never had curry before. Now, for me, I’d like the noodle bowl, no cilantro. And could we get some naan for the table? Thanks, that’s everything.
+4	order	Nine of us tonight, so we need a big table, near a window if you have one. Nobody’s in a rush. Normally we order a lot of nachos, so maybe bring a few menus and some napkins now.
+4	order	Next time I’m here I’m trying the noodles, I promise. Tonight I need something light, so maybe the soup. No bread, thanks. Not hungry enough for a full meal, if that’s not a problem.
+4	order	Neither of us eats meat, so is there anything on the menu with no meat? Nothing fried, ideally. Now that I look again, the noodle salad looks nice. Need any changes for that to be vegetarian?
+4	phone	Nina, it’s Nathan. Are you free now, or should I call back near noon? No big news, but I need to know if you’re still coming next Tuesday. Nobody else has been able to confirm yet.
+4	phone	Need to change my appointment to next week, if that’s not a problem. Normally I’d come in on Monday, but now I have a meeting at nine. Any time near noon would be nice. My name is Nadia Nguyen.
+4	phone	Not sure I have the right number. I’m calling for Neil about the notice on my door last night. Nobody signed it, so I need to know who left it. Now I’m worried I missed something important.
+4	phone	No signal here, so I’m going to call you back at noon. Need anything before then? Text me now and I’ll get it. Nearly at the station, so I’ll be near a better spot in ten minutes.
+4	meet	Nice to meet you, I’m Nina. I live next door, in the house with the new fence. Now I know who has the nice garden. Never seen so many tomatoes on one plant. Need any help picking them?
+4	meet	Nathan, right? I think we met in November at Nora’s birthday. Nice to see you again. Now I remember, you were telling me about your new job near Newark. Not easy, the commute, is it?
+4	meet	Not from here originally, I grew up near Norfolk. Nine years now, though, so it feels like home. Nice neighborhood, nobody bothers you, and the night market in November is amazing. Never miss it.
+4	meet	Neighbor from upstairs, I’m Nam. Nice to finally meet you. Not sure if you know, but your packages keep coming to my door. No big deal. Next time I’ll knock and bring them right down.
+4	work	Need the numbers by noon, if possible. Now the client wants them before the meeting, not after. Nothing major has changed, but I need to know the totals are right. Next time I’ll give you more notice.
+4	work	New hire starts next Monday. Nina is going to show her around, but I need someone to set up her laptop now. Nobody has done it yet. Not a big job, but it needs to happen by Friday at noon.
+4	work	Network is down again, and nobody can log in. Not sure when it’ll be back. Now would be a nice time to catch up on notes. Need anything printed? The printer still works, nearly.
+4	work	Nice job on the newsletter, Nadia. Never seen so many people open one. Now we need to keep it up. Next issue is due on the ninth. Need anything from me? Notes, numbers, anything at all?
+4	shop	No receipt, but I need to return this. It was a gift, and it’s not my size. Now, I know that’s not ideal. Nothing’s been worn, and the tags are still on. Need my number or my name?
+4	shop	Need batteries for the remote, the nine volt kind. Not the small round ones. Now that I think of it, I need a new night light too. Nothing fancy, normal is fine. Know where those might be?
+4	shop	Nice color, is it new this season? Never seen it here before. Need it in a nine, if you have it. Not in a rush, so if you need to check the back now, I can wait.
+4	help	Need a ride? I’m heading north now, and it’s not far out of my way. No trouble at all. Next time it rains like this, call me. Nobody should be walking in this, not at night.
+4	help	Nobody’s home next door, I knocked twice and got nothing. Now their dog won’t stop barking. Need to let someone know. Know if they left a number with the building, or the name of a friend?
+4	help	Not sure how this machine works. Need a ticket for the noon train, and nothing I press does anything. Now I’m nearly late. Know if there’s a person I can ask? Nice of you to stop.
+4	doctor	Neck pain, nearly every night, for about a month now. Nothing seems to help, not even the new pillow. Normally it eases by noon. Need to know if it’s something I should worry about, or if it’s normal.
+4	doctor	Nausea, mostly after I eat at night. Never had it before November. Now it’s nearly every day. No fever, nothing else. Not sure if it’s the new medicine, so I need your take on it.
+4	home	Night, everyone. No more TV now, we have an early morning. Need anything before bed? Noah, your lunch is in the fridge. Nina, your shoes are by the door. Now, please, not in a minute.
+4	home	Nothing in the fridge, so we need groceries. Not tonight, though, I need a night off. Now, noodles or pizza? No, we had noodles last night. Nice try. Next week I’ll cook, I promise.
+4	home	Nap time, so nobody make noise for an hour. Need anything, text me, don’t knock. Now that he’s down, I need a minute to myself. Nice and quiet for once. Never thought I’d say that.
+4	out	Next stop is ours, so get ready now. Need your bag? It’s near your feet. Not far from the station, maybe nine blocks north. Nice night for a walk, so no need for a cab.
+4	out	New restaurant near the station, it’s supposed to be nice. Need a reservation, though, they’re nearly always full. Not this week, maybe next. Now I’m hungry, though. Know any place near here?
+2	order	Nice and spicy, the noodles, not mild
+2	order	No more coffee for me, I’m nearly shaking
+2	order	Napkins are out, need a new stack
+2	order	Now I need to try the nougat cake
+2	order	Neapolitan, a small, and no cone
+2	order	Nothing to drink, water’s fine, no ice
+2	phone	Next available? Not until November? No way
+2	phone	Nope, never got a confirmation number
+2	phone	Need you to read me the number again
+2	phone	Not getting much signal, need to move
+2	meet	Nikki, nice hat, is that new?
+2	meet	Nadine knows everybody here, I know nobody
+2	meet	Not the Nick from work, the other Nick
+2	work	Not in the office today, need anything?
+2	work	New policy starts next month, no exceptions
+2	work	Notes are in the shared drive, now
+2	work	Nobody has signed off on the new budget
+2	shop	Need a new phone case, nothing too bulky
+2	shop	Not this brand, the one next to it
+2	shop	Nightgowns near the back, is that right?
+2	shop	Nice, the new ones finally came in
+2	help	Need to borrow a charger, nothing fancy
+2	help	Not sure where the nurse’s station is
+2	doctor	Night sweats, nearly every night now
+2	doctor	Nurse needs my insurance number, I think
+2	doctor	Not eating much lately, no appetite
+2	home	Nobody’s taking out the trash? Not again
+2	home	Nice, the new couch came early
+2	out	Never seen the park this busy, nice
+2	out	Nobody’s at the ticket booth now
+2	out	Nearest gas station is not far, north
+3	order	Neither of us eats meat, so anything with no meat, and nothing fried?
+3	order	Now that I’ve seen the menu, I need a minute, no, maybe two
+3	order	Nice, the noodle special is back, I need that, no question
+3	order	Nobody at our table ordered the nachos, I think they’re for the next table
+3	order	Not the small, the normal size, and no sugar in it, I’m cutting back now
+3	order	Naan for the table, now, and the noodles when they’re ready, no hurry
+3	order	Nothing on my burger, not even ketchup, and no fries, a salad instead
+3	order	New here, so what do people normally order? I need a recommendation
+3	phone	Nothing urgent, but I need a minute when you’re free tonight, no big deal
+3	phone	Nobody at the front desk is answering, so now I’m calling this number
+3	phone	Noah, can you hear me now? I’m in the car, and the signal’s not great
+3	phone	Not a good time now, I’m in a meeting, can I call back near nine?
+3	phone	Nadia, it’s Neil, I need the address for tonight, can you text it now?
+3	phone	No, the appointment was for noon, not nine, I think there’s a mix up
+3	phone	Not sure if this is the right line, I need someone in billing, not sales
+3	meet	Nice to meet you, I’m Nina, I live next door, in the new house
+3	meet	Nikhil, this is Naomi, my neighbor, she moved here from Nashville in November
+3	meet	Never thought I’d know anyone here, so it’s so nice to see you, Nate
+3	meet	Not sure we’ve met, I’m Nell, I know Nadine from her old job
+3	meet	Nadia, have you met Nick? He’s new, he started on the night shift
+3	meet	Now that I think of it, we met at the night market last November
+3	meet	Nice running into you, I need to grab Nina, but let’s talk later, okay?
+3	work	Not my area, but I know who handles it, Nina, she’s on the next floor
+3	work	Need someone to take notes at the noon meeting, I’m not going to be there
+3	work	Nothing new from the client, but I’ll know more after their meeting at nine
+3	work	Now that the launch is done, we need a plan for next quarter, any notes?
+3	work	Never sent the invoice, I know, I’ll send it now, no excuses
+3	work	New laptop’s here, but nobody set it up, can you help me before noon?
+3	work	No meetings Friday, nice, now I can actually get through my notes
+3	work	Need a decision by tonight, not next week, the vendor needs to know now
+3	work	Nick’s out next week, so we need a backup for his clients, any volunteers?
+3	work	Not sure about the new process, it’s nearly twice as slow, any thoughts?
+3	shop	Not my size, I need the next one up, do you have one now?
+3	shop	No receipt, but I need to return this, it was a gift, not my size
+3	shop	Nail polish in a nice nude, not too pink, you know what I mean?
+3	shop	Need a new night light for my niece, nothing too bright, she needs it dim
+3	shop	Nothing in my size, so can you order one? I need it by next Monday
+3	shop	Not sure this needs batteries, do you know? There’s nothing on the box
+3	shop	Need a nice notebook for my nephew, nothing with a cartoon on it
+3	shop	Now that it’s on sale, I need two, one for me and one for Nora
+3	help	Need help with that? I can take one end, no trouble, now lift
+3	help	Never mind, I found it now, it was in my bag, I knew it
+3	help	Not sure where the nearest exit is, need to get out, my kid needs air
+3	help	Need someone to watch my bag for a minute? I’m not going far, no
+3	help	Knock on the next door, the neighbor there knows the landlord’s number
+3	help	Now I know why nobody parks here, the meter’s not working at all
+3	help	Not a problem, I know the way, I’ll walk you there now, it’s near
+3	help	Need a phone? Mine’s not much, but you can use it now
+3	doctor	Not much, but my knee is sore when I kneel, it never used to be
+3	doctor	Numb fingers in the morning, now and then, never at night, not sure why
+3	doctor	Nothing helps, not even ice, the pain’s worse at night when I lie down
+3	doctor	Need a note for work, my manager needs it Monday, if that’s not a problem
+3	doctor	Nurse said my numbers were normal, but I need to know about the rash
+3	doctor	Never had a reaction like this, now my neck is itchy and red
+3	doctor	Nose has been stuffy for nearly a month, nothing over the counter works
+3	doctor	Now that the swelling’s down, I need to know when I can run again
+3	home	Not tonight, I need sleep, I’ve been up since six, and I’m not doing it
+3	home	Nine o’clock bedtime, no arguments, school is not optional tomorrow
+3	home	Nobody’s eaten since noon, so I need dinner on the table now
+3	home	Need a new lamp for the nightstand, the old one’s not working
+3	home	Noah, not now, I need you to clean your room before your friends come
+3	home	Nice that the new neighbors brought cookies, we need to bring something back
+3	home	Never thought the baby would nap this long, nice, now I can shower
+3	home	Next weekend we need to clean the garage, no excuses this time
+3	out	Next stop is ours, so get ready now, and grab the bag near your feet
+3	out	Nobody’s at the ticket booth, so I need to buy online now
+3	out	Never seen the park this busy, there’s not a single bench, nice day though
+3	out	Nearest gas station is not far, north on this road, maybe nine minutes
+3	out	Not sure which way, north or south, I need to check the map now
+3	out	New bakery near the corner, I need to try it, the line’s never short
+3	out	Need cash for the night market, they don’t take cards, is there a machine near?
+3	out	Now that the rain has stopped, it’s a nice night for a walk, no?
+4	order	Not hungry enough for a full meal, so I need something small. Nachos, maybe? No, not with cheese. Now I’m stuck. Need a minute. Nothing too heavy, please, I’m eating again at nine.
+4	order	Nice, the noodle special is back. I need that, with no peanuts, my nephew’s allergic. Now, for him, the nuggets, nine of them. And napkins, lots of napkins, he’s not a neat eater.
+4	order	Nobody at our table ordered nachos, so I think they’re for the next table. No harm done. Now, could we get our noodles? We’ve been here nearly an hour. Not complaining, but I need to leave soon.
+4	phone	Noah, can you hear me now? I’m in the car, and the signal is not great. Need to know if you’re still coming tonight. Nina says dinner’s at nine. No need to bring anything, maybe some napkins.
+4	phone	Number you gave me isn’t working. Need another one? Not sure if I wrote it down wrong. Now I’m calling the main line instead. Nobody picks up there either. Know a better way to reach you?
+4	phone	Not a good time now, I’m in a meeting. Need maybe ten minutes. Nothing’s wrong, is it? Next time text me first, so I know. Now let me step out, and I’ll call you near noon.
+4	meet	Nikhil, this is Naomi, my neighbor. She moved here from Nashville in November. Naomi, Nikhil is the one I told you about, the nurse who runs. Need a running partner? Now you have one.
+4	meet	Nice running into you. Never thought I’d see you here. Now I need to grab Nina, she’s waiting near the door. Not ignoring you, I promise. Next week, coffee? I need to hear about the new job.
+4	work	Not my area, but I know who handles it. Nina, on the next floor. Need her number? Now that I think of it, she’s out until noon. Not a problem, though. Next best is Nick, he knows nearly everything.
+4	work	Need someone to take notes at the noon meeting. Not going to be there myself, I have a dentist appointment. Nothing big, only the main points. Next steps are the most important part. Know anyone?
+4	work	Now that the launch is done, we need a plan for next quarter. Nothing fancy, a page of notes is fine. Need it by next Friday. Not a huge rush, but the numbers need to be in by then.
+4	shop	Need a new night light for my niece. Nothing too bright, she needs it dim. Not the one with the noise, either. Now that I see them, the moon one is nice. Know if it needs batteries?
+4	shop	Nothing in my size, so can you order one? I need it by next Monday. Not sure if that’s possible. Now, if not, I’ll take the navy one in the next size up. Need my number for the order?
+4	help	Nobody’s at the desk, and I need a new key. Not sure who to ask. Now I’m locked out, and it’s nearly nine. Know if the night manager is around? Need to get in before my phone runs out.
+4	help	Need help with that? I can take one end. No trouble at all. Now lift on three. Nice, nearly there. Not much farther, the door is next on the left. Need me to hold it open, too?
+4	doctor	Not sleeping, nearly every night I’m up at two. Need to be at work by nine. Now I’m tired all day, and nothing seems to help. Not coffee, not naps. Need to know if there’s something else.
+4	doctor	Nose has been stuffy for nearly a month. Nothing over the counter works. Not sure if it’s allergies or something new. Need something that won’t make me drowsy, I drive at night for work.
+4	home	Not tonight, I need sleep. Been up since six. Now, Noah, your homework is on the table. Need help? Ask your sister, she knows the math. No TV until it’s done. Night, I’m heading up.
+4	home	Next weekend we need to clean the garage, no excuses. Nobody’s been in there since November. Now it’s nearly full. Need some boxes, and maybe a new shelf. Not fun, but it needs doing.
+4	out	Never seen the park this busy. Not a single bench open, and nobody’s leaving. Need to find shade. Now I wish we came earlier. Next time, nine in the morning, not noon. Nice day, though.
+4	out	Need cash for the night market, they don’t take cards. Know if there’s a machine near here? Not far, I hope. Now I’m starving. Nina says the noodle stand is the best one, near the north gate.

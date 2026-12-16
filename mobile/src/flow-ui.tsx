@@ -1,0 +1,139 @@
+// The pieces the flow screens are built from: big words that drift in, round
+// glass buttons, and the one large button at the bottom.
+import { GlassView, isLiquidGlassAvailable } from "expo-glass-effect";
+import * as Haptics from "expo-haptics";
+import type { ReactNode } from "react";
+import { Platform, Pressable, Text, View, type StyleProp, type TextStyle, type ViewStyle } from "react-native";
+import Animated, { Easing, FadeIn, FadeInRight, FadeOut, FadeOutLeft, ReduceMotion } from "react-native-reanimated";
+import { face, useFlow, useFrame } from "@/flow";
+import { strongFace } from "@/theme";
+import { Icon, type IconName } from "@/ui";
+
+const IOS = Platform.OS === "ios";
+const GLASS = IOS && isLiquidGlassAvailable();
+const DRIFT = Easing.bezier(0.22, 0.8, 0.3, 1);
+
+// Short lines are big and long ones still fit above the voice line.
+export const lineSize = (text: string) => (text.length <= 30 ? 60 : text.length <= 46 ? 50 : text.length <= 72 ? 40 : text.length <= 130 ? 31 : 25);
+
+// A heading that arrives a word at a time, carried in from the right. VoiceOver
+// reads it as one.
+export function Big({ children, color, size = 60, top, calm, wait = 180, style }: { children: string; color: string; size?: number; top: number; calm: boolean; wait?: number; style?: StyleProp<ViewStyle> }) {
+  const f = useFrame();
+  const px = size * Math.min(1, f.tall + 0.06) * Math.min(1.1, f.k);
+  const type: TextStyle = { fontFamily: face.big, fontSize: px, lineHeight: px * (size > 40 ? 1.05 : 1.22), letterSpacing: size > 40 ? -0.026 * px : -0.3, color };
+  return (
+    <Animated.View
+      key={children}
+      accessible
+      accessibilityRole="header"
+      accessibilityLabel={children.replace(/\n/g, " ")}
+      exiting={calm ? undefined : FadeOutLeft.duration(170)}
+      pointerEvents="none"
+      style={[{ position: "absolute", left: f.x(24), width: f.x(342), top: f.y(top) }, style]}
+    >
+      {children.split("\n").map((row, r, rows) => {
+        const before = rows.slice(0, r).join(" ").split(" ").filter(Boolean).length;
+        return (
+          <View key={r} style={{ flexDirection: "row", flexWrap: "wrap" }}>
+            {row.split(" ").map((word, i, all) => (
+              <Animated.Text
+                key={i}
+                allowFontScaling={false}
+                entering={calm ? undefined : FadeInRight.duration(620).delay(wait + Math.min(before + i, 14) * 60).easing(DRIFT).reduceMotion(ReduceMotion.Never)}
+                style={type}
+              >
+                {word + (i < all.length - 1 ? " " : "")}
+              </Animated.Text>
+            ))}
+          </View>
+        );
+      })}
+    </Animated.View>
+  );
+}
+
+// Everything else on a screen fades in just behind the words.
+export function Soft({ children, wait = 160, style }: { children: ReactNode; wait?: number; style?: StyleProp<ViewStyle> }) {
+  return (
+    <Animated.View entering={FadeIn.duration(420).delay(wait)} exiting={FadeOut.duration(170)} pointerEvents="box-none" style={style}>
+      {children}
+    </Animated.View>
+  );
+}
+
+export function Say({ children, color, top, size = 17, strong, width = 342, left = 24, align }: { children: ReactNode; color: string; top: number; size?: number; strong?: boolean; width?: number; left?: number; align?: "center" }) {
+  const f = useFrame();
+  return (
+    <Text
+      maxFontSizeMultiplier={1.3}
+      style={[strong ? strongFace : { fontFamily: IOS ? "System" : "SourceSans3_400Regular" }, { position: "absolute", left: f.x(left), width: f.x(width), top: f.y(top), fontSize: size, lineHeight: size * 1.3, color, textAlign: align }]}
+    >
+      {children}
+    </Text>
+  );
+}
+
+export function Orb({ label, icon, onPress, left, top, on, size = 44 }: { label: string; icon: IconName; onPress: () => void; left: number; top: number; on?: boolean; size?: number }) {
+  const c = useFlow();
+  const f = useFrame();
+  const ink = on ? c.on : c.ink;
+  const shape: ViewStyle = { width: size, height: size, borderRadius: size / 2, alignItems: "center", justifyContent: "center" };
+  return (
+    <Pressable accessibilityRole="button" accessibilityLabel={label} onPress={onPress} hitSlop={4} style={({ pressed }) => ({ position: "absolute", left: f.x(left), top: f.y(top), opacity: pressed ? 0.7 : 1 })}>
+      {GLASS ? (
+        <GlassView glassEffectStyle={on ? "clear" : "regular"} colorScheme={on ? "dark" : undefined} style={shape}>
+          <Icon name={icon} color={ink} size={size / 2} />
+        </GlassView>
+      ) : (
+        <View style={[shape, { backgroundColor: on ? c.glassOn : c.glass }]}>
+          <Icon name={icon} color={ink} size={size / 2} />
+        </View>
+      )}
+    </Pressable>
+  );
+}
+
+// The one button. It stays put while the words behind it change.
+export function Primary({ title, onPress, top = 676, height = 100, size = 32 }: { title: string; onPress: () => void; top?: number; height?: number; size?: number }) {
+  const c = useFlow();
+  const f = useFrame();
+  return (
+    <Pressable
+      accessibilityRole="button"
+      accessibilityLabel={title}
+      onPress={() => {
+        if (IOS) void Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Soft).catch(() => {});
+        onPress();
+      }}
+      style={({ pressed }) => ({
+        position: "absolute",
+        left: f.x(24),
+        width: f.x(342),
+        top: f.y(top),
+        height: f.y(height),
+        borderRadius: f.y(height) / 2,
+        backgroundColor: c.button,
+        alignItems: "center",
+        justifyContent: "center",
+        transform: [{ scale: pressed ? 0.985 : 1 }],
+      })}
+    >
+      <Animated.Text key={title} entering={FadeIn.duration(300)} maxFontSizeMultiplier={1.2} numberOfLines={1} adjustsFontSizeToFit style={[strongFace, { fontSize: size, color: c.onButton, paddingHorizontal: 20 }]}>
+        {title}
+      </Animated.Text>
+    </Pressable>
+  );
+}
+
+// A quiet text button on the water.
+export function Quiet({ title, onPress, top, color }: { title: string; onPress: () => void; top: number; color: string }) {
+  const f = useFrame();
+  return (
+    <Pressable accessibilityRole="button" onPress={onPress} style={({ pressed }) => ({ position: "absolute", left: f.x(24), width: f.x(342), top: f.y(top), minHeight: 44, alignItems: "center", justifyContent: "center", opacity: pressed ? 0.6 : 1 })}>
+      <Text maxFontSizeMultiplier={1.3} style={[strongFace, { fontSize: 17, color }]}>
+        {title}
+      </Text>
+    </Pressable>
+  );
+}

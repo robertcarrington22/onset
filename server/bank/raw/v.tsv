@@ -1,0 +1,683 @@
+0	order	Vanilla
+0	order	Vegan
+0	order	Veggie
+0	order	Vegetables
+0	order	Vinegar
+0	order	Vinaigrette
+0	order	Veal
+0	order	Venison
+0	order	Vermicelli
+0	order	Vindaloo
+0	phone	Video
+0	phone	Verify
+0	phone	Valid
+0	phone	Version
+0	phone	Via
+0	phone	Voucher
+0	meet	Victor
+0	meet	Vivian
+0	meet	Vanessa
+0	meet	Vikram
+0	meet	Valeria
+0	meet	Vince
+0	meet	Vera
+0	meet	Viktor
+0	meet	Violet
+0	meet	Veronica
+0	meet	Vijay
+0	meet	Vusi
+0	meet	Vlad
+0	meet	Valentina
+0	meet	Vaughn
+0	meet	Visitor
+0	meet	Vicky
+0	work	Vendor
+0	work	Venue
+0	work	Valet
+0	work	Value
+0	work	Veteran
+0	work	Vacancy
+0	work	Vice
+0	work	Virtual
+0	work	Volunteer
+0	work	Volume
+0	work	Vet
+0	work	Vacation
+0	work	Viewing
+0	work	Visual
+0	shop	Vase
+0	shop	Vacuum
+0	shop	Vest
+0	shop	Velvet
+0	shop	Vinyl
+0	shop	Violin
+0	shop	Vintage
+0	shop	Visor
+0	shop	Vitamins
+0	shop	Valve
+0	shop	Vanity
+0	help	Van
+0	help	Vehicle
+0	help	Vent
+0	help	Very
+0	help	Vacant
+0	help	Vague
+0	doctor	Vaccine
+0	doctor	Vision
+0	doctor	Vitamin
+0	doctor	Visit
+0	doctor	Veterinarian
+0	home	Vacuuming
+0	home	Vines
+0	home	Valance
+0	out	Vegas
+0	out	Vermont
+0	out	Virginia
+0	out	Vancouver
+0	out	Venice
+0	out	Vienna
+0	out	Vietnam
+0	out	Valencia
+0	out	Valley
+0	out	View
+0	out	Village
+0	out	Vista
+0	out	Voyage
+0	out	Valentine
+0	out	Victory
+0	out	Vivid
+0	out	Vast
+0	out	Vibrant
+0	out	Velvety
+0	out	Vibe
+1	order	Vanilla latte
+1	order	Veggie burger
+1	order	Vegan option?
+1	order	Vanilla ice cream
+1	order	Veggie wrap
+1	order	Very hot, please
+1	order	Veggie pizza
+2	order	Vinegar on the side
+1	order	Vanilla shake
+1	order	Veal parmesan
+1	order	Vegetable soup
+1	order	Very large coffee
+1	order	Vegan cheese, please
+1	order	Vietnamese coffee
+1	order	Veggie platter
+1	order	Vanilla cake
+1	order	Vegetable curry
+1	order	Very spicy
+1	order	Vanilla cone
+1	order	Veggie tacos
+2	order	Vinaigrette on the side
+1	order	Veggies only
+1	order	Vermicelli bowl
+1	order	Vanilla frosting
+1	order	Venison stew
+1	phone	Very good
+1	phone	Video call?
+1	phone	Verify my account
+1	phone	Valid until Friday
+1	phone	Victor speaking
+1	phone	Vivian here
+1	phone	Vanessa, hi
+1	phone	Very clear now
+1	phone	Vince, call back
+1	phone	Very busy today
+1	phone	Very funny
+1	phone	Video’s frozen
+1	phone	Voucher number?
+1	phone	Version two
+1	phone	Vera, good morning
+1	phone	Very sorry
+1	phone	Vikram calling
+1	phone	Very well, thanks
+1	phone	Video works
+1	phone	Vanessa’s line
+1	meet	Victor, hey
+1	meet	Very nice
+1	meet	Vivian, welcome
+1	meet	Vera’s husband
+1	meet	Vikram, right?
+1	meet	Valeria from Vermont
+2	meet	Very glad you came
+1	meet	Violet, my niece
+1	meet	Visiting from Virginia
+1	meet	Very nice place
+1	meet	Vince and Vera
+2	meet	Vijay, good to see you
+1	meet	Visitors are here
+1	meet	Veronica’s friend
+1	meet	Viktor, my neighbor
+2	meet	Very sweet of you
+1	meet	Vanessa’s here
+1	meet	Vusi, welcome back
+1	meet	Vicky, long time
+1	meet	Valentina, hi
+1	work	Vendor meeting
+1	work	Venue’s booked
+1	work	Valet parking
+1	work	Very productive
+1	work	Vacation request
+1	work	Vice president
+1	work	Virtual meeting
+1	work	Volunteer day
+1	work	Video conference
+1	work	Vendors are late
+1	work	Very good point
+1	work	Vacation’s approved
+1	work	Venue walkthrough
+1	work	Visual mockups
+1	work	Very tight deadline
+1	work	Volume’s way up
+1	work	Value for money
+1	work	Vacation next week
+1	shop	Velvet curtains
+1	shop	Vacuum bags
+1	shop	Vintage jacket
+1	shop	Vinyl records
+1	shop	Vitamin C
+1	shop	Vase for flowers
+1	shop	Very pricey
+1	shop	Vest in medium
+1	shop	Very cute
+2	shop	Valve for the sink
+1	shop	Velvet pillows
+1	shop	Vanilla candles
+2	shop	Visor for the car
+1	shop	Very comfy
+1	shop	Vacuum on sale
+1	shop	Vintage lamp
+1	shop	Very soft
+1	shop	Vitamins aisle?
+1	help	Van won’t start
+1	help	Very lost
+1	help	Vent is blocked
+1	help	Very heavy
+1	help	Vehicle’s stuck
+1	help	Very quick question
+1	help	Visitor parking?
+1	help	Very urgent
+1	help	Van’s double parked
+1	help	Very kind, thanks
+1	help	Vacant spot?
+1	doctor	Vaccine records
+1	doctor	Vision test
+1	doctor	Vitamin D
+1	doctor	Very tired
+1	doctor	Visit next week
+1	doctor	Very sore
+1	doctor	Very dizzy
+1	doctor	Vaccine appointment
+1	doctor	Vet’s office
+1	doctor	Very itchy
+1	home	Vacuum the rug
+1	home	Vegetables for dinner
+1	home	Very cozy
+1	home	Very quiet tonight
+1	home	Vines need trimming
+1	home	Vent’s rattling
+1	home	Very messy
+1	home	Vacuum’s full
+2	home	Vase on the table
+1	home	Visitors coming
+1	out	Vegas trip
+1	out	Vermont in October
+1	out	Virginia Beach
+2	out	Vancouver for the weekend
+1	out	Venice canals
+1	out	Vacation mode
+1	out	Valley views
+1	out	Village market
+1	out	Very scenic
+1	out	Very crowded
+1	out	Vintage market
+1	out	Valentine’s dinner
+1	out	Very fun night
+2	out	View from up here
+1	order	Veggie omelet
+1	order	Vanilla yogurt
+1	order	Vegan brownie
+1	order	Very well done
+1	phone	Very true
+1	phone	Video chat later?
+1	phone	Verify the address
+1	meet	Very cool
+1	meet	Valeria, hello
+1	meet	Visiting family
+1	work	Very helpful
+1	work	Vendor list
+1	work	Venue options
+1	work	Video’s ready
+1	shop	Velvet dress
+1	shop	Vintage frames
+1	shop	Vanity mirror
+1	help	Van’s here
+1	doctor	Vision’s blurry
+1	doctor	Very stiff
+1	home	Vegetable garden
+1	home	Very late
+1	home	Vacuum later
+1	out	Very windy
+1	out	Vegas again?
+1	out	Vermont maple syrup
+1	out	Venue’s packed
+2	order	Vanilla latte with oat milk, please
+2	order	Veggie burger, no onions, with a side salad
+2	order	Vegan options? What do you have?
+2	order	Vanilla ice cream on the pie, please
+2	order	Veggie wrap and a vegetable soup
+2	order	Very hot coffee, if you can
+2	order	Veggie pizza, large, for delivery
+2	order	Vinegar for the fries, please
+2	order	Vanilla shake and a veggie burger
+2	order	Veal parmesan, with pasta on the side
+2	order	Vegetable soup of the day, a big bowl
+2	order	Vietnamese iced coffee, very sweet
+2	order	Veggie platter for the office party
+2	order	Vanilla cake with chocolate frosting, please
+2	order	Vegetable curry, medium spicy, with rice
+2	order	Very spicy, please, as hot as it gets
+2	order	Vanilla cone for my nephew, please
+2	order	Veggie tacos, three of them, with avocado
+2	order	Vinaigrette on the side, if you don’t mind
+2	order	Veggies only on mine, no meat
+2	order	Vermicelli bowl with grilled pork, please
+2	order	Venison stew sounds good, I’ll try it
+2	order	Veggie omelet with wheat toast, please
+2	order	Vanilla yogurt with granola on top
+2	order	Vegan brownie for dessert, two of them
+2	order	Very well done, the burger, please
+2	order	Vegetable lasagna, is it vegan?
+2	order	Vanilla bean scone and a coffee
+2	order	Veggie sushi roll, the avocado one
+2	order	Very small portion for the kids, please
+2	order	Vegetarian chili with cornbread, please
+2	order	Valerie’s having the veggie burger too
+2	order	Veal or chicken? Chicken, I think
+2	order	Vanilla chai, extra hot, for here
+2	phone	Very good, I’ll see you then
+2	phone	Video call at four? Send the link
+2	phone	Verify my account? Sure, it’s under Vera
+2	phone	Valid until Friday, the offer, right?
+2	phone	Victor speaking, how can I help you?
+2	phone	Vivian here, returning your call
+2	phone	Vanessa, hi, is now a good time?
+2	phone	Very clear now, much better connection
+2	phone	Vince, call me back when you’re free
+2	phone	Very busy today, can we talk tomorrow?
+2	phone	Very funny, Vikram, now tell me really
+2	phone	Video’s frozen on my end, sorry
+2	phone	Voucher number is on the receipt
+2	phone	Version two is in your inbox
+2	phone	Vera, good morning, did I wake you?
+2	phone	Very sorry, I missed your call earlier
+2	phone	Vikram calling about the van rental
+2	phone	Very well, thanks, and you?
+2	phone	Video works now, can you see me?
+2	phone	Vanessa’s line is busy, can you hold?
+2	phone	Very true, I hadn’t thought of that
+2	phone	Video chat later with the kids?
+2	phone	Verify the delivery address for me?
+2	phone	Victor’s out, can I take a message?
+2	phone	Very quick call, I promise, two minutes
+2	phone	Vacation hold on the mail, please
+2	phone	Vendor called about the invoice again
+2	phone	Valeria wants to move the video call
+2	phone	Very bad signal here, I’ll call back
+2	phone	Vet’s office, calling to confirm Tuesday
+2	meet	Victor, hey, good to see you again
+2	meet	Very nice to finally meet you
+2	meet	Vivian, welcome to the neighborhood
+2	meet	Vera’s husband, Paul, he’s the cook
+2	meet	Vikram, right? We met at the party
+2	meet	Valeria from Vermont, my college roommate
+2	meet	Very glad you could make it tonight
+2	meet	Violet, my niece, she’s visiting for a week
+2	meet	Visiting from Virginia for the holidays
+2	meet	Vince and Vera, my old neighbors
+2	meet	Visitors are here, come say hello
+2	meet	Veronica’s friend from the book club
+2	meet	Viktor, my neighbor, he has the van
+2	meet	Very sweet of you to bring dessert
+2	meet	Vanessa’s here, she brought her cousin
+2	meet	Vusi, welcome back, how was the trip?
+2	meet	Vicky, long time, you look great
+2	meet	Valentina, this is my brother Leo
+2	meet	Very cool that you know Victor too
+2	meet	Visiting family this weekend? Where are they?
+2	meet	Victor and I worked together years ago
+2	meet	Very happy for you both, congratulations
+2	meet	Vivian’s son plays violin, he’s very good
+2	work	Vendor meeting is moved to Thursday
+2	work	Venue’s booked for the holiday party
+2	work	Valet parking is free for guests
+2	work	Very productive meeting, thanks, everyone
+2	work	Vice president wants an update by noon
+2	work	Volunteer day is next Friday, sign up
+2	work	Video conference room is on the second floor
+2	work	Vendors are late again with the delivery
+2	work	Very good point, let’s add that
+2	work	Vacation’s approved, enjoy it
+2	work	Venue walkthrough at two, can you come?
+2	work	Visual mockups are ready for review
+2	work	Very tight deadline on this one, heads up
+2	work	Volume is way up this month
+2	work	Value for money is what they care about
+2	work	Vacation next week, so I’m out
+2	work	Very helpful notes, thank you
+2	work	Vendor list is in the shared drive
+2	work	Venue options are in the spreadsheet
+2	work	Video’s ready, can you take a look?
+2	work	Victor will cover the front desk today
+2	work	Vanessa’s leading the vendor review
+2	work	Very busy quarter, but we hit the target
+2	work	Volunteers needed for the Saturday event
+2	work	Vikram has the visuals for the pitch
+2	work	Vacation days reset in January, use them
+2	work	Verify the numbers before we send it
+2	work	Vendor contract is up for renewal in May
+2	work	Very close, needs one more pass
+2	work	Venue holds two hundred people, plenty of room
+2	work	Valet stand is right by the entrance
+2	work	Vera starts on Monday, the new designer
+2	shop	Velvet curtains, do they come in navy?
+2	shop	Vacuum bags for this model, please
+2	shop	Vintage jacket, how much is this one?
+2	shop	Vinyl records are in the back, right?
+2	shop	Vitamin C, the chewable kind, please
+2	shop	Vase for flowers, something tall and simple
+2	shop	Very pricey, do you have anything cheaper?
+2	shop	Vest in medium, the gray one
+2	shop	Very cute, I’ll take it
+2	shop	Valve for the kitchen sink, which aisle?
+2	shop	Velvet pillows, two of the green ones
+2	shop	Vanilla candles, are these on sale?
+2	shop	Visor for the car, the sun’s brutal
+2	shop	Very comfy, can I try the next size?
+2	shop	Vacuum on sale, is it the cordless one?
+2	shop	Very soft, what’s it made of?
+2	shop	Vitamins aisle, where is it?
+2	shop	Velvet dress for a wedding, any ideas?
+2	shop	Vintage frames, are they real or reproductions?
+2	shop	Vanity mirror with lights, for the bathroom
+2	shop	Very nice gift, can you wrap it?
+2	shop	Vouchers expire at the end of the month?
+2	shop	Vegetable peeler and a garlic press, please
+2	help	Vent is blocked, can someone take a look?
+2	help	Vehicle’s stuck in the snow, can you push?
+2	help	Very quick question, where’s the restroom?
+2	help	Visitor parking? Is it around the back?
+2	help	Very urgent, can I cut in line?
+2	help	Van’s double parked, could you move it?
+2	help	Very kind, thank you so much
+2	help	Vacant spot right there, grab it
+2	help	Very sorry to bother you, can you help?
+2	help	Van’s blocking the driveway, whose is it?
+2	help	Visitor badge, where do I get one?
+2	help	Very stuck on this form, can you help?
+2	help	Vending machine ate my dollar, any ideas?
+2	doctor	Vaccine records for school, can you print them?
+2	doctor	Vision test, do I need my glasses?
+2	doctor	Vitamin D is low, should I take more?
+2	doctor	Very tired all the time lately
+2	doctor	Visit next week to check the results
+2	doctor	Very sore throat since Sunday
+2	doctor	Very dizzy when I stand up
+2	doctor	Vaccine appointment for my son, please
+2	doctor	Vet’s office, my dog has a checkup
+2	doctor	Very itchy rash on my arm
+2	doctor	Vision’s blurry in my left eye
+2	doctor	Very stiff in the morning, mostly my back
+2	doctor	Vitamins with food or without?
+2	doctor	Visiting hours end at eight, right?
+2	doctor	Very sharp pain when I bend down
+2	home	Vacuum the rug before your mom comes
+2	home	Vegetables for dinner, no complaints, please
+2	home	Very cozy in here with the fire on
+2	home	Very quiet tonight, the kids are out
+2	home	Vines on the fence need trimming
+2	home	Vent in the bedroom keeps rattling
+2	home	Very messy kitchen, whose turn is it?
+2	home	Vacuum’s full, can you empty it?
+2	home	Vase on the table, careful with it
+2	home	Visitors coming Saturday, let’s clean up
+2	home	Vegetable garden is doing really well
+2	home	Very late, let’s go to bed
+2	home	Vacuum later, the baby’s asleep
+2	home	Valerie’s coming over to watch the game
+2	home	Very cold in here, turn up the heat?
+2	out	Vegas trip in March, are you in?
+2	out	Vermont in October is so beautiful
+2	out	Virginia Beach for a long weekend
+2	out	Venice canals at sunset, so pretty
+2	out	Vacation mode, phone’s off
+2	out	Valley views from the top of the trail
+2	out	Village market on Sunday mornings
+2	out	Very scenic drive along the coast
+2	out	Very crowded tonight, let’s go somewhere else
+2	out	Vintage market downtown this Saturday
+2	out	Valentine’s dinner, did you book a table?
+2	out	Very fun night, let’s do it again
+2	out	View from up here is amazing
+2	out	Very windy at the beach today
+2	out	Vegas again? Sure, why not
+2	out	Vermont maple syrup, bring some back
+2	out	Venue’s packed, let’s find a spot
+2	out	Volleyball on the beach Saturday?
+2	out	Visiting the museum before it closes
+2	order	Vanilla pudding for the table
+2	order	Vegan pad thai, very spicy, please
+2	order	Veggie fried rice to go
+2	order	Vegetable samosas, an order of four
+2	order	Very cold water with lemon, please
+2	phone	Vivian, I’ll send the video tonight
+2	phone	Very kind of you to call back
+2	phone	Vacation starts Monday, so call before then
+2	phone	Victor said to call you directly
+2	phone	Valid card on file? I’ll update it
+2	meet	Very nice of you to host us
+2	meet	Vincent, this is my sister Vera
+2	meet	Vegas is where we met, actually
+2	meet	Vikram’s wife is a vet
+2	meet	Visiting for the summer, from Vietnam
+2	work	Vendor invoice needs a signature today
+2	work	Vanessa’s out, Victor’s covering for her
+2	work	Very solid draft, a few small notes
+2	work	Venue needs the final count by Friday
+2	work	Virtual tour for the new clients
+2	shop	Vacuum cleaner, the light one, please
+2	shop	Very good price for velvet
+2	shop	Vintage records, any jazz?
+2	shop	Vests are on the clearance rack
+2	shop	Vitamins for kids, the gummy kind
+2	help	Vehicle won’t start, any cables?
+2	help	Very steep stairs, hold the rail
+2	help	Vent’s blowing cold air, who can I call?
+2	help	Victor’s lost his keys, have you seen them?
+2	help	Very dark out here, got a flashlight?
+2	doctor	Vaccines for travel, which ones do I need?
+2	doctor	Very tired after the shot, is that normal?
+2	doctor	Vision’s been worse at night lately
+2	doctor	Vet said the dog needs a diet
+2	doctor	Visit with the nurse at three
+2	home	Vacuuming the stairs, then I’m done
+2	home	Vegetables are washed, start the soup
+2	home	Very full, I couldn’t eat another bite
+2	home	Vines are covering the window again
+2	home	Vase broke, mind your feet
+2	out	Vacation photos, want to see them?
+2	out	Very long line at the museum
+2	out	Village fair is this weekend
+2	out	Venice in the spring, someday
+2	out	Vancouver has the best views
+3	order	Vanilla latte with oat milk, and could I get a veggie wrap to go?
+3	order	Veggie burger for me, very well done, and a side of vegetable soup
+3	order	Vegan options? My friend Vera doesn’t eat dairy, so anything without cheese works
+3	order	Vanilla ice cream on the apple pie, and two coffees, very hot, please
+3	order	Vegetable curry with rice, and could you make it very spicy for my husband?
+3	order	Veggie pizza, large, and a vanilla shake for my nephew Victor
+3	order	Vietnamese iced coffee, very sweet, and a vermicelli bowl with grilled pork
+3	order	Veal parmesan for him, the vegetable lasagna for me, and a basket of bread
+3	order	Vanilla cake for Valeria’s birthday, could you write her name on top?
+3	order	Very small portion for the kids, please, and a vanilla cone for later
+3	phone	Victor speaking, how can I help you? Is this about the van rental?
+3	phone	Vivian here, returning your call from this morning about the venue
+3	phone	Very sorry I missed your call, I was in a meeting with the vendor
+3	phone	Video call at four? I’ll send the link to Vanessa and Vikram
+3	phone	Verify the delivery address for me? It should be on Valley Road
+3	phone	Vince, call me back when you’re free, it’s about the vacation dates
+3	phone	Vera, good morning, did you get the video I sent last night?
+3	phone	Valid until Friday, the voucher, so let’s book something before then
+3	phone	Vikram’s calling about the van, could you tell him I’m on my way?
+3	meet	Victor, very good to see you again, how’s the new place in Virginia?
+3	meet	Valeria and I were roommates in Vermont, we go way back
+3	meet	Violet’s my niece, she’s visiting from Vancouver for the whole summer
+3	meet	Very nice to finally meet you, Vikram, Vanessa talks about you all the time
+3	meet	Vince and Vera used to live next door, they have the van with the bikes
+3	meet	Vusi, welcome back, how was the trip? Did you visit Victoria Falls?
+3	meet	Visiting family this weekend? We’re going to see my parents in the valley
+3	meet	Veronica’s friend from book club, Valentina, she’s the one who loves vintage stuff
+3	meet	Very sweet of you to bring dessert, that vanilla cake looks amazing
+3	meet	Vijay coaches my son’s volleyball team, he’s very patient with the kids
+3	meet	Vicky, long time, you look great, are you still working at the venue?
+3	work	Venue’s booked for the holiday party, and valet parking is included
+3	work	Vacation request is in for the week of the tenth, can Victor cover?
+3	work	Vice president wants an update by noon, so can you send me the visuals?
+3	work	Virtual meeting today at two, the video link is in the calendar invite
+3	work	Volunteer day is next Friday, and we still need a van for the supplies
+3	work	Very productive meeting, thanks, everyone, I’ll send the notes and the video
+3	work	Vendors are late again, so call them and verify the new delivery date
+3	work	Vanessa’s leading the vendor review, and Vikram’s handling the venue
+3	work	Volume is way up this month, so we might need a few more volunteers
+3	work	Verify the numbers before we send anything, the vice president will check
+3	shop	Vintage jacket in the window, how much is it? It’s very cool
+3	shop	Very pricey for a vest, do you have anything a little cheaper?
+3	shop	Vitamins for the kids, the gummy kind, and vitamin D for me
+3	shop	Velvet pillows, two of the green ones, and a vanilla candle, please
+3	help	Very heavy box, could you help me get it into the van?
+3	help	Vehicle’s stuck in the snow, could you and Victor give it a push?
+3	help	Visitor parking, is it behind the building or on the other side of the valley?
+3	help	Van’s double parked out front, could the driver move it, very quickly?
+3	help	Very sorry to bother you, but could you help me find the venue entrance?
+3	help	Victor’s lost his keys somewhere near the van, have you seen a blue keychain?
+3	doctor	Vaccine records for school, could you print a copy for my son Victor?
+3	doctor	Vision’s been blurry in my left eye, very noticeable when I’m driving at night
+3	doctor	Vitamin D is very low, so should I take a supplement every day?
+3	doctor	Very tired all the time lately, could it be a vitamin thing?
+3	doctor	Vet said the dog is very healthy, but needs to lose a pound or two
+3	doctor	Vaccines for travel to Vietnam, which ones do I need, and how early?
+3	home	Vegetables for dinner tonight, and I’m making that vegan soup you liked
+3	home	Vegetable garden is doing very well, we have more zucchini than we can eat
+3	home	Very quiet tonight with the kids at Vera’s, should we watch a movie?
+3	out	Vegas trip in March, are you in? Victor already booked the hotel
+3	out	Vermont in October is very beautiful, the leaves are unreal
+3	out	Virginia Beach for the long weekend, we’re renting a van with the cousins
+3	out	Vancouver for the weekend, and we finally get to see the view from the mountain
+3	out	Very scenic drive along the coast, stop at the village for lunch
+3	out	View from up here is amazing, you can see the whole valley
+3	out	Volleyball on the beach Saturday? Vanessa’s bringing the net and the cooler
+3	out	Village fair is this weekend, very fun, with games and food stands
+3	order	Vinaigrette on the side, and could you add extra vegetables to the salad?
+3	order	Veggie tacos for the table, and a vanilla shake for the birthday girl
+3	order	Vegetarian chili, very spicy, with cornbread on the side, please
+3	order	Veggie platter for the volunteers on Friday, about twenty people, at noon
+3	order	Vanilla pudding for dessert, and very hot coffee for everyone at the table
+3	order	Vegan pad thai with extra veggies, and no peanuts, my friend Vera is allergic
+3	order	Very good burger, could I get another one to go for Victor?
+3	order	Vegetable samosas to start, and the vindaloo, very spicy, for the main
+3	phone	Vacation hold on my mail, starting Monday, for our trip to Vermont
+3	phone	Vivian, can you send the video from the party? Vince wants to see it
+3	phone	Valid card on file? I’ll verify the number and call you right back
+3	phone	Victor said to call you about the vendor invoice, is now a good time?
+3	phone	Very kind of you to call back so quickly, Vanessa, I really appreciate it
+3	phone	Vet’s office, very sorry, we need to move your visit to Wednesday
+3	phone	Video keeps freezing on my end, Vikram, can we try a regular call?
+3	meet	Vincent, this is my sister Vera, she’s visiting from Virginia for the week
+3	meet	Vegas is where we met, actually, at a very loud concert ten years ago
+3	meet	Visiting for the summer from Vietnam, Valentina is staying with her aunt
+3	meet	Very nice of you to host us, Victor, the view from your balcony is amazing
+3	meet	Valeria, have you met Vusi? He volunteers at the same shelter you do
+3	meet	Very cool that you know Vanessa, we were in the same class in college
+3	work	Vendor invoice needs a signature today, can the vice president sign it?
+3	work	Vanessa’s out, so Victor is covering the vendor calls for the rest of the week
+3	work	Very solid draft, Vikram, I have a few small notes on the visuals
+3	work	Venue needs the final count by Friday, so verify the list with Vera
+3	work	Virtual tour for the new clients is at three, and the video is ready
+3	work	Volunteers for the Saturday event, please sign up with Valeria by Wednesday
+3	work	Vacation days reset in January, so very important to use them before then
+3	work	Valet stand is right by the venue entrance, so guests can drop off their cars
+3	shop	Vacuum cleaner, the very light one, and the extra bags that go with it
+3	shop	Very good price for velvet, could you cut me two yards of the navy?
+3	shop	Vests are on the clearance rack, very good deals, but sizes are limited
+3	shop	Vitamins for the kids, the gummy kind, and a bottle of vitamin C for me
+3	shop	Vintage lamp in the window, is it for sale? It’s very pretty
+3	shop	Very cute vase, does it come in a smaller size for my desk?
+3	help	Vehicle won’t start, and Victor has the cables in his van, could you get him?
+3	help	Vent is blowing very cold air, who can I call about the heat?
+3	help	Visitor center is closed, so could you point me to the valley trail?
+3	help	Very sorry, could you help me get this suitcase into the van?
+3	doctor	Very tired after the vaccine, is that normal, or should I come back in?
+3	doctor	Vision’s been worse at night lately, very blurry around the streetlights
+3	doctor	Visit with the nurse at three, and then the vision test right after
+3	doctor	Vitamin levels came back very low, so let’s start a supplement this week
+3	home	Vacuuming the stairs, then I’m done, very done, for the whole weekend
+3	home	Vegetables are washed and very fresh, so you can start the soup
+3	home	Very full, I couldn’t eat another bite, but save me some of that vanilla cake
+3	home	Vines are covering the window again, very pretty, but I can’t see out
+3	home	Vase broke in the hallway, so mind your feet, I’ll vacuum it up
+3	home	Visitors are coming Sunday, Vera and Vince, so let’s get the guest room ready
+3	out	Vacation photos from Vermont, want to see them? The views were very green
+3	out	Very long line at the museum, so let’s visit the park first and come back
+3	out	Village fair is this weekend, and Valeria is running the vegetable stand
+3	out	Venice in the spring, someday, very high on my list of places to visit
+3	out	Vancouver has the best views, especially from the top of the very tall gondola
+3	out	Vegas was very fun, but I need a vacation from my vacation now
+3	out	Volleyball league starts in the spring, Vanessa needs a few more players
+3	shop	Vintage records, do you have any old soul? My dad’s very into vinyl
+3	shop	Very nice velvet jacket, could I try it in a medium?
+3	meet	Victor, very happy you came, Vera’s been asking about you all week
+3	work	Video for the vendor pitch is done, very rough, but it’s a start
+4	order	Vanilla latte with oat milk, please, and a veggie wrap to go. Could you make the coffee very hot? I have a long drive ahead.
+4	order	Veggie burger for me, very well done, with a side salad. My husband wants the veal. And could we get vinaigrette on the side?
+4	order	Vegan options? My friend Vera doesn’t eat dairy or eggs. Could the vegetable curry be made without butter? That would be perfect.
+4	order	Vanilla cake for Valeria’s birthday on Saturday. Could you write her name on top in purple? We’ll pick it up around noon, very excited.
+4	phone	Victor speaking. How can I help you? If this is about the van rental, I can verify the dates for you. Could I get your last name?
+4	phone	Vivian here, returning your call about the venue. Very sorry for the delay. Saturday works, and the valet is included. Call me back when you can.
+4	phone	Very bad signal here, Vanessa. I’m in the valley. Could you send the details by text? I’ll call you back once I’m in town.
+4	phone	Vet’s office calling to confirm your visit on Tuesday at ten. Please bring the vaccine records. If you need to move it, give us a call.
+4	phone	Vince, it’s Vera. Very quick question about the vacation dates. Are we leaving Friday or Saturday? Call me when you get a minute.
+4	meet	Victor, very good to see you again. How’s the new place in Virginia? Vera told me you finally got the garden going.
+4	meet	Valeria and I were roommates in Vermont. We go way back. Valeria, this is Vikram, he’s the one who planned this whole thing.
+4	meet	Very nice to finally meet you. Vanessa talks about you all the time. How long are you visiting? You should come to dinner on Friday.
+4	meet	Violet’s my niece, visiting from Vancouver for the summer. She’s very into volleyball, so if you know a league, let her know.
+4	work	Vendor meeting is moved to Thursday. Can you review the contract before then? Victor has the latest version, and the vice president wants a summary.
+4	work	Venue’s booked for the holiday party. Valet parking is included, and the room holds two hundred. Vanessa, could you send the invites this week?
+4	work	Vacation request is in for the week of the tenth. Can Victor cover the vendor calls? I’ll leave very detailed notes before I go.
+4	work	Very productive meeting, everyone. I’ll send the notes and the video. Volunteers for the Saturday event, please sign up by Wednesday.
+4	work	Virtual meeting today at two. The video link is in the invite. Vikram will present the visuals, and then we’ll open it up for questions.
+4	shop	Vacuum bags for this model, please. And the filters, if you have them. The old vacuum is very loud, so I might look at a new one too.
+4	shop	Vintage jacket in the window, how much is it? It’s very cool. Could I try it on? I think my size is a medium, but vintage runs small.
+4	help	Very lost here. Can you point me to the visitor center? I think I missed a turn somewhere near the valley road.
+4	doctor	Vision’s been blurry in my left eye for a week. It’s very noticeable at night, especially when I’m driving. Could I get in for a visit soon?
+4	doctor	Vet said the dog is very healthy. He needs a few more walks a day, and a little less food. Next visit is in six months.
+4	home	Vacuum the rug before your mom comes. She notices everything. I’ll do the vegetables and start the soup, and Vera can set the table.
+4	home	Visitors are coming Sunday, Vera and Vince. Let’s get the guest room ready tonight. Could you clear off the vanity in the bathroom too?
+4	out	Vegas trip in March, are you in? Victor already booked the hotel. Very cheap flights if we go midweek, so let’s decide soon.
+4	out	Vermont in October was very beautiful. The leaves were unreal, and we found a little village with the best maple everything.
+4	out	Vancouver for the weekend was amazing. We took the gondola up for the view, then walked the seawall. Very cold, but worth it.
+4	out	Village fair is this weekend. Valeria is running the vegetable stand, and there’s live music in the evening. Want to go Saturday?
+4	out	Volleyball on the beach Saturday? Vanessa’s bringing the net, and Vikram has a cooler. Very casual, so bring anyone you like.
+4	order	Veggie platter for the volunteers, please, enough for twenty. Could you add a vegan dip? We’ll pick it up Friday at noon in the van.
+4	order	Vietnamese iced coffee, very sweet, and a vermicelli bowl. Could I get extra vegetables instead of the noodles? I’m trying to eat lighter.
+4	phone	Vanessa, it’s Vikram. Very sorry I missed the video call. Could we try again at four? I’ll send a new link to you and Victor.
+4	work	Vera starts on Monday. Very excited to have her. Could someone give her a tour, set up her laptop, and walk her through the vendor list?
+4	help	Very sorry to bother you, but could you help me get this suitcase into the van? My back is sore, and the driver is very late.
+4	doctor	Vitamin levels came back very low. Let’s start a supplement this week and check again at your next visit. Vitamin D with breakfast is best.
+4	home	Vines are covering the front window again. Very pretty, but I can’t see out. Could you trim them this weekend? I’ll vacuum the porch after.
+4	out	Venice in the spring is very high on my list. Valeria went last year and loved it. Maybe we can visit for our anniversary, if the flights are cheap.
+4	meet	Vusi, welcome back. How was the trip? Vera said you visited three countries in two weeks. Very impressive, I want to hear everything.
+3	order	Veggie omelet with very crispy potatoes, and a vanilla yogurt on the side
+3	help	Very sorry, is this the van to the visitor center, or do I wait here?
+3	home	Vacuum’s making a very loud noise, could you check the vent on the side?

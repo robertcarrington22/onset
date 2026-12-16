@@ -87,22 +87,22 @@ export default function Settings() {
         <Toggle title="Off the record" sub="Practice with no review. Nothing goes into your pattern." on={s.offRecord} onChange={(offRecord) => update({ offRecord })} />
       </Group>
 
-      <Group title="Notes" foot="The end of a session always has one note on the whole thing.">
+      <Group title="After a run" foot="Every line is there to look at either way.">
         <Segmented
-          label="Tell me what you heard"
-          options={[["1", "Every line"], ["3", "Every third"], ["0", "At the end"]] as const}
+          label="Words to go back to"
+          options={[["1", "Up to two"], ["3", "One"], ["0", "None"]] as const}
           value={String(s.noteEvery ?? 1) as "1" | "3" | "0"}
           onChange={(v) => update({ noteEvery: Number(v) as NoteEvery })}
         />
       </Group>
 
-      <Group title="When there's a note, show">
+      <Group title="When you look at a line, show">
         {AFTER.map((a) => (
           <Toggle key={a.key} title={a.title} sub={a.sub} on={!(s.hideAfter ?? []).includes(a.key)} onChange={(on) => hide(a.key, !on)} />
         ))}
       </Group>
 
-      <Group title="Talk partner" foot="Your partner on the Talk tab. The same voice reads what I heard after each practice line.">
+      <Group title="Talk partner" foot="Your partner on the Talk tab.">
         <Segmented
           label="Voice"
           options={VOICES}
@@ -112,7 +112,7 @@ export default function Settings() {
             speakAll(speaker, "Hey. This is what I sound like.", () => {});
           }}
         />
-        <Toggle title="Words only" sub="Nothing is read out loud. Replies and notes stay on screen." on={!s.voiceOn} onChange={(on) => update({ voiceOn: !on })} />
+        <Toggle title="Words only" sub="Nothing is read out loud. Replies stay on screen." on={!s.voiceOn} onChange={(on) => update({ voiceOn: !on })} />
       </Group>
 
       <Group title="Reminder" foot={remindersOn ? "Skipped on days you've already practiced. If you go quiet for a while, they stop on their own." : undefined}>

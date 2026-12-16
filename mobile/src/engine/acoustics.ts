@@ -519,8 +519,18 @@ export function gate(db: Float64Array): { floor: number; top: number; mask: Uint
   return { floor, top, mask };
 }
 
+// Work that goes frame by frame, so it can be done in parts with the app running
+// in between. run(a, b) does frames a up to b, and nothing depends on the split.
+type Job<T> = { count: number; run: (from: number, to: number) => void; out: T };
+
 // Normalized autocorrelation pitch on 40 ms frames, one per level frame.
 export function pitchTrack(x: Float64Array, speech: Uint8Array): { f0: Float64Array; nccf: Float64Array } {
+  const job = pitchJob(x, speech);
+  job.run(0, job.count);
+  return job.out;
+}
+
+function pitchJob(x: Float64Array, speech: Uint8Array): Job<{ f0: Float64Array; nccf: Float64Array }> {
   const length = 640;
   const pad = (length - WIN) >> 1;
   const f0 = new Float64Array(speech.length);
@@ -531,7 +541,7 @@ export function pitchTrack(x: Float64Array, speech: Uint8Array): { f0: Float64Ar
 
   let wanted = 0;
   for (let i = 0; i < count; i++) if (speech[i]) wanted++;
-  if (wanted === 0) return { f0, nccf };
+  if (wanted === 0) return { count: 0, run: () => {}, out: { f0, nccf } };
 
   const window = hanning(length);
   const lowLag = Math.trunc(SR / F0_MAX);
@@ -547,44 +557,46 @@ export function pitchTrack(x: Float64Array, speech: Uint8Array): { f0: Float64Ar
   const c = new Float64Array(size);
   const peaks = new Int32Array(size);
 
-  for (let frame = 0; frame < count; frame++) {
-    if (!speech[frame]) continue;
-    const at = frame * HOP;
-    const centre = mean(padded, at, length);
-    for (let i = 0; i < length; i++) block[i] = (padded[at + i] - centre) * window[i];
-    autocorrelate(block, length, ac, size);
-    const energy = ac[0];
-    if (energy > 1e-12) for (let k = 0; k < size; k++) c[k] = ac[k] / energy / windowAc[k];
-    else c.fill(0);
+  const run = (from: number, to: number) => {
+    for (let frame = from; frame < to; frame++) {
+      if (!speech[frame]) continue;
+      const at = frame * HOP;
+      const centre = mean(padded, at, length);
+      for (let i = 0; i < length; i++) block[i] = (padded[at + i] - centre) * window[i];
+      autocorrelate(block, length, ac, size);
+      const energy = ac[0];
+      if (energy > 1e-12) for (let k = 0; k < size; k++) c[k] = ac[k] / energy / windowAc[k];
+      else c.fill(0);
 
-    let found = 0;
-    let best = -Infinity;
-    for (let k = lowLag; k < size - 1; k++) {
-      const here = c[k];
-      if (here > c[k - 1] && here >= c[k + 1]) {
-        peaks[found++] = k;
-        if (here > best) best = here;
+      let found = 0;
+      let best = -Infinity;
+      for (let k = lowLag; k < size - 1; k++) {
+        const here = c[k];
+        if (here > c[k - 1] && here >= c[k + 1]) {
+          peaks[found++] = k;
+          if (here > best) best = here;
+        }
       }
-    }
-    if (found === 0) continue;
-    // The shortest lag that is nearly as strong: longer ones are its multiples.
-    // With only negative peaks nothing can reach 0.92 of the best, and numpy's
-    // argmax of all-false then takes the first.
-    let lag = peaks[0];
-    const strong = 0.92 * best;
-    for (let p = 0; p < found; p++) {
-      if (c[peaks[p]] >= strong) {
-        lag = peaks[p];
-        break;
+      if (found === 0) continue;
+      // The shortest lag that is nearly as strong: longer ones are its multiples.
+      // With only negative peaks nothing can reach 0.92 of the best, and numpy's
+      // argmax of all-false then takes the first.
+      let lag = peaks[0];
+      const strong = 0.92 * best;
+      for (let p = 0; p < found; p++) {
+        if (c[peaks[p]] >= strong) {
+          lag = peaks[p];
+          break;
+        }
       }
+      const before = c[lag - 1], here = c[lag], after = c[lag + 1];
+      const bend = before - 2 * here + after;
+      const exact = lag + (Math.abs(bend) > 1e-9 ? (0.5 * (before - after)) / bend : 0.0);
+      nccf[frame] = Math.min(1.0, here);
+      if (here >= VOICED_NCCF) f0[frame] = SR / exact;
     }
-    const before = c[lag - 1], here = c[lag], after = c[lag + 1];
-    const bend = before - 2 * here + after;
-    const exact = lag + (Math.abs(bend) > 1e-9 ? (0.5 * (before - after)) / bend : 0.0);
-    nccf[frame] = Math.min(1.0, here);
-    if (here >= VOICED_NCCF) f0[frame] = SR / exact;
-  }
-  return { f0, nccf };
+  };
+  return { count, run, out: { f0, nccf } };
 }
 
 export function melFilters(bands = BANDS, nfft = 512): Float64Array[] {
@@ -615,6 +627,12 @@ export function melFilters(bands = BANDS, nfft = 512): Float64Array[] {
 // a few bins, so the frame loop only walks those. With wanted, the other rows stay
 // empty: on a phone this is too much work to spend on frames nothing reads.
 export function melFrames(x: Float64Array, wanted?: Uint8Array): Float64Array {
+  const job = melJob(x, wanted);
+  job.run(0, job.count);
+  return job.out;
+}
+
+function melJob(x: Float64Array, wanted?: Uint8Array): Job<Float64Array> {
   const window = hanning(WIN);
   const filters = melFilters();
   const firsts = new Int32Array(BANDS);
@@ -634,21 +652,23 @@ export function melFrames(x: Float64Array, wanted?: Uint8Array): Float64Array {
   const plan = planFor(512);
   const block = new Float64Array(WIN);
   const power = new Float64Array(257);
-  for (let f = 0; f < count; f++) {
-    if (wanted && !wanted[f]) continue;
-    const at = f * HOP;
-    for (let i = 0; i < WIN; i++) block[i] = x[at + i] * window[i];
-    rfftPower(plan, block, WIN, power);
-    const row = f * BANDS;
-    for (let b = 0; b < BANDS; b++) {
-      const filter = filters[b];
-      const last = lasts[b];
-      let total = 0;
-      for (let k = firsts[b]; k < last; k++) total += power[k] * filter[k];
-      mel[row + b] = Math.log(total + 1e-8);
+  const run = (from: number, to: number) => {
+    for (let f = from; f < to; f++) {
+      if (wanted && !wanted[f]) continue;
+      const at = f * HOP;
+      for (let i = 0; i < WIN; i++) block[i] = x[at + i] * window[i];
+      rfftPower(plan, block, WIN, power);
+      const row = f * BANDS;
+      for (let b = 0; b < BANDS; b++) {
+        const filter = filters[b];
+        const last = lasts[b];
+        let total = 0;
+        for (let k = firsts[b]; k < last; k++) total += power[k] * filter[k];
+        mel[row + b] = Math.log(total + 1e-8);
+      }
     }
-  }
-  return mel;
+  };
+  return { count, run, out: mel };
 }
 
 // With the turn's average removed, each frame unit length.
@@ -1108,8 +1128,7 @@ function empty(): Acoustic {
   };
 }
 
-export function analyze(audio: Float32Array): Acoustic {
-  const x = new Float64Array(audio);
+function peaksOf(x: Float64Array) {
   let loudest = 0;
   let hot = 0;
   for (let i = 0; i < x.length; i++) {
@@ -1117,9 +1136,41 @@ export function analyze(audio: Float32Array): Acoustic {
     if (v > loudest) loudest = v;
     if (v >= 0.995) hot++;
   }
+  return { loudest, hot };
+}
+
+export function analyze(audio: Float32Array): Acoustic {
+  const work = analysis(audio);
+  for (;;) {
+    const step = work.next();
+    if (step.done) return step.value;
+  }
+}
+
+// The same answer, worked out a few milliseconds at a time. Practice measures one
+// line while the next is being said, and a tap can't be kept waiting for it.
+const SLICE_MS = 6;
+export async function analyzeGently(audio: Float32Array): Promise<Acoustic> {
+  const work = analysis(audio);
+  for (;;) {
+    const began = performance.now();
+    do {
+      const step = work.next();
+      if (step.done) return step.value;
+    } while (performance.now() - began < SLICE_MS);
+    await new Promise((done) => setTimeout(done, 0));
+  }
+}
+
+const FRAMES_A_STEP = 4;
+
+function* analysis(audio: Float32Array): Generator<void, Acoustic> {
+  const x = new Float64Array(audio);
+  const { loudest, hot } = peaksOf(x);
   if (x.length < WIN || loudest < 1e-5) return empty();
 
   const db = levelDb(x);
+  yield;
   const { floor, top, mask: speech } = gate(db);
   const clipped = hot / x.length;
   let speechFrames = 0;
@@ -1134,7 +1185,12 @@ export function analyze(audio: Float32Array): Acoustic {
   const quality: Quality = { ok: reason === null, reason, snr_db: pyRound(snr, 1), clipped: pyRound(clipped, 4), speech_s: pyRound(speechS, 2) };
   if (speechS === 0) return { ...empty(), quality };
 
-  const { f0, nccf } = pitchTrack(x, speech);
+  const pitch = pitchJob(x, speech);
+  for (let i = 0; i < pitch.count; i += FRAMES_A_STEP) {
+    pitch.run(i, Math.min(pitch.count, i + FRAMES_A_STEP));
+    yield;
+  }
+  const { f0, nccf } = pitch.out;
   const voiced = new Uint8Array(f0.length);
   for (let i = 0; i < f0.length; i++) voiced[i] = f0[i] > 0 ? 1 : 0;
   const units = findUnits(db, speech);
@@ -1152,10 +1208,17 @@ export function analyze(audio: Float32Array): Acoustic {
   // Speech frames set the turn's average, and phrases read the dips inside them.
   const wanted = speech.slice();
   for (const [a, b] of spans) wanted.fill(1, a, b);
-  const mel = normalized(melFrames(x, wanted), speech);
+  const spectra = melJob(x, wanted);
+  for (let i = 0; i < spectra.count; i += FRAMES_A_STEP) {
+    spectra.run(i, Math.min(spectra.count, i + FRAMES_A_STEP));
+    yield;
+  }
+  const mel = normalized(spectra.out, speech);
+  yield;
 
   const phrases: Phrase[] = [];
   for (const [a, b] of spans) {
+    yield;
     const size = b - a;
     const silent = new Uint8Array(size);
     let inside = 0;
@@ -1212,7 +1275,9 @@ export function analyze(audio: Float32Array): Acoustic {
     });
   }
 
+  yield;
   const held = findHeld(mel, db, speech, voiced, spans);
+  yield;
   const repetitions = findRepetitions(units, mel);
   return { quality, phrases, gaps, repetitions, held };
 }

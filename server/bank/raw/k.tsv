@@ -1,0 +1,1649 @@
+0	order	Coffee
+0	order	Cake
+0	order	Cookie
+0	order	Cupcake
+0	order	Croissant
+0	order	Crab
+0	order	Cream
+0	order	Corn
+0	order	Cornbread
+0	order	Curry
+0	order	Kale
+0	order	Ketchup
+0	order	Kebab
+0	order	Cola
+0	order	Coconut
+0	order	Cocoa
+0	order	Quesadilla
+0	order	Caramel
+0	order	Custard
+0	order	Crackers
+0	order	Cashews
+0	order	Clams
+0	order	Cod
+0	order	Cobbler
+0	order	Combo
+0	order	Coleslaw
+0	order	Cucumber
+0	order	Cantaloupe
+0	order	Kiwi
+0	order	Cappuccino
+0	order	Crepe
+0	order	Cabbage
+0	order	Calzone
+0	phone	Call
+0	phone	Callback
+0	phone	Contact
+0	phone	Carrier
+0	phone	Connection
+0	phone	Coverage
+0	phone	Caller
+0	phone	Copy
+0	phone	Keypad
+0	phone	Conference
+0	phone	Confirm
+0	phone	Cancel
+0	phone	Credit
+0	phone	Code
+0	phone	Cable
+0	meet	Kevin
+0	meet	Karen
+0	meet	Carlos
+0	meet	Keisha
+0	meet	Kenji
+0	meet	Cora
+0	meet	Kofi
+0	meet	Camila
+0	meet	Connor
+0	meet	Kim
+0	meet	Kyle
+0	meet	Kara
+0	meet	Colin
+0	meet	Carmen
+0	meet	Kwame
+0	meet	Quinn
+0	meet	Krista
+0	meet	Curtis
+0	meet	Clara
+0	meet	Craig
+0	meet	Keiko
+0	meet	Kamal
+0	meet	Consuelo
+0	meet	Cousin
+0	meet	Couple
+0	meet	Classmate
+0	meet	Colleague
+0	work	Computer
+0	work	Client
+0	work	Calendar
+0	work	Coworker
+0	work	Company
+0	work	Contract
+0	work	Cubicle
+0	work	Keyboard
+0	work	Coding
+0	work	Copier
+0	work	Committee
+0	work	Commute
+0	work	Career
+0	work	Clerk
+0	work	Cashier
+0	work	Cook
+0	work	Coach
+0	work	Carpenter
+0	work	Courier
+0	work	Counselor
+0	work	Consultant
+0	work	Caterer
+0	work	Curator
+0	work	Contractor
+0	work	Captain
+0	work	Quarterly
+0	work	Quota
+0	shop	Cart
+0	shop	Coupon
+0	shop	Cashback
+0	shop	Counter
+0	shop	Clearance
+0	shop	Coat
+0	shop	Cardigan
+0	shop	Candle
+0	shop	Cushion
+0	shop	Carpet
+0	shop	Crayons
+0	shop	Camera
+0	shop	Kettle
+0	shop	Closet
+0	shop	Costume
+0	shop	Cologne
+0	shop	Comb
+0	shop	Crib
+0	shop	Quilt
+0	shop	Kitchenware
+0	help	Quick
+0	help	Question
+0	help	Clue
+0	help	Careful
+0	help	Correct
+0	help	Count
+0	help	Clinic
+0	help	Crosswalk
+0	help	Corner
+0	help	Keys
+0	help	Clipboard
+0	doctor	Cough
+0	doctor	Cold
+0	doctor	Cast
+0	doctor	Crutches
+0	doctor	Calcium
+0	doctor	Cramp
+0	doctor	Copay
+0	doctor	Cardiologist
+0	home	Kitchen
+0	home	Couch
+0	home	Cozy
+0	home	Curtains
+0	home	Carport
+0	home	Kitten
+0	home	Cat
+0	home	Comforter
+0	home	Crockpot
+0	home	Cupboard
+0	home	Cleaning
+0	home	Cookbook
+0	home	Clothes
+0	home	Clock
+0	home	Quiet
+0	out	Cab
+0	out	Car
+0	out	Coast
+0	out	Canyon
+0	out	Cabin
+0	out	Camping
+0	out	Kayak
+0	out	Concert
+0	out	Comedy
+0	out	Carnival
+0	out	Cafe
+0	out	Columbus
+0	out	Cleveland
+0	out	Kansas
+0	out	Cambridge
+0	out	Camden
+0	out	Concord
+0	out	Queens
+0	out	Kentucky
+0	out	Colorado
+0	out	Canada
+0	out	Cairo
+0	out	Cuba
+0	out	Copenhagen
+0	out	Kyoto
+0	out	Cruise
+0	out	Crowd
+0	out	Court
+0	out	Cool
+0	out	Crazy
+0	out	Cute
+1	order	Coffee, black
+1	order	Cold brew, please
+1	order	Cream and sugar
+1	order	Can I order?
+1	order	Could I get
+1	order	Combo number two
+1	order	Caramel latte
+1	order	Crab cakes
+2	order	Corn on the cob
+1	order	Cup of coffee
+1	order	Cookies to go
+1	order	Coke, no ice
+1	order	Kale salad
+1	order	Kids menu
+1	order	Carrot cake, please
+1	order	Cash or card?
+1	order	Card, please
+1	order	Coffee for here
+1	order	Croissant, warmed up
+1	order	Curry, extra spicy
+1	order	Can we share?
+1	order	Coconut water
+1	order	Cappuccino to go
+1	order	Cobb salad
+1	order	Combo meal
+1	order	Cocoa, no whip
+1	order	Club sandwich
+1	order	Cup or cone?
+1	phone	Call me back
+1	phone	Calling about Tuesday
+1	phone	Can I hold?
+1	phone	Call you later
+1	phone	Connection’s bad
+1	phone	Call dropped
+1	phone	Keep going
+1	phone	Confirming my appointment
+1	phone	Cancel my order
+1	phone	Customer service, please
+1	phone	Calling for Carmen
+1	phone	Correct, that’s me
+1	phone	Call me Kim
+1	phone	Caller ID
+1	phone	Catch you later
+1	phone	Come again?
+1	phone	Can’t hear you
+1	phone	Carlos here
+1	meet	Kara, right?
+2	meet	Kenji, this is Cora
+1	meet	Colin from accounting
+1	meet	Come on in
+1	meet	Kind of you
+1	meet	Keep in touch
+1	meet	Coffee sometime?
+1	meet	Catch up soon
+1	meet	Congrats, Kwame
+1	meet	Curtis, my cousin
+1	meet	Cute dog
+1	meet	Cool jacket
+1	meet	Come with us
+1	meet	Could be fun
+1	meet	Kofi says hi
+1	meet	Count me in
+1	meet	Can’t complain
+1	meet	Keisha, long time
+1	meet	Couldn’t be better
+1	meet	Kids are good
+1	work	Conference call
+1	work	Client meeting
+1	work	Calendar invite
+1	work	Can we talk?
+1	work	Copy that
+1	work	Coffee break
+1	work	Quick question
+1	work	Quick update
+1	work	Keep me posted
+1	work	Close the deal
+1	work	Cover for me?
+1	work	Code review
+1	work	Contract signed
+1	work	Can it wait?
+1	work	Coming right up
+1	work	Cutting it close
+1	work	Count me out
+1	work	Clocking out
+1	work	Kickoff meeting
+1	work	Can do
+1	work	Curtis is out
+1	work	Call the client
+1	work	Company picnic
+1	work	Quarterly numbers
+1	work	Key points
+1	work	Cubicle three
+1	work	Could you cover?
+1	work	Come see me
+1	work	Keep it short
+1	work	Kind of busy
+1	shop	Cash back?
+1	shop	Coupon code
+1	shop	Cart is full
+1	shop	Credit card
+1	shop	Card declined
+1	shop	Coat in medium
+1	shop	Clearance rack
+1	shop	Customer service desk
+1	shop	Counting change
+1	shop	Keep the receipt
+1	shop	Keep the change
+1	shop	Couple more things
+1	shop	Cotton or wool?
+1	shop	Cups and plates
+1	shop	Candles on sale
+1	shop	Coffee filters
+1	shop	Kitchen towels
+2	shop	Cushions for the couch
+1	help	Can you help?
+1	help	Quick favor?
+2	help	Could you call someone?
+1	help	Careful, it’s hot
+1	help	Car won’t start
+1	help	Can’t find Kara
+2	help	Could you carry this?
+1	help	Can you come?
+1	help	Closest crosswalk?
+1	help	Coat check?
+1	help	Calling a cab
+2	help	Can I cut in?
+1	doctor	Cough won’t quit
+1	doctor	Cold again
+2	doctor	Can I come in?
+1	doctor	Copay is twenty
+1	doctor	Caught a cold
+1	doctor	Cramps since Monday
+1	doctor	Coming in Thursday
+1	doctor	Can I reschedule?
+1	doctor	Calcium pills
+2	doctor	Cast comes off Friday
+1	doctor	Crutches for now
+1	doctor	Kind of dizzy
+1	doctor	Could be allergies
+1	doctor	Cold sweats
+1	home	Clean the kitchen
+1	home	Couch or chair?
+1	home	Can you cook?
+1	home	Coffee’s ready
+1	home	Come to dinner
+1	home	Kids are asleep
+1	home	Kettle’s on
+1	home	Close the curtains
+1	home	Cat’s hungry
+1	home	Cozy night in
+1	home	Keep it down
+2	home	Can you come here?
+1	home	Counter’s sticky
+1	home	Cupboard is empty
+1	home	Kitchen light’s out
+1	home	Clock is fast
+1	home	Come here, Kitty
+1	home	Cooking tonight
+1	out	Call a cab
+1	out	Car’s parked
+1	out	Concert tickets
+1	out	Comedy show
+1	out	Camping trip
+1	out	Coast is clear
+1	out	Cool spot
+1	out	Catch the bus
+1	out	Cabin weekend
+1	out	Corner booth
+1	out	Crowded tonight
+1	out	Kayak rental
+1	out	Come along
+1	out	Coming over?
+1	out	Carpool tomorrow
+1	out	Can we go?
+1	out	Cold out here
+1	out	Cruise to Cuba
+1	out	Colorado trip
+1	out	Columbus this weekend
+1	out	Keep walking
+1	out	Cross here
+1	out	Cute place
+1	order	Kids cheeseburger
+1	order	Clam chowder
+1	order	Coffee refill?
+1	order	Cream soda
+1	order	Crispy calamari
+1	order	Cold cuts
+1	order	Cookie dough
+1	order	Cucumber salad
+1	order	Key lime pie
+1	order	Coffee cake
+1	phone	Can’t talk now
+1	phone	Call back tomorrow?
+1	phone	Could you hold?
+1	phone	Keep me updated
+1	phone	Cool, talk soon
+1	phone	Collect call
+1	phone	Calling from Columbus
+1	phone	Connect me, please
+1	meet	Craig, right?
+1	meet	Cora, hey
+1	meet	Kim and Kyle
+1	meet	Care to join?
+1	meet	Come say hi
+1	meet	Cute kids
+1	meet	Carmen’s here
+1	work	Can you check?
+1	work	Copy me in
+1	work	Cut the meeting
+1	work	Coming in late
+1	work	Costs are up
+1	work	Customer complaint
+1	work	Client called back
+1	shop	Cart’s broken
+1	shop	Coats on sale?
+1	shop	Card or cash
+1	shop	Kids section?
+1	doctor	Kind of achy
+1	doctor	Cough drops
+1	doctor	Cold or flu?
+1	home	Kids, come eat
+1	home	Can you vacuum?
+1	home	Cookies are done
+1	home	Coffee table
+1	home	Clean sheets
+1	out	Cool breeze
+1	out	Cab’s here
+1	out	Country drive
+1	out	Coffee after?
+1	out	Carnival rides
+1	out	Concert’s sold out
+1	out	Coat weather
+2	order	Can I get a cold brew?
+2	order	Could I get the crab cakes?
+2	order	Can I have a coffee, no cream?
+2	order	Can we get the combo with coleslaw?
+2	order	Coffee and a croissant, please
+2	order	Could you make it a large coffee?
+2	order	Cancel the cookie, keep the cake
+2	order	Cash is fine, keep the change
+2	order	Can I swap the corn for kale?
+2	order	Coconut curry with chicken, please
+2	order	Can the kids get crackers?
+2	order	Could we get some extra cups?
+2	order	Can I add caramel to that?
+2	order	Cold brew with a splash of cream
+2	order	Could you cut it in half?
+2	order	Can we have the check? Card, please
+2	order	Cobb salad, no croutons, please
+2	order	Club sandwich and a cup of soup
+2	order	Coke for me, coffee for her
+2	order	Can you make that a combo?
+2	order	Can I pay with a card here?
+2	order	Can I get ketchup on the side?
+2	order	Croissant, warmed up, if you can
+2	order	Can I come back for the cake?
+2	order	Couple of cookies for the kids
+2	order	Can you cook the burger medium?
+2	order	Could I get my coffee iced?
+2	order	Cornbread comes with that, right?
+2	order	Combo meal with a Coke, please
+2	order	Could you call my name when ready?
+2	order	Coffee’s cold, could I get another?
+2	phone	Can you call me back later?
+2	phone	Could you call Kevin for me?
+2	phone	Calling to confirm my appointment
+2	phone	Can I cancel my order, please?
+2	phone	Customer service, can I help you?
+2	phone	Call dropped, can you call back?
+2	phone	Kara’s not in, can I take a message?
+2	phone	Calling about the couch I ordered
+2	phone	Could you text me the code?
+2	phone	Calling from the clinic about Kim
+2	phone	Can you repeat the confirmation code?
+2	phone	Connection keeps cutting out, sorry
+2	phone	Come again? You cut out there
+2	phone	Can I call you after class?
+2	phone	Could I speak with Carmen, please?
+2	phone	Kevin here, calling back about the car
+2	phone	Can you keep it to five minutes?
+2	phone	Could you confirm the address for me?
+2	phone	Calling to check on my claim
+2	phone	Can we pick a time to call?
+2	phone	Could you connect me to billing?
+2	phone	Coverage is bad in the kitchen
+2	phone	Can I call you from my car?
+2	phone	Could you call the cable company?
+2	phone	Can’t talk long, I’m in class
+2	phone	Can you keep me posted by text?
+2	meet	Kenji, come meet my cousin Clara
+2	meet	Can I get your contact info?
+2	meet	Colin, this is my coworker Kofi
+2	meet	Cool to finally meet you, Keisha
+2	meet	Come grab a coffee with us
+2	meet	Can you come to the cookout?
+2	meet	Kwame, how are the kids?
+2	meet	Camila’s from Colorado, like me
+2	meet	Coffee next week? I can come
+2	meet	Can I introduce you to Connor?
+2	meet	Keisha, congrats on the new job
+2	meet	Cora, it’s been forever, come here
+2	meet	Could we catch up sometime soon?
+2	meet	Carmen, you have to meet Kyle
+2	meet	Kids are getting so big, Kara
+2	meet	Come sit by us, Colin
+2	meet	Can I call you Kev?
+2	meet	Kofi was in my class in college
+2	meet	Keep in touch, okay? Call me
+2	meet	Clara, you remember Kenji, right?
+2	work	Can we push the call to Thursday?
+2	work	Could you send me a copy?
+2	work	Client wants the contract by Friday
+2	work	Can I cut in for a second?
+2	work	Coffee break? I could use one
+2	work	Calendar’s packed, can we talk tomorrow?
+2	work	Copy the client on that email
+2	work	Can you cover my shift Saturday?
+2	work	Kickoff call starts in ten minutes
+2	work	Keep the client in the loop
+2	work	Costs came in under, which is great
+2	work	Can we keep this meeting quick?
+2	work	Kevin’s covering the front counter today
+2	work	Conference room is booked, come to mine
+2	work	Can I take this call outside?
+2	work	Contract’s signed, we can start Monday
+2	work	Could we move the kickoff call?
+2	work	Customer called twice about the delay
+2	work	Can you clean up the slides?
+2	work	Quick question about the quarterly report
+2	work	Quarterly numbers look good, considering
+2	work	Come by my desk when you can
+2	work	Could you cover the call at two?
+2	work	Copier’s jammed again, can someone call?
+2	work	Can you help me with this code?
+2	work	Clients like the new color scheme
+2	work	Count the cash before you close
+2	work	Can we cancel the Tuesday check in?
+2	work	Kara’s out, can you cover for her?
+2	work	Cutting it close on the deadline
+2	shop	Coupon code isn’t working at checkout
+2	shop	Could I try this coat in medium?
+2	shop	Card declined? Can you run it again?
+2	shop	Clearance stuff is in the back corner
+2	shop	Could you check if it comes in black?
+2	shop	Cart has a wobbly wheel, careful
+2	shop	Couch cushions come in three colors
+2	shop	Can I use two coupons at once?
+2	shop	Coat’s cute but costs too much
+2	shop	Can you price check this kettle?
+2	shop	Card or cash? Card, please
+2	shop	Can I get this cut to size?
+2	shop	Cotton sheets, the queen size, please
+2	shop	Comes with a case, right?
+2	shop	Cable’s too short, can I swap it?
+2	help	Can you help me carry this?
+2	help	Car won’t start, could you help?
+2	help	Can you keep an eye on my bag?
+2	help	Keys are locked in the car
+2	help	Can I borrow your phone to call?
+2	help	Could you tell me where Kent Street is?
+2	help	Can you point me to the closest crosswalk?
+2	help	Careful, the counter’s still wet
+2	help	Could you reach that can for me?
+2	help	Can I cut in? I’m in a hurry
+2	help	Could you watch my cart a second?
+2	help	Coat check is closed, can you keep this?
+2	help	Could someone come look at this?
+2	help	Can you call my sister Kim?
+2	help	Can you come quick? It’s leaking
+2	help	Keep the gate closed for the cat
+2	help	Can I ask you a quick question?
+2	help	Couldn’t find the key, can you come?
+2	doctor	Can I come in this week?
+2	doctor	Copay is due at the counter
+2	doctor	Could I see Doctor Kim instead?
+2	doctor	Cold won’t go away, kind of worried
+2	doctor	Can I take this with coffee?
+2	doctor	Can you call in the prescription?
+2	doctor	Cast comes off in a couple weeks
+2	doctor	Kind of a sharp pain, comes and goes
+2	doctor	Can I keep the crutches for now?
+2	doctor	Can we cancel and come back Monday?
+2	doctor	Could it be allergies or a cold?
+2	doctor	Cramps keep coming back at night
+2	doctor	Can the nurse call me back?
+2	home	Can you clean the kitchen tonight?
+2	home	Coffee’s ready if you want a cup
+2	home	Kids, come get your coats on
+2	home	Could you close the curtains, please?
+2	home	Cat knocked the cup off the counter
+2	home	Can we cook something cozy tonight?
+2	home	Kettle’s on, want some cocoa?
+2	home	Come help me carry the groceries
+2	home	Closet’s a mess, I can’t find anything
+2	home	Can you keep it down? Kids are asleep
+2	home	Couch is comfy, I could stay here
+2	home	Could you take the cans out?
+2	home	Kitchen light keeps flickering, can you look?
+2	home	Clothes are clean, can you fold them?
+2	home	Can I borrow the car Saturday?
+2	home	Cookies are cooling on the counter
+2	home	Cupboards are bare, can we go shopping?
+2	home	Kevin’s coming over for dinner
+2	home	Clock in the kitchen is slow again
+2	home	Come sit, I’ll make some coffee
+2	home	Cat’s crying, can you feed her?
+2	out	Can we catch the concert Friday?
+2	out	Cab’s coming in five minutes
+2	out	Could we go camping in Colorado?
+2	out	Coffee after the comedy show?
+2	out	Car’s parked in the corner lot
+2	out	Come with us to the coast
+2	out	Crowd’s crazy, can we find a corner?
+2	out	Cabin has a cozy fireplace, come
+2	out	Can you pick me up in Queens?
+2	out	Cool little cafe on the corner
+2	out	Could be cold, bring a coat
+2	out	Concert tickets cost a lot this year
+2	out	Can we cut through the park?
+2	out	Carnival comes to Camden in July
+2	out	Coming to Columbus for the game?
+2	out	Comedy club has two shows tonight
+2	out	Can we carpool to the cookout?
+2	out	Keep walking, the car’s around the corner
+2	out	Cold out here, can we go inside?
+2	out	Cross at the corner, it’s quicker
+2	order	Kale Caesar with chicken, no croutons
+2	order	Crispy calamari to start, please
+2	order	Coffee cake, if there’s any left
+2	order	Carrot cake and two coffees
+2	order	Cocoa for the kids, coffee for us
+2	order	Cucumber salad comes on the side
+2	order	Cold cuts on a kaiser roll
+2	order	Cups of coffee all around, please
+2	order	Cookies and cream, in a cup
+2	order	Coleslaw instead of corn, could you?
+2	order	Kitchen’s closing soon? Can we still order?
+2	order	Custard tart and a caramel coffee
+2	phone	Kevin, can I call you back?
+2	phone	Connor called, he wants a callback
+2	phone	Confirmation code is K C two
+2	phone	Caller ID says it’s the clinic
+2	phone	Calling the clinic to cancel Thursday
+2	phone	Kara can call you in ten
+2	phone	Customer care keeps cutting me off
+2	phone	Keisha, quick call before class?
+2	phone	Colin’s number? I can text it
+2	phone	Conference call code is in the calendar
+2	phone	Keep calling, she’ll pick up eventually
+2	phone	Cable company put me on hold
+2	phone	Calling to confirm the catering order
+2	meet	Kofi, come say hi to Carmen
+2	meet	Camila, can I get your number?
+2	meet	Cora’s cousin is coming too
+2	meet	Connor, congrats, I heard the news
+2	meet	Colin and Kara are a couple now
+2	meet	Kyle coaches the kids on Sundays
+2	meet	Coffee with Kenji went really well
+2	meet	Cute kids, how old are they?
+2	meet	Craig from college, can you believe it?
+2	meet	Curtis can come, Kim can’t
+2	meet	Come over Saturday, Kwame’s cooking
+2	meet	Clara came all the way from Kansas
+2	work	Kevin can cover the counter Tuesday
+2	work	Client call got moved to Thursday
+2	work	Contract comes back from legal Monday
+2	work	Can someone clean the coffee maker?
+2	work	Copies are by the copier, help yourself
+2	work	Calendar says the kickoff is Wednesday
+2	work	Customers keep asking about the coupon
+2	work	Code’s done, can you review it?
+2	work	Keep the client call to thirty minutes
+2	work	Committee meets in the conference room
+2	work	Commute was crazy, sorry I’m late
+2	work	Kara closed the biggest deal this quarter
+2	work	Cut the third slide, keep the chart
+2	work	Coming up on the quarterly review
+2	work	Clients can call me directly
+2	work	Clean copy goes to the client today
+2	work	Cubicles get cleaned on Fridays
+2	work	Count on me for the Tuesday call
+2	shop	Keep the receipt in case it cracks
+2	shop	Coats come in a couple colors
+2	shop	Cashier said the coupon expired
+2	shop	Candles and cards are near the counter
+2	shop	Clearance on kitchen stuff this week
+2	shop	Couch comes in camel or charcoal
+2	shop	Cups come in a set of four
+2	shop	Kids’ coats are on the second floor
+2	shop	Credit card or cash? Card works
+2	shop	Carpet samples? Can I take a couple?
+2	shop	Cushions match the couch, kind of
+2	shop	Customer pickup is at the side counter
+2	shop	Cart’s full, can we check out?
+2	help	Kim, can you call a cab?
+2	help	Keys? Can you check the car?
+2	help	Careful, the cat’s under the couch
+2	help	Corner store, could you take me?
+2	help	Car’s in the ditch, can you come?
+2	help	Crosswalk button’s broken, careful crossing
+2	help	Clinic is close, I can take you
+2	help	Kids can’t find their coats, help
+2	help	Coat’s caught in the door, help
+2	doctor	Kind of a cough, comes at night
+2	doctor	Cold medicine keeps me awake
+2	doctor	Calcium is low, can we check?
+2	doctor	Copay comes to twenty five
+2	doctor	Coming back next week for the cast
+2	doctor	Cough drops can only do so much
+2	doctor	Cardiologist can see me Thursday
+2	doctor	Can Kara come in with me?
+2	doctor	Colds keep coming back this winter
+2	doctor	Cramp in my calf keeps coming back
+2	home	Kitchen’s clean, can we order in?
+2	home	Cat’s on the counter again
+2	home	Couch cushions keep sliding off
+2	home	Coffee in the cupboard, top shelf
+2	home	Kids can clear the table tonight
+2	home	Comforter is in the closet
+2	home	Clothes can go in the closet
+2	home	Cooking curry, come taste this
+2	home	Crockpot chili’s ready, come eat
+2	home	Cozy blanket on the couch, come
+2	home	Curtains came, can you hang them?
+2	home	Kitten keeps climbing the curtains
+2	home	Keep the kids out of the kitchen
+2	out	Cool concert, can we come back?
+2	out	Kayak or canoe? Kayak, definitely
+2	out	Cabin in Colorado, come with us
+2	out	Coast is cold this time of year
+2	out	Carnival closes at ten, come on
+2	out	Coffee cart by the corner, come
+2	out	Comedy club, cover is ten bucks
+2	out	Camping by the creek, so cool
+2	out	Crowds at the concert were crazy
+2	out	Cleveland is cold, bring a coat
+2	out	Kansas City for the weekend, can’t wait
+2	out	Cab or car? Cab’s quicker
+2	out	Corner cafe has the best croissants
+2	out	Columbus Day weekend, cabin trip
+3	order	Can I get a large cold brew with a little cream on the side?
+3	order	Could we have the crab cakes and a Caesar salad to share?
+3	order	Coffee for me, and could you bring the kids some crackers?
+3	order	Can you make the curry a little less spicy for my cousin?
+3	order	Cappuccino and a croissant, and can I pay with a card?
+3	order	Can I swap the coleslaw for corn, or does that cost extra?
+3	order	Combo number three, with a Coke and a side of cucumber salad
+3	order	Could you cut the club sandwich in half for the kids?
+3	order	Cookies are for the car ride, so could you box them up?
+3	order	Kale salad with chicken, and can I keep the dressing on the side?
+3	order	Coconut curry sounds great, can it come with brown rice instead?
+3	order	Can we order the cake now so it’s ready when we come back?
+3	order	Clam chowder for the table, and can we get more crackers too?
+3	order	Corner booth, if you can, because my cousin’s coming with a car seat
+3	order	Cold brew, no ice, and can you add a pump of caramel?
+3	order	Can the kitchen make the calzone without the mushrooms, by any chance?
+3	phone	Can you call me back after four? I’m in class until then
+3	phone	Calling to confirm Kevin’s appointment at the clinic on Thursday at ten
+3	phone	Could you keep me on the call while I check the calendar?
+3	phone	Customer service said they’d call back, but nobody has called
+3	phone	Kara’s phone keeps cutting out, so can you call her landline?
+3	phone	Can I get a confirmation code by text, or does it come by email?
+3	phone	Connection’s really bad in the car, can I call you back in a minute?
+3	phone	Could I speak with someone about canceling my cable package?
+3	phone	Calling about the couch I ordered, it was supposed to come Tuesday
+3	phone	Keep calling until someone picks up, the clinic closes at five
+3	phone	Colin called twice, he said it can wait until the morning
+3	phone	Can you text me the address, and I’ll call when I’m close?
+3	phone	Card on file expired, so could you take a new card number?
+3	phone	Could you put Carmen on the call? She can answer that
+3	phone	Conference call code is in the calendar invite, can you check?
+3	meet	Can I get your contact so we can grab coffee sometime?
+3	meet	Cora and I went to college together, can you believe that?
+3	meet	Kwame, congrats on the new place, can we come see it?
+3	meet	Colin’s my cousin, he’s in town for a couple of weeks
+3	meet	Camila, could you come to the cookout on Sunday? Bring the kids
+3	meet	Keisha’s the one I keep telling you about, the one from Cleveland
+3	meet	Come sit with us, Connor, there’s plenty of room at the corner table
+3	meet	Kofi coaches my kid’s soccer team, he’s kind of a legend
+3	meet	Curtis, I can’t believe it, you haven’t changed since college
+3	meet	Kara and Kyle are coming later, they couldn’t find a babysitter
+3	meet	Could you introduce me to Carmen? I keep hearing great things
+3	meet	Craig, can we catch up after this? I want to hear everything
+3	meet	Kim said you cook, so you have to come to our potluck
+3	work	Can we push the client call to Thursday so Kevin can come?
+3	work	Could you send me a copy of the contract before the call?
+3	work	Calendar is crazy this week, but I can carve out a couple hours
+3	work	Clients keep calling about the delay, can we send an update today?
+3	work	Keep the kickoff short, the client has a hard stop at noon
+3	work	Coffee machine is broken again, can someone call the company that services it?
+3	work	Kara can cover the counter if Curtis can come in by ten
+3	work	Costs are coming in higher than expected, can we talk about cuts?
+3	work	Copy me on the client email so I can keep track of it
+3	work	Customer feedback came back, and they really like the new colors
+3	work	Conference room is booked, but we can use the kitchen for the call
+3	work	Quarterly numbers come out Monday, so keep the calendar clear that morning
+3	work	Could you check the cash drawer before you close up tonight?
+3	work	Kevin’s covering for me, so call him if the client calls
+3	work	Contract renewal is coming up, can we talk about the costs?
+3	work	Commute took forever, could someone catch me up on the call?
+3	shop	Can I return this coat? It came with a tear in the collar
+3	shop	Coupon says ten percent off, but the cashier couldn’t get it to work
+3	shop	Card keeps getting declined, can I try it one more time?
+3	shop	Candles are cute, but could you tell me how much they cost?
+3	shop	Clearance rack is picked over, can you call the other store?
+3	shop	Cart’s getting heavy, could we come back for the kitchen stuff?
+3	shop	Cups and plates come in a set, can I buy them separately?
+3	shop	Customer service counter is closed, so can I return it here?
+3	shop	Cushions come in four colors, but I can’t decide between cream and coral
+3	help	Can you help me carry the couch up? It’s kind of heavy
+3	help	Kids got separated from us, can you call over the counter for help?
+3	help	Can you keep an eye on my cart while I go to the car?
+3	help	Careful, the kitchen floor is wet, I’m still cleaning it
+3	help	Could you show me where the closest crosswalk is? I keep getting lost
+3	help	Keys are locked in the car, can you call someone who can come?
+3	help	Could someone come help? The cat climbed up the curtains and can’t come down
+3	help	Can you tell me which way to the clinic on Kent Street?
+3	help	Coat’s caught in the car door, can you come pull it?
+3	doctor	Can I come in Thursday? My cough keeps coming back at night
+3	doctor	Could you call in the prescription to the pharmacy on Kent Street?
+3	doctor	Copay is twenty dollars, and you can pay at the counter
+3	doctor	Cold won’t quit, it’s been a couple weeks, can someone take a look?
+3	doctor	Can I get a copy of my records sent over to the clinic?
+3	doctor	Cast can come off in a couple weeks if it keeps healing
+3	doctor	Calcium is a little low, so can you keep taking the pills?
+3	doctor	Could my cousin come in with me? She can help me keep track
+3	doctor	Cramps keep coming back, can we check it out this week?
+3	doctor	Can we cancel Monday’s appointment and come in Thursday instead?
+3	doctor	Kind of a sharp pain in my calf when I climb the stairs
+3	home	Can you clean the kitchen? I cooked, so it’s only fair
+3	home	Coffee’s in the cupboard, and the cups are by the kettle
+3	home	Kids, come get your coats, we’re leaving in a couple minutes
+3	home	Cat keeps knocking cups off the counter, can you close the cabinet?
+3	home	Could you take the cans out? They come early on Thursday
+3	home	Cozy night in, can we order curry and watch a comedy?
+3	home	Couch is covered in cat hair, could you vacuum it?
+3	home	Clothes are piling up in the closet, can we clean it Saturday?
+3	home	Kevin’s coming for dinner, can you cook that chicken thing?
+3	home	Can you keep the kids busy while I call my cousin?
+3	home	Kitchen light keeps flickering, could you call the landlord?
+3	home	Cookies are cooling, keep the cat away from the counter
+3	out	Can we catch the concert on Friday and grab coffee after?
+3	out	Cab’s coming in five, can you call me when you’re close?
+3	out	Could we go camping in Colorado this summer? Kara knows a spot
+3	out	Coffee cart on the corner has the best cold brew in Queens
+3	out	Comedy club has a late show, can we make it if we leave now?
+3	out	Cabin has a cozy fireplace and a canoe, so come with us
+3	out	Car’s parked a couple blocks away, can you walk that far?
+3	out	Kayak rentals close at four, so can we get there by three?
+3	out	Coast is cold this time of year, so bring a coat and a cap
+3	out	Can we carpool to the cookout? Kyle can drive if you can’t
+3	out	Cleveland was cool, but the cold was kind of a lot
+3	order	Kids want the chicken fingers, and could they come with ketchup and carrots?
+3	order	Cream cheese on the bagel, and could you toast it a couple minutes longer?
+3	order	Coffee cake is gone? Could I get the carrot cake instead, then?
+3	order	Cocoa with whipped cream for the kids, and two coffees for us, please
+3	order	Could we get the check? We have a concert to catch at eight
+3	order	Corn chowder sounds good, can I get a cup instead of a bowl?
+3	phone	Kevin, can you call the caterer and confirm the count for Saturday?
+3	phone	Can I call you from the car? I’m about to leave the clinic
+3	phone	Customer number is on the card, can you hold on while I check?
+3	phone	Colin can’t come to the phone, could I take a message for him?
+3	phone	Calls keep going to voicemail, can you check if your phone is on?
+3	phone	Could you call Kara and let her know the class is canceled?
+3	meet	Cora, come meet my coworker Kofi, he cooks the best curry in Queens
+3	meet	Camila’s in town for a couple days, can we all grab coffee?
+3	meet	Kyle and I coached the kids’ team together a couple of years ago
+3	meet	Can I call you sometime? I’d love to keep this conversation going
+3	meet	Curtis, come over here, I want you to meet my cousin Keisha
+3	meet	Kim’s cookout is Saturday, can you come? Bring Connor if he’s free
+3	work	Can we keep the client call to twenty minutes? I have another call at three
+3	work	Kara’s covering the counter, so can you take the calls this afternoon?
+3	work	Copier keeps jamming, can someone call the company before the client comes?
+3	work	Calendar invites went out, can you confirm the conference room is booked?
+3	work	Customers keep complaining about the checkout, can we look at the code?
+3	work	Could you cut the deck down to ten slides before the client call?
+3	work	Kickoff got pushed, so can we use that time to clean up the contract?
+3	work	Come find me after the call, I have a couple questions about costs
+3	shop	Can you check if this comes in a smaller size? The medium’s kind of big
+3	shop	Cashier charged me twice, could you take a look at my card?
+3	shop	Coats are half off, but can I still use my coupon on top of that?
+3	shop	Kitchen towels come in a pack of six, can I get two packs?
+3	shop	Couch delivery is Tuesday, can someone call me before they come?
+3	shop	Could I put this candle back and get the coconut one instead?
+3	help	Can you come quick? The kitchen sink is leaking all over the cabinet
+3	help	Keys are gone, could you check the car while I check the counter?
+3	help	Can you call Carmen for me? My phone is out of charge
+3	help	Careful crossing, cars come around that corner kind of quick
+3	help	Could you keep the kids company while I call the clinic?
+3	doctor	Cough comes and goes, but it keeps me up at night, can you check?
+3	doctor	Clinic called and said I can come in Thursday, is that still okay?
+3	doctor	Can I keep taking the cold medicine with my calcium pills?
+3	doctor	Could you call my cousin Kara after the checkup? She’s my contact
+3	doctor	Cramp in my calf keeps coming back when I climb the stairs at work
+3	doctor	Copay went up, could someone at the counter explain the new cost?
+3	home	Can you keep an eye on the curry? I have to call my cousin
+3	home	Kids keep leaving their coats on the couch, could you remind them?
+3	home	Coffee maker is clogged again, can you clean it before company comes?
+3	home	Cat climbed into the closet and won’t come out, can you coax her?
+3	home	Could we clean out the cupboards this weekend and keep only what we use?
+3	home	Kitchen smells like cookies, can I have one before they cool?
+3	out	Can we cut through the park? The car is parked on the corner of Kent
+3	out	Kayaking was cool, but can we come back when it’s not so cold?
+3	out	Concert was kind of crazy, the crowd kept cheering for an encore
+3	out	Could you come camping with us? Kofi has a cabin by the creek
+3	out	Coffee after the comedy show? I know a cute place close by
+3	out	Cab costs a lot this late, can we catch the bus instead?
+4	order	Can I get a cold brew with a little cream? And could I add a croissant, warmed up if you can. I’ll pay with a card, and you can keep the receipt.
+4	order	Could we get the crab cakes to start? Then the curry for me and the kale salad for my cousin. Can the kids share a cheeseburger, cut in half?
+4	order	Coffee for the table, please. Could you also bring the key lime pie and four forks? We’re celebrating my cousin Kara, so if you could put a candle in it, that would be great.
+4	order	Can I order a cake for Saturday? It’s for a couple of kids turning six. Chocolate is fine, but could you keep the frosting kind of light?
+4	phone	Calling to confirm my appointment on Thursday. Can you check if Doctor Kim is still in that day? If not, could I come in Friday morning instead?
+4	phone	Kevin here, calling back about the car. Could you tell me what it’s going to cost before you start? Call me on my cell, I’ll keep it close.
+4	phone	Can you hear me okay? The connection keeps cutting out in the car. Could I call you back in ten minutes once I get to the coffee shop?
+4	phone	Customer service kept me on hold for an hour. Can you believe that? Could you call them tomorrow and ask about the credit to our account?
+4	phone	Can I leave a message for Carmen? Tell her Kofi called about the catering. She can call me back anytime before five.
+4	meet	Kenji, come meet my cousin Clara. She moved here from Kansas City a couple months ago. Clara, Kenji coaches the kids’ soccer team with me.
+4	meet	Cora, it’s been forever. Can you believe it’s been ten years since college? Come sit with us, and catch me up on everything.
+4	meet	Can I get your contact info? I’d love to grab coffee sometime. My calendar is kind of crazy this month, but I could come by after work.
+4	meet	Kwame, congrats on the new place. Can we come see it soon? Keisha keeps telling me about the kitchen, and I can’t wait to see it.
+4	meet	Curtis, this is my coworker Camila. She’s the one who cooked the curry at the party. Camila, Curtis can’t stop talking about it.
+4	work	Can we push the client call to Thursday? Kevin can’t come Wednesday, and he knows the contract better than anyone. I’ll send a new calendar invite.
+4	work	Quick question about the quarterly numbers. Could you check the costs in column four? They look kind of high compared to last quarter.
+4	work	Kara’s covering the counter today, so can you take the calls? Keep a list of customers who call about the coupon. We’ll call them back Monday.
+4	work	Copier’s jammed again. Can someone call the company? We have a client coming at ten, and I need clean copies of the contract.
+4	work	Could you cover my shift on Saturday? My cousin is coming in from Cleveland. I can cover for you next weekend if that helps.
+4	shop	Can I return this coat? It came with a tear by the collar. I kept the receipt, and I can show you the card I paid with.
+4	shop	Could you check in the back for this kettle in copper? The one on the shelf has a crack. If you can’t find one, can you call the other store?
+4	shop	Coupon says ten percent off kitchen stuff, but the cashier couldn’t get it to work. Can you take a look? It doesn’t expire until Sunday.
+4	shop	Couch comes in camel or charcoal. Can I order camel and have it delivered next week? Could someone call me before they come?
+4	help	Can you help me carry this couch? It’s kind of heavy, and the stairs are narrow. Careful at the corner, it’s a tight squeeze.
+4	help	Car won’t start, and I’m in the corner of the lot. Could you give me a jump? I have cables in the trunk if you have a couple minutes.
+4	help	Kids got separated from us by the carousel. Can you call security? Kara has a green coat and Kyle has a cap on.
+4	help	Could someone come take a look at the kitchen sink? It keeps leaking into the cabinet. Can you come today, or is tomorrow the earliest?
+4	help	Keys are locked in the car again. Can you call a locksmith for me? I can’t believe I keep doing this.
+4	doctor	Can I come in this week? My cough keeps coming back, mostly at night. Could it be allergies, or is it a cold that won’t quit?
+4	doctor	Cast can come off in a couple of weeks. Keep using the crutches until then. Call the clinic if the swelling comes back.
+4	doctor	Copay is twenty dollars, and you can pay at the counter. Could you also confirm your contact info? We’ll call you when the results come in.
+4	home	Can you clean the kitchen tonight? I cooked, so it’s only fair. Coffee cups can go in the cabinet, and the cookies stay on the counter.
+4	home	Kids, come get your coats. We’re leaving in a couple of minutes. Kyle, can you carry the cooler to the car for me?
+4	home	Cat keeps climbing the curtains. Could we get her a cat tree? Kara says hers stopped once they got one for the corner of the living room.
+4	home	Cozy night in tonight. Can we order curry and watch a comedy? I can’t cook another thing this week.
+4	home	Kevin’s coming for dinner on Thursday. Could you make that chicken curry? I’ll clean the house and pick up a cake on the way home.
+4	out	Can we catch the concert on Friday? Kofi has a couple extra tickets. Coffee after, if it’s not too late, at that cute place on the corner.
+4	out	Cabin in Colorado is booked for the second week of July. Can you come? Kara is bringing the kayaks, and Kyle can cook.
+4	out	Comedy club has a late show at ten. Could we grab a quick bite first? I know a cafe close to the club that keeps the kitchen open late.
+4	out	Coast was cold, but it was kind of perfect. We camped by the cliffs and cooked over the campfire. Can we go back in the fall?
+4	out	Cab’s coming in five minutes. Can you call me when you’re close to the corner? Keep an eye out for a black car with a cracked windshield.
+4	work	Kickoff call is at ten. Can you keep it to thirty minutes? The client has a hard stop, and Curtis wants to cover the costs before they leave.
+4	work	Customer called twice about the delay. Could you call her back and explain? Keep it kind, and offer a credit if she asks.
+4	shop	Cart’s getting full, can we check out? Kids are cranky, and I can come back for the candles. Card or cash? Card is quicker.
+4	meet	Kara and Colin are a couple now, can you believe it? They met at the cookout last summer. Kim says they’re coming to the concert with us.
+4	home	Couch cushions keep sliding off. Can we get covers that stay put? I keep finding the cat’s toys under there, plus a couple of coins.
+0	order	Carrot
+0	order	Casserole
+0	order	Catfish
+0	order	Cauliflower
+0	order	Cornflakes
+0	order	Couscous
+0	order	Cranberry
+0	order	Croutons
+0	order	Crumble
+0	order	Kimchi
+0	order	Kielbasa
+0	order	Cutlet
+0	order	Crust
+0	home	Cabinet
+0	home	Cardboard
+0	home	Cooler
+0	home	Cradle
+0	home	Crate
+0	home	Cuddle
+0	home	Kennel
+0	home	Keychain
+0	home	Kindergarten
+0	home	Curfew
+0	out	Canoe
+0	out	Cookout
+0	out	Kite
+0	out	Karate
+0	out	Kickball
+0	out	Karaoke
+0	out	Climb
+0	out	Crossword
+0	out	Cleats
+0	out	Curb
+0	out	Club
+0	out	Cancun
+0	out	Quebec
+0	out	Kenya
+0	out	Korea
+0	out	California
+0	out	Connecticut
+0	out	Kalamazoo
+0	meet	Kendra
+0	meet	Kayla
+0	meet	Keith
+0	meet	Kai
+0	meet	Colleen
+0	meet	Corey
+0	meet	Cody
+0	meet	Calvin
+0	meet	Courtney
+0	meet	Cooper
+0	meet	Quentin
+0	meet	Kiran
+0	meet	Kareem
+0	meet	Kelsey
+0	work	Caregiver
+0	work	Custodian
+0	work	Concierge
+0	work	Cartoonist
+0	work	Coder
+0	shop	Quarter
+0	shop	Coin
+0	shop	Crown
+0	help	Crane
+0	doctor	Cardio
+0	home	Cranky
+0	meet	Clever
+0	meet	Clumsy
+0	home	Comfy
+0	meet	Quirky
+0	home	Quiz
+0	home	Queen
+0	work	Quit
+1	home	Kids are up
+1	home	Kitchen’s a mess
+1	home	Cat’s outside
+1	home	Couch is comfy
+1	home	Kinda chilly
+1	home	Close the window
+1	home	Keys, wallet, phone
+1	home	Cold pizza again
+1	home	Cookies for breakfast?
+1	home	Quiet, baby’s sleeping
+1	home	Kettle’s whistling
+1	home	Cleaned your room?
+1	home	Couldn’t sleep
+1	home	Coffee’s cold
+1	home	Cut the lights
+1	home	Cupcakes for school
+1	home	Carpool’s at seven
+1	home	Kids, shoes on
+1	home	Crumbs everywhere
+1	home	Cartoons after dinner
+1	home	Couch fort again?
+1	home	Closet’s full
+1	home	Quick shower first
+1	home	Cabinet door’s loose
+1	home	Kitchen sink’s clogged
+1	home	Called your mom?
+1	home	Cousins are coming
+1	home	Quiet house tonight
+1	home	Cake’s in there
+1	home	Kevin’s room
+1	home	Clean towels
+1	home	Curtains open?
+1	home	Coffee, anyone?
+1	home	Kids are fed
+1	home	Caught you
+1	home	Couldn’t find it
+1	home	Keep looking
+1	home	Kinda busy, babe
+1	home	Cooking or ordering?
+1	home	Crockpot’s going
+1	home	Car keys?
+1	home	Comb your hair
+1	home	Cat food’s low
+1	home	Cat’s hiding again
+1	home	Class at eight
+1	home	Kindergarten pickup
+1	home	Classroom party
+1	home	Quiz tomorrow?
+1	home	Kids’ homework
+1	home	Crayons everywhere
+1	home	Colored pencils
+1	home	Cubby’s full
+1	home	Coach called
+1	home	Costume for Friday
+1	home	Kickball at recess
+1	out	Cute puppy
+1	out	Collar’s loose
+1	out	Calm dog
+1	out	Cold today
+1	out	Cloudy again
+1	out	Kinda windy
+1	out	Coat weather already
+1	out	Crowded train
+1	out	Car trouble
+1	out	Couple more blocks
+1	out	Close enough
+1	out	Coming, coming
+1	out	Corner table?
+1	out	Quick stop first
+1	out	Keep left
+1	out	Cut through here
+1	out	Cool sunset
+1	out	Clear skies
+1	out	Cold front coming
+1	out	Kinda humid
+1	out	Cozy little place
+1	out	Kickoff’s at noon
+1	out	Kick it here
+1	out	Close game
+1	out	Come on, ref
+1	out	Clean shot
+1	out	Clutch catch
+1	out	Coach looks mad
+1	out	Can’t believe that
+1	out	Crowd’s loud
+1	out	Called it
+1	out	Kicker’s good
+1	out	Comeback time
+1	out	Courtside seats
+1	out	Kayaks are out
+1	out	Coffee first?
+1	out	Cutest dog ever
+1	out	Crossing now
+1	out	Coastline drive
+1	out	Cape Cod again
+1	out	Cancun in March
+1	out	Kyoto was amazing
+1	out	Connecting flight
+1	out	Customs line
+1	out	Carousel four
+1	out	Car rental counter
+1	out	Campsite twelve
+1	out	Cold beach day
+1	out	Kinda lost
+1	out	Couldn’t park
+1	out	Curb’s fine
+1	out	Keep the umbrella
+1	out	Clouds rolling in
+1	out	Camera club
+1	out	Climbing gym
+1	out	Karaoke night
+1	out	Crossword done
+1	out	Card game?
+1	out	Cooking class
+1	out	Crochet group
+1	out	Comic shop
+1	out	Kite festival
+1	meet	Kayla, hi
+1	meet	Keith, right?
+1	meet	Kenny’s friend
+1	meet	Cool shoes
+1	meet	Cute dress
+1	meet	Cake’s amazing
+1	meet	Come dance
+1	meet	Can’t stay long
+1	meet	Coat’s over there
+1	meet	Cool party
+1	meet	Costume party?
+1	meet	Couples night
+1	meet	Congrats, you two
+1	meet	Cards tonight?
+1	meet	Keep it casual
+1	meet	Kinda awkward
+1	meet	Coffee date?
+1	meet	Cute story
+1	meet	Cool, see ya
+1	meet	Corey’s here
+1	meet	Cody’s cousin
+1	meet	Coworker of Nia’s
+1	meet	Crazy coincidence
+1	meet	Close friends?
+1	meet	College roommate
+1	meet	Kids? Two boys
+1	meet	Cat person?
+1	meet	Cool name
+1	meet	Kurt, likewise
+1	meet	Keeping busy
+1	meet	Keeping warm?
+1	meet	Kinda new here
+1	meet	Cooking anything good?
+1	meet	Kendall says hello
+1	meet	Classic you
+1	meet	Can’t, sorry
+1	meet	Correction, Friday
+1	meet	Cancel that
+1	meet	Kidding, kidding
+1	meet	Kind of disagree
+1	meet	Couldn’t agree more
+1	meet	Curious why?
+1	meet	Kinda doubt it
+1	meet	Keep it, seriously
+1	meet	Can’t make it
+1	meet	Crossed my mind
+1	meet	Cool idea, though
+1	meet	Kinda like it
+1	work	Camera on?
+1	work	Key takeaway
+1	work	Case study
+1	work	Clear agenda
+1	work	Coffee chat
+1	work	Calendar’s full
+1	work	Kinda swamped
+1	work	Quick sync?
+1	work	Call’s moving
+1	work	Cutting scope
+1	work	Covered, thanks
+1	work	Copied you
+1	work	Contract’s here
+1	work	Closing soon
+1	work	Customer first
+1	work	Correct, yes
+1	work	Coming, two minutes
+1	work	Conference room four
+1	work	Kitchen’s stocked
+1	work	Coverage this weekend?
+1	work	Company offsite
+1	work	Kickoff Monday
+1	work	Clock in?
+1	work	Cleared it
+1	work	Comments addressed
+1	work	Clean version
+1	work	Keep it simple
+1	work	Quick win
+1	work	Questions, anyone?
+1	work	Closing thoughts
+1	work	Cost estimate
+1	work	Concerns so far?
+1	phone	Call me
+1	phone	Calling back
+1	phone	Can’t pick up
+1	phone	Kinda breaking up
+1	phone	Call ended
+1	phone	Caught your message
+1	phone	Called earlier
+1	phone	Quick callback
+1	phone	Kayla, it’s me
+1	phone	Call when free
+1	phone	Coming home late
+1	phone	Car’s outside
+1	phone	Can’t talk, driving
+1	phone	Cool, works
+1	phone	Cute, love it
+1	phone	Count on it
+1	phone	Call you Sunday
+1	phone	Cancelled, sorry
+1	phone	Courier’s here
+1	phone	Confirmation number?
+1	phone	Card on file
+1	phone	Callback number?
+1	phone	Kevin again
+1	phone	Camera’s off
+1	phone	Cut out again
+1	order	Coffee, oat milk
+1	order	Corn dog, please
+1	order	Cobb, no egg
+1	order	Kimchi fried rice
+1	order	Kids’ size
+1	order	Cone, please
+1	order	Cup, two scoops
+1	order	Coffee and muffin
+1	order	Cut in half
+1	order	Crispy, please
+1	order	Cooked through
+1	order	Couple napkins?
+1	order	Corner seat
+1	order	Counter’s fine
+1	order	Carryout, please
+1	order	Catfish basket
+1	order	Clam strips
+1	order	Cauliflower bites
+1	order	Couscous side
+1	order	Cranberry juice
+1	order	Caramel drizzle
+1	order	Keep it light
+1	order	Coffee to start
+1	order	Kebab plate
+1	order	Kielbasa sandwich
+1	shop	Card, tap
+1	shop	Cash back, no
+1	shop	Cart’s here
+1	shop	Clearance price?
+1	shop	Coupon expired
+1	shop	Kinda pricey
+1	shop	Costs too much
+1	shop	Combo deal?
+1	shop	Cleaning stuff?
+1	shop	Cat litter?
+1	shop	Kids’ shoes
+1	shop	Coat hangers
+1	shop	Cooler bags?
+1	shop	Keep it, thanks
+1	shop	Correct change
+1	shop	Counted twice
+1	shop	Customer number?
+1	shop	Cart return
+1	help	Clogged drain
+1	help	Cracked screen
+1	help	Can’t log in
+1	help	Car battery
+1	help	Key’s stuck
+1	help	Code isn’t working
+1	help	Caught on something
+1	help	Can’t reach it
+1	help	Cord’s too short
+1	help	Cracked tile
+1	help	Cabinet hinge
+1	help	Kinda stuck
+1	help	Keep holding
+1	help	Climb up?
+1	help	Cable’s loose
+1	help	Copier jammed
+1	help	Can’t find parking
+1	doctor	Coughing a lot
+1	doctor	Kinda sore
+1	doctor	Cold won’t quit
+1	doctor	Calf hurts
+1	doctor	Kept me up
+1	doctor	Comes and goes
+1	doctor	Couple days
+1	doctor	Clear, thanks
+1	doctor	Cancel Tuesday
+1	doctor	Copay’s due?
+1	doctor	Coverage question
+1	doctor	Kids’ checkup
+1	doctor	Cold hands
+1	doctor	Cut my finger
+1	doctor	Kinda itchy
+1	doctor	Cramping again
+2	home	Couldn’t find the remote, can you look?
+2	home	Cooking pasta tonight, is that cool?
+2	home	Kitchen faucet is dripping again, can you look?
+2	home	Couch is covered in dog hair
+2	home	Can’t believe the kids are already asleep
+2	home	Kids can have one more cookie each
+2	home	Closet light keeps flickering, needs a bulb
+2	home	Curtains came down, we need new hooks
+2	home	Kept meaning to call you back
+2	home	Kids made you a card, look
+2	home	Kitchen smells amazing, what are you cooking?
+2	home	Kinda proud of this casserole, honestly
+2	home	Called dibs on the couch
+2	home	Couple of the bathroom tiles are cracked
+2	home	Cat sleeps on my side, of course
+2	home	Kinda need the kitchen by six tonight
+2	home	Could we split the cable bill?
+2	home	Cat sitter’s coming while we’re gone
+2	home	Quick heads up, my cousin’s visiting
+2	home	Kids, coats on, we’re leaving
+2	home	Quit kicking your brother’s seat
+2	home	Kids are watching cartoons in the den
+2	home	Class picture day is Thursday, comb your hair
+2	home	Carpool’s running late, sorry, kids
+2	home	Kids keep asking when we’re getting a dog
+2	home	Can somebody feed the cat?
+2	home	Calvin wants a cake with dinosaurs
+2	home	Count to ten, then come find me
+2	home	Colored the whole wall with crayon, great
+2	home	Cat won’t stop scratching the couch
+2	home	Coconut is a terrible name for a cat
+2	home	Kept the dog out of the kitchen today
+2	out	Couldn’t help noticing your new car
+2	help	Could you keep an eye on our place?
+2	out	Keep the gate closed, the dogs get out
+2	out	Carry the bags, I’ll get the car
+2	out	Cabin has a fireplace and a kayak
+2	out	Customs took about an hour, crazy
+2	out	Car rental place closes at nine
+2	out	Coffee at the airport costs a fortune
+2	out	Cruise was fun, kinda crowded though
+2	home	Cut the carrots into little coins
+2	home	Keep stirring or it’ll catch on the bottom
+2	home	Cover it and let it cook ten minutes
+2	home	Cookies need to cool before you eat them
+2	home	Kale chips actually came out crispy
+2	out	Crazy finish, couldn’t believe that catch
+2	out	Kicker missed it by a couple inches
+2	out	Comeback in the fourth quarter, classic
+2	out	Can’t believe they called that a foul
+2	out	Cold snap’s coming this weekend
+2	out	Clear skies for the cookout, hopefully
+2	home	Kinda saving up for a new couch
+2	home	Credit card bill came, not great
+2	out	Class got canceled, so I’m free
+2	home	Calculus is kicking my butt
+2	out	Campus is quiet over the break
+2	help	Counselor wants to meet about college
+2	home	Crossword was hard today, couldn’t finish
+2	out	Camera club meets the first Thursday
+2	out	Comic shop on Court Street closed
+2	out	Cooking class was more fun than I thought
+2	meet	Collecting records got expensive quick
+2	meet	Card game at Keith’s place Friday
+2	help	Contractor can come by Tuesday morning
+2	help	Clogged drain again, can you take a look?
+2	help	Crack in the windshield keeps growing
+2	help	Cabinet door came off the hinge
+2	help	Called a plumber, coming at three
+2	phone	Coming home late, keep dinner warm
+2	phone	Can’t talk, call you after class
+2	phone	Car’s out front, come on down
+2	phone	Kids are fine, call when you land
+2	phone	Cute picture, the kids look so big
+2	phone	Cool, see you at the corner
+2	phone	Can you pick up coffee filters?
+2	phone	Calling about the couch you posted
+2	phone	Calling to confirm your cleaning on Thursday
+2	phone	Kenny here, give me a call
+2	phone	Courtney from the dentist, calling to confirm
+2	phone	Called about the quote, call me back
+2	phone	Kayla again, can you call me?
+2	work	Caffeine first, conversation second
+2	out	Calories don’t count on vacation, right?
+2	meet	Can’t do Friday, could we try Monday?
+2	order	Cancel the reservation, we’ll cook instead
+2	work	Can’t commit to that yet
+2	meet	Kidding, I’ll come, of course
+2	out	Came out and my car got towed
+2	out	Kept walking and found this little cafe
+2	out	Called a cab and it never came
+2	work	Cut out there, could you repeat that?
+2	work	Cat’s walking on my keyboard, sorry
+2	work	Key point here is the cost
+2	work	Customer numbers are up for the quarter
+2	work	Quick recap before we keep going
+2	work	Climbing costs are the main concern
+2	work	Clearly the second option costs less
+2	meet	Coffee or a walk, your call
+2	meet	Can I walk you to your car?
+2	meet	Comedy club Saturday, if you’re free
+2	meet	Cake’s in the kitchen, help yourself
+2	meet	Come in, come in, make yourself comfortable
+2	meet	Crazy how many people came
+2	meet	Keep the candles away from the curtains
+2	work	Contract came back with a couple of edits
+2	work	Kinda swamped, can it wait an hour?
+2	work	Calendar says we’re in conference room four
+2	work	Customer called about the late shipment
+2	work	Coworker brought in cupcakes for everyone
+2	order	Corn dog and a kids’ lemonade
+2	order	Kimchi fried rice, extra kimchi please
+2	order	Can the kids’ meal come with apple slices?
+2	order	Cone for him, cup for me
+2	order	Keep the onions off, if you can
+2	order	Catfish basket, coleslaw on the side
+2	order	Cranberry juice and a club soda
+2	shop	Comes in a couple of colors, right?
+2	shop	Kinda pricey for a coffee mug
+2	shop	Kids’ shoes are in the back corner
+2	shop	Coat hangers come in packs of ten
+2	doctor	Calf’s been cramping since my run
+2	doctor	Comes and goes, a couple times a day
+2	doctor	Cut my thumb cooking, can you look?
+2	phone	Calling about my cable bill
+2	phone	Keep getting your voicemail, call me
+2	phone	Confirmation came to my email, thanks
+2	phone	Customer number is on the card
+2	help	Can’t reach the top shelf, could you?
+2	help	Key card isn’t working on my door
+2	help	Could somebody help me carry this couch?
+2	help	Kinda lost, where’s the closest train?
+2	help	Cracked my phone screen, can you look?
+2	help	Copier keeps jamming, can you help?
+2	home	Kids want pancakes again, can you make them?
+2	home	Kept the porch light on, come in quietly
+2	home	Called the landlord, he can come Monday
+2	home	Kinda feel like staying in tonight, cool?
+2	home	Cleaned the garage, couldn’t believe the mess
+2	home	Cousins are coming Friday to sleep over
+2	home	Kind of want takeout, could we?
+2	home	Coffee maker’s acting weird, can you check it?
+2	home	Cold leftovers are cool with me
+2	home	Crib’s together, it only took a couple hours
+2	home	Cat’s been crying at the door all morning
+2	home	Quiet weekend at home sounds kind of perfect
+2	home	Cups go in the top cabinet
+2	home	Keep an eye on the cookies?
+2	home	Counter space is kind of the problem here
+2	home	Cleaned the kitchen after myself, I promise
+2	home	Kevin’s girlfriend comes over a lot lately
+2	home	Couch is mine on Saturday, cool?
+2	home	Come brush your teeth, both of you, quick
+2	home	Kayla lost another tooth, keep it for her
+2	home	Keep your hands to yourself, kids
+2	home	Cold lunch or hot lunch? Can you pick?
+2	home	Collar’s getting tight, he keeps growing
+2	home	Kennel’s booked for the long weekend, cool
+2	home	Cat’s bowl is empty, can you fill it?
+2	out	Cute dog, can I say hi?
+2	meet	Kids from next door are kind of adorable
+2	meet	Kinda loud over there last night, cool party?
+2	meet	Cookies for you, welcome to the complex
+2	home	Car alarm went off again, couldn’t sleep
+2	out	Couldn’t sleep on the plane, kept waking up
+2	out	Kyoto in the fall is kind of magical
+2	out	Coastal drive took a couple extra hours
+2	out	Keep the passports close, front pocket
+2	out	Camping next month, if it’s not too cold
+2	out	Cancun was hot, kind of perfect though
+2	out	Couple more hours till we land, can’t wait
+2	home	Cook the onions low until they caramelize
+2	home	Cast iron needs oil, can you grab it?
+2	home	Kinda overcooked the chicken, it’s crispy at least
+2	home	Cornbread’s my grandma’s recipe, can you tell?
+2	home	Could use more salt, can you pass it?
+2	home	Crack a couple eggs into the bowl
+2	home	Cumin goes in with the garlic, keep stirring
+2	out	Court’s booked for Tuesday, can you come?
+2	out	Keep your eye on the ball, come on
+2	out	Couple of us play pickup on Sundays, come
+2	out	Kinda gloomy out, could rain later
+2	out	Clouds are coming in from the west
+2	out	Coat weather, finally, I kind of love it
+2	out	Cooler tomorrow, can’t complain about that
+2	out	Crazy storm last night, could you sleep?
+2	home	Couple hundred left after rent, kind of tight
+2	work	Coffee every day adds up quick
+2	work	Keep the receipts, we can claim them
+2	order	Cash only, so I had to come back
+2	order	Can we each pay with our own card?
+2	shop	Coupons saved me a couple bucks
+2	home	Quiz on Friday, can you help me study?
+2	home	Kinda behind on the reading for class
+2	home	Classes kick off right after Labor Day
+2	out	Karaoke night was a blast, come next time
+2	meet	Kinda getting into pottery, it’s calming
+2	out	Crochet club meets at the library on Thursdays
+2	help	Couldn’t get the bolt loose, can you try?
+2	help	Carpet guy says a couple weeks, maybe three
+2	phone	Kinda running behind, I’ll come in ten
+2	phone	Couldn’t find parking, still circling, can you wait?
+2	home	Cat’s the real boss here, clearly
+2	out	Couldn’t be worse at parking, can you tell?
+2	meet	Kind of see it differently, could we talk?
+2	meet	Couldn’t make it work, can we try again?
+2	work	Could be wrong, I keep thinking it’s Tuesday
+2	shop	Kinda prefer the first one, can I swap?
+2	meet	Counting myself out this time, can’t swing it
+2	work	Cool idea, but can it wait a quarter?
+2	out	Caught the last train by a couple seconds
+2	shop	Crazy line today, can’t believe it
+2	shop	Kinda slow moving, could be a while
+2	work	Cold out there this morning, kind of brutal
+2	order	Coffee here’s worth the wait, can’t beat it
+2	work	Coming up? Which floor can I press?
+2	shop	Cute bag, can I ask where it’s from?
+2	work	Crowded in here, can you scoot a bit?
+2	work	Keeps stopping on every floor, come on
+2	work	Can everyone see the screen clearly?
+2	work	Camera’s frozen, can you give me a second?
+2	work	Connection looks clear on my end
+2	work	Can everyone in the back see the columns?
+2	work	Couple of slides on the budget, quick ones
+2	work	Comments can come at the end, please
+2	meet	Cute place, how’d you come across it?
+2	meet	Couldn’t stop laughing at your story, classic
+2	meet	Kind of a homebody, honestly, can you tell?
+2	meet	Coats can go on the bed upstairs
+2	meet	Cool playlist, can you send it?
+2	work	Cover the phones while I grab a coffee?
+2	work	Quick sync after lunch, can you do it?
+2	order	Coffee with oat milk and a cookie, please
+2	order	Croutons on the side, could you?
+2	order	Cauliflower bites to start, and a couple waters
+2	shop	Cooler bags are by the counter
+2	shop	Keep the bag, I can carry it
+2	shop	Collar in a medium, can you check?
+2	doctor	Cough gets worse at night, keeps me up
+2	doctor	Cold’s been hanging on for a couple weeks
+2	doctor	Kids’ checkups, can we do the same day?
+2	phone	Call me on my cell, it’s quicker
+2	phone	Cancel the second order, can you?
+2	help	Code for the bathroom, could I get it?
+2	home	Kids, can someone close the fridge?
+2	home	Cat keeps sleeping in the laundry basket
+2	home	Kinda craving soup, can you make your chili?
+2	home	Couldn’t decide, so I got both kinds
+2	home	Car’s making that clicking noise again
+2	home	Kayla’s coloring at the kitchen table
+2	home	Cooper keeps barking at the mailman
+2	home	Can’t believe you kept that old couch
+2	home	Kitchen floor’s sticky, can you mop?
+2	home	Cat got into the cabinet again
+2	home	Couple of boxes came for you today
+2	home	Kept the receipt in case it doesn’t fit
+2	home	Cooking’s my thing, cleaning’s yours
+2	home	Can we keep the heat at sixty eight?
+2	out	Kinda want to try that new cafe
+2	out	Came across the cutest bookstore downtown
+2	out	Cold enough for a coat, or nah?
+2	out	Can we catch the early show instead?
+2	out	Car’s parked a couple blocks over
+2	out	Kids eat free on Tuesdays here, cool
+2	out	Course was crowded, we only played nine
+2	out	Coffee and a walk by the creek?
+2	out	Coming back Sunday, unless the flight gets canceled
+2	out	Kansas was flat, but kind of pretty
+2	meet	Kendra, can you believe it’s been ten years?
+2	meet	Come by anytime, the kids would love it
+2	meet	Can I bring anything? Chips, cookies?
+2	meet	Cute couple, how long have they been together?
+2	meet	Calvin and I go way back, since kindergarten
+2	meet	Can’t stay late, we’ve got the kids
+2	meet	Corey’s bringing his famous cornbread
+2	meet	Kidding aside, I can’t make Saturday
+2	meet	Comedy night was kind of a bust
+2	meet	Couldn’t resist, I brought cupcakes
+2	work	Calendar’s packed, could we do Thursday?
+2	work	Can’t make the kickoff, could you cover?
+2	work	Client loved it, kind of a big deal
+2	work	Contract’s signed, we can kick off Monday
+2	work	Keep the update quick, they’re busy
+2	work	Couldn’t open the file, can you resend?
+2	work	Conference room’s taken, can we use the kitchen?
+2	work	Cutting the last slide, it’s kind of repetitive
+2	work	Can I loop Kim in on this?
+2	work	Coffee machine’s broken, can someone call facilities?
+2	work	Covering for Keith till he gets back
+2	work	Cost estimate came in a couple thousand over
+2	work	Can we cancel the standing call this week?
+2	work	Code freeze is Thursday, can you merge before?
+2	work	Candidates come in Monday, can you interview one?
+2	phone	Calling to cancel my cable, please
+2	phone	Kinda can’t talk, I’m at the counter
+2	phone	Couldn’t catch that, can you say it again?
+2	phone	Courier came, can you sign for it?
+2	phone	Cute, can you send me that picture?
+2	phone	Cool, I can come at six
+2	phone	Kevin called, call him back when you can
+2	phone	Calling from the car, kind of loud here
+2	phone	Keep it short, I’m in a cab
+2	phone	Can’t talk now, in class till four
+2	phone	Call went to voicemail, can you try again?
+2	phone	Kayla says can you pick her up?
+2	phone	Card’s on file, can you charge it?
+2	order	Cold brew and a croissant, warmed, please
+2	order	Corn on the cob, if you’ve got it
+2	order	Coffee, black, and could you add a cookie?
+2	order	Kids want pizza, can we get two cheese?
+2	order	Kale salad, can you hold the cranberries?
+2	order	Cup of the soup and a half club
+2	order	Catfish tacos, can I get them spicy?
+2	order	Coke for me, kids get apple juice
+2	order	Crispy calamari for the table, please
+2	order	Kebab platter for two, can we share?
+2	shop	Comes in a kid’s size, too?
+2	shop	Card’s not going through, can I try again?
+2	shop	Cushions come in a couple of patterns
+2	shop	Cart’s got a wonky wheel, can I swap?
+2	shop	Kinda need it by Friday, can it ship?
+2	shop	Coat looks cute, can I try it on?
+2	shop	Cash back, can I get forty?
+2	shop	Costs less online, can you match it?
+2	help	Can you call a tow truck for me?
+2	help	Couldn’t get the car door open, it’s frozen
+2	help	Kids are locked out, can you come?
+2	help	Can someone carry this box to my car?
+2	help	Kitchen sink’s backing up, can you come today?
+2	help	Can’t connect to the Wi-Fi, can you check?
+2	help	Key’s in the lockbox, the code’s four four
+2	help	Car’s making a clunking noise, can you listen?
+2	doctor	Can I come in earlier? Kind of hurting
+2	doctor	Could I get a copy of the results?
+2	doctor	Kid’s got a fever, can we come today?
+2	doctor	Can we keep the dose the same?
+2	doctor	Couple of stitches, can they come out Friday?
+2	doctor	Cold compress helped, kind of

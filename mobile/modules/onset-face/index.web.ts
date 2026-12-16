@@ -7,6 +7,7 @@ export default {
   permission: async (): Promise<Permission> => "denied",
   requestPermission: async () => false,
   start: async () => false,
+  next: async (): Promise<FaceRows> => ({ keys: [], rows: [] }),
   stop: async (): Promise<FaceRows> => ({ keys: [], rows: [] }),
   cancel: async () => {},
 };

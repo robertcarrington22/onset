@@ -1,0 +1,902 @@
+0	order	Waffles
+0	order	Wings
+0	order	Wheat
+0	order	Water
+0	order	Wontons
+0	order	Walnuts
+0	order	Watermelon
+0	order	Wasabi
+0	order	Wedge
+0	order	Whipped
+0	order	White
+0	order	Waffle
+0	order	Wafer
+0	order	Walnut
+0	order	Wok
+0	order	Waiter
+0	order	Wheatgrass
+0	order	Well
+0	order	Weekday
+0	order	Wedges
+0	order	Warm
+0	order	Watercress
+0	shop	Wallet
+0	shop	Watch
+0	shop	Wagon
+0	shop	Washer
+0	shop	Wipes
+0	shop	Wool
+0	shop	Wax
+0	shop	Warranty
+0	shop	Wardrobe
+0	shop	Wheelbarrow
+0	shop	Whisk
+0	shop	Wire
+0	shop	Wood
+0	shop	Wicker
+0	shop	Wallpaper
+0	shop	Washcloth
+0	shop	Webcam
+0	out	Wichita
+0	out	Worcester
+0	out	Waco
+0	out	Wilmington
+0	out	Waterloo
+0	out	Warwick
+0	out	Wheeling
+0	out	Williamsburg
+0	out	Waukegan
+0	out	West
+0	out	Walk
+0	out	Weekend
+0	out	Weather
+0	out	Wedding
+0	out	Woods
+0	out	Waterfall
+0	out	Waterfront
+0	out	Wharf
+0	out	Wildlife
+0	out	Windy
+0	out	Westbound
+0	out	Walkway
+0	meet	Walter
+0	meet	Wanda
+0	meet	Wei
+0	meet	Wendy
+0	meet	Wesley
+0	meet	Whitney
+0	meet	Will
+0	meet	Willa
+0	meet	Winston
+0	meet	Waleed
+0	meet	Wanjiru
+0	meet	Warren
+0	meet	Wade
+0	meet	Wyatt
+0	meet	Wilma
+0	meet	Winnie
+0	meet	Wally
+0	meet	Wayne
+0	meet	Wes
+0	meet	Welcome
+0	meet	Wonderful
+0	meet	Wednesday
+0	work	Work
+0	work	Workshop
+0	work	Website
+0	work	Webinar
+0	work	Warehouse
+0	work	Waitress
+0	work	Welder
+0	work	Wages
+0	work	Workload
+0	work	Workflow
+0	work	Worksheet
+0	work	Whiteboard
+0	work	Weekly
+0	work	Workday
+0	work	Wiring
+0	work	Woodworker
+0	work	Workspace
+0	work	Worker
+0	work	Watchlist
+0	home	Washing
+0	home	Window
+0	home	Wall
+0	home	Wake
+0	home	Weeds
+0	home	Wind
+0	home	Whistle
+0	home	Winter
+0	home	Workbench
+0	home	Woodstove
+0	home	Washroom
+0	home	Wetsuit
+0	home	Wallflower
+0	home	Walls
+0	home	Weekends
+0	home	Wishbone
+0	home	Wish
+0	doctor	Weight
+0	doctor	Wheeze
+0	doctor	Wheezing
+0	doctor	Walker
+0	doctor	Wellness
+0	doctor	Wisdom
+0	doctor	Waiting
+0	doctor	Warmth
+0	doctor	Weakness
+0	doctor	Wheelchair
+0	doctor	Waist
+0	help	Wait
+0	help	What
+0	help	Where
+0	help	When
+0	help	Which
+0	help	Why
+0	help	Would
+0	help	Whoops
+0	help	Whatever
+0	help	Wow
+0	help	Worth
+0	help	Whichever
+0	help	Wherever
+0	help	Whenever
+0	help	Willing
+0	help	Wonder
+0	phone	Wireless
+0	phone	Wakeup
+0	phone	Waitlist
+0	phone	Weekdays
+0	phone	Winding
+0	phone	Wanted
+0	phone	Wednesdays
+0	work	Week
+0	home	Wooden
+0	order	Wonton
+0	shop	Walking
+0	out	Wave
+0	meet	Wilson
+0	out	Wisconsin
+0	out	Wyoming
+0	out	Woodstock
+0	out	Wellington
+0	out	Westfield
+0	meet	Winona
+1	order	Water, please
+1	order	Wings, extra wet
+1	order	Well done, please
+1	order	White rice
+1	order	Wonton soup
+1	order	Warm it up?
+1	order	With or without?
+1	order	Without onions
+1	order	Watermelon juice
+1	order	Wedge salad
+1	order	Walnut brownie
+1	order	Water with lemon
+1	order	We’re ready
+1	order	We’ll share
+1	order	Wait, one more
+1	order	What’s good here?
+1	order	What’s the soup?
+1	order	Which is spicier?
+1	order	Wheat bread, toasted
+1	order	Waffle fries
+1	order	Wild mushroom pizza
+1	order	Window seat?
+1	order	Wings and waffles
+1	order	Warm cookies?
+1	shop	Where’s the washer?
+1	shop	Which aisle?
+1	shop	What size?
+1	shop	Warranty included?
+1	shop	Wipes are where?
+1	shop	Will it fit?
+1	shop	Wool socks
+1	shop	Wallet’s gone
+1	shop	Watch battery
+1	shop	White or wood?
+1	shop	Wicker basket
+1	shop	What’s the warranty?
+1	shop	Wire hangers
+1	shop	Washer and dryer
+1	shop	Wasn’t it cheaper?
+1	shop	Weekend sale?
+1	shop	Which one’s better?
+1	shop	Wallpaper samples
+1	shop	Warm winter coat
+1	shop	We’ll take it
+1	shop	Worth the price?
+1	out	Walk with me
+1	out	West on Main
+1	out	Weekend plans?
+1	out	Weather looks good
+1	out	Windy out there
+1	out	Wedding’s in May
+1	out	Waterfall hike
+1	out	Waterfront dinner
+1	out	Wharf at noon
+1	out	Want to walk?
+1	out	Wait for us
+1	out	Where to?
+1	out	Which way?
+1	out	Waco by Wednesday
+1	out	Wichita tonight
+1	out	Woods are pretty
+1	out	We’re here
+1	out	We’re lost
+1	out	Window down
+1	out	Westbound lanes
+1	out	Wet roads
+1	out	Wild weekend
+1	out	Walking distance
+1	out	Way too far
+1	out	Wear a jacket
+1	out	Welcome back
+1	meet	Walter, hi
+1	meet	Wanda, welcome
+1	meet	Wendy’s brother
+1	meet	Wesley’s here
+1	meet	Whitney, right?
+1	meet	Will and Willa
+1	meet	Winston’s wife
+1	meet	Wei from work
+1	meet	Warren says hi
+1	meet	Wade’s neighbor
+1	meet	Wyatt’s friend
+1	meet	Waleed, welcome back
+1	meet	We’ve met, right?
+1	meet	Where you from?
+1	meet	Well, hello
+1	meet	Want a drink?
+1	meet	Wayne, good morning
+1	meet	Wilma’s cousin
+1	meet	Winnie and Wes
+1	work	Work’s busy
+1	work	Webinar at ten
+1	work	Website’s down
+1	work	Weekly meeting
+1	work	Warehouse shift
+1	work	Workload’s heavy
+1	work	Whiteboard session
+1	work	Wednesday works
+1	work	We’re behind
+1	work	We’re ahead
+1	work	What’s the deadline?
+1	work	When’s the call?
+1	work	Where’s the file?
+1	work	Which version?
+1	work	Will do
+1	work	Worth a look
+1	work	Workshop’s full
+1	work	Wages went up
+1	work	Weekend shift
+1	work	Work from home
+1	work	Waiting on Wei
+1	work	Well done, Wes
+1	work	Workday’s over
+1	work	Weekly report
+1	home	Wash your hands
+1	home	Wipe the table
+1	home	Water the plants
+1	home	Window’s open
+1	home	Wake me up
+1	home	Weeds everywhere
+1	home	Warm blanket
+1	home	Washing machine’s done
+1	home	Wet towels
+1	home	Wall needs paint
+1	home	What’s for dinner?
+1	home	Where’s my wallet?
+1	home	Wanna watch something?
+1	home	Walk the dog
+1	home	Weekend chores
+1	home	Winter coats
+1	home	Welcome home
+1	home	Wash the windows
+1	home	Watch your step
+1	home	Wake up, sleepyhead
+1	doctor	Weight and height
+1	doctor	Wheezing at night
+1	doctor	Waiting room
+1	doctor	Wellness visit
+1	doctor	Wisdom tooth
+1	doctor	Walk for me
+1	doctor	Warm compress
+1	doctor	Weekly checkups
+1	doctor	Water, not soda
+1	doctor	Which side?
+1	doctor	Worse at night
+1	doctor	Weak ankle
+1	doctor	Wear the brace
+1	doctor	Wait to eat?
+1	doctor	Wednesday morning visit
+1	doctor	Walk in clinic
+1	doctor	Wellness forms
+1	doctor	What’s the dose?
+1	help	Wait, what?
+1	help	Where’s the restroom?
+1	help	Which floor?
+1	help	Why not?
+1	help	Would you mind?
+1	help	Will you help?
+1	help	What’s this?
+1	help	Wow, thanks
+1	help	Wait here
+1	help	Watch out
+1	help	Well, maybe
+1	help	Worth a try
+1	help	Whichever’s easier
+1	help	Whenever works
+1	help	Wherever you like
+1	help	Way over there
+1	help	Wide open
+1	help	Want help?
+1	help	What happened?
+1	help	Was that it?
+1	help	Walk me there?
+1	phone	What’s up?
+1	phone	Where are you?
+1	phone	Will call back
+1	phone	Weird connection
+1	phone	Whatever works
+1	phone	Waitlist call
+1	phone	Wednesday at two
+1	phone	Way better now
+1	phone	Walking home now
+1	phone	Weekend still on?
+1	phone	Wanda calling
+1	phone	Wes here
+1	phone	Wonderful news
+1	phone	We’ll be there
+1	phone	Well, okay
+1	order	Whipped cream, please
+1	order	Wasabi, please
+1	order	Warm pretzel bites
+1	order	Waffle cone
+1	order	Wings to go
+1	shop	Wallet section?
+1	shop	Washing pods
+1	shop	Wooden spoons
+1	shop	Weather stripping
+1	out	Walk or drive?
+1	out	Waterpark Saturday
+1	out	Wednesday trivia night
+1	meet	Wesley, right?
+1	work	Work trip Wednesday
+1	work	Wages posted
+1	work	Website update
+1	work	Warehouse inventory
+1	home	Warm soup tonight
+1	home	Wool sweater
+1	home	Window cleaner
+1	doctor	Weigh in first
+1	doctor	Wait a week
+1	help	Where’s the elevator?
+1	help	What’s the password?
+1	phone	Wait one second
+1	phone	Way too loud
+1	phone	Wednesday’s better
+2	order	Water with lemon, and we’re ready to order
+2	order	What would you recommend with the wings?
+2	order	Waffles with whipped cream and warm syrup, please
+2	order	We’ll share the wonton soup, two bowls
+2	order	Wheat toast with the eggs, well done
+2	order	White rice instead of fried, if that works
+2	order	Would you warm this up for me?
+2	order	Wings were great, we’ll take another dozen
+2	order	Wedge salad without the blue cheese, please
+2	order	Wait, we forgot the waters for the table
+2	order	Watermelon salad sounds wonderful, we’ll try it
+2	order	Why don’t we get the waffle fries too?
+2	order	We were told the wait was twenty minutes
+2	order	Whatever’s fresh today, we’ll go with that
+2	order	Wonton soup and the wok fried rice, please
+2	order	What’s in the house salad, by the way?
+2	order	Warm cookies for the table, we’re celebrating
+2	order	Would you wrap the rest of the wings?
+2	order	Wednesday special is the walnut chicken, right?
+2	order	Weekend brunch starts when, ten or eleven?
+2	order	Water’s fine for me, without ice
+2	order	Wasn’t there a wheat crust option?
+2	order	We’re waiting on one more, she’s walking over
+2	order	Wings and a pitcher of water, please
+2	order	Would we be able to sit outside?
+2	order	Walnut pesto pasta, without the cheese
+2	shop	Where would I find the washing pods?
+2	shop	Which washer has the longer warranty?
+2	shop	Wallets are by the watches, toward the back
+2	shop	Will this work with my old charger?
+2	shop	Was the wicker basket marked down too?
+2	shop	White or wood, which would you pick?
+2	shop	We want the walnut finish, not the white
+2	shop	Wipes and water bottles are in aisle two
+2	shop	Wire hangers are with the wardrobe boxes
+2	shop	Wouldn’t the bigger one work better?
+2	shop	What’s the warranty on the washer and dryer?
+2	shop	Weekend sale ends when, Sunday night?
+2	shop	Why was this one rung up twice?
+2	shop	We’ll take it, would you wrap it?
+2	shop	Wallpaper samples are free, or do we pay?
+2	shop	Winter coats went on sale Wednesday, right?
+2	shop	Worth the extra money, would you say?
+2	shop	Whisks and wooden spoons are where, kitchen aisle?
+2	shop	Was it this price when you checked?
+2	shop	Weather stripping for the windows, where’s that?
+2	shop	Washer delivery would be Wednesday or Thursday?
+2	shop	What would work for a small living room?
+2	shop	Wanted to return this, it was a gift
+2	shop	Wasn’t this in the window display last week?
+2	out	Walk with me, the weather’s wonderful today
+2	out	We’re heading west on Main, want a ride?
+2	out	Weekend plans? We were thinking the waterfront
+2	out	Wedding’s in May, we’re driving to Wilmington
+2	out	Waterfall hike is way better in the spring
+2	out	Which way to the west entrance?
+2	out	Windy out there, wear a warm jacket
+2	out	Waco by Wednesday if we drive all day
+2	out	Woods behind the park have a walking trail
+2	out	We’ll meet you at the water around one
+2	out	Would you want to walk to the market?
+2	out	Way too windy for the beach this weekend
+2	out	Weather says rain, so we’ll go Wednesday instead
+2	out	Wharf restaurants were packed, we waited an hour
+2	out	Where were you? We waited by the fountain
+2	out	Wichita was a long drive, but worth it
+2	out	Winter in Worcester is no joke, wear layers
+2	out	Wanna walk the waterfront after dinner?
+2	out	Walking distance, or should we get a car?
+2	out	Wild weekend, we went to three weddings
+2	out	Waterpark opens Saturday, we want to go early
+2	out	Why don’t we walk? It’s a nice night
+2	out	We missed the exit, which way now?
+2	out	Wednesday trivia at the pub, want to join?
+2	out	Watch the ice on the walkway
+2	out	Wait, was that our turn back there?
+2	meet	Walter, welcome, we’re so glad you came
+2	meet	Wendy and I went to school together
+2	meet	Wonderful to finally meet you, Wesley
+2	meet	Weren’t you at Whitney’s wedding last summer?
+2	meet	Where did you two meet, at work?
+2	meet	Will, this is my wife, Wanda
+2	meet	We’ve met before, I think, at Winston’s
+2	meet	What brings you to the west side?
+2	meet	Wei and I work on the same team
+2	meet	Warren says you were a great waiter
+2	meet	Would you want to grab a drink sometime?
+2	meet	Wade’s neighbor, right? With the white dog?
+2	meet	Welcome to the neighborhood, we’re two doors down
+2	meet	Wyatt was telling me about your woodworking
+2	meet	Well, look who it is, welcome back
+2	meet	Wilma, have you met my friend Wei?
+2	meet	We moved here from Wisconsin last winter
+2	meet	Winnie walks her dog with mine every morning
+2	meet	Wes, what have you been up to?
+2	meet	Wanjiru and I were roommates freshman year
+2	meet	Wayne, welcome aboard, we’re happy to have you
+2	work	Work’s been wild this week, we’re way behind
+2	work	Webinar starts at ten, will you join?
+2	work	Website went down while we were updating it
+2	work	Weekly meeting moved to Wednesday this week
+2	work	Warehouse needs two more workers on Saturday
+2	work	What’s the deadline on the Walker account?
+2	work	When will the new workflow go live?
+2	work	Where would I find last week’s numbers?
+2	work	Which version of the worksheet do we use?
+2	work	Whiteboard is full, can we wipe it?
+2	work	Will you walk me through the new system?
+2	work	Waiting on Wei, then we can send it
+2	work	Wednesday works better for the review, I think
+2	work	Workload’s heavy, would you take one more?
+2	work	Wages went up, we got the memo
+2	work	Weekend shift is open, want it?
+2	work	We’re working from home on Fridays now
+2	work	Well done on the pitch, Wanda
+2	work	Would Wednesday at two work for you?
+2	work	What was the final word from the client?
+2	work	Worth a look before we send it out
+2	work	While you’re at it, update the website too
+2	work	Was that meeting moved, or was it cancelled?
+2	work	Why don’t we wait until Warren is back?
+2	work	Workday ends at five, but we’ll stay late
+2	work	Weekly report went out without the chart, whoops
+2	work	We won the account, wanted you to know
+2	work	Watch for the email from Wesley today
+2	home	Wash your hands, we’re eating in five
+2	home	Wipe the table when you’re done with it
+2	home	Water the plants while we’re away
+2	home	Window’s open, it’s way too cold in here
+2	home	Wake me up when we get to Waco
+2	home	Weeds are taking over the walkway again
+2	home	We’re out of water, would you grab some?
+2	home	What do we want for dinner tonight?
+2	home	Where would the winter coats be?
+2	home	Want to watch a movie this weekend?
+2	home	Walk the dog while I wash up?
+2	home	Weekend chores, we’ll split them evenly
+2	home	Welcome home, how was work?
+2	home	Warm blanket is in the wooden chest
+2	home	Would you take out the trash on Wednesday?
+2	home	Was the window cleaner under the sink?
+2	home	Woke up way too early again today
+2	home	Wish we had a bigger washer
+2	home	Weather’s nice, we should eat outside
+2	home	Wood for the fireplace is by the wall
+2	home	Watch the wet floor, I mopped
+2	home	When will the plumber be here, Wednesday?
+2	home	Which towels are we using for guests?
+2	home	Why is the water so cold?
+2	home	We should water the lawn tonight
+2	doctor	Weight’s up a little since last winter
+2	doctor	Wheezing gets worse when I walk uphill
+2	doctor	Waiting room was packed, we waited an hour
+2	doctor	Wisdom tooth is acting up again this week
+2	doctor	Warm compress twice a day, would that work?
+2	doctor	When did the swelling start, Wednesday?
+2	doctor	Worse at night, when I’m lying down
+2	doctor	Water, not soda, would really help with that
+2	doctor	Would a walk in clinic see me today?
+2	doctor	Was the blood work back yet?
+2	doctor	What were your symptoms when it started?
+2	doctor	Why would it hurt worse in the morning?
+2	doctor	Will I need to come back next week?
+2	doctor	Wednesday morning works for the follow up
+2	doctor	Weak in the knee when I walk downstairs
+2	doctor	We want to watch it for a week
+2	doctor	Woke up with a sore throat Wednesday
+2	doctor	Wait here, the nurse will walk you back
+2	doctor	While you’re here, want a flu shot?
+2	help	Wait, where’s the west entrance?
+2	help	Which floor is the waiting area on?
+2	help	What time does the window close today?
+2	help	Would you mind watching my bag?
+2	help	Will you walk me to the right desk?
+2	help	Where would I go to pay a bill?
+2	help	Why won’t this machine take my card?
+2	help	Wow, thank you, that was so kind
+2	help	Wait here while I find someone to help
+2	help	Watch your step, the floor is wet
+2	help	Well, maybe we could ask at the window
+2	help	Worth a try, what’s the worst that happens?
+2	help	Whichever way is faster, we’ll take it
+2	help	Wherever there’s room, we can sit
+2	help	Want me to walk you there?
+2	help	What happened? Was anyone hurt?
+2	help	Was that the last bus going west?
+2	help	What’s the Wi Fi password, would you know?
+2	help	Way over there, past the water fountain
+2	help	We were looking for the welcome desk
+2	help	What would you do in my shoes?
+2	help	Wheelchair access is around the west side
+2	help	Will someone call when it’s ready?
+2	help	Where do we wait for the shuttle?
+2	help	With your help, we’ll finish by noon
+2	phone	Where are you? We’re waiting out front
+2	phone	When can you talk, after work?
+2	phone	Wait, you’re breaking up, what was that?
+2	phone	Weird connection, I’ll walk outside
+2	phone	Whatever works for you works for me
+2	phone	Waitlist called, we got the table
+2	phone	Wednesday at two, does that work?
+2	phone	Wanted to check in, how was the weekend?
+2	phone	We should catch up, it’s been weeks
+2	phone	Way better now, I moved by the window
+2	phone	Wish you were here, the weather’s perfect
+2	phone	Wanda calling about the wedding invitations
+2	phone	Wonderful news, when did you find out?
+2	phone	We’ll be there in twenty, we’re leaving now
+2	phone	What did they say about the washer?
+2	phone	Would Wednesday or Thursday be better for you?
+2	phone	Was that you who called this morning?
+2	phone	We got cut off, where were we?
+2	phone	Waiting on hold with the water company
+2	phone	Why didn’t you call? We were worried
+2	phone	Will you be home this weekend?
+2	phone	West office, Wei speaking, how can I help?
+2	phone	Well, we’ll talk more when I’m home
+2	phone	Welcome back, how was the trip west?
+2	phone	Wanted to confirm your reservation for Wednesday
+2	phone	Whenever you’re free, we’ll set up a time
+2	phone	Why don’t we meet halfway, in Wheeling?
+2	order	Wings with the sauce on the side, please
+2	order	Weekday lunch special, what comes with that?
+2	order	Would we get bread with the soup?
+2	order	We wanted dessert, what’s the waffle sundae?
+2	shop	Washer’s making a weird noise, is that normal?
+2	out	We walked the whole waterfront, it was wonderful
+2	work	We need the worksheets back by Wednesday
+2	work	Was the warehouse order shipped this week?
+2	home	Wash the whites separately this time
+2	home	We’ll want the windows open tonight, it’s warm
+2	order	Wait, was the soup with the wrap?
+2	order	Wings were cold, would you warm them?
+2	order	We want the wedge and the wings
+2	order	Warm water with honey, would that be possible?
+2	order	Walnut salad, and water for the table
+2	order	Whatever the waiter recommends, we’ll try
+2	order	We’d love the waffle bar, when’s it open?
+2	order	Wheat or white for the sandwich? Wheat
+2	shop	Washers on sale this week? Which brands?
+2	shop	Where are the winter gloves, by the wallets?
+2	shop	Would you hold this while I look?
+2	shop	Walking shoes, what would you suggest?
+2	shop	Wanted the white one, was it sold out?
+2	shop	Wish this came in a wider size
+2	shop	Wipes, water, and wood glue, that’s it
+2	shop	Wall hooks would work for the hallway
+2	shop	Was the warranty extra, or is it included?
+2	out	Walk down to the water with us?
+2	out	Wednesday works for the waterfall trip
+2	out	We’ll wait inside where it’s warm
+2	out	Weather was perfect for the walk
+2	out	Wichita’s a long way, we’ll leave early
+2	out	Waterfront fireworks are Wednesday night, want to go?
+2	out	Way more people here than we thought
+2	out	Wear your walking shoes, it’s a hike
+2	out	Westfield mall, we’ll meet at the west doors
+2	out	We walked by your old place yesterday
+2	meet	Wonderful party, Wendy, we had a great time
+2	meet	Wes, what’s new with you these days?
+2	meet	Wanted to say welcome, we live next door
+2	meet	Whitney, was it? We met at work
+2	meet	Warren and Will were in my wedding
+2	meet	Where are you working now, still downtown?
+2	meet	What’s your name again? Walter, right
+2	meet	Wei, we should get lunch this week
+2	meet	Weren’t you the one who won the raffle?
+2	meet	Winston, welcome back, how was Wyoming?
+2	work	Warehouse is short two workers this week
+2	work	We’ll want the slides by Wednesday morning
+2	work	Website traffic was way up last week
+2	work	Wanda will walk you through onboarding
+2	work	What went wrong with the last order?
+2	work	Was the webinar recorded, by any chance?
+2	work	Weekly numbers look way better than we thought
+2	work	Waiting to hear back from the warehouse
+2	home	Wake up, we’re leaving in twenty minutes
+2	home	Want waffles for breakfast this weekend?
+2	home	Weeds in the garden won’t quit
+2	home	Where would you want the new lamp?
+2	home	Water’s boiling, want tea or coffee?
+2	home	Walls are thin, we hear the neighbors
+2	home	Welcome mat was soaked, I brought it in
+2	home	Windows need washing before the weekend
+2	doctor	Weight and blood pressure first, then we’ll talk
+2	doctor	Wheezing woke me up twice last week
+2	doctor	We’ll want a scan if it’s worse Wednesday
+2	doctor	Would you walk across the room for me?
+2	doctor	Warm salt water, three times a day
+2	doctor	What would cause swelling like this?
+2	doctor	Was it worse after you went walking?
+2	doctor	When was your last tetanus shot?
+2	help	Wait, would you show me that again?
+2	help	What’s the way to the west lot?
+2	help	Where would I get a parking pass?
+2	help	Would it be all right to wait here?
+2	help	We’d like to see the manager, when available
+2	help	Water fountain is past the waiting area
+2	help	Which window handles passports, would you know?
+2	help	Will this bus stop on Walnut Street?
+2	help	Wonder if you could help me with this
+2	phone	Wanted to see if you’re free Wednesday
+2	phone	Wish I could, but work’s been crazy
+2	phone	Walter from the warehouse, returning your call
+2	phone	Where should we meet, the west entrance?
+2	phone	Will we need tickets, or walk in?
+2	phone	Weather’s bad here, what’s it like there?
+2	phone	What time works for a quick call?
+2	phone	Waiting on your answer before we book
+2	phone	Well, that’s wonderful, when’s the wedding?
+2	phone	We’ll swing by after work, what’s your address?
+2	out	Walked over the bridge, what a view
+2	work	Will you be at the workshop Wednesday?
+2	home	What’s that weird smell in the kitchen?
+3	order	Water with lemon for everyone, and we’ll need a few more minutes with the menu
+3	order	What would you recommend with the wings, the waffle fries or the house salad
+3	order	We’ll share the wonton soup, and could we get two extra bowls with it
+3	order	Would you mind warming this up? It was a little cold when it came out
+3	order	Wheat toast with the eggs, and I’d like the bacon well done, if you can
+3	order	Wings were great, we want another dozen, with the sauce on the side this time
+3	order	Wait, we forgot to order waters for the table, could we get four, please
+3	order	Whatever’s fresh today is what we want, we trust you with the whole order
+3	order	Without onions on mine, please, and with extra pickles if that works for the kitchen
+3	order	Weekend brunch is when, ten or eleven? We want to come before the rush
+3	order	Would we be able to swap the fries for a side of wild rice instead
+3	order	We were told the wait would be twenty minutes, but it’s been almost an hour
+3	order	Warm cookies sound wonderful, we’ll take a plate of those for the whole table
+3	order	Wasabi on the side, please, and would you bring some extra ginger when you can
+3	order	Wednesday is wing night, right? We were hoping to bring the whole team in
+3	order	Watermelon juice for her, water for me, and we’ll split the waffle platter
+3	shop	Where would I find the washing machine pods, are they with the cleaning stuff
+3	shop	Wool socks were on sale last week, weren’t they? Would that price still work today
+3	shop	What’s the warranty on this washer, and would delivery be this week or next
+3	shop	Watch batteries, would you be able to swap one in while I wait here
+3	shop	Why was this rung up twice? I only wanted one of the wicker baskets
+3	shop	Wallpaper samples are free, right? We wanted to try a few at home first
+3	shop	Winter coats went on sale Wednesday, so would this one be marked down too
+3	shop	Wasn’t this in the window last week? We walked by and loved it right away
+3	shop	Would you hold this at the register while I look around a while longer
+3	out	We’re heading west on Main, want a ride, or would you rather walk
+3	out	Weekend plans? We were thinking the waterfront on Saturday, if the weather holds up
+3	out	Wedding’s in May, so we’re driving to Wilmington the Wednesday before to help set up
+3	out	Wait for us by the wharf, we’re walking over now and we’ll be there soon
+3	out	Which way is the west entrance? We went around twice and couldn’t find it
+3	out	Windy out there today, so wear a warm jacket if we’re walking by the water
+3	out	We’ll meet you at the waterfall around one, it’s about a twenty minute walk
+3	out	Way too windy for the beach this weekend, want to try the museum on Wednesday
+3	out	Wharf restaurants were packed when we went, we waited almost an hour for a table
+3	out	Where were you? We waited by the fountain for twenty minutes and then went in
+3	out	Waterpark opens Saturday, and we want to go early before the lines get too long
+3	out	Westbound lanes were closed after the accident, so we went the long way around
+3	out	Walking distance from the hotel, or would we be better off taking a cab
+3	out	Wednesday trivia at the pub on Walnut Street, want to join our team this week
+3	out	We missed the exit while we were talking, which way would you go from here
+3	meet	Walter, welcome, we’re so glad you could make it, come in out of the wind
+3	meet	Wendy and I went to school together, we were in the same homeroom for years
+3	meet	Wonderful to finally meet you, Wesley, Will has told me so much about your work
+3	meet	Weren’t you at Whitney’s wedding last summer? I think we were at the same table
+3	meet	Where did you two meet, was it at work or was it through friends
+3	meet	We’ve met before, I think, at Winston’s place, wasn’t it for his birthday
+3	meet	Welcome to the neighborhood, we’re two doors down, the white house with the wide porch
+3	meet	Wyatt was telling me about your woodworking, he says you made the whole dining table
+3	meet	Well, look who it is, welcome back, we were wondering when you’d be home
+3	meet	Wilma, have you met my friend Wei? She works with me at the warehouse
+3	meet	We moved here from Wisconsin last winter, and we’re still getting used to the weather
+3	meet	Winnie walks her dog with mine every morning, we usually go around the west loop
+3	meet	Wasn’t expecting to see you here, what a surprise, what brings you to the city
+3	meet	Wish I’d known you were coming, we would have waited for you before we ate
+3	work	Work’s been wild this week, and we’re way behind on the Walker account
+3	work	Webinar starts at ten, will you join, or would you rather watch the recording
+3	work	Website went down while we were updating it, so we’re working on it now
+3	work	Weekly meeting is moving to Wednesday this week, since Warren is out on Monday
+3	work	Where would I find last week’s numbers? I want to compare them with this week
+3	work	We wrapped up the workshop early, and it went well, the whole room was engaged
+3	work	Workload’s been heavy, so would you be willing to take on one more project
+3	work	We’re working from home on Fridays now, so we’ll want the shared calendar updated
+3	work	Would Wednesday at two work for you? If not, we could do Thursday morning
+3	work	While you’re at it, would you update the website with the new hours too
+3	work	Wanda will walk you through onboarding on your first day, she’s wonderful
+3	home	Wash your hands and wipe the counter, we’re eating in about five minutes
+3	home	Water the plants while we’re away, and would you watch the mail for us too
+3	home	Window’s been open all day, and now it’s way too cold in the whole house
+3	home	Weeds are taking over the walkway again, we should pull them this weekend
+3	home	Where would the winter coats be? We put them away somewhere last spring
+3	home	Want to watch a movie this weekend? We could make waffles in the morning too
+3	home	Walk the dog while I wash up, and then we’ll sit down and watch something
+3	home	Washing machine is done, would you move the wet clothes into the dryer for me
+3	home	Would you take the trash out Wednesday night? We always forget and miss the truck
+3	home	Weather’s nice tonight, we should eat out on the porch while it’s still warm
+3	doctor	Weight’s up a little since last winter, and I’ve been walking less with the weather
+3	doctor	Wheezing gets worse when I walk uphill, and it wakes me up some nights
+3	doctor	Waiting room was packed, so we waited about an hour, but the visit went well
+3	doctor	When did the swelling start, was it Wednesday, or was it before the weekend
+3	doctor	Worse at night when I’m lying down, and a little better when I walk around
+3	doctor	Wear the brace for two weeks, and then we’ll see how the wrist is healing
+3	doctor	We’ll weigh you first, and then we’ll take your blood pressure and your temperature
+3	doctor	Woke up with a sore throat Wednesday, and it’s been getting worse ever since
+3	doctor	While you’re here, would you want a flu shot? We have plenty this week
+3	help	Would you mind watching my bag for a minute while I walk to the restroom
+3	help	Will you walk me to the right desk? I’ve been wandering around for a while
+3	help	Want me to walk you there? It’s on the way to where I’m going anyway
+3	help	Was that the last bus going west, or will there be another one before ten
+3	help	Way over there, past the water fountain and the waiting area, on the left side
+3	help	Wheelchair access is around the west side, we’ll walk you over if you want
+3	phone	Where are you? We’re waiting out front, and the show starts in about twenty minutes
+3	phone	Weird connection, so I’m going to walk outside where the signal is better, one second
+3	phone	We should catch up, it’s been weeks, are you free one evening this week
+3	phone	Wanda calling about the wedding invitations, would you want them by mail or by email
+3	phone	We’ll be there in twenty minutes, we’re leaving now, would you save us a seat
+3	phone	What did they say about the washer, will they come out this week or next
+3	phone	Would Wednesday or Thursday work better for you? We’re flexible on our end either way
+3	phone	Waiting on hold with the water company again, it’s been almost twenty minutes now
+3	phone	Why didn’t you call when you landed? We were worried, we waited up all night
+3	order	Would you bring us some water while we look at the menu
+3	order	We want two waffles, one with berries and one with whipped cream
+3	order	Wings came out cold, would you mind warming them up for us
+3	order	What’s in the wild rice bowl? We want something without nuts
+3	order	Was the wonton soup made with chicken broth or with vegetable broth
+3	order	Weekday lunch special comes with soup, right? We’ll both take that
+3	order	We’d like the wedge salad, but would you leave off the bacon
+3	order	White rice for me, and would you make his with brown rice
+3	shop	Where would the wall hooks be? We want them for the hallway
+3	shop	Which of these would work with a small window in the bathroom
+3	shop	We wanted the wool blanket, but we can’t find it anywhere now
+3	shop	Would you check whether the white one comes in a wider size
+3	shop	Was the warranty included, or would we pay for it separately
+3	shop	Wicker chairs went fast last week, will you get more in soon
+3	out	We walked the whole waterfront, and the weather was perfect all day
+3	out	Wear something warm, we’ll be outside watching the game for hours
+3	out	Wichita is a long way, so we want to leave before seven
+3	out	Where would you want to eat after the walk, the wharf maybe
+3	out	Westfield has a farmers market on Wednesdays, want to walk over together
+3	out	Way more people than we expected, we waited forever for the bus
+3	out	Woods were so quiet this morning, we walked for two hours
+3	out	Waterfall was worth the hike, we want to go back in the fall
+3	meet	Wonderful party, Wendy, we had a great time with your whole family
+3	meet	Wes, we were wondering where you went, the whole group was asking
+3	meet	Warren and Will were both in our wedding, we go way back
+3	meet	Where are you working now? Last I heard you were at the warehouse
+3	meet	Wei, we should get lunch one day this week, would Wednesday work
+3	meet	Winston, welcome back, how was Wyoming? We want to hear everything
+3	meet	We met at Whitney’s house warming, you were with your sister, right
+3	work	We’ll want the slides by Wednesday so Warren can look them over
+3	work	Website traffic was way up last week, we want to know why
+3	work	Weekly numbers look way better than we thought, which is wonderful news
+3	work	Waiting to hear back from the warehouse, they said by Wednesday at the latest
+3	work	What would it take to move the workshop to the west building
+3	work	We need the worksheets back by Wednesday, so we can file them that week
+3	work	Was the warehouse order shipped this week, or will it go out Monday
+3	home	Want waffles this weekend? We could make them with the kids Saturday morning
+3	home	Water is boiling, would you want tea, or would you rather have coffee
+3	home	Walls are so thin here, we hear the neighbors every single word
+3	home	Windows need washing before the weekend, we want the place looking nice
+3	home	We were out of milk, so I walked to the store this morning
+3	home	Where would you want the new lamp, by the window or the wall
+3	home	Wool sweaters go in the wardrobe, would you put them away for me
+3	home	What’s that weird smell in the kitchen? Was something left in the oven
+3	doctor	Weight and blood pressure first, then we will talk about what’s going on
+3	doctor	We’ll want a scan if it’s still swollen when you come back Wednesday
+3	doctor	Would you walk across the room for me, and then walk back slowly
+3	doctor	Was it worse after you went walking, or was it the same as before
+3	doctor	Wheezing woke me up twice last week, would an inhaler be worth trying
+3	doctor	What would cause swelling like this? It wasn’t there when I went to bed
+3	help	Wait, would you show me that again? I wasn’t watching the first time
+3	help	Where would I get a parking pass? We were told to ask at the window
+3	help	Would it be all right if we waited here until our ride shows up
+3	help	Which window handles passport renewals? We want to get it done this week
+3	help	Will this bus stop on Walnut Street, or would we want the next one
+3	help	We were wondering where the welcome desk was, we walked right past it
+3	phone	Wanted to see if you were free Wednesday, we were thinking of dinner
+3	phone	Wish I could, but work has been wild, would next week work instead
+3	phone	Walter from the warehouse, returning your call about the order from last week
+3	phone	Where should we meet, the west entrance or the one by the water
+3	phone	Weather’s awful here today, what’s it like where you are this week
+3	phone	Well, that’s wonderful news, when’s the wedding? We want to be there
+3	phone	We’ll swing by after work, would you text me the new address again
+3	phone	Will we need tickets ahead of time, or would we be able to walk in
+3	home	Wake up, we’re leaving in twenty minutes, and we still want breakfast first
+4	order	We’re ready to order, I think. We’ll start with the wings and the wonton soup. Then two of the wok noodle dishes, one mild and one spicy. And would you bring more water when you get a chance?
+4	order	Would it be possible to sit by the window? We’re celebrating my wife’s birthday. We don’t mind waiting a few minutes if one opens up soon.
+4	order	Waffles with fresh berries for me, please. My friend wants the wheat toast with eggs, scrambled. We’ll both have coffee. Would you bring some warm syrup on the side?
+4	order	Wings were wonderful last time we were here. We want two dozen, half hot and half honey garlic. Would you put the sauce on the side? We’re taking some home.
+4	order	What would you recommend for someone who doesn’t eat meat? We were looking at the wild mushroom pasta. Is that a big portion, or would we want a side with it?
+4	shop	We bought this washer two weeks ago, and it’s making a weird noise when it spins. We still have the warranty paperwork. Would someone be able to come out this week?
+4	shop	Where would I find wool socks? My husband wants the warm ones for work. He’s outside all winter. Would these be the warmest you have, or is there something better?
+4	shop	Which of these would you pick for a small bedroom? We want something warm, but not too dark. The walls are white, and the floors are a light wood.
+4	out	Weather looks wonderful this weekend. Want to walk the waterfront on Saturday? We could get lunch at the wharf afterward. Wear comfortable shoes, it’s a long walk.
+4	out	We’re running a few minutes late, the westbound lanes are backed up. Would you grab a table and order us some waters? We’ll be there as soon as we can.
+4	out	Wedding’s in Wilmington the second week of May. We’re driving down Wednesday to help with the setup. Want to ride with us? There’s plenty of room in the wagon.
+4	out	Waterfall trail was worth every step. We walked for about three hours and only saw a few people. Next time we want to go early, when the woods are really quiet.
+4	out	Where were you last night? We waited at the bar for an hour. Wes thought you were working late. Was everything all right? Text me when you get a chance.
+4	meet	Welcome to the neighborhood. We’re the white house two doors down, the one with the wide porch. If you ever want to borrow anything, we’re usually home on weekends.
+4	meet	Wendy, it’s wonderful to see you. It’s been way too long. How’s work going? Last time we talked, you were thinking about moving west. Did that ever happen?
+4	meet	Walter and I worked together at the warehouse for years. He was the one who trained me. Walter, this is Wei, my neighbor. She works in web design.
+4	meet	Wow, I wasn’t expecting to see you here. What brings you to town? We should grab dinner while you’re around. Would Wednesday work, or are you busy all week?
+4	work	Weekly meeting is moving to Wednesday this week, since Warren is out Monday. We’ll want everyone’s numbers by Tuesday night. Would you send a reminder to the team?
+4	work	Website will be down for about two hours tonight while we work on the update. If anyone writes in, would you let them know we’ll be back by ten? Thanks for watching the inbox.
+4	work	We won the Walker account. It was a long few weeks, and I wanted to say thank you. Your work on the pitch made the whole difference. Lunch is on me Wednesday.
+4	work	Warehouse is short two workers for the weekend. Would you be willing to pick up a Saturday shift? We’d pay time and a half, and you’d be out by three.
+4	work	Would you walk me through the new workflow when you have a minute? I watched the webinar, but I’m still not sure where the weekly reports go. Whenever works for you.
+4	home	Wash your hands, dinner is almost ready. We’re having warm soup and wheat bread. Would you set the table? And tell your brother to wake up, he’s been napping for hours.
+4	home	Water’s off until noon, they’re working on the pipes. We’ll want to fill a few pots before then. Would you remind me? I always forget until it’s too late.
+4	home	Weeds are taking over the walkway again. Want to pull them with me this weekend? It won’t take long with two of us. We could order pizza when we’re done.
+4	home	Washing machine is acting up again. It won’t drain all the way, so the towels come out wet. Would you take a look? If not, we’ll call someone Wednesday.
+4	home	We should paint the walls this winter. Something warm, maybe a soft white or a light gray. What would you want for the hallway? I was thinking something a little bolder.
+4	doctor	Wheezing has been worse this week, mostly when I walk up the stairs at work. It wakes me up some nights too. Would an inhaler help, or would you want to run some tests first?
+4	doctor	We’ll want to watch this for a week. Wear the wrist brace when you’re working, and use a warm compress at night. If it’s worse by Wednesday, call and we’ll get you back in.
+4	doctor	Weight is up a few pounds since last winter, but your blood pressure looks good. We would like you walking a little more, maybe twenty minutes a day. How does that sound?
+4	doctor	Wisdom tooth has been bothering me on and off for weeks. It’s worse when I eat anything cold. Would it be worth having it taken out, or should we wait a while?
+4	help	Would you mind helping me with this machine? It won’t take my card, and I’ve tried it a few ways. Was there a different window where I could pay with cash?
+4	help	Where would I find the waiting area for the west wing? We were told the fourth floor, but we walked the whole floor and couldn’t find it. Would you point us the right way?
+4	help	Watch your step, the walkway is wet from the rain. The entrance you want is around the west side. We’ll walk you over if you want, it’s on our way.
+4	help	We were wondering if you could help us. Our bus was cancelled, and we want to get to Wheeling tonight. Would there be another one, or would a train work better?
+4	phone	Wanted to check in and see how the weekend went. We were thinking about you. Would you want to come over for dinner Wednesday? We’ll make the walnut pasta you liked.
+4	phone	Where are you? We’re waiting out front, and the show starts in twenty minutes. If you’re running late, we’ll go in and save you a seat. Text when you’re close.
+4	phone	Wait, you’re breaking up. I’m going to walk outside where the signal is better. Okay, that’s better. What were you saying about the washer? Will they come out this week?
+4	phone	We got the table for Wednesday at seven. Wanda called the restaurant twice, and they finally had a cancellation. Would you let Wes know? I don’t have his new number.
+4	phone	Well, that’s wonderful news. When did you find out? We have to celebrate. Would this weekend work, or would you rather wait until the whole family is in town?
+4	order	Would you be able to wrap up the rest of the waffles? We were way too full to finish. And we’ll take the check whenever it’s ready. Everything was wonderful, thank you.
+4	work	What would you want changed in the draft? I went through it twice, but I want a fresh set of eyes. We need it out by Wednesday, so whenever you get to it this week.
+4	meet	We met at Will’s wedding, I think, a few years ago. You were at the table by the window with Whitney. It’s so good to see you again. What have you been up to?
+4	out	Windy and wet all day, so we went to the museum instead of the woods. It was wonderful, actually. We want to go back with the kids next weekend.

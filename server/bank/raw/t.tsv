@@ -1,0 +1,921 @@
+0	order	Tacos
+0	order	Toast
+0	order	Tea
+0	order	Tomato
+0	order	Tuna
+0	order	Turkey
+0	order	Tofu
+0	order	Tortilla
+0	order	Tamale
+0	order	Tiramisu
+0	order	Teriyaki
+0	order	Tempura
+0	order	Tangerine
+0	order	Tart
+0	order	Taffy
+0	order	Truffle
+0	order	Trout
+0	order	Tilapia
+0	order	Tahini
+0	order	Tapioca
+0	order	Tostada
+0	order	Taquito
+0	order	Tabbouleh
+0	order	Tikka
+0	order	Turnip
+0	order	Tenders
+0	order	Topping
+0	order	Takeout
+0	order	Table
+0	order	Tip
+0	order	Tray
+0	order	Treat
+0	order	Triple
+0	shop	Towel
+0	shop	Toothbrush
+0	shop	Toothpaste
+0	shop	Tissue
+0	shop	Tape
+0	shop	Tote
+0	shop	Tank
+0	shop	Tie
+0	shop	Tights
+0	shop	Tablet
+0	shop	Toaster
+0	shop	Teapot
+0	shop	Tool
+0	shop	Toolbox
+0	shop	Tent
+0	shop	Tag
+0	shop	Total
+0	shop	Tax
+0	shop	Teal
+0	shop	Tan
+0	shop	Turquoise
+0	shop	Trolley
+0	shop	Toys
+0	shop	Trash
+0	home	Television
+0	home	Terrace
+0	home	Tub
+0	home	Toilet
+0	home	Tablecloth
+0	home	Teakettle
+0	home	Teddy
+0	home	Turtle
+0	home	Tomcat
+0	home	Tabby
+0	home	Toddler
+0	home	Twins
+0	home	Tidy
+0	home	Timer
+0	home	Trampoline
+0	home	Treehouse
+0	home	Tulips
+0	home	Tomatoes
+0	home	Tuesday
+0	home	Today
+0	home	Tonight
+0	home	Tomorrow
+0	out	Train
+0	out	Taxi
+0	out	Truck
+0	out	Tram
+0	out	Trail
+0	out	Tunnel
+0	out	Tower
+0	out	Town
+0	out	Traffic
+0	out	Ticket
+0	out	Tour
+0	out	Trip
+0	out	Tennis
+0	out	Tailgate
+0	out	Track
+0	out	Tide
+0	out	Terminal
+0	out	Toll
+0	out	Turnpike
+0	meet	Tampa
+0	meet	Toledo
+0	meet	Tucson
+0	meet	Tulsa
+0	meet	Topeka
+0	meet	Tallahassee
+0	meet	Texas
+0	meet	Tennessee
+0	meet	Tokyo
+0	meet	Toronto
+0	meet	Taipei
+0	meet	Tunisia
+0	meet	Tom
+0	meet	Tasha
+0	meet	Tariq
+0	meet	Tyler
+0	meet	Tina
+0	meet	Tomas
+0	meet	Tanvi
+0	meet	Trevor
+0	meet	Tia
+0	meet	Toni
+0	meet	Tamika
+0	meet	Ted
+0	meet	Terrence
+0	meet	Tessa
+0	meet	Tobias
+0	meet	Tran
+0	meet	Tatiana
+0	meet	Teresa
+0	work	Teacher
+0	work	Tailor
+0	work	Technician
+0	work	Tutor
+0	work	Trainer
+0	work	Translator
+0	work	Treasurer
+0	work	Teller
+0	work	Team
+0	work	Task
+0	work	Timeline
+0	work	Template
+0	work	Training
+0	work	Transfer
+0	work	Tracking
+0	work	Targets
+0	work	Testing
+0	work	Toner
+0	work	Typo
+0	work	Timesheet
+0	work	Trucker
+0	help	Twelve
+0	help	Twenty
+0	help	Ten
+0	help	Two
+0	help	Totally
+0	help	Truly
+0	help	Terrific
+0	help	Tough
+0	help	Tiny
+0	help	Tired
+0	help	Turn
+0	help	Try
+0	help	Tell
+0	help	Take
+0	help	Toss
+0	help	Tap
+0	help	Type
+0	help	Talk
+0	doctor	Temperature
+0	doctor	Tablets
+0	doctor	Teeth
+0	doctor	Tooth
+0	doctor	Toenail
+0	doctor	Tummy
+0	doctor	Tetanus
+0	doctor	Tingling
+1	order	Table for two
+1	order	Two tacos, please
+1	order	Toast, lightly buttered
+1	order	Tea, no sugar
+1	order	Turkey on wheat
+1	order	Tuna melt
+1	order	Tomato soup
+1	order	Tofu stir fry
+1	order	Takeout, please
+1	order	To go, please
+1	order	Ten wings
+1	order	Tiramisu to share
+1	order	Tap water’s fine
+1	order	Tortilla chips
+1	order	Toasted bagel
+1	order	Teriyaki bowl
+1	order	Tea with lemon
+1	order	Two coffees
+1	order	Tip included?
+1	order	Tamales, three please
+1	order	Tall iced tea
+1	order	Two forks, please
+1	order	Too spicy?
+1	order	Try the special?
+1	order	Turkey club
+1	order	Tempura shrimp
+1	order	Tacos al pastor
+1	phone	Talk soon
+1	phone	Talk tomorrow?
+1	phone	Try me later
+1	phone	Text me
+1	phone	Ten minutes away
+1	phone	Tomorrow works
+1	phone	Tuesday’s better
+1	phone	Tina here
+1	phone	Tom, hey
+1	phone	Took forever
+1	phone	Totally fine
+1	phone	Tough week
+1	phone	Tell him thanks
+1	phone	Too loud here
+1	phone	Two seconds
+1	phone	Turn it up
+1	phone	Try again?
+1	phone	Time works
+1	phone	Today, maybe?
+1	phone	Tasha, hi
+1	phone	Touch base later
+1	meet	Tyler, welcome
+1	meet	Tanvi, meet Tom
+1	meet	Tomas, long time
+1	meet	Tessa’s roommate
+1	meet	Trevor, right?
+1	meet	Toni, hello
+1	meet	Totally agree
+1	meet	Too funny
+1	meet	Toronto, originally
+1	meet	Tampa, mostly
+1	meet	Two kids, actually
+1	meet	Ted from upstairs
+1	meet	Teresa’s cousin
+1	meet	Tia’s here
+1	meet	Tatiana, hi
+1	work	Team meeting
+1	work	Ten o’clock call
+1	work	Tuesday deadline
+1	work	Timeline’s tight
+1	work	Tickets are closed
+1	work	Training on Friday
+1	work	Template’s ready
+1	work	Top priority
+1	work	To do list
+1	work	Totals look right
+1	work	Two more edits
+1	work	Tested and done
+1	work	Time off request
+1	work	Tell the team
+1	work	Take notes?
+1	work	Tracking number?
+1	work	Toner’s low
+1	work	Timesheet’s due
+1	work	Transfer approved
+1	work	Talk offline?
+1	work	Today’s agenda
+1	work	Targets met
+1	work	Teller window
+1	work	Tight turnaround
+1	shop	Total, please?
+1	shop	Tax included?
+1	shop	Take a card?
+1	shop	Two of these
+1	shop	Tote bag, please
+1	shop	Tape and twine
+1	shop	Toothpaste, mint
+1	shop	Tissues, two boxes
+1	shop	Tag’s missing
+1	shop	Try it on?
+1	shop	Too small
+1	shop	Too expensive
+1	shop	Toaster oven
+1	shop	Teal or tan?
+1	shop	Ten percent off?
+1	shop	Towels on sale
+1	shop	Tent, two person
+1	shop	Toolbox, please
+1	shop	Tablet case
+1	help	Turn left here
+1	help	Turn it off
+1	help	Take my arm
+1	help	Tie it tight
+1	help	Tap the screen
+1	help	Toss me that
+1	help	Take a seat
+1	help	Tow truck?
+1	help	Tire’s flat
+1	help	Tape it down
+1	help	Tell me when
+1	help	Twist the top
+1	help	Two hands, please
+1	help	Too heavy
+1	help	Top drawer
+1	help	Trash goes out
+1	help	Turn the knob
+1	help	Take this one
+1	help	Tilt it back
+1	doctor	Temperature’s normal
+1	doctor	Two tablets daily
+1	doctor	Tooth pain
+1	doctor	Tetanus shot
+1	doctor	Tummy ache
+1	doctor	Tingling fingers
+1	doctor	Tired lately
+1	doctor	Take with food
+1	doctor	Teeth cleaning
+1	doctor	Test results?
+1	doctor	Twice a day
+1	doctor	Tender here
+1	doctor	Tuesday at ten
+1	doctor	Turn your head
+1	doctor	Twisted ankle
+1	doctor	Tonsils look fine
+1	doctor	Too much caffeine?
+1	home	Time for bed
+1	home	Tidy your room
+1	home	Toast’s burning
+1	home	Tea’s ready
+1	home	Toys away
+1	home	Tomorrow’s laundry day
+1	home	Tub’s draining slow
+1	home	Tacos tonight
+1	home	Two more minutes
+1	home	Toddler’s napping
+1	home	Turtle needs food
+1	home	TV off, please
+1	home	Teddy’s lost again
+1	home	Tomatoes are ripe
+1	out	Taxi’s here
+1	out	Train’s delayed
+1	out	Tickets for two
+1	out	Tennis tomorrow?
+1	out	Trail’s muddy
+1	out	Town fair
+1	out	Traffic’s terrible
+1	out	Truck stop
+1	out	Tunnel’s closed
+1	out	Top floor
+1	out	Table outside?
+1	out	Take the tram
+1	out	Two stops left
+1	out	Toll road
+1	out	Track meet
+1	out	Tailgate Saturday
+1	out	Trip to Tampa
+1	out	Tide’s coming in
+1	out	Tower view
+1	out	Terminal B
+1	out	Tonight, maybe
+1	out	Too crowded
+1	out	Turn around
+1	order	Toppings separate
+1	order	Tuna salad
+1	order	Taco Tuesday
+1	order	Toasted rye
+1	order	Turkey chili
+1	order	Tea refill?
+1	order	Two scoops
+1	order	Tamarind soda
+1	order	Tikka masala
+1	phone	Tell her thanks
+1	phone	Tobias, hello
+1	phone	Tran, you there?
+1	phone	Terrence, hi
+1	phone	Talk at two?
+1	phone	Tuesday, then
+1	phone	Tonight’s fine
+1	phone	Take care
+1	meet	Tobias, welcome
+1	meet	Tran, nice shirt
+1	meet	Terrence’s brother
+1	meet	Tell me everything
+1	meet	Teaching, actually
+1	meet	Tennis partner
+1	work	Ticket’s assigned
+1	work	Two hour meeting
+1	work	Team lunch Tuesday
+1	work	Total by Friday
+1	work	Tentative yes
+1	shop	Tall size?
+1	shop	Tan or taupe?
+1	shop	Tags attached
+1	shop	Tub of yogurt
+1	shop	Tape measure
+1	help	Tighten it
+1	help	Twist and pull
+1	help	Turn right
+1	help	Take it slow
+1	doctor	Teeth feel sensitive
+1	doctor	Tablets, not liquid
+1	doctor	Toe is swollen
+1	home	Turn it down
+1	home	Tuck in time
+1	home	Tea for two
+1	out	Train at ten
+1	out	Taxi or train?
+1	out	Two tickets left
+1	out	Toledo this weekend
+2	order	Table for two, by the window
+2	order	Two tacos and a tall iced tea
+2	order	Toast with butter, and tea, please
+2	order	Turkey sandwich, toasted, to go
+2	order	Tomato soup and a tuna melt
+2	order	Takeout for Tina, ready at ten?
+2	order	Tofu stir fry, but not too spicy
+2	order	Tea with lemon, and two sugars
+2	order	Try the tamales, they’re terrific today
+2	order	Ten wings for the table, please
+2	order	Tiramisu to share, two spoons
+2	order	Tap water is totally fine, thanks
+2	order	Tortilla chips to start, then tacos
+2	order	Teriyaki chicken with a side of tempura
+2	order	Toppings on top, not the side
+2	order	Two coffees to go, one black
+2	order	Total for the table, please, together
+2	order	Tuna salad on toast, cut in two
+2	order	Tell the chef it was terrific
+2	order	Turkey club, no tomato, extra toast
+2	order	Two orders of tostadas to take home
+2	order	Tacos are two for one tonight?
+2	order	Tamarind tea sounds tasty, I’ll try it
+2	order	Tall coffee, and toast for the table
+2	order	Tofu or turkey, which is better today?
+2	order	Tikka masala, medium, and two naan
+2	order	Takeout order under Tom, for two
+2	order	Table outside, if it’s not too cold
+2	order	Tuesday is taco night, right?
+2	order	Taste test, which tea is better?
+2	order	Toasted bagel, too, with cream cheese
+2	order	Two forks and two plates, please
+2	order	Time to order, or two more minutes?
+2	order	Turn the music down a touch?
+2	phone	Talk to you tomorrow, take care
+2	phone	Tell Tasha I tried to call
+2	phone	Text me the time and address
+2	phone	Ten minutes out, traffic’s terrible
+2	phone	Tomorrow works, any time after two
+2	phone	Tuesday is tough, how about Thursday?
+2	phone	Tina here, returning your call from today
+2	phone	Tom, can I call you back tonight?
+2	phone	Tariq said to try the main line
+2	phone	Took forever, but the ticket’s booked
+2	phone	Totally fine, take your call
+2	phone	Too loud here, I’ll text you
+2	phone	Two seconds, let me turn this down
+2	phone	Try calling again in ten minutes
+2	phone	Touch base tomorrow before ten?
+2	phone	Tell him the train is late
+2	phone	Take a message, I’m tied up
+2	phone	Tyler wanted to talk about the trip
+2	phone	Tasha’s on her way to the terminal
+2	phone	Today’s tough, but tonight is open
+2	phone	Tickets are taken care of, all set
+2	phone	Tanvi called twice, call her back today
+2	phone	Tired, but home, talk tomorrow
+2	phone	Tell your team the time changed
+2	phone	Trying to reach Tomas, is he in?
+2	phone	Too early to tell, I’ll text later
+2	phone	Text me when the taxi gets there
+2	phone	Two o’clock tomorrow, then, at the office
+2	phone	Tia says to take the tunnel
+2	phone	Tried to text, but it didn’t send
+2	phone	Tonight at ten, does that work?
+2	phone	Took the wrong train, be there soon
+2	meet	Tyler, this is my friend Tasha
+2	meet	Tomas and I go back to college
+2	meet	Tanvi teaches at the school in town
+2	meet	Totally agree, the turnout is terrific
+2	meet	Too funny, we took the same train
+2	meet	Toronto, originally, but Tampa for ten years
+2	meet	Two kids, both turning ten this year
+2	meet	Ted lives two doors down from us
+2	meet	Teresa told me to try the tacos
+2	meet	Tobias, it’s been too long
+2	meet	Tia is taking a trip to Tokyo
+2	meet	Tran, tell me about the new job
+2	meet	Tatiana teaches tennis on the weekends
+2	meet	Terrence, today is your birthday, right?
+2	meet	Took a while to find this place
+2	meet	Tucson is too hot, but I love it
+2	meet	Tell me how you two met
+2	meet	Trevor’s team took first in the tournament
+2	meet	Toni, the table is over here
+2	meet	Tamika, try a taco, they’re terrific
+2	meet	Tessa and Tom are twins, believe it
+2	meet	Time flies, the kids are so tall
+2	meet	Today’s my first time at one of these
+2	meet	Teaching third grade, two years now
+2	meet	Turns out we both went to Tulane
+2	meet	Tough to hear in here, too loud
+2	meet	Tariq, take a seat, the food’s coming
+2	meet	Two years in town, and loving it
+2	meet	Tina’s the one who told me to come
+2	meet	Totally new to town, any tips?
+2	meet	Turned forty last week, can you tell?
+2	work	Team meeting is at ten today
+2	work	Timeline is tight, but we’ll try
+2	work	Tuesday deadline for the two reports
+2	work	Tickets in the queue are too high
+2	work	Training is on Thursday, try to attend
+2	work	Template is in the team folder
+2	work	Top priority today is the client ticket
+2	work	Two more edits, then it’s ready to send
+2	work	Tested it twice, it’s totally working
+2	work	Time off request is in for Tuesday
+2	work	Take notes today, I’ll take them Tuesday
+2	work	Tracking number is in the ticket
+2	work	Toner is low on the top floor
+2	work	Timesheets are due today by two
+2	work	Transfer to the Tampa office is approved
+2	work	Talk to Tom before you touch the code
+2	work	Today’s agenda is two items, tops
+2	work	Targets for the quarter are on track
+2	work	Tight turnaround, but the team can take it
+2	work	Try the new template for the report
+2	work	Tasha takes over the account on Tuesday
+2	work	Ten people on the call, too many
+2	work	Turn the slides in by tomorrow morning
+2	work	Tariq is out today, talk to Tina
+2	work	Tough quarter, but the team pulled through
+2	work	Tell me if the totals are off
+2	work	Trevor will train the two new hires
+2	work	Take the ticket, then tag me
+2	work	Too many tabs open, my laptop’s slow
+2	work	Two minutes late to the call, sorry
+2	work	Tanvi wants to talk about the timeline
+2	work	Teller window opens at ten
+2	work	Track the time you spend on each task
+2	work	Teams need to turn in targets today
+2	shop	Total comes to twenty, with tax
+2	shop	Tax included in that price, too?
+2	shop	Two of these, in the tall size
+2	shop	Tote bag for the toys, please
+2	shop	Tape and twine are in aisle ten
+2	shop	Toothpaste and a toothbrush for travel
+2	shop	Tissues, two boxes, the soft ones
+2	shop	Tag is missing, can you tell the price?
+2	shop	Too small, do you have it in tall?
+2	shop	Toaster ovens are on sale today
+2	shop	Teal or tan, which one’s trending?
+2	shop	Ten percent off if I sign up today?
+2	shop	Towels are two for ten this week
+2	shop	Toys for a toddler, something not too loud
+2	shop	Tent for two, the lighter one
+2	shop	Toolbox and a tape measure, please
+2	shop	Tablet case, the tan one on top
+2	shop	Ties are on the table to the right
+2	shop	Trash bags, the tall ones, two boxes
+2	shop	Tomatoes are two dollars a pound today
+2	shop	Tights in tan, size two, please
+2	shop	Teapot for my mom, something traditional
+2	shop	Take it back with the tag on?
+2	shop	Twenty minutes for the tailor, is that okay?
+2	shop	Turkey is on sale, ten dollars off
+2	shop	Tea towels are by the toasters
+2	shop	Total looks too high, can you check?
+2	shop	Trolley is stuck, take this one
+2	shop	Tuna, the two pack, please
+2	shop	Try the turquoise, it’s totally you
+2	help	Turn it off, then turn it back on
+2	help	Take my arm, the steps are tricky
+2	help	Tap the screen two times
+2	help	Toss me the tape, please
+2	help	Take a seat, it’ll take ten minutes
+2	help	Tow truck should be here by two
+2	help	Tire is flat, can you take a look?
+2	help	Tape it down, the tarp’s too loose
+2	help	Tell me when to stop
+2	help	Twist the top to the left
+2	help	Two hands, it’s too heavy for one
+2	help	Top drawer, under the tea towels
+2	help	Trash goes out tonight, can you take it?
+2	help	Turn the knob to the right, too
+2	help	Take this one, it’s the taller ladder
+2	help	Tilt it back toward the table
+2	help	Tell the driver to take the tunnel
+2	help	Try the code, it’s two two two
+2	help	Time to go, the taxi is outside
+2	help	Too tight, can you loosen it a touch?
+2	help	Tomorrow I’ll need a ride to town
+2	help	Type your name at the top
+2	help	Turn off the tap, it’s dripping
+2	help	Take the train to the terminal
+2	help	Tighten the bolt, it’s too loose
+2	help	Toss the old towels, they’re torn
+2	help	Tell Tina to try the side door
+2	help	Two bags in the trunk, take one?
+2	help	Touch the button, it’ll turn on
+2	doctor	Temperature is normal, take it again tonight
+2	doctor	Two tablets, twice a day, with food
+2	doctor	Tooth has been tender for two days
+2	doctor	Tetanus shot today, while you’re here?
+2	doctor	Tummy ache since Tuesday, on and off
+2	doctor	Tingling in two fingers, mostly at night
+2	doctor	Tired all the time, lately
+2	doctor	Teeth cleaning every six months, too
+2	doctor	Test results take two to three days
+2	doctor	Twice a day, morning and night, too
+2	doctor	Tender to the touch, right here
+2	doctor	Tuesday at ten for the follow up
+2	doctor	Turn your head to the left, please
+2	doctor	Twisted my ankle on the trail today
+2	doctor	Tonsils look totally fine, good news
+2	doctor	Too much caffeine, maybe, try cutting back
+2	doctor	Tablets or liquid, which is easier to take?
+2	doctor	Toe is swollen, tough to walk on
+2	doctor	Try ice, two times a day
+2	doctor	Ten days of these, take them all
+2	doctor	Temperature’s a touch high, but not too bad
+2	doctor	Teeth look terrific, see you in six months
+2	doctor	Tall glass of water with each tablet
+2	doctor	Tuesday or Thursday for the test?
+2	home	Time for bed, it’s ten o’clock
+2	home	Take out the trash tonight, please
+2	home	Toast is burning, turn it down
+2	home	Tea’s ready, take a cup
+2	home	Toys away before dinner, too
+2	home	Tomorrow’s laundry day, so toss it in
+2	home	Turn the heat up a touch
+2	home	Tub’s draining slow again, try the plunger
+2	home	Tacos tonight, or turkey burgers?
+2	home	Too cold in here, turn the heat on
+2	home	Two more minutes, then it’s time for bed
+2	home	Toddler’s napping, try to keep it down
+2	home	Towels in the dryer need to come out
+2	home	Turtle needs food, it’s your turn
+2	home	Tablecloth’s in the top drawer
+2	home	TV off at ten, that’s the rule
+2	home	Teddy’s under the table, I think
+2	home	Tomatoes are ripe, time to pick them
+2	home	Tell your dad dinner’s at two
+2	home	Try the new tea, it’s terrific
+2	home	Took the dog out, too, before dinner
+2	home	Toilet’s running, can you take a look?
+2	home	Turn the oven to two hundred
+2	home	Today’s chores are on the table
+2	home	Twins are taking a bath tonight
+2	home	Too many towels on the floor again
+2	home	Teapot’s on the stove, turn it off
+2	out	Taxi’s here, time to go
+2	out	Train’s delayed, ten minutes or so
+2	out	Tickets for two, the ten o’clock show
+2	out	Tennis tomorrow, or too tired?
+2	out	Trail’s muddy today, take boots
+2	out	Town fair starts at two on Saturday
+2	out	Tour starts at ten, try to be early
+2	out	Traffic’s terrible, take the tunnel
+2	out	Top floor has the best view in town
+2	out	Take the tram to the terminal
+2	out	Two stops left, then we transfer
+2	out	Tailgate on Saturday, bring the tent
+2	out	Trip to Tampa next month, finally
+2	out	Tide’s coming in, time to move
+2	out	Tower tour is totally worth it
+2	out	Tonight is too busy, maybe tomorrow
+2	out	Too crowded, try the other place
+2	out	Turn around, the trail ends here
+2	out	Ten minutes to the top, keep going
+2	out	Tokyo trip is two weeks out
+2	out	Took the long way to town today
+2	out	Tents are up, time to make dinner
+2	out	Try the taco truck by the park
+2	out	Toronto in the fall is terrific
+2	out	Tell the taxi to wait two minutes
+2	out	Train tickets are cheaper on Tuesday
+2	out	Tennis courts are taken, try later
+2	out	Too late for the movie, tomorrow?
+2	out	Town is packed today, take the train
+2	out	Tulsa for the weekend, then Topeka
+2	order	Tip’s included in the total, right?
+2	order	Too much ice, try a little less
+2	order	Two teas and a tuna wrap
+2	order	Toast the bread, then add the tomato
+2	order	Tell us the specials, we’re torn
+2	order	Tea for the table, two pots
+2	order	Tostadas sound terrific, two of those
+2	order	Tuesday lunch for ten, can you take it?
+2	order	Tortilla soup, and a taco on the side
+2	phone	Time works, talk to you then
+2	phone	Turn your location on, I’m totally lost
+2	phone	Top of the hour is totally fine
+2	phone	Talk tonight? Today’s too hectic
+2	phone	Tomas says the train is on time
+2	phone	Tell Tanvi the tickets came today
+2	meet	Totally different town than I expected
+2	meet	Tia, tell Tom about the trip
+2	meet	Took two trains to get here tonight
+2	work	Typo on slide two, take a look?
+2	work	Tina’s team takes over the tickets Tuesday
+2	work	Target date is the tenth, tentatively
+2	work	Two tasks left, then time off
+2	shop	Try it on, the room’s to the left
+2	shop	Too pricey, tell me about the other one
+2	shop	Ten towels, the tan ones, please
+2	shop	Twenty two total, tax and all
+2	help	Tie it tight to the top rack
+2	help	Take two, they’re totally free
+2	help	Toss the tarp over the tables
+2	doctor	Two tablets at bedtime, too
+2	doctor	Teeth feel tight since the braces, totally normal
+2	home	Time to take the dog out, too
+2	home	Turn the tub off, it’s too full
+2	home	Take the turkey out at two
+2	home	Tonight is takeout, too tired to cook
+2	out	Table on the terrace, it’s too hot inside
+2	out	Take the trolley to the top of town
+2	out	Tickets for Tuesday, two adults
+2	out	Tide pools at ten, take your sandals
+3	order	Table for two, please, and could we take the one by the window?
+3	order	Two tacos and a tall iced tea, and could you go easy on the ice?
+3	order	Turkey sandwich on toasted wheat, to go, and a cup of tomato soup
+3	order	Takeout for Tina, it should be ready at ten, two bags I think
+3	order	Tofu stir fry, but not too spicy, my tolerance is pretty low today
+3	order	Try the tamales, the server told us they’re the best thing on the menu
+3	order	Ten wings for the table, half hot and half teriyaki, if that’s possible
+3	order	Tiramisu to share, with two spoons, and two coffees when you have time
+3	order	Tap water is totally fine for me, but my friend wants a lemon tea
+3	order	Tortilla chips to start, then the tacos, and the tostadas for the table
+3	order	Tell the chef the tuna was terrific, it’s the best I’ve had in town
+3	order	Tuesday is taco night, right? We drove all the way from Toledo to try them
+3	order	Toast with butter for the toddler, and an omelet with tomatoes for me
+3	order	Two orders of tempura, and could we get the teriyaki sauce on the side?
+3	order	Total for the table, please, and we’ll split it two ways if that’s okay
+3	order	Too much salt on the fries tonight, could you try a new batch?
+3	order	Turkey club, no tomato, extra toast, and a side of the tortilla soup
+3	phone	Talk to you tomorrow, I have to take the kids to tennis at two
+3	phone	Tell Tasha I tried to call, and that the tickets are taken care of
+3	phone	Text me the time and the address, and I’ll take a taxi there tonight
+3	phone	Ten minutes out, the traffic on the turnpike is totally terrible today
+3	phone	Tomorrow works for me, any time after two, but not too late
+3	phone	Tuesday is tough because of training, but Thursday at ten is totally fine
+3	phone	Tina here, returning your call from this morning about the tutor for Tyler
+3	phone	Tom, can I call you back tonight? I’m about to get on the train
+3	phone	Took forever to get through, but the trip to Tampa is finally booked
+3	phone	Too loud in here to talk, I’ll text you the details in ten minutes
+3	phone	Try calling the front desk, they can tell you the times for the tour
+3	phone	Touch base tomorrow before ten, so we can talk through the timeline together
+3	phone	Tyler wanted to talk to you about the trip, can he call tonight?
+3	phone	Tasha’s on her way to the terminal, her flight takes off at two
+3	phone	Today’s too busy, but tomorrow I can take a break and talk for a while
+3	phone	Tanvi called twice today, she wants to talk about the tickets for Tuesday
+3	phone	Trying to reach Tomas, is he in today, or should I try tomorrow?
+3	meet	Tyler, this is my friend Tasha, she teaches at the school down the street
+3	meet	Tomas and I took the same train to town every day for two years
+3	meet	Tanvi teaches tennis on the weekends, if you’re trying to get into it
+3	meet	Totally agree, the turnout tonight is terrific, way more than last time
+3	meet	Toronto, originally, but I moved to Tampa about ten years ago for a job
+3	meet	Two kids, both turning ten this year, so it’s twins times two in our house
+3	meet	Tobias, it’s been too long, tell me what you’ve been up to lately
+3	meet	Tia is taking a trip to Tokyo next month, and she’s totally thrilled about it
+3	meet	Tatiana, I want you to meet Terrence, he teaches at the college too
+3	meet	Took a while to find this place, the turn off the main road is tricky
+3	meet	Tell me how you two met, Tessa said it was a pretty funny story
+3	meet	Trevor’s team took first in the tournament, so he’s telling everyone tonight
+3	meet	Toni, the table is over here, take a seat and try the tea
+3	meet	Teaching third grade for two years now, and it’s totally the right job for me
+3	meet	Tough to hear in here, want to take this outside to the terrace?
+3	meet	Tariq, take a seat, the food is coming out in two minutes or so
+3	meet	Texas, originally, but we moved to town last fall for my wife’s job
+3	work	Team meeting is at ten today, and we need to talk through the timeline
+3	work	Timeline is tight, but the team will try to turn it around by Tuesday
+3	work	Tickets in the queue are too high, so let’s take two each before lunch
+3	work	Training is on Thursday at two, so try to clear your calendar for it
+3	work	Top priority today is the ticket from the Tampa client, then the report
+3	work	Two more edits, then the deck is totally ready to send to the team
+3	work	Tested it twice on two different laptops, and it’s working totally fine now
+3	work	Time off request is in for Tuesday, so Tina will take my calls that day
+3	work	Tell the team the time changed to two, and the room changed too
+3	work	Take notes in the meeting today, and I’ll take them at the next one
+3	work	Talk to Tom before you touch the code, he knows the tricky parts
+3	work	Targets for the quarter are on track, but the team is totally stretched thin
+3	work	Tight turnaround on this one, but I think the team can take it on
+3	work	Tasha takes over the account on Tuesday, so tell the client by tomorrow
+3	work	Ten people on the call is too many, let’s try to trim the list
+3	work	Trevor will train the two new hires, starting tomorrow at ten in the big room
+3	shop	Two of these in the tall size, and do you have them in tan too?
+3	shop	Tote bag for the toys, please, it’s a gift for my two nephews
+3	shop	Toothpaste and a toothbrush for travel, the tiny ones that fit in a bag
+3	shop	Toaster ovens are on sale today, so I’m thinking of trading in my old toaster
+3	shop	Towels are two for ten this week, so I’ll take the teal and the tan
+3	shop	Toys for a toddler, something that isn’t too loud and doesn’t take batteries
+3	shop	Tent for two, the lighter one, because we’re taking it on a long trail
+3	shop	Trash bags, the tall ones, two boxes, and a roll of tape, please
+3	shop	Tomatoes are two dollars a pound today, so I’ll take a few for tacos
+3	shop	Teapot for my mom, something traditional, but not too tall for her cabinet
+3	shop	Twenty minutes for the tailor to take in the pants, is that too long?
+3	shop	Try the turquoise top, it’s totally your color, and it’s on sale today
+3	help	Turn left at the next light, then take the second right toward the train station
+3	help	Turn it off, wait ten seconds, then turn it back on and try again
+3	help	Take my arm, the steps are tricky and the top one is a little loose
+3	help	Toss me the tape, please, the tarp keeps flapping in the wind
+3	help	Tire is flat, can you take a look before I try to drive to town?
+3	help	Tell me when to stop, I can’t tell how close I am to the truck
+3	help	Twist the top to the left, then tap it twice on the table
+3	help	Top drawer, under the tea towels, that’s where the tape should be
+3	help	Trash goes out tonight, so can you take the two bags by the door?
+3	help	Take this one, it’s the taller ladder, and the top shelf is too high
+3	help	Tilt it back toward the table, then slide it in, it’s tight
+3	help	Tell the driver to take the tunnel, the bridge traffic is terrible today
+3	help	Time to go, the taxi is outside and the train leaves at ten
+3	help	Type your name at the top, then tap the button to the right
+3	help	Tighten the bolt a touch, the table is still a little too wobbly
+3	doctor	Temperature is normal today, but take it again tonight and tomorrow to be sure
+3	doctor	Two tablets twice a day, with food, until the bottle is totally finished
+3	doctor	Tooth has been tender for two days, especially when I drink something too cold
+3	doctor	Tetanus shot today, since you’re here, it’s been ten years since the last one
+3	doctor	Tingling in two fingers, mostly at night, and sometimes when I type too long
+3	doctor	Tired all the time lately, even though I’m trying to get to bed by ten
+3	doctor	Test results take two to three days, and we’ll text you when they’re ready
+3	doctor	Tender to the touch right here, and it’s tough to turn my head too far
+3	doctor	Tuesday at ten works for the follow up, or Thursday if that’s too early
+3	doctor	Twisted my ankle on the trail today, and it’s too sore to put weight on
+3	doctor	Tonsils look totally fine, so it’s probably a cold, try to take it easy
+3	doctor	Tablets or liquid, which is easier for your toddler to take at bedtime?
+3	doctor	Try ice two times a day, and tell us if the swelling gets worse
+3	doctor	Ten days of these tablets, and take them all, even if you feel better
+3	home	Time for bed, it’s ten o’clock, and tomorrow is a school day
+3	home	Take out the trash tonight, please, the truck comes early on Tuesday
+3	home	Toast is burning, turn it down, the toaster’s been too hot lately
+3	home	Tea’s ready, take a cup to your dad, he’s in the TV room
+3	home	Tomorrow’s laundry day, so toss your towels in the basket tonight
+3	home	Turn the heat up a touch, it’s too cold for the toddler in here
+3	home	Tacos tonight, or turkey burgers? I have to go to the store either way
+3	home	Toddler’s napping, so try to keep it down until two or so
+3	home	Turtle needs food, and it’s your turn to feed him today, not mine
+3	home	Tablecloth’s in the top drawer, take it out, the table needs it tonight
+3	home	Teddy’s under the table, I think, take a look before you tear the house apart
+3	home	Tomatoes are ripe, time to pick them before the squirrels take them all
+3	home	Tell your dad dinner’s at two, and to bring the tea when he comes
+3	out	Taxi’s here, time to go, tell your sister to meet us at the theater
+3	out	Train’s delayed ten minutes, so let’s try the coffee place across the street
+3	out	Tickets for two, the ten o’clock show, if it’s not too late to get them
+3	out	Tennis tomorrow at the park, or are you too tired after today’s trip?
+3	out	Trail’s muddy today, so take your boots and a towel for the car
+3	out	Town fair starts at two on Saturday, and the kids want to try the rides
+3	out	Tour starts at ten, so try to be early, it tends to fill up fast
+3	out	Traffic’s terrible on the bridge, so take the tunnel to get to town
+3	out	Take the tram to the terminal, then transfer to the train to Toledo
+3	out	Two stops left, then we transfer to the other train toward the tower
+3	out	Track meet is at two at the high school, Tyler is running the two mile
+3	out	Tailgate on Saturday, bring the tent, the table, and the tongs for the grill
+3	out	Trip to Tampa next month, finally, we’ve been talking about it for two years
+3	out	Tide’s coming in, time to move the towels and the tent up the beach
+3	out	Tonight is too busy, but tomorrow I’m totally free to try the new place
+3	out	Try the taco truck by the park, it’s there every Tuesday until ten
+3	order	Tea will be out in two minutes, and the toast is coming too
+3	order	Two tables pushed together, please, there are ten of us tonight
+3	order	Try the tikka masala, it’s terrific, but tell them to make it mild
+3	phone	Tariq said to try the main line, but it took ten minutes to get through
+3	phone	Tell Tom the tile guy can’t come Tuesday, maybe Thursday at two
+3	meet	Ted lives two doors down, and he told me to try the tacos
+3	meet	Turns out we both took the same tennis class, ten years ago in Tucson
+3	work	Template is in the team folder, take a copy and tailor it
+3	work	Timesheets are due today by two, try not to wait too long
+3	work	Tell Tanvi the totals are off by ten, and the tax line too
+3	shop	Total is twenty two with tax, want the receipt in the bag too?
+3	shop	Take it back with the tags on, and they’ll trade it, totally easy
+3	shop	Tag is torn on this top, can you tell me the price?
+3	shop	Too tight, do you have it in a tall, or the next size up?
+3	shop	Ten percent off today, or does that take a store card too?
+3	help	Tie it tight to the top, the trip takes two hours on the highway
+3	help	Try the other door, this one’s been tough to open since Tuesday
+3	help	Toss the towels in the trunk, then take the tent to the truck
+3	help	Tell me if the tire looks too low to take to town
+3	doctor	Tummy ache since Tuesday, and it tends to get worse after I eat
+3	doctor	Two teeth on the top feel tender, mostly when I try to chew
+3	doctor	Take the tablets at the same time each day, ten at night is ideal
+3	home	Two more minutes, then TV goes off and it’s time to brush your teeth
+3	home	Turn the toaster off at the wall, it’s been acting up since Tuesday
+3	home	Take the towels to the top floor, and tell Tia her room is ready
+3	home	Tonight we try the new taco recipe, so take the tortillas out to thaw
+3	out	Took the train to town today, and it was totally packed by ten
+3	out	Taxi to the terminal takes twenty minutes, so try to leave by two
+3	out	Tennis courts are taken until ten, so try the ones by the town hall
+4	order	Table for two, please. Could we take the one by the window? We’re celebrating tonight, so we’ll probably try the tasting menu. And two teas to start, if that’s okay.
+4	order	Two tacos and a tostada, please. Could you tell the kitchen to go easy on the hot sauce? Last time it was too much for me. And a tall iced tea, too.
+4	order	Takeout for Tina, it should be ready around ten. Two bags, I think. If the tamales aren’t done, I can wait a few minutes. Totally fine either way.
+4	order	Try the tuna, it’s terrific here. I had it last Tuesday and I’ve been thinking about it ever since. If you’re not into fish, the turkey club is good too.
+4	order	Total for the table, please. We’ll split it two ways. And tell the chef the tiramisu was the best thing we’ve had all week. We’ll be back to try more.
+4	phone	Tom, it’s Tasha. I’m on the train, so this might cut out. The meeting moved to two tomorrow. Text me if that doesn’t work, and I’ll tell the team.
+4	phone	Talk to you tomorrow, I have to take the kids to tennis. Tell your mom I said hi. And text me the time for Tuesday, I totally forgot to write it down.
+4	phone	Ten minutes out, the traffic is terrible. The tunnel is backed up all the way to town. Go ahead and take a table, and order me a tea if they come by.
+4	phone	Tuesday is tough for me, I have training all day. Thursday is totally open, though. Any time after ten works. Tell me what’s best for you and Tariq.
+4	phone	Tina here, returning your call from this morning. The tutor can take Tyler on Tuesdays at two. Text me to confirm, and I’ll tell her to put it on the calendar.
+4	meet	Tyler, this is my friend Tasha. She teaches at the school down the street. Tasha, Tyler is the one who took all those terrific photos at the town fair.
+4	meet	Toronto, originally, but I moved to Tampa about ten years ago. Took a while to get used to the heat. Now I can’t imagine going back to those winters.
+4	meet	Two kids, both turning ten this year. Twins, actually. It’s totally chaos at our house, but they’re a lot of fun. Do you two have any kids?
+4	meet	Tell me how you two met. Tessa said it was a funny story. Something about a taxi in the rain? I want to hear the whole thing.
+4	meet	Teaching third grade, two years now. It’s tough some days, but I totally love it. The kids are terrific. What about you, what do you do?
+4	work	Team meeting is at ten today. We need to talk through the timeline for the Tampa client. Please bring your totals, and try to have the tickets updated before then.
+4	work	Timeline is tight, but I think we can turn it around by Tuesday. Tina will take the testing, Tom has the template, and I’ll handle the client. Sound okay?
+4	work	Training is on Thursday at two, in the big room. It should take about two hours. Try to clear your calendar, and tell your team, because it’s for everyone.
+4	work	Two more edits, then the deck is totally ready. Can you take a look at slide ten? The totals seem off to me. If they look right to you, I’ll send it tonight.
+4	work	Time off request is in for Tuesday and Wednesday. Tanvi will take my tickets while I’m out. If anything urgent comes up, text me and I’ll try to take a look.
+4	shop	Total comes to twenty two, with tax. Do you want the receipt in the bag or with you? And if you sign up today, you’ll get ten percent off your next trip.
+4	shop	Too small, unfortunately. Do you have it in the next size up? The tan one, not the teal. If not, I’ll try the other style, the one on the top shelf.
+4	shop	Toys for a toddler, please. Something that isn’t too loud. She turns two on Tuesday and her parents told me no more toys with batteries. Any tips?
+4	shop	Tent for two, the lighter one. We’re taking it on a trail this weekend, so weight matters. Does it come with the tarp, or is that extra? And the stakes?
+4	shop	Take it back with the tags on and the receipt, and they’ll trade it for you. It takes about ten minutes at the counter. Totally easy, I’ve done it twice.
+4	help	Turn left at the next light, then take the second right. The train station is on the corner, across from the town hall. It’s a ten minute walk, tops.
+4	help	Tire is flat, can you take a look? I tried to put air in it, but it’s totally gone. There’s a spare in the trunk, I think, under the towels.
+4	help	Toss me the tape, please. The tarp keeps flapping and I want to tie it down before the storm. Then can you take the two chairs inside?
+4	help	Tell me when to stop. I can’t tell how close I am to the truck. Totally new to this car, and the mirrors are tiny. Okay, a touch more?
+4	help	Trash goes out tonight, so can you take the two bags by the door? The truck comes early on Tuesday. Last time we missed it and the bags sat there for a week.
+4	doctor	Tooth has been tender for two days. It’s on the top, toward the back. It’s worse when I drink something too cold. I tried to ignore it, but it’s getting tough.
+4	doctor	Temperature is normal today, which is good. Take it again tonight and tomorrow morning, to be sure. If it goes over one hundred, call us and we’ll talk.
+4	doctor	Two tablets, twice a day, with food. Take them all, even if you start to feel better. Ten days total. If your tummy gets upset, try taking them with toast.
+4	doctor	Twisted my ankle on the trail today. It’s too sore to put weight on, and it’s starting to turn purple. I put ice on it, but I think I should get it looked at.
+4	doctor	Test results take two to three days. We’ll text you when they’re ready. Try not to read too much into the numbers before we talk. Most of the time they’re totally fine.
+4	home	Time for bed, it’s ten o’clock. Turn off the TV and brush your teeth. Tomorrow is a school day, and you’re always too tired when you stay up late.
+4	home	Tacos tonight, or turkey burgers? I’m stopping at the store on the way home, so tell me what you want. We need tomatoes either way, and tortillas too.
+4	home	Toddler’s napping, so try to keep it down. She was up at two last night with a tummy ache. If she sleeps until three, I’ll take her to the park after.
+4	home	Take out the trash tonight, please. And the recycling too. The truck comes early tomorrow. Also, the tub is draining slow again, so try the plunger if you get a minute.
+4	home	Tomatoes are ripe, time to pick them. Take the big basket from the table. If we wait until tomorrow, the squirrels will totally take them all again.
+4	out	Taxi’s here, time to go. Tell your sister to meet us at the theater. The show starts at ten, and I don’t want to miss the trailers. Do you have the tickets?
+4	out	Train’s delayed ten minutes, so let’s try the coffee place across the street. They have terrific tea. Then we’ll take the train to the terminal and transfer there.
+4	out	Trip to Tampa next month, finally. We’ve been talking about it for two years. Ten days on the beach. Tell me if you want anything brought back.
+4	out	Tennis tomorrow at the park? The courts are usually taken after ten, so we should try to get there early. I can pick you up at eight if that’s not too early.

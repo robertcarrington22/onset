@@ -1,0 +1,960 @@
+0	order	Apple
+0	order	Avocado
+0	home	Apartment
+0	phone	Answer
+0	phone	Address
+0	phone	Account
+0	doctor	Appointment
+0	out	Airport
+0	out	Afternoon
+0	work	August
+0	work	April
+0	meet	Amy
+0	meet	Andrew
+0	meet	Anna
+0	meet	Aaron
+0	meet	Adam
+0	meet	Alex
+0	meet	Alice
+0	meet	Angela
+0	meet	Anthony
+0	meet	Ahmed
+0	meet	Aisha
+0	meet	Amir
+0	meet	Arjun
+0	meet	Ana
+0	meet	Ava
+0	meet	Abigail
+0	meet	Alan
+0	meet	Albert
+0	meet	Alicia
+0	meet	Allison
+0	meet	Amanda
+0	meet	Amber
+0	meet	Andre
+0	meet	Anita
+0	meet	Antonio
+0	meet	Arthur
+0	meet	Ashley
+0	meet	Asha
+0	meet	Audrey
+0	meet	Avery
+0	meet	Abdul
+0	meet	Adriana
+0	meet	Akira
+0	meet	Aliyah
+0	meet	Anil
+0	meet	Archie
+0	out	Austin
+0	out	Atlanta
+0	out	Albany
+0	out	Akron
+0	out	Anchorage
+0	out	Albuquerque
+0	out	Allentown
+0	out	Amarillo
+0	out	Annapolis
+0	out	Asheville
+0	out	Aspen
+0	out	Athens
+0	out	Augusta
+0	out	Aurora
+0	out	Arlington
+0	out	Arizona
+0	out	Alabama
+0	out	Alaska
+0	out	Arkansas
+0	order	Apricot
+0	order	Artichoke
+0	order	Asparagus
+0	order	Almond
+0	order	Anchovy
+0	order	Applesauce
+0	order	Alfredo
+0	order	Arugula
+0	order	Appetizer
+0	work	Actor
+0	work	Accountant
+0	work	Architect
+0	work	Artist
+0	work	Attorney
+0	work	Assistant
+0	work	Agent
+0	work	Analyst
+0	work	Author
+0	work	Athlete
+0	work	Agenda
+0	work	Assignment
+0	work	Attachment
+0	work	Application
+0	work	Approval
+0	work	Analysis
+0	work	Average
+0	work	Annual
+0	shop	Apron
+0	shop	Aisle
+0	shop	Album
+0	shop	Adapter
+0	shop	Armchair
+0	shop	Antique
+0	shop	Aluminum
+0	shop	Amount
+0	shop	Auction
+0	home	Alarm
+0	home	Attic
+0	home	Aunt
+0	home	Anniversary
+0	home	Allowance
+0	home	Animal
+0	home	Aquarium
+0	doctor	Allergy
+0	doctor	Ankle
+0	doctor	Arm
+0	doctor	Aspirin
+0	doctor	Asthma
+0	doctor	Advice
+0	doctor	Ache
+0	doctor	Aloe
+0	help	Ask
+0	help	Assist
+0	help	Access
+0	help	Available
+0	help	Anyone
+0	help	Anything
+0	help	Again
+0	help	Arrive
+0	help	Arrival
+0	out	Arcade
+0	out	Avenue
+0	out	Alley
+0	out	Autumn
+0	out	Audience
+0	out	Atlas
+0	out	Airplane
+0	out	Airline
+0	out	Area
+0	meet	Absolutely
+0	meet	Actually
+0	meet	Agreed
+0	meet	Alright
+0	meet	Always
+0	meet	Amazing
+0	meet	Anyway
+0	meet	Apparently
+0	meet	Awesome
+0	meet	Awkward
+0	meet	Almost
+0	meet	Already
+0	meet	Also
+0	meet	Another
+0	meet	Afterward
+0	meet	Ahead
+0	meet	Around
+0	meet	Away
+0	meet	Awake
+0	meet	Asleep
+0	phone	Anybody
+0	phone	Anytime
+0	phone	Anywhere
+0	phone	Apology
+0	phone	Audio
+0	shop	Art
+0	shop	Arrow
+0	home	Acorn
+0	out	Award
+0	out	Applause
+0	home	Ant
+0	work	Article
+0	work	Attendance
+0	work	Attention
+0	work	Ambition
+0	meet	Attitude
+0	out	Adventure
+0	order	Aioli
+0	meet	Alma
+0	meet	Aubrey
+0	meet	Aditi
+0	meet	Amara
+1	order	A large coffee
+1	order	A small latte
+1	order	Apple pie, please
+1	order	Avocado toast
+1	order	Any specials today
+1	order	Add avocado
+1	order	Add an egg
+1	order	Almond milk, please
+1	order	All the toppings
+1	order	Apple juice
+1	order	Anything vegan
+1	order	Arugula salad
+1	order	Artichoke dip
+1	order	Alfredo, extra cheese
+1	order	An iced tea
+1	order	Are you open
+1	order	Any dessert left
+1	order	All set, thanks
+1	order	Anything else, no
+1	order	A bagel, toasted
+1	order	Apple or orange
+1	order	Appetizers first
+1	order	Almond croissant
+1	phone	Anyone there
+1	phone	Are you there
+1	phone	Account number ready
+1	phone	Answer me back
+1	phone	Address on file
+1	phone	After five works
+1	phone	Around noon
+1	phone	Any time tomorrow
+1	phone	Ask for Andrew
+1	phone	Apartment three B
+1	phone	Already called twice
+1	phone	Available Monday
+1	phone	Anything I missed
+1	phone	Alex calling back
+1	phone	Aisha here
+1	phone	All good here
+1	phone	Actually, never mind
+1	phone	Audio’s cutting out
+1	phone	At the office
+1	phone	Almost there
+1	meet	Amy, hi
+1	meet	Anna, welcome
+1	meet	Aaron from work
+1	meet	Ava’s mom
+1	meet	Alice and Adam
+1	meet	Angela’s friend
+1	meet	Anthony, right
+1	meet	Arjun’s roommate
+1	meet	Absolutely, sounds great
+1	meet	Actually, yes
+1	meet	Agreed, completely
+1	meet	Alright then
+1	meet	Always a pleasure
+1	meet	Apparently so
+1	meet	Awesome, thanks
+1	meet	And you are
+1	meet	Ask me anything
+1	meet	Asha, long time
+1	meet	Amir’s cousin
+1	meet	Ashley from Austin
+1	meet	After you
+1	meet	About time
+1	meet	Already met, actually
+1	meet	Allison, nice shoes
+1	meet	Andre’s here
+1	meet	Akira, hello
+1	work	Agenda attached
+1	work	Approved already
+1	work	August deadline
+1	work	April numbers
+1	work	Action items
+1	work	All hands meeting
+1	work	Any updates
+1	work	Any questions
+1	work	At my desk
+1	work	After lunch
+1	work	Ask Amanda
+1	work	Annual review
+1	work	Application sent
+1	work	Analyst role
+1	work	Assistant manager
+1	work	Assignment due Friday
+1	work	Attachment’s missing
+1	work	Almost done
+1	work	Already sent it
+1	work	Average is up
+1	work	Accounts payable
+1	work	Adam’s on it
+1	work	Around four
+1	work	Available after two
+1	work	Ask the team
+1	work	Agreed, let’s go
+1	work	Absolutely, I’m in
+1	work	Albert’s office
+1	shop	Aisle seven
+1	shop	Any in medium
+1	shop	Another color
+1	shop	Apron, please
+1	shop	Adapter for this
+1	shop	All sizes
+1	shop	Any bigger
+1	shop	A gift receipt
+1	shop	A small bag
+1	shop	Antique shop
+1	shop	Avocados, ripe ones
+1	shop	An extra bag
+1	shop	Any smaller
+1	shop	Aluminum foil
+1	shop	Album on vinyl
+1	shop	At the register
+1	shop	Armchair in gray
+1	shop	Anything cheaper
+1	shop	A size up
+1	help	Any help here
+1	help	Anyone free
+1	help	Ask Alex
+1	help	A quick favor
+1	help	Access denied
+1	help	Alarm keeps going
+1	help	Arrived late
+1	help	After you finish
+1	help	An extra hand
+1	help	Again, sorry
+1	help	Available now
+1	help	All locked up
+1	help	App won’t open
+1	help	A ladder, maybe
+1	help	Adam knows how
+1	help	Any idea why
+1	doctor	Ankle’s swollen
+1	doctor	Arm feels sore
+1	doctor	Allergic to penicillin
+1	doctor	Allergy season again
+1	doctor	Appointment at ten
+1	doctor	Aspirin, maybe
+1	doctor	Achy all over
+1	doctor	Any side effects
+1	doctor	Annual checkup
+1	doctor	Asthma inhaler
+1	doctor	After meals
+1	doctor	As needed
+1	doctor	Address changed
+1	doctor	April follow up
+1	doctor	August works
+1	doctor	Am I next
+1	doctor	Already took it
+1	doctor	A little better
+1	doctor	Advice, please
+1	doctor	Any openings Monday
+1	home	Alarm’s set
+1	home	Attic’s full
+1	home	Aunt Alice called
+1	home	All done
+1	home	Anniversary dinner
+1	home	Apartment’s cold
+1	home	Allowance day
+1	home	Apple slices
+1	home	Another load
+1	home	Asleep already
+1	home	Awake yet
+1	home	Ask your dad
+1	home	After dinner
+1	home	Almost bedtime
+1	home	All the dishes
+1	home	Anyone hungry
+1	home	Aquarium needs cleaning
+1	home	At the table
+1	home	Away all weekend
+1	out	At the airport
+1	out	Arcade night
+1	out	Austin in April
+1	out	Atlanta for work
+1	out	Asheville trip
+1	out	Around the corner
+1	out	Avenue A
+1	out	August vacation
+1	out	Autumn walk
+1	out	Art museum
+1	out	After the movie
+1	out	Already parked
+1	out	Anywhere is fine
+1	out	All aboard
+1	out	Across the street
+1	out	Aspen in winter
+1	out	Arizona heat
+1	out	Alaska cruise
+1	out	An early flight
+1	out	Airline counter
+1	out	Ask for directions
+1	out	Albany exit
+1	out	Afternoon hike
+1	out	Aisle seat
+1	order	Another round
+1	order	Asparagus, please
+1	order	A booth
+1	order	An espresso
+1	phone	Answering machine
+1	phone	Ask for Ana
+1	meet	Anita, hi there
+1	meet	Arthur’s wife
+1	work	Accounting team
+1	work	Approval pending
+1	shop	Apple cider
+1	shop	Any discounts
+1	help	Ask Abdul
+1	help	A spare key
+1	doctor	Ankle brace
+1	doctor	Antibiotics again
+1	home	Apple pie tonight
+1	home	Attic stairs
+1	out	Airport shuttle
+1	out	Arena parking
+1	out	Atlanta, finally
+1	meet	Audrey’s brother
+1	work	Analyst call
+1	order	Apple tart
+1	phone	After lunch works
+1	shop	Any receipts
+1	home	Avery’s asleep
+1	out	Aquarium tickets
+1	doctor	Allergies again
+2	order	A large coffee and an apple muffin
+2	order	Avocado toast and an iced latte
+2	order	Add avocado and an egg, please
+2	order	Any chance I can add bacon
+2	order	All the toppings, and extra sauce
+2	order	Another round of appetizers for the table
+2	order	Artichoke dip and a basket of chips
+2	order	Alfredo with chicken and a side salad
+2	order	An iced tea and a turkey sandwich
+2	order	Any desserts left, or are you out
+2	order	A to go box and the check, please
+2	order	All set, and thanks again
+2	order	Apple pie, and could I get it warm
+2	order	Asking for a friend, is that spicy
+2	order	Amy will have the same as me
+2	order	Anna’s allergic to nuts, is that safe
+2	order	Aaron ordered already, he’s in the bathroom
+2	order	Also, a side of ranch, please
+2	order	Almond croissant and a small americano
+2	order	Any room at the bar for two
+2	order	Are you able to split the check
+2	phone	Am I speaking with Amy Allen
+2	phone	Address is four ten Ash Avenue
+2	phone	Any time tomorrow afternoon is fine
+2	phone	Ask for Andrew at the front desk
+2	phone	Already called twice about this
+2	phone	Available Monday or Tuesday after ten
+2	phone	Am I on hold, or are you there
+2	phone	Alex here, calling about the apartment
+2	phone	All good on my end, and you
+2	phone	At the airport, about to board
+2	phone	Almost at your place, about ten minutes
+2	phone	Answer when you can, it’s about Saturday
+2	phone	Appointment is at ten, is that right
+2	phone	Anyone available to take a message
+2	phone	Angela asked me to give you a call
+2	phone	Arjun said you have an opening
+2	phone	Anytime after lunch works for me
+2	phone	Ahmed’s in a meeting until four
+2	phone	Adam, are you around this afternoon
+2	phone	April third at nine, does that work
+2	phone	August is fully booked, I’m afraid
+2	phone	A quick question about my account
+2	meet	Amy, this is my friend Anna
+2	meet	Anna and I met at a party
+2	meet	Ahmed, good to see you again
+2	meet	Aaron and I work at the same agency
+2	meet	Alice and Adam are always late
+2	meet	Angela, I love your apartment
+2	meet	Anthony, are you new around here
+2	meet	Absolutely, I’d love to come along
+2	meet	Actually, we met at Amy’s wedding
+2	meet	Agreed, that was an amazing game
+2	meet	Alright, I’ll see you all at eight
+2	meet	Always nice to see a friendly face
+2	meet	Amazing, I’ve heard a lot about you
+2	meet	Apparently we have a lot in common
+2	meet	Awesome, and how do you know Alex
+2	meet	Anyway, how are things at work
+2	meet	And you are, sorry, I missed your name
+2	meet	Ask me anything about Austin
+2	meet	Asha, it’s been ages, how are you
+2	meet	Amir’s cousin, are you here for the party
+2	meet	Ashley moved here from Atlanta in April
+2	meet	Already met, actually, at the art show
+2	meet	Allison, I like your jacket a lot
+2	meet	Andre, are you still at the bank
+2	meet	Akira and I play basketball on Sundays
+2	meet	Are you a friend of Aisha’s
+2	meet	Anyone want another drink
+2	meet	August is when we moved here, actually
+2	meet	Alex and I are always arguing about sports
+2	meet	Avery, have you met my aunt
+2	meet	Audrey’s an architect, ask her about it
+2	work	Agenda is attached, any edits are welcome
+2	work	Approved already, so we’re all set
+2	work	April numbers are up a lot
+2	work	Action items are at the bottom
+2	work	All hands meeting at ten tomorrow
+2	work	Any updates on the Atlanta account
+2	work	At my desk if anyone needs me
+2	work	After lunch I’m free all afternoon
+2	work	Ask Amanda, she has the latest numbers
+2	work	Annual reviews start in April
+2	work	Analyst role is still open, apparently
+2	work	Assistant manager is out all week
+2	work	Almost done with the slides, about an hour
+2	work	Away from my desk until about two
+2	work	Average order size is up again
+2	work	Adam’s on it, he’ll have an answer soon
+2	work	Available after two, if that helps
+2	work	Ask the team and get back to me
+2	work	Agreed, let’s move ahead with that
+2	work	Are we still meeting at eleven
+2	work	An email went out about the new hours
+2	work	Another client asked about the same thing
+2	work	Aaron’s presenting at the all hands
+2	work	Alex can cover the front desk at noon
+2	work	Anna wants the agenda by tonight
+2	work	All the files are in the shared folder
+2	work	Apparently the printer’s down again
+2	work	Ask accounting about the expense report
+2	work	August is a slow month for us
+2	work	Analysis is done, I’ll send it after lunch
+2	shop	Any of these in a medium
+2	shop	All sizes are on the back wall
+2	shop	A gift receipt, please, it’s a present
+2	shop	Ask at the counter about returns
+2	shop	Avocados, are any of these ripe
+2	shop	Apples are a dollar a pound
+2	shop	An extra bag, please, these are heavy
+2	shop	Aluminum foil is in aisle ten
+2	shop	Always the longest line at this register
+2	shop	Asking about the coat in the window
+2	shop	Apparently it’s back in stock in April
+2	shop	An apron and a set of oven mitts
+2	shop	Allergy pills, are those behind the counter
+2	shop	Another bag of ice and that’s all
+2	shop	Are the avocados on sale this week
+2	help	Ask Alex, he knows the password
+2	help	Access card isn’t working at the door
+2	help	All the doors are locked, any ideas
+2	help	Adam knows how to reset the alarm
+2	help	Are you able to reach that shelf
+2	help	Asking for help with my account login
+2	help	Apartment key won’t turn, any tips
+2	help	Air conditioner’s leaking again
+2	help	Ask the front desk for a spare
+2	help	Amy’s car won’t start, any jumper cables
+2	doctor	Ankle’s swollen and it hurts to walk
+2	doctor	Arm feels sore after the shot
+2	doctor	Allergic to penicillin, and also aspirin
+2	doctor	Allergy season always hits me hard
+2	doctor	Appointment at ten with Doctor Adams
+2	doctor	Achy all over since about Tuesday
+2	doctor	Annual checkup, and also a flu shot
+2	doctor	Asthma’s been acting up again
+2	doctor	August is better for me, actually
+2	doctor	Am I next, or is there a wait
+2	doctor	A little better, but not all the way
+2	doctor	Any openings on Monday afternoon
+2	doctor	Anna’s here for her annual physical
+2	doctor	Are the results back from April
+2	doctor	Ankle still hurts after a week
+2	doctor	Anything I should avoid eating
+2	doctor	Arthur Allen, here for a ten thirty
+2	doctor	Again, the back of my arm
+2	doctor	About a week, and it’s getting worse
+2	doctor	Antibiotics again, or something else
+2	doctor	Allergies or a cold, I can’t tell
+2	home	Alarm’s set for six, are you up early
+2	home	Attic’s full of boxes again
+2	home	Aunt Alice called, call her back
+2	home	Apple slices are in the fridge
+2	home	Another load of laundry after this
+2	home	Asleep already, at eight thirty
+2	home	Ants are all over the kitchen again
+2	home	Ask your dad about the car
+2	home	After dinner, can we take a walk
+2	home	Away all weekend, so water the plants
+2	home	Amy’s coming over at about seven
+2	home	Are we out of milk again
+2	home	Adam fed the cat already
+2	home	Apparently the dog ate my sandwich
+2	home	Always the last one up, aren’t you
+2	home	Aunt Anita is staying until Sunday
+2	out	At the airport, gate A twelve
+2	out	Austin in April is always gorgeous
+2	out	Asheville trip in the autumn, you in
+2	out	Avenue A, at the corner of Fourth
+2	out	August vacation is all booked
+2	out	After the movie, want to grab a bite
+2	out	Already parked, I’ll meet you at the entrance
+2	out	All aboard, the train’s about to leave
+2	out	Aspen in winter, a dream of mine
+2	out	Arizona heat is no joke in August
+2	out	Alaska cruise is booked for August
+2	out	An early flight, so I’m up at four
+2	out	Airline lost my bag again
+2	out	Ask for directions at the gas station
+2	out	Afternoon hike, then dinner at Amy’s
+2	out	Aisle seat, if there’s any left
+2	out	Anyone up for a bike ride
+2	out	Annapolis is about an hour away
+2	out	Athens has an amazing farmers market
+2	out	Arlington has a great Ethiopian place
+2	out	Amarillo on the way to Albuquerque
+2	out	Almost at the stadium, where are you
+2	order	Are you still serving breakfast at eleven
+2	order	Almond milk and a little honey, please
+2	order	Asparagus instead of fries, and an extra lemon
+2	order	Any appetizers you’d recommend
+2	order	A slice of apple pie and a coffee
+2	order	Avocado and bacon on a toasted bagel
+2	order	All of us are on one check
+2	order	Ask the kitchen if it has any nuts
+2	order	A bowl of soup and a half sandwich
+2	order	Are the specials all on the board
+2	order	Actually, I’ll have an iced latte
+2	order	Almost ready to order, give us a minute
+2	order	Anna and I are sharing the nachos
+2	order	After dinner, are you doing coffee
+2	order	Avocado salad, and add grilled chicken
+2	order	Alex wants an egg on his burger
+2	order	Are there any booths available
+2	order	A large pizza, half pepperoni and half plain
+2	order	Arugula and pear salad, dressing on the side
+2	phone	Am I calling at a bad time
+2	phone	Are you able to hear me at all
+2	phone	Address is on the account, apartment four
+2	phone	Around eleven, after my appointment
+2	phone	Any chance you have an opening Friday
+2	phone	Ask Andrew to call me after lunch
+2	phone	All I need is the account number
+2	phone	Anything after three is available
+2	phone	Actually, can we move it to April
+2	phone	Already have an appointment at ten
+2	phone	Alex, I’m at the store, any requests
+2	phone	Ahmed asked me to call about the apartment
+2	phone	Amy, are you on your way
+2	phone	Anyone at the office after five
+2	phone	A message for Alice, if she’s around
+2	phone	August works, any day after the tenth
+2	meet	Amy and I are old friends
+2	meet	Anthony, are you a friend of Ana’s
+2	meet	Absolutely, I’ll be at the party
+2	meet	Agreed, and the food was amazing
+2	meet	Always good to see you, Aaron
+2	meet	Apparently you’re an artist, is that right
+2	meet	Actually, I’m an accountant at a small firm
+2	meet	Alright, I’m off, see you all at eight
+2	meet	Ask Amir about his trip to Alaska
+2	meet	Alice, are you still in that apartment
+2	meet	Adam’s an actor, and a pretty good one
+2	meet	Angela, how are the kids doing
+2	meet	After all these years, you look the same
+2	meet	Andre and Alicia are engaged, apparently
+2	meet	Aisha, I’m an old friend of Amir’s
+2	meet	Anyway, how was Atlanta
+2	meet	Arthur’s at the bar, ask him over
+2	work	Agenda and slides are attached
+2	work	Approval came in, so we’re all set
+2	work	Any updates on the August launch
+2	work	At the client site all afternoon
+2	work	After lunch, I’ll have an answer
+2	work	Ask Amanda about the April schedule
+2	work	Annual review is at ten, any tips
+2	work	Analyst role, are we still hiring
+2	work	Assistant manager is out, ask Albert
+2	work	Attachment’s missing, can you add it again
+2	work	Almost done, about an hour left
+2	work	Already sent it to Alex and Anna
+2	work	Average sales are up, and returns are down
+2	work	Around four, after the all hands
+2	work	Available after two, any time at all
+2	work	Agreed, and let’s add it to the agenda
+2	work	Absolutely, I’ll ask accounting today
+2	work	Are we all meeting in the big room
+2	work	An update is going out at noon
+2	work	Another round of edits, and then we’re done
+2	work	Anna’s out, so ask Aaron instead
+2	work	Apparently the app is down again
+2	work	Actually, can we start at eleven
+2	work	Accounting needs an answer by Friday
+2	work	Application deadline is the end of April
+2	work	Assignments are on the board by the door
+2	work	Ask around and see if anyone’s free
+2	shop	Aisle seven, past the apples and avocados
+2	shop	Another color, and maybe a size up
+2	shop	Are all the shirts on sale, or some
+2	shop	Adapter and a charger, are they in stock
+2	shop	Any bigger, or is that all you have
+2	shop	A gift receipt and a bag, please
+2	shop	Avocados are always hard at this store
+2	shop	Apples and a bag of almonds, that’s all
+2	shop	An extra bag and a receipt, please
+2	shop	Armchair and a lamp, can you deliver
+2	shop	Anything cheaper, or is this about it
+2	shop	Are you open after six on Saturday
+2	shop	Amy said this is all half off
+2	shop	Already have a bag, thanks anyway
+2	shop	Antique mirror, is that the asking price
+2	shop	An apron for my aunt, any ideas
+2	help	Any help at all would be amazing
+2	help	Anyone around to help me unload
+2	help	Ask Alex, he’s at the front desk
+2	help	Access card stopped working again, any ideas
+2	help	Am I at the right counter for this
+2	help	After you’re done, could you take a look
+2	help	An extra pair of hands, anyone
+2	help	Available Saturday, and can you bring a truck
+2	help	All my files are gone, any ideas
+2	help	App keeps asking for a password again
+2	help	Adam’s got a ladder, ask him
+2	help	Any idea where the extra chairs are
+2	help	Are you able to carry that alone
+2	help	Anybody have an umbrella I can borrow
+2	help	Apartment buzzer is broken again, can you ask
+2	doctor	Ankle’s still swollen after a week
+2	doctor	Arm hurts, and it’s been about a month
+2	doctor	Allergy season is awful again this April
+2	doctor	Appointment at ten, and I’m a little early
+2	doctor	Aspirin and ice, or anything else
+2	doctor	Achy and tired after the shot
+2	doctor	Any side effects, and how long they last
+2	doctor	Asthma acts up after I run
+2	doctor	After meals, and how many a day
+2	doctor	As needed, or at the same time daily
+2	doctor	April or August, either is fine
+2	doctor	Am I able to drive after this
+2	doctor	Already had an x ray in April
+2	doctor	Any openings after work on Thursday
+2	doctor	Are the test results back already
+2	doctor	Allergic to latex, and to aspirin
+2	home	Alarm’s at six, and I’m already tired
+2	home	Anniversary is in August, any ideas
+2	home	Apartment’s cold again, and the heat’s on
+2	home	Another load and I’m all done
+2	home	Asleep already, and it’s not even eight
+2	home	Ask your mom, and then ask me
+2	home	After dinner, are we watching a movie
+2	home	Anyone want an apple or a banana
+2	home	Away at a work thing all weekend
+2	home	Are you up, it’s almost ten
+2	home	Andrew ate all the cookies again
+2	home	Alex has a game at four
+2	home	Always leaving the lights on, aren’t you
+2	out	At the airport, and my flight’s delayed again
+2	out	Austin in April, and then Atlanta in May
+2	out	Asheville in autumn is amazing
+2	out	Around the corner, across from the bank
+2	out	August vacation, are we still on
+2	out	Art museum, and then lunch after
+2	out	After the game, any plans
+2	out	Anywhere with parking and air conditioning
+2	out	Arizona in August, are you sure
+2	out	An early flight and a long day
+2	out	Ask at the desk about a late checkout
+2	out	Afternoon at the beach, and then dinner
+2	out	Are you at the park already
+2	out	Anyone want to get ice cream after
+2	out	Aquarium and the art museum on Saturday
+2	out	Annapolis is about an hour, and worth it
+3	order	A large coffee and an apple muffin, and could you warm up the muffin
+3	order	Avocado toast and an iced latte, and add an egg on top, please
+3	order	Any chance I can add bacon and avocado to the club sandwich
+3	order	Another round of appetizers for the table, and a few more napkins
+3	order	Asparagus instead of the fries, and is the salmon available tonight
+3	order	Anything vegan on the menu, or are all the soups made with cream
+3	order	Artichoke dip and a basket of chips, and we’re all set for now
+3	order	Alfredo with chicken, and could I add a side salad with ranch
+3	order	An iced tea and a turkey sandwich, and Amy wants the same
+3	order	A to go box and the check, please, and thanks again for everything
+3	order	Apple pie, and can I get it warm with a scoop of vanilla
+3	order	Anna’s allergic to nuts, so are any of the desserts safe for her
+3	order	Andrew wants his burger well done, and add American cheese
+3	order	After the mains, could we see the dessert menu and an espresso
+3	order	Actually, can I change my order to the salad and an iced tea
+3	order	Are you able to split the check, or is it all on one card
+3	order	Any room at the bar for two, or about how long is the wait
+3	order	Almond croissant and an americano, and that’s all for me, thanks
+3	order	A pitcher of water and a few extra glasses for the table, please
+3	order	Aaron ordered already, he’s at the restroom, so go ahead and bring his
+3	order	All the toppings on mine, and add extra sauce and a side of avocado
+3	order	Asking for a friend, is the arrabbiata very spicy, or is it mild
+3	order	Avocado on the side, not on top, and a little extra lime
+3	phone	Am I speaking with Amy Allen, I’m calling about the apartment on Ash
+3	phone	Address is four ten Ash Avenue, apartment two, around the corner from the bank
+3	phone	Also, one more thing, are you available any time after five on Thursday
+3	phone	After five works better for me, and any day but Monday is fine
+3	phone	Around noon would be perfect, and I can be there for about an hour
+3	phone	Ask for Andrew at the front desk, and he’ll take you up to the office
+3	phone	Already called twice about this, and I’m still waiting on an answer
+3	phone	Available Monday or Tuesday after ten, and all day on Friday
+3	phone	Anything I missed from the meeting, or was it all about the budget
+3	phone	Alex here, calling about the apartment ad, is it still available
+3	phone	Aisha, can I call you back after I’m done at the airport
+3	phone	Audio’s cutting out, are you able to repeat the address again
+3	phone	At the airport, about to board, so I’ll call you as soon as I land
+3	phone	Almost at your place, about ten minutes away, and I have all the food
+3	phone	Appointment is at ten, and I’m about twenty minutes away, is that alright
+3	phone	Angela asked me to give you a call about an opening at the agency
+3	phone	Arjun said you have an apartment available in April, is that right
+3	phone	Apologies, I think I had the wrong number, are you the accounting office
+3	phone	Ahmed’s in a meeting until four, can I ask what it’s about
+3	phone	April third at nine, does that work, or is the afternoon any better
+3	phone	August is fully booked, I’m afraid, but I have an opening in September
+3	phone	A quick question about my account, and also about a charge from April
+3	meet	Amy, this is my friend Anna, we met at an art class in Austin
+3	meet	Ahmed, good to see you again, are you still at the architecture firm
+3	meet	Aaron and I work at the same agency, and he’s always the first one in
+3	meet	Ava’s mom, right, from the school, and you live around the corner
+3	meet	Alice and Adam are always late, so let’s order an appetizer and wait
+3	meet	Angela, I love your apartment, and all the art on the walls is amazing
+3	meet	Anthony, are you new around here, or are you a friend of Amir’s
+3	meet	Absolutely, I’d love to come along, and I can bring an appetizer
+3	meet	Actually, we met at Amy’s wedding, and you were at the same table
+3	meet	Agreed, that was an amazing game, and the ending was absolutely wild
+3	meet	Alright, I’ll see you all at eight, and I’ll bring Alex along
+3	meet	Apparently we have a lot in common, and we both grew up in Albany
+3	meet	Awesome, and how do you know Alex, from work or from around here
+3	meet	Asha, it’s been ages, are you still in that apartment by the park
+3	meet	Ashley moved here from Atlanta in April, and she already knows everyone
+3	meet	Already met, actually, at the art show, and we talked about Asheville
+3	meet	Akira and I play basketball on Sundays, and you’re welcome to come along
+3	meet	Are you a friend of Aisha’s, or are you here with the band
+3	meet	Any plans for the long weekend, or are you staying around here
+3	meet	August is when we moved here, actually, and we love the area
+3	meet	Avery, have you met my aunt, she’s visiting all the way from Alaska
+3	meet	Audrey’s an architect, ask her about the apartment building on Ash
+3	meet	After all these years, you look exactly the same, and I mean that
+3	work	Agenda is attached, and any edits are welcome before the meeting at ten
+3	work	Approved already, so we’re all set to start on the Atlanta account
+3	work	April numbers are up a lot, and we’re ahead of plan for the year
+3	work	Action items are at the bottom, and each one has a name next to it
+3	work	All hands meeting at ten tomorrow, and attendance is a must for everyone
+3	work	Any updates on the Austin account, or are we still waiting on approval
+3	work	At my desk all afternoon, so stop by if you have any questions
+3	work	Ask Amanda, she has the latest numbers and all the notes from the call
+3	work	Annual reviews start in April, so add your goals to the form by Friday
+3	work	Application went in on Monday, and I already have an interview on Thursday
+3	work	Assistant manager is out all week, so ask Albert about any approvals
+3	work	Attachment is missing, can you resend it and add Anna to the thread
+3	work	Almost done with the slides, about an hour, and then I’ll send them around
+3	work	Away from my desk until about two, at a client lunch across town
+3	work	Agreed, let’s move ahead with that, and add it to the agenda for Monday
+3	work	Any chance we can push it to Thursday, I’m at a training all day Wednesday
+3	work	An email went out about the new hours, and they start in August
+3	work	Aaron’s presenting at the all hands, so ask him any questions after
+3	work	Alex can cover the front desk at noon, and Anna can take over at two
+3	work	After the call, let’s go over the budget and the April forecast
+3	work	Apparently the printer’s down again, so ask the office manager about it
+3	work	Ask accounting about the expense report, they’re always a few days behind
+3	work	Analysis is done, and I’ll send it around after lunch with a summary
+3	shop	Aisle seven, next to the cereal, and the almonds are at the end
+3	shop	Any of these in a medium, and are they all the same price
+3	shop	Adapter for this laptop, and also a cable, do you have any in stock
+3	shop	A gift receipt, please, it’s a present for my aunt in Atlanta
+3	shop	Ask at the counter about returns, and they’ll give you a store credit
+3	shop	Avocados, are any of these ripe, or are they all for later in the week
+3	shop	Armchair in gray, is it available, and how long does delivery take
+3	shop	Anything cheaper in the same style, or is this about as low as it goes
+3	shop	Are you open on Sunday, and what time do you close at night
+3	shop	Apparently it’s back in stock in April, so I’ll ask again then
+3	shop	After the sale ends, is it still returnable, or are all sales final
+3	shop	Already paid at the register, and I have the receipt right here
+3	shop	Allergy pills, are those behind the counter, or are they in an aisle
+3	shop	Another bag of ice and a pack of paper plates, and that’s all
+3	shop	Any way to order it online and pick it up at the store after work
+3	shop	Amy bought the same jacket last week, and she loves it, any in a small
+3	help	Any help with these bags would be amazing, my car’s around the corner
+3	help	Ask Alex, he knows the password and all the settings on the router
+3	help	Access card isn’t working at the door, and I’m already late for a meeting
+3	help	Am I in the right line for returns, or is that at another counter
+3	help	Available to help me move on Saturday, and I’ll buy all the pizza
+3	help	All the doors are locked, and I left my keys at the office, any ideas
+3	help	Adam knows how to reset the alarm, so ask him if he’s around
+3	help	Are you able to reach that shelf, I’m a few inches short
+3	help	Anybody know where the restroom is, and is there a key for it
+3	help	Apartment key won’t turn, and I’ve tried it about a dozen times
+3	help	Air conditioner’s leaking again, and there’s a puddle all over the floor
+3	help	Address is wrong on the package, and it went to an apartment across the street
+3	doctor	Ankle’s swollen and it hurts to walk, and it’s been about a week
+3	doctor	Arm feels sore after the shot, and is that normal for a day or two
+3	doctor	Allergic to penicillin, and also aspirin, and it’s all in my chart
+3	doctor	Allergy season always hits me hard, and April is always the worst
+3	doctor	Appointment at ten with Doctor Adams, and I’m a few minutes early
+3	doctor	Achy all over since about Tuesday, and a little tired all the time
+3	doctor	Any side effects I should watch for, and are any of them serious
+3	doctor	Asthma’s been acting up again, and my inhaler is almost out
+3	doctor	After meals or before, and is it alright to take it with coffee
+3	doctor	Address changed in April, and here’s the new one and my insurance card
+3	doctor	August is better for the follow up, any time after the tenth
+3	doctor	Already took the medicine this morning, so should I take another at night
+3	doctor	A little better, but not all the way, and the cough is still around
+3	doctor	Anna’s here for her annual physical, and also a few shots for school
+3	doctor	Are the results back from April, and is there anything I should ask about
+3	home	Attic’s full of boxes again, and I can’t find any of the holiday stuff
+3	home	Aunt Alice called about Sunday, and she asked if you’re coming
+3	home	Anniversary dinner is on Saturday, and I already made a reservation at eight
+3	home	Apartment’s cold, is the heat on, or are we waiting on the landlord again
+3	home	Allowance is on the counter, and don’t spend it all at the arcade
+3	home	Apple slices are in the fridge, and there’s a bag of almonds in the pantry
+3	home	Asleep already, at eight thirty, and she had a nap this afternoon
+3	home	Ants are all over the kitchen again, and I already wiped everything down
+3	home	After dinner, can we take a walk around the block and get some air
+3	home	Almost bedtime, go brush your teeth and then I’ll read you a book
+3	home	Anyone hungry, I’m making pasta, and there’s an apple pie for after
+3	home	Away all weekend, so water the plants and feed the cat, and thanks
+3	home	Amy’s coming over at about seven, and she’s bringing her brother Alex
+3	home	Andrew left his shoes in the hall again, and I almost tripped on them
+3	home	Apparently the dog ate my sandwich, and all I did was answer the door
+3	home	Actually, let’s order in tonight, and we can watch a movie after
+3	home	Aunt Anita is staying until Sunday, so the air mattress is in the den
+3	out	At the airport, gate A twelve, and they’re already boarding, see you soon
+3	out	Arcade night with the kids on Friday, and then pizza after, are you in
+3	out	Austin in April is always gorgeous, and the food is amazing
+3	out	Asheville trip in the autumn, and we can rent a cabin for a few days
+3	out	August vacation is all booked, and the flights were a lot cheaper than I thought
+3	out	Art museum is free on Thursdays, and they have an amazing new exhibit
+3	out	After the movie, want to grab a bite at that place around the corner
+3	out	Already parked, so I’ll meet you at the entrance across from the bank
+3	out	Anywhere is fine with me, as long as it has parking and isn’t too loud
+3	out	Alaska cruise is booked for August, and Amy and Adam are coming too
+3	out	An early flight, so I’m up at four, and I’ll text you after I land
+3	out	Ask for directions at the gas station, and they’ll point you to the avenue
+3	out	Afternoon hike, then dinner at Amy’s, and we’re all bringing a dish
+3	out	Are you coming to the game on Saturday, and do you need a ride
+3	out	Anyone up for a bike ride along the river, and lunch after
+3	out	Aquarium is open late on Fridays, and the kids are always asking to go
+3	out	Annapolis is about an hour away, and it’s an amazing place for a walk
+4	order	A large coffee and an almond croissant, please. Actually, make it two croissants. My coworker Amy is always asking me to bring one back, and I always forget. Are they still warm?
+4	order	Are you still doing the lunch special? I’d like the avocado salad and a cup of soup. And could I add grilled chicken to the salad? I’m in a bit of a rush, so to go, please.
+4	order	Anna and I are ready to order. She’ll have the alfredo, and I’ll take the steak, medium rare. Could we also get an order of the artichoke dip to start, and another round of iced tea?
+4	order	Any chance we could move to a booth? It’s a little loud by the door, and my aunt has a hard time hearing. Also, are you able to bring a high chair for the baby?
+4	order	After dinner, could we see the dessert menu? Andrew has been talking about the apple pie all week. And an americano for me, and a decaf for Alex, if that’s alright.
+4	phone	Alex, it’s me. I’m at the airport and my flight is delayed again, about an hour. Go ahead and eat without me. I’ll call you as soon as I land, and save me a plate.
+4	phone	Am I speaking with the billing office? I have a question about a charge on my account from April. It looks like I was charged twice. Are you able to look into that for me?
+4	phone	Andrew, quick question. Are we still on for Saturday at the arcade? Amy asked if she can bring her nephew along. He’s about eight, and he’s a sweet kid. Let me know.
+4	phone	Apologies for the late call. I wanted to ask about the appointment tomorrow. Is there any way to move it to the afternoon? Something came up at work and I can’t get away until two.
+4	meet	Amy, this is Ahmed. We met at an art class in Austin a few years ago, and he moved here in April. Ahmed, Amy is the one I always talk about, the architect with the amazing apartment.
+4	meet	Actually, we have met before. At Anna’s birthday, last August, at that place by the water. You were telling everyone about your trip to Alaska. I remember because it sounded amazing.
+4	meet	Ashley, are you coming to the party on Saturday? Alex is making his famous chili, and Aaron is bringing a few board games. It’s at our apartment, around eight. Bring anyone you like.
+4	meet	Alright, I have to head out. This was a lot of fun, and it was amazing to finally meet you. Are you around next weekend? A few of us are going to the art museum on Sunday.
+4	work	Agenda for tomorrow is attached. We’ll start with the April numbers, and then Anna will walk us through the Atlanta account. If you have any items to add, send them to me by the end of the day.
+4	work	Any update on the approval? The client asked again this morning, and I’d like to give them an answer by Friday. If accounting needs anything else from us, I’m happy to pull it together.
+4	work	Annual reviews are coming up in April. Please fill out the self review and add at least three goals for the year. Ask Amanda if you can’t find the form. It’s all in the shared folder.
+4	work	Aaron and I went over the analysis this afternoon. The average order is up, and returns are down. I think we’re in a good spot for August. Are you around tomorrow to talk about it?
+4	work	Away from my desk most of the afternoon. I’m at a client site across town until about four. If anything urgent comes up, call my cell. Otherwise, I’ll answer all my email tonight.
+4	work	Apparently the app is down again. A few customers have already called about it. Adam is looking into it now, and he thinks it’s an issue with the login page. I’ll send an update after lunch.
+4	shop	Are these jeans on sale? The tag says forty, but the sign at the front says all denim is half off. Also, do you have any in a smaller size? These are a little loose at the waist.
+4	shop	Avocados, are any of these ripe? I need them for tonight, and all of these are hard as a rock. Do you have any in the back? If not, I’ll take the bag and hope for the best.
+4	shop	A gift receipt, please. It’s for my aunt, and she always exchanges everything. Actually, could you also put it in a box? And are you able to gift wrap it, or is that at another counter?
+4	shop	Any chance you have this armchair in another color? I love the shape, but the gray is a little dark for our apartment. And about how long does delivery take, around a week or more?
+4	help	Any chance you could help me with these boxes? They’re not heavy, there are a lot of them. My car is around the corner, and I’m parked in a loading zone. It should take about five minutes.
+4	help	Access card isn’t working again. I tried it at the front door and at the elevator. Am I able to get a new one at the front desk, or do I have to ask facilities? I have a meeting at ten.
+4	help	Alarm in the hallway keeps going off, and nobody can figure out how to turn it off. Adam said there’s a reset button, but we can’t find it. Is there anyone in the building who knows?
+4	help	Apartment key is stuck in the lock. I can’t turn it and I can’t pull it out. Are you able to come by and take a look? I’ll be here all afternoon, and I’m in four A.
+4	doctor	Ankle has been swollen for about a week. I rolled it at the park, and it’s not getting any better. I can walk on it, but it aches at night. Are we able to get an x ray today?
+4	doctor	Allergy season is always awful for me, but this April has been the worst. My eyes are itchy all day, and I’m always sneezing. Is there anything stronger I can take, or anything I should avoid?
+4	doctor	Appointment is at ten with Doctor Adams. I filled out all the forms online. My address changed in August, and I have a new insurance card. Are you able to update that in the system?
+4	doctor	Any side effects I should look out for? I’m a little worried about the last one I took, it made me so tired. Also, am I able to take it with my allergy pills, or are they a bad mix?
+4	home	Aunt Alice is coming on Saturday and staying until Tuesday. Can we clear out the attic room for her? I’ll get the air mattress, and you grab some extra blankets. She always gets cold at night.
+4	home	Anyone hungry? I’m making pasta and a big salad. Andrew, can you set the table? And Ava, please turn off the TV and come help. Dinner is in about ten minutes, and there’s apple pie after.
+4	home	Ants are all over the kitchen again. I wiped down the counters and put all the food away. Can you pick up some traps on your way home? And ask at the store about anything safe for the cat.
+4	home	Anniversary dinner is all set for Saturday. I made a reservation at the Italian place on Ash, at eight. Are you alright with that? And can you ask your mom about watching the kids?
+4	home	Alarm went off at six and I was already awake. Are you up? I made coffee, and there’s an egg sandwich on the counter. Actually, can you drop Alex at school? I have an early meeting.
+4	out	Austin in April was amazing. The weather was perfect, and we ate at a different taco place every day. Amy wants to go back in August, but I told her it’s way too hot. Any ideas for the fall?
+4	out	At the airport and our flight is delayed about an hour. Amir and I are grabbing a bite at the bar near gate A ten. Are you already here? Come find us, we have an extra seat.
+4	out	Arcade night is on Friday at the new place on Avenue A. Alex and Aaron are coming, and a few of the kids from Ava’s class. After, we’re getting pizza. Are you and Andre in?
+4	out	Asheville in autumn is something everyone should see at least once. The leaves are amazing, and the town is a lot of fun. Are you and Anna free in October? We have an extra room in the cabin.
+4	out	Anyone up for a hike on Saturday? I’m thinking the trail by the lake, and then lunch at that place in Arlington. We’d leave around nine and be back by about four. Let me know by Thursday.
+4	out	Art museum has a new exhibit opening in August, all about American artists from the fifties. Admission is free on Thursdays after five. Are you around next week? We could go after work and grab dinner after.
+4	phone	Aisha here, calling about the apartment on Ash Avenue. Is it still available? I’d love to see it this week. Any afternoon after four works, and I’m around all weekend too.
+4	meet	Anthony, have you met Asha? She’s an accountant at the same firm as Adam. Asha, Anthony moved here from Albany in April. Ask him about apartments, he’s still looking for one.
+4	work	All of the April invoices are done except two. Alex is waiting on an address for one, and the other is an account we haven’t heard from. Should I call them, or ask Amanda to handle it?
+4	shop	Apples are on sale, so I grabbed a bag. Also an avocado, almond butter and a few other things. Are we out of anything else? I’m at the store for another ten minutes, so ask now.
+4	help	Anyone know how to adjust the air in this room? It’s freezing, and all the controls are locked. Amy said there’s an app for it, but I can’t find it. Is there an office I can ask?
+4	doctor	Arm has been aching since about August, mostly at night. I’m an artist, so I’m at the easel all day, and I think that’s part of it. Are there any exercises I can do at home?
