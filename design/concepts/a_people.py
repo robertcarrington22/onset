@@ -45,7 +45,7 @@ def person(c, n, ev="", new=None, live=""):
     fresh = fresh if new is None else new
     skin = live or (f'background:{c["stone"]};color:{c["stoneink"]}' if fresh else f'background:{c["d3"]};color:#fff')
     shape = ("48% 52% 46% 54%/54% 48% 52% 46%", "54% 46% 50% 50%/48% 54% 46% 52%", "50% 50% 54% 46%/46% 54% 48% 52%")[n % 3]
-    return f'<button {ev} aria-label="{name}{", something new" if fresh and not live else ""}" style="position:absolute;left:{x-r}px;top:{y-r}px;width:{2*r}px;height:{2*r}px;border-radius:{shape};{skin};font-family:{DISP};font-size:{24 if r > 48 else 20}px;font-weight:600;letter-spacing:-.4px">{name}</button>'
+    return f'<button {ev} aria-label="{name}{("{{ pn%d }}" % n) if live else ", something new" if fresh else ""}" style="position:absolute;left:{x-r}px;top:{y-r}px;width:{2*r}px;height:{2*r}px;border-radius:{shape};{skin};font-family:{DISP};font-size:{24 if r > 48 else 20}px;font-weight:600;letter-spacing:-.4px">{name}</button>'
 
 
 def community(c, head="Maya spoke up<br>on a work call", evs=("",) * 8, going="I’ll be there", skins=("",) * 5):
