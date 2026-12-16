@@ -51,7 +51,7 @@ def orb(x, y, label, icon, col, g, ev="", s=44, i=22):
     return f'<button {ev} aria-label="{label}" style="position:absolute;left:{x}px;top:{y}px;width:{s}px;height:{s}px;border-radius:{s//2}px;display:flex;align-items:center;justify-content:center;color:{col};{GON_CSS if g == GON else glass(g)}">{ic(icon, i)}</button>'
 
 
-TABS = (("Today", "today"), ("Practice", "wave"), ("Community", "people"), ("Progress", "bars"))
+TABS = (("Today", "today"), ("Practice", "wave"), ("Progress", "bars"))
 
 
 def tabs(c, on, names=TABS, evs=None):

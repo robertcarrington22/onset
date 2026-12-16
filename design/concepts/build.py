@@ -9,7 +9,6 @@ import a_tabs as t
 import a_wins as win
 import a_practice as pc
 import a_today as td
-import a_people as pp
 import a_takes as tk
 import a_motion as m
 import re
@@ -30,18 +29,6 @@ F = {
     "A76-Today-Use": scr("Today, with a line to use", td.done(w.W1, next_=dict(what="“For here, thanks”", when="Say it for real today", do="I said it")), w.W1),
     "A14-Word": scr("One word, up close", w.word(w.W1), w.W1),
     "A16-Practice": scr("Sounds", pc.sounds(w.W1), w.W1),
-    "A61-Community": scr("Community: your circle", pp.community(w.W1), w.W1),
-    "A62-Voice": scr("One of the five, playing", pp.heard(w.W1), w.W1),
-    "A77-Find": scr("Before you have a circle", pp.find(w.W1), w.W1),
-    "A63-Table": scr("The live talk: theirs", pp.table(w.W1), w.W1),
-    "A64-Floor": scr("The live talk: yours", pp.mine(w.W1), w.W1),
-    "A65-Tell": scr("A note between talks", pp.tell(w.W1), w.W1),
-    "A78-Send": scr("Send it or keep it", pp.share(w.W1), w.W1),
-    "A79-River": scr("The other way: no people, only wins", pp.river(w.W1), w.W1),
-    "A66-Groups": scr("Meeting in real life", pp.groups(w.W1), w.W1),
-    "A67-Join": scr("The first time", pp.join(w.W1), w.W1),
-    "A68-Report": scr("Report, block or leave", pp.heard(w.W1, more=True), w.W1),
-    "A69-Dark-Community": scr("Community, dark", pp.community(w.W2), w.W2),
     "A18-Them": scr("Their turn", t.them(w.W1), w.W1),
     "A19-You": scr("Your turn", t.you(w.W1), w.W1),
     "A20-Ended": scr("After the rehearsal", t.ended(w.W1), w.W1),
@@ -94,7 +81,7 @@ F = {
     "D3-Past": scr("Last Tuesday", b.d3(), b.DD),
 }
 ROWS = [
-    ("A. The current", [["A0-Try-it", "Main", "A59-Today-Done", "A60-Today-Line", "A2-Speak", "A30-Good", "A4-Line", "A3-Heard", "A14-Word", "A75-Heard-Hard", "A76-Today-Use"], ["A51-Hub", "A16-Practice", "A52-Everyday", "A53-Ordering", "A54-Name", "A55-Swap", "A56-Questions", "A57-On-Purpose", "A58-Telling"], ["A61-Community", "A77-Find", "A67-Join", "A62-Voice", "A63-Table", "A64-Floor", "A65-Tell", "A78-Send", "A66-Groups", "A68-Report", "A79-River"], ["A18-Them", "A19-You", "A20-Ended"], ["A26-Before", "A24-After", "A25-After-Hard"], ["A39-Wins", "A70-Win-Count", "A71-Win-Month", "A72-Win-Six", "A73-Win-Year", "A50-Add", "A49-Little", "A42-Ask", "A43-Ask-Mind", "A44-Result", "A45-Result-Down", "A40-Speech", "A41-Mind", "A46-Wins-First", "A48-Dark-Wins"], ["A8-Lock", "A13-Island", "A9-Home", "A5-Easier", "A6-Menu", "A12-Longest"], ["A31-Sayings"], ["A10-Dark-Today", "A27-Dark-Practice", "A69-Dark-Community", "A74-Dark-Count", "A11-Dark-Heard"]]),
+    ("A. The current", [["A0-Try-it", "Main", "A59-Today-Done", "A60-Today-Line", "A2-Speak", "A30-Good", "A4-Line", "A3-Heard", "A14-Word", "A75-Heard-Hard", "A76-Today-Use"], ["A51-Hub", "A16-Practice", "A52-Everyday", "A53-Ordering", "A54-Name", "A55-Swap", "A56-Questions", "A57-On-Purpose", "A58-Telling"], ["A18-Them", "A19-You", "A20-Ended"], ["A26-Before", "A24-After", "A25-After-Hard"], ["A39-Wins", "A70-Win-Count", "A71-Win-Month", "A72-Win-Six", "A73-Win-Year", "A50-Add", "A49-Little", "A42-Ask", "A43-Ask-Mind", "A44-Result", "A45-Result-Down", "A40-Speech", "A41-Mind", "A46-Wins-First", "A48-Dark-Wins"], ["A8-Lock", "A13-Island", "A9-Home", "A5-Easier", "A6-Menu", "A12-Longest"], ["A31-Sayings"], ["A10-Dark-Today", "A27-Dark-Practice", "A74-Dark-Count", "A11-Dark-Heard"]]),
     ("B. Across the room", [["B1-Open", "B2-Speak", "B3-Heard"]]),
     ("C. The street", [["C1-Street", "C2-Rehearse", "C3-Windows"]]),
     ("D. The daybook", [["D1-Page", "D2-Speak", "D3-Past"]]),
@@ -115,7 +102,7 @@ os.makedirs("project", exist_ok=True)
 # The still screens show the same current as the prototype: one frame of the simulation each.
 open("flow.gen.cjs", "w", encoding="utf-8").write("module.exports = class {\n" + m.engine(w.W1, m.screens(), [[x, y] for _, _, x, y in t.SOUNDS]) + "\n};\n")
 FLOW = json.loads(subprocess.run(["node", "still.mjs"], capture_output=True, text=True, encoding="utf-8", check=True).stdout)
-STILL = {"Main": "today", "A59-Today-Done": "today", "A5-Easier": "today", "A10-Dark-Today": "today", "A16-Practice": "practice2", "A27-Dark-Practice": "practice2", "A3-Heard": "order", "A11-Dark-Heard": "order", "A14-Word": "bring", "A61-Community": "wins", "A69-Dark-Community": "wins", "A62-Voice": "run", "A63-Table": "run", "A64-Floor": "run", "A65-Tell": "run", "A78-Send": "order", "A77-Find": "little", "A79-River": "order", "A75-Heard-Hard": "order", "A76-Today-Use": "today", "A68-Report": "run", "A67-Join": "order", "A66-Groups": "little",
+STILL = {"Main": "today", "A59-Today-Done": "today", "A5-Easier": "today", "A10-Dark-Today": "today", "A16-Practice": "practice2", "A27-Dark-Practice": "practice2", "A3-Heard": "order", "A11-Dark-Heard": "order", "A14-Word": "bring", "A75-Heard-Hard": "order", "A76-Today-Use": "today", 
          "A18-Them": "them", "A19-You": "you", "A20-Ended": "ended", "A24-After": "after", "A25-After-Hard": "after", "A26-Before": "before", 
          "A39-Wins": "wins", "A46-Wins-First": "wins", "A51-Hub": "hub", "A52-Everyday": "little", **{k: "order" for k in ("A53-Ordering", "A54-Name", "A55-Swap", "A56-Questions", "A57-On-Purpose", "A58-Telling")}, "A49-Little": "little", "A50-Add": "little", "A48-Dark-Wins": "wins", "A42-Ask": "ask", "A43-Ask-Mind": "ask", "A44-Result": "result", "A45-Result-Down": "result",
          "A2-Speak": "run", "A4-Line": "run", "A6-Menu": "run", "A12-Longest": "run", "A30-Good": "run"}

@@ -1327,3 +1327,143 @@
 2	out	The trail is muddy, so careful there
 2	out	The gate changed, it’s at the other end
 2	out	The tide comes in fast, watch the rocks
+2	home	The kids want pancakes, then the park
+2	home	They left their bikes in the driveway again
+2	home	That’s the dog’s bed, not the cat’s
+2	home	The baby threw her spoon on the floor
+2	home	Then the power went out in the storm
+2	home	These towels need to go in the dryer
+2	home	Those are the good scissors, put them back
+2	home	The cat thinks the laundry basket is hers
+2	home	The neighbors invited us over on Thursday
+2	home	Their kids and ours play in the yard
+2	home	The roommate meeting is Thursday, after dinner
+2	home	The oven timer went off, check the bread
+2	home	Then let the sauce simmer for an hour
+2	home	This soup needs more salt, taste that
+2	home	The garlic burns fast, so watch the pan
+2	home	The cookies are better the next day, somehow
+2	home	There’s rain coming, so bring the chairs in
+2	home	The hamster got out of the cage again
+2	home	They’re teething, so nobody’s sleeping this week
+2	home	The tooth fairy forgot, so think of something
+2	home	The furnace makes that noise every morning
+2	home	The washer is making that thumping sound again
+2	home	There’s a draft coming through the window
+2	home	Thanks for helping me move the couch
+2	home	The new rug ties the room together
+2	home	That shelf is crooked, though I like it
+2	home	Then we’ll paint the trim on the weekend
+2	home	The budget this month is tighter than usual
+2	home	They raised the rent again, by three percent
+2	home	That electric bill is higher than last month
+2	home	The car payment comes out on the third
+2	home	Three hundred for the repair, they said
+2	home	The homework is due Thursday, then the test
+2	home	They have a spelling test every Thursday
+2	home	That’s the book report she has to finish
+2	phone	The doctor’s office called, they need to reschedule
+2	phone	They’re stuck in traffic on the bridge
+2	phone	The landlord texted, the inspection is Thursday
+2	phone	Thought I’d check in, how’s the new place?
+2	phone	The video call keeps dropping, try the phone
+2	meet	They’ve lived in the building for thirty years
+2	meet	They’re the ones with the vegetable garden
+2	meet	That’s my favorite part of the city, honestly
+2	meet	This weather, though, I can’t believe it’s June
+2	meet	They told the whole story at the wedding
+2	meet	Thanks for listening, I needed that
+2	meet	That’s the thing, I don’t like crowds
+2	work	That’s the slide with the new numbers
+2	work	The team hit the target three months early
+2	work	There’s a conflict with the client meeting Thursday
+2	work	Thanks for staying late to finish that
+2	work	The deadline moved, so there’s more time
+2	work	Then we’ll walk through the timeline together
+2	work	Those are the three options we’re considering
+2	work	These figures are from the third quarter
+2	work	The thing I’d change is the opening slide
+2	work	The office is closed Thursday for the holiday
+2	work	Think the client will go for that?
+2	work	Their feedback was mostly about the design
+2	work	The interview went well, they’ll call by Thursday
+2	work	That meeting could have been an email, though
+2	shop	That’s the price with the discount, then?
+2	shop	The cashier said there’s a limit of three
+2	shop	The mattress store has a sale this weekend
+2	shop	They’re restocking the shelves on Thursday
+2	shop	The grocery bill was higher than I thought
+2	help	There’s no paper towels in the restroom
+2	help	That sign says the exit is through there
+2	help	The ticket machine only takes cards, then?
+2	help	They charged me twice for the same thing
+2	help	The lights in the hallway keep flickering
+2	doctor	The cough is better, though I’m still tired
+2	doctor	The nurse said to come back on Thursday
+2	doctor	Then the dizziness started, out of nowhere
+2	doctor	The physical therapy is helping, I think
+2	doctor	Thanks, the new glasses are so much better
+2	order	The pasta, and then the tiramisu for dessert
+2	order	That looks great, I’ll have the same thing
+2	order	The brunch menu ends at three, right?
+2	order	That dessert is huge, let’s split the thing
+2	out	The bus driver waited for us, thankfully
+2	out	They’re doing construction on the highway this week
+2	out	The fireworks start at nine, by the water
+2	out	The team lost, though they played well
+2	out	Then the rain started in the third inning
+2	out	The stadium was so loud I couldn’t think
+2	out	The ferry leaves every thirty minutes
+2	out	Thunderstorms all afternoon, so the game is off
+2	out	The heat this week has been unbearable
+2	out	The marathon is the third Sunday in October
+3	home	Thicken the gravy with a little flour, then stir
+3	home	That’s the last diaper, add them to the list
+3	home	This is the quietest the house has been all day
+3	home	The dog ate the birthday cake off the counter
+3	home	Throw the towels in the wash, then the sheets
+3	home	The science fair is the third week of March
+3	phone	Then I’ll meet you at the theater at seven
+3	phone	There was a mix up with the tickets, they said
+3	meet	The kids are playing in the backyard with theirs
+3	meet	That’s their dog, the one that barks at everyone
+3	meet	The new couple on the third floor seems nice
+3	meet	There’s a game on Thursday, want to come with them?
+3	meet	The neighbors throw the best parties on the block
+3	meet	The line for coffee is longer than the line for the train
+3	meet	Then she said the funniest thing to the waiter
+3	meet	The party is the third Saturday of the month
+3	meet	There’s a costume contest at the party this year
+3	meet	The best part of the trip was the food
+3	meet	Though honestly, I think the first plan was better
+3	meet	That’s kind of them, but I can’t this time
+3	meet	Thanks for the offer, though I’m booked that day
+3	meet	The more I think about it, the less I like it
+3	work	The presentation is the third item on the agenda
+3	work	They want the report through the end of June
+3	work	That idea came from the intern, by the way
+3	work	The coffee machine on the third floor works again
+3	work	The new system is faster than the old one
+3	work	Through the end of the year, we’re fully booked
+3	shop	There’s a coupon on the app, though it expired
+3	shop	The store brand is cheaper than the other one
+3	shop	The color in the photo was different than this
+3	shop	Thanks, though I think I’ll wait for the sale
+3	shop	The thrift store had a great lamp for three dollars
+3	help	The tire looks flat, is there a pump around there?
+3	help	Thanks for holding the door, those bags are heavy
+3	help	There’s a car blocking the driveway, whose is that?
+3	doctor	The headache starts in the afternoon, then it fades
+3	order	They brought the wrong pizza, this one has olives
+3	order	Three tacos, the chicken ones, with the green sauce
+3	order	The kids want the chicken fingers, then ice cream
+3	order	Thanks, the soup was perfect on a day like this
+3	order	The check, then the leftovers in a box, please
+3	out	The pool is closed for the third day in a row
+3	out	There’s a festival downtown this weekend, all three days
+3	out	The tickets for the theater are in my bag
+3	out	The hotel pool is nicer than the beach, honestly
+3	out	The snow is so deep that the trails are closed
+3	out	The leaves are changing, the drive there is beautiful
+3	out	There’s a long wait at the border, they say
+3	out	The cabin has no wifi, though that’s the point

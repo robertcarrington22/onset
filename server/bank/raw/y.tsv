@@ -1154,3 +1154,196 @@
 2	home	You left your keys in the door
 2	meet	Yes, I remember, you had a red bike
 2	out	Yikes, this hill is steep
+3	home	You said you’d be home by six, and it’s almost eight
+3	home	Your brother ate your yogurt, but I’ll get you more tomorrow
+3	home	Yesterday you said you liked chicken, so why aren’t you eating it?
+3	home	Yeah, the yard needs work, but you’re not doing it in the rain
+3	home	You can watch one show, then you’re going to bed, okay?
+3	home	Your grandma wants to know if you’re coming for Thanksgiving this year
+3	home	You left your wet towel on the floor again, you know that?
+3	home	Yes, you can have a sleepover, but your room has to be clean first
+3	home	You know the dog only listens to you, right?
+3	home	Your dad and I talked, and yes, you can get the puppy
+3	home	Yellow paint looked great on the card, but on the wall, yikes
+3	home	You’ve been in the shower for half an hour, you okay?
+3	home	Your sister borrowed your charger, ask her, not me
+3	home	Yeah, the furnace guy says you’re due for a new filter
+3	home	You remember the year the pipes froze? Let’s not do that again
+3	home	Yep, the landlord says you can paint, as long as you repaint when you leave
+3	home	You can help me with dinner, or you can set the table, your pick
+3	meet	You must be new, I haven’t seen you at the yoga class before
+3	meet	Your daughter’s so tall now, how old is she this year?
+3	meet	Yes, I know your brother, we were in the same year at school
+2	meet	You haven’t aged a day, what’s your secret?
+3	meet	Yeah, we’ve lived here about ten years, you’ll love the neighborhood
+3	meet	Years since I’ve seen you, you look great, how are your parents?
+3	meet	Your house is the one with the yellow door, right?
+3	meet	You’re Sam’s friend from college? He talks about you all the time
+3	meet	Yesterday you mentioned you like hiking, you should join our group
+3	meet	You have to tell me where you got that jacket, I love it
+3	meet	Your kids were so sweet at the party, you must be proud
+3	meet	You’re the one who brought the lemon bars? Yeah, they were amazing
+3	meet	Young families keep moving in, you can hear the kids every morning
+3	out	Your seat’s right next to mine, I’ll save it if you’re late
+3	out	Yesterday was the best hike we’ve done all year, you should have come
+3	out	Yeah, the forecast says rain, but you never know with this weather
+3	out	Yes, we’re still going to the game, I bought your ticket already
+3	out	You drive, I’ll navigate, and you pick the music
+3	out	Your favorite band is playing Saturday, you want to go?
+3	out	You can see the fireworks from the roof if you don’t mind the stairs
+3	out	Yikes, that roller coaster looks terrifying, you’re on your own
+3	out	You were right, this taco place is better than the one by your office
+3	out	Yard sale on our street Saturday, you should come early for the good stuff
+3	out	You have your passport? Yes, I checked twice, it’s in your bag
+3	work	You did a great job on the presentation, your slides were so clear
+3	work	Your manager asked if you could stay for the next meeting
+3	work	Yes, I can take the notes, but you’ll need to run the screen
+3	work	Yesterday’s numbers were off, so you might want to redo your summary
+3	work	You’re on mute, we can see your mouth moving, but nothing’s coming through
+3	work	Yeah, I see your point, but I don’t think the client will go for it
+3	work	You know your part of the report is due Friday, right?
+3	work	Year over year, you can see sales went up in every region
+3	work	You can say no, but would you be willing to cover Saturday?
+3	work	Yes, I changed my mind, let’s go with your version after all
+3	work	You and your team really pulled this off, thank you
+3	work	Yep, I’ll send you the invite, you can forward it to your team
+3	work	You might want to check your email, the client replied last night
+3	shop	You have this jacket in your other store, the one downtown?
+3	shop	Yes, you can return it within thirty days if you keep the receipt
+3	shop	Yeah, I’ll take the yellow one, it’s for my niece, she loves yellow
+3	shop	You need a bag, or are you okay carrying it?
+3	shop	You were so helpful yesterday, I came back for the matching chair
+3	shop	Yogurt’s on sale this week, you can mix and match flavors
+3	order	You can make that without cheese? Yes, my son’s allergic
+3	order	Your special today sounds great, can you tell me what’s in it?
+3	order	Yeah, we’re ready, but you can start with the kids, they’re starving
+3	order	You have a gluten free crust? Yes? Then we’ll get a large
+3	order	Yes, we’re celebrating, it’s my mom’s birthday, she’s seventy this year
+3	order	Your fries came out cold, can you heat them up or swap them?
+3	phone	Your appointment’s on Tuesday at ten, you’ll want to arrive early
+3	phone	Yes, I got your message, and yes, Saturday still works
+3	phone	Yeah, I’m stuck in traffic, you can start dinner without me
+3	phone	You want to video call so you can see the new apartment?
+3	phone	You know your sister’s flight lands at six, right?
+3	phone	Yesterday you said Thursday, but now it’s Friday? Which is it?
+3	phone	Yes, you can reach me at this number anytime after five
+3	help	You can leave your bag here, I’ll keep an eye on it for you
+3	help	Your bus is the next one, you’ll see it coming around the corner
+3	help	Yes, the restroom’s right behind you, past the vending machines
+3	help	You need to scan your ticket here, then you can go through
+3	help	Yeah, the elevator’s slow, you might want to take the stairs
+3	help	You dropped your scarf back there, I’ve got it, here you go
+3	help	Your phone’s ringing, I think it’s in your coat pocket
+3	doctor	You’ll want to take these with food, or your stomach will hurt
+3	doctor	Your blood work looks good, but your iron’s a little low
+3	doctor	Yeah, I’ve been sleeping badly since you changed my dose
+3	doctor	Your knee should feel better in a week, if you rest it
+3	doctor	Yesterday the rash was worse, but today it’s mostly faded, you can see
+3	doctor	You’re due for your yearly checkup, do you want to book it now?
+3	home	You’re not going outside in your pajamas, it’s freezing
+3	home	Yesterday you promised you’d clean the hamster cage, so let’s go
+3	home	Your aunt sent you a birthday card, it’s on your desk
+3	home	Yeah, you can use my laptop, but your homework comes first
+3	home	You ate all the yogurt? Yes? Then you’re on the grocery run
+3	home	Your room smells like old socks, you need to open a window
+3	home	You know the neighbors can hear you yelling in the yard, right?
+3	home	Yep, your shirt’s in the dryer, you’ll have it in ten minutes
+3	meet	Your wedding photos were beautiful, you two looked so happy
+3	meet	Yeah, I’ve seen you at the farmers market, you sell the honey, right?
+3	meet	You coached my son years ago, he still talks about your team
+3	meet	Yes, I’m your new neighbor, the one with the yellow car
+3	meet	You’re a teacher? My wife teaches too, you two should talk shop
+3	out	You want the window or the aisle? Your choice, I don’t mind
+3	out	Your phone has the tickets, right? Yes, I’ve got them both
+3	out	Yeah, this hike is longer than you said, how much farther?
+3	out	You can rent bikes by the pier, if your legs are up for it
+3	out	Yikes, the line for the ferry is around the block, you see that?
+3	out	You and your sister should come to the lake with us in July
+3	out	Yesterday’s storm knocked a tree down on the trail, you’ll have to go around
+3	work	You’ll want to read the client’s email before your call at two
+3	work	Your idea from yesterday is growing on me, let’s talk it through
+3	work	Yes, I disagree, but I respect your call, you know the account better
+3	work	You can work from home Friday if your part of the deck is done
+3	work	Yeah, the budget meeting ran long, you didn’t miss much, honestly
+3	work	Your presentation’s first, you have about fifteen minutes, then questions
+3	work	You were right to push back, the timeline wasn’t realistic for your team
+3	work	Year end is coming fast, you’ll want your expenses in by the tenth
+3	shop	You have to ask at the counter, they keep your size in the back
+3	shop	Your coupon expired yesterday, but I can still give you the discount
+3	shop	Yes, you can try it on, the fitting rooms are past the yarn aisle
+3	shop	You need batteries for that toy, they’re not included, you know
+3	shop	Yeah, your card went through, you’re all set, here’s your receipt
+3	order	You can bring the bread now, yes, and your house butter, please
+3	order	Yes, you can put both on one check, it’s my treat for your birthday
+3	order	You have a kids menu? Yes? Great, your chicken fingers, please
+3	order	Yeah, we’ll split the yellow curry and you pick the second dish
+3	phone	You won’t believe what your brother did this time, call me back
+3	phone	Your car’s ready, you can pick it up anytime before six
+3	phone	Yes, I’m calling about your ad, is the bike still for sale?
+3	phone	You sound tired, you want to talk tomorrow instead?
+3	phone	Yeah, I can hear the kids in the background, you busy?
+3	phone	You’ll get a text when your table is ready, usually twenty minutes
+3	help	Your shoe’s untied, you’re going to trip on those stairs
+3	help	You can buy your ticket at the machine, or on your phone
+3	help	Yes, you’re on the right train, it’s your stop after the bridge
+3	help	You want me to hold your coffee while you find your card?
+3	help	Yeah, the gym’s on the third floor, you take the elevator by the lobby
+3	doctor	You can get your flu shot today, if you have a few minutes
+3	doctor	Your pharmacy called, your refill’s ready, you can pick it up today
+3	doctor	Yes, my ankle’s still swollen, you can see it here, the left one
+3	doctor	You might feel tired for a day or two, that’s normal, you’ll be fine
+3	doctor	Your X ray looks clean, you can start walking on it tomorrow
+3	doctor	Yeah, the cough’s worse at night, you think it’s allergies?
+3	home	You promised your sister a turn, so give her the remote, please
+3	meet	You’re the yoga teacher from the community center, aren’t you?
+3	out	Your hat blew off on the bridge, yes, that’s yours in the water
+3	work	You’re welcome to join us for lunch, we go around noon most days, you know
+3	home	Your yard looks amazing this year, you planted all those tulips yourself?
+3	meet	Yesterday your dog wandered into our yard, you know he digs under the fence?
+3	out	You can borrow my umbrella, yours looks like it’s seen better days
+3	work	You probably saw it already, but your report got shared with the whole department
+3	shop	You were right about the yellow paint, it looks great in the kitchen, honestly
+3	order	Your waiter said you might have some of the lemon cake left, is that right?
+3	phone	You can call me Yusuf, everyone does, and yes, I’m the one with the van
+3	help	You look like you know your way around, which way is the subway?
+3	doctor	You had your yearly bloodwork in March, so you’re good until next spring
+3	home	Yeah, you can stay up for the game, but you’re doing your chores tomorrow
+3	meet	You and your husband should come to our New Year’s party, it’s low key
+3	out	Your sunglasses are on your head, yes, you’ve been looking for them for ten minutes
+3	work	You’ve been here a year already? Your first year went by so fast
+2	home	Your socks don’t match, by the way
+2	home	Yesterday’s pizza is still in the box
+2	meet	You’re Lena’s dad, aren’t you?
+2	meet	Yeah, we grew up two towns over
+2	out	You want to sit by the water?
+2	out	Yes, the pool’s open till eight
+2	work	You can take Friday off, no problem
+2	work	Your badge works on every floor now
+2	shop	You’d like the receipt in the bag?
+2	shop	Yes, the blue one, size ten
+2	order	Yeah, one more round of tacos
+2	order	You can box the rest, thanks
+2	phone	Yes, I’ll be home all afternoon
+2	phone	You’re still coming for dinner Sunday?
+2	help	Yeah, the ramp’s around the side
+2	doctor	Your ears look clear today
+2	doctor	Yes, I’ve lost a little weight
+2	home	Yard’s too wet to mow today
+2	out	Yellowstone was crowded, but so worth it
+3	home	You can borrow the car if you fill the tank, yes, all the way
+3	meet	Your son told me you used to play in a band, is that true?
+3	out	You should see the view from the top, you can see three states
+3	work	Yes, you can push the deadline, but let your client know today
+3	shop	You might like this one better, your size is right here on the end
+3	order	Your burger’s coming out now, you wanted it with the fries, right?
+3	phone	Yeah, you can drop the package with my neighbor if I’m not home
+3	help	You need to pull the handle, then push, yes, like that
+3	doctor	You’re doing fine, your heart rate’s right where it should be
+3	home	Your cousin’s flight got delayed, so you’ll have to wait up for her
+3	out	You can pay at the gate, or online if your phone has signal
+3	work	Yesterday you asked about the budget, here’s your answer, it’s approved
+3	shop	Yeah, your size is sold out, but you can order it online for free shipping
+3	order	You can make mine a half order? Yes, I’m not that hungry
+3	phone	Your brother’s on the other line, you want me to patch him in?
+3	help	You can wait in the lobby, your ride should be here in five minutes
+3	doctor	Your sugar’s a bit high, so you’ll want to cut back on sweets

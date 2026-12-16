@@ -19,7 +19,6 @@ from voice import voice, JS
 import a_wins as win
 import a_practice as pc
 import a_today as td
-import a_people as pp
 import a_takes as tk
 from water import engine
 import a_rise as a
@@ -34,25 +33,16 @@ S = {
     "hub": (DEEP, (674, 66, 22, "Mix it up", "start"), 1),
     "every": (DEEP, None, None),
     **{k: (DEEP, (676, 100, 32, "Start", "start"), None) for k in pc.SETS},
-    "comm": (DEEP, (674, 66, 22, "Tell them something", "sayit"), 2),
-    "join": (DEEP, (676, 100, 26, "I’m 18 or over, join", "comm"), None),
-    "heard": (DEEP, None, None),
-    "say": (DEEP, (676, 100, 32, "Done", "share"), None),
-    "share": (DEEP, (620, 100, 32, "Send it", "shared"), None),
-    "groups": (DEEP, None, None),
     "run": (DEEP, (676, 100, 32, "Next", "next"), None),
     "takes": (DEEP, (676, 100, 32, "Done", "finish"), None),
     "done": (td.LEVELS, None, 0),
-    "find": (DEEP, None, 2),
-    "table": (DEEP, (676, 100, 32, "I’ll go next", "mine"), None),
-    "mine": (DEEP, (676, 100, 32, "Pass it on", "passed"), None),
     "bring": (at_level(262), (676, 100, 32, "Say it again", "redo"), None),
     "them": (at_level(470), (676, 100, 36, "Talk", "reply"), None),
     "you": (DEEP, (676, 100, 32, "Done", "ended"), None),
     "ended": (DEEP, (620, 100, 32, "Now the real one", "before"), None),
     "before": (at_level(250), (620, 100, 32, "I called", "after"), None),
     "after": (at_level(262), (676, 100, 32, "Keep it", "wins"), None),
-    "wins": (DEEP, (674, 66, 22, "Check in", "checkin"), 3),
+    "wins": (DEEP, (674, 66, 22, "Check in", "checkin"), 2),
     "little": (DEEP, None, None),
     "count": (DEEP, None, None),
     "add": (DEEP, None, None),
@@ -62,15 +52,15 @@ S = {
     "result": (win.RESULT, (676, 100, 32, "Done", "wins"), None),
 }
 RISE = {"today": td.RISE_, "done": td.RISE_, "result": win.SPAN, "ask": 0}
-LABELS = ["Start", "Next", "Done", "Say it again", "Talk", "Now the real one", "I called", "Keep it", "Check in", "Mix it up", "Tell them something", "I’m 18 or over, join", "Send it", "I’ll go next", "Pass it on"]
+LABELS = ["Start", "Next", "Done", "Say it again", "Talk", "Now the real one", "I called", "Keep it", "Check in", "Mix it up"]
 
 
 # Where the streaks may show (they fade in between the two heights, clear of the words),
 # the button they part round, and the stream's source, spread and starting x.
 OVAL = (195, 726, 171, 50)
-CLEAR = {"today": (560, 640), **{k: (180, 240) for k in ("hub", "every", *pc.SETS)}, "practice": (200, 260), **{k: (180, 240) for k in ("comm", "join", "share", "groups", "find", "takes")}, "done": (560, 640), "table": (650, 705), "mine": (650, 705), "heard": (650, 705), "say": (650, 705), "progress": (900, 960), "run": (650, 705), "river": (218, 290), "bring": (570, 640), "two": (570, 640), "feel": (742, 800),
+CLEAR = {"today": (560, 640), **{k: (180, 240) for k in ("hub", "every", *pc.SETS)}, "practice": (200, 260), "takes": (180, 240), "done": (560, 640), "progress": (900, 960), "run": (650, 705), "river": (218, 290), "bring": (570, 640), "two": (570, 640), "feel": (742, 800),
          "widened": (900, 960), "them": (630, 700), "you": (410, 500), "ended": (230, 330), "before": (560, 640), "after": (620, 690), "proof": (680, 750), "holding": (540, 620), "count": (780, 830), "wins": (180, 240), "little": (180, 240), "add": (180, 240), "vox": (700, 780), "mind": (700, 780), "ask": (600, 670), "result": (650, 710)}
-ROCK = {**{k: OVAL for k in pc.SETS}, **{k: OVAL for k in ("join", "heard", "say", "takes", "table", "mine")}, "share": (195, 670, 171, 50), "comm": (195, 707, 175, 33), "hub": (195, 707, 175, 33), "practice": OVAL, "today": (195, 479, 161, 33), "run": OVAL, "bring": OVAL, "two": OVAL, "them": OVAL, "you": OVAL, "after": OVAL, "ask": OVAL, "result": OVAL, "wins": (195, 707, 175, 33), "ended": (195, 692, 180, 90), "before": (195, 700, 176, 92)}
+ROCK = {**{k: OVAL for k in pc.SETS}, "takes": OVAL, "hub": (195, 707, 175, 33), "practice": OVAL, "today": (195, 479, 161, 33), "run": OVAL, "bring": OVAL, "two": OVAL, "them": OVAL, "you": OVAL, "after": OVAL, "ask": OVAL, "result": OVAL, "wins": (195, 707, 175, 33), "ended": (195, 692, 180, 90), "before": (195, 700, 176, 92)}
 STREAM = {"widened": (8, 104, 345, 360), "progress": (112, 110, 430, 520)}
 
 
@@ -139,13 +129,6 @@ def prototype():
         pages += page(k, pc.opened(c, k, ev("every" if k in ("order", "phone", "meet") else "hub")), "Start")
     for n in range(len(SOUNDS)):
         pages += show(f"on{n}", stone(c, n, True, ev(f"pick{n}") + ' class="settle"')) + show(f"off{n}", stone(c, n, False, ev(f"pick{n}") + ' class="settle"'))
-    pages += page("comm", pp.community(c, evs=tuple(ev(k) for k in ("hear0", "hear1", "hear2", "hear3", "sayit", "goTalk")) + ("",), going="{{ going }}", skins=tuple(f"background:{{{{ pb{n} }}}};color:{{{{ pc{n} }}}}" for n in range(5))), "Tell them something")
-    pages += page("find", pp.find(c, (ev("join"), ev("join"), ev("join"), ev("groups"))))
-    pages += page("join", pp.join(c, ev("find")), "I’m 18 or over, join") + page("groups", pp.groups(c, ev("people"))) + page("table", pp.table(c, (ev("comm"), "")), "I’ll go next")
-    for n, (who, *_) in enumerate(pp.PEOPLE[:4]):
-        pages += show(f"heard{n}", flow_in(bare(c, pp.heard(c, who, (ev("comm"), ev("dots"), ev("comm"), ev("sayit")), k=n)), 180))
-        pages += show(f"dots{n}", f'<div class="soft">{pp.menu(c, who, ev("comm"))}</div>')
-    pages += page("share", pp.share(c, (ev("comm"), ev("comm"))), "Send it")
     pages += page("takes", tk.takes(c, "{{takesHead}}", [(f"{{{{ t{n} }}}}", f"{{{{ note{n} }}}}", m) for n, (_, _, m) in enumerate(tk.TAKES)], "{{ useLine }}", "{{ useSays }}", tuple(ev(f"take{n}") for n in range(4)) + (ev("useIt"),)), "Done")
     pages += page("done", td.done(c, "{{doneHead}}", [("{{ latest }}", "{{ latestFrom }}"), ("{{ winA }}", "{{ fromA }}"), ("{{ winB }}", "{{ fromB }}")], dict(what="{{ nextWhat }}", when="{{ nextWhen }}", do="{{ nextDo }}"), (ev("start"), ev("addwin"), ev("nextGo"))))
     pages += page("bring", word(c, "{{wO}}", "{{ subO }}", ev2=ev("takes")).replace('fill="none" stroke="#FFFFFF" stroke-width="3"', 'class="draw" pathLength="1" fill="none" stroke="#FFFFFF" stroke-width="3"'), "Say it again")
@@ -165,8 +148,6 @@ def prototype():
     # the run: the mic, the button and the water hold still while lines pass through
     run_ = show("isRun", bare(c, deep(c, [BTN], RUNFADE)) + voice(ref='ref="{{ voice }}"') + f'<div class="soft">{mic}{orb(322, 60, "Stop here", "x", c["on"], GON, ev("stop"))}</div>')
     LN = {"mix": ["Bring the blue one instead", "Pick a table by the window", "Two tickets for tonight", "Tell me about your Sunday"], **{k: v[2] for k, v in pc.SETS.items()}}
-    run_ += show("isSay", bare(c, deep(c, [BTN], RUNFADE)) + voice(ref='ref="{{ voice }}"') + f'<div class="soft">{mic}{orb(322, 60, "Stop here", "x", c["on"], GON, ev("comm"))}</div>' + flow_in(big(pp.TELL, c["on"], 50, 54)))
-    run_ += show("isMine", flow_in(bare(c, pp.mine(c).replace(btn(24, 676, 342, 100, "Pass it on", c["btn"], c["btnink"], 32), "").replace(voice(), "@V@"))).replace("@V@", voice(ref='ref="{{ voice }}"')))
     ls = "".join(show(f"{k}x{n}", flow_in(big(t, c["on"]))) for k, v in LN.items() for n, t in enumerate(v))
     ls += "".join(show(f"pk{n}", flow_in(big(" ".join(f"{{{{l{n}w{k}}}}}" for k in range(9)), c["on"]))) for n in range(4))
     run_ = f'<div style="opacity:{{{{ runOp }}}};transition:opacity 170ms linear">{run_}<div style="opacity:{{{{ lineOp }}}};transform:{{{{ lineX }}}};transition:{{{{ lineT }}}}">{ls}</div>{show("praised", good(c, "{{ said }}", "quiet"))}</div>'
@@ -178,9 +159,9 @@ def prototype():
 
     labels = "".join(show(f"lab{n}", f'<span class="soft">{t}</span>', "true" if n == 0 else "false") for n, t in enumerate(LABELS))
     one = f'<button {ev("primary")} style="position:absolute;left:{{{{ bL }}}};top:{{{{ bTop }}}};width:{{{{ bW }}}};height:{{{{ bH }}}};border-radius:60px;background:{c["btn"]};color:{c["btnink"]};font-size:{{{{ bFs }}}};font-weight:600;opacity:{{{{ bOp }}}};visibility:{{{{ bVis }}}};transition:left 620ms cubic-bezier(.3,.75,.2,1),width 620ms cubic-bezier(.3,.75,.2,1),top 620ms cubic-bezier(.3,.75,.2,1),height 620ms cubic-bezier(.3,.75,.2,1),font-size 620ms cubic-bezier(.3,.75,.2,1),opacity 260ms linear,visibility 260ms">{labels}</button>'
-    names = [("Today", "today", "home"), ("Practice", "wave", "hub"), ("Community", "people", "people"), ("Progress", "bars", "wins")]
+    names = [("Today", "today", "home"), ("Practice", "wave", "hub"), ("Progress", "bars", "wins")]
     tb = "".join(f'<button {ev(h)} style="position:relative;flex:1;height:54px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;font-size:11px;line-height:13px;font-weight:600;color:{{{{ t{n} }}}};transition:color 300ms linear">{ic(d)}{t}</button>' for n, (t, d, h) in enumerate(names))
-    bar = f'<div style="position:absolute;left:21px;top:761px;width:348px;height:62px;box-sizing:border-box;padding:4px;border-radius:31px;display:flex;opacity:{{{{ barOp }}}};visibility:{{{{ barVis }}}};transform:{{{{ barY }}}};transition:opacity 260ms linear,visibility 260ms,transform 520ms cubic-bezier(.3,.75,.2,1);{glass("rgba(255,255,255,.86)", .9)}"><div style="position:absolute;left:4px;top:4px;width:85px;height:54px;border-radius:27px;background:rgba(16,38,43,.09);transform:{{{{ pill }}}};transition:transform 520ms cubic-bezier(.3,.75,.2,1)"></div>{tb}</div>'
+    bar = f'<div style="position:absolute;left:21px;top:761px;width:348px;height:62px;box-sizing:border-box;padding:4px;border-radius:31px;display:flex;opacity:{{{{ barOp }}}};visibility:{{{{ barVis }}}};transform:{{{{ barY }}}};transition:opacity 260ms linear,visibility 260ms,transform 520ms cubic-bezier(.3,.75,.2,1);{glass("rgba(255,255,255,.86)", .9)}"><div style="position:absolute;left:4px;top:4px;width:113px;height:54px;border-radius:27px;background:rgba(16,38,43,.09);transform:{{{{ pill }}}};transition:transform 520ms cubic-bezier(.3,.75,.2,1)"></div>{tb}</div>'
     sheet = a.easier(c, ev("home"), False).replace('<div style="position:absolute;inset:0', '<div class="soft" style="position:absolute;inset:0', 1).replace('<div role="dialog"', '<div class="sheet" role="dialog"', 1)
     drag = show("isAsking", win.handle(c, live=True) + orb(322, 60, "Stop the check-in", "x", c["ink"], GL(c), ev("wins")) + win.skip(c, ev("skipAsk")))
     body = sea() + pages + run_ + ask + drag + one + bar + show("isEasy", sheet)
@@ -192,7 +173,7 @@ def prototype():
     firsts = {k: [_re.sub(r"[^\w’-]", "", v[n].split(": ")[-1].split()[0]) for n in (0, 1, 2)] for k, v in LN.items()}
     leaves = {k: v[3] for k, v in pc.SETS.items()} | {"mix": "You went back for a word", "pick": "You practiced your sounds"}
     state = f"""S = {table};
-state = {{ at: 'today', to: 'today', i: 0, ni: 0, out: false, easy: false, word: 0, again: false, redid: false, runs: 0, held: 5, done: false, added: 0, set: 'mix', size: 2, round: -1, range: 0, bar: null, grown: true, from: 'wins', joined: false, dots: false, ears: [], there: false, mine: false, use: '', practiced: false, feed: ['You went back for “pick”', 'You asked a question at work'], latest: 'You said “blue” at the counter', seen: {json.dumps(win.SEEN)}, touched: false, draft: [], on: {json.dumps([k in (0, 9) for k in range(len(SOUNDS))])} }};
+state = {{ at: 'today', to: 'today', i: 0, ni: 0, out: false, easy: false, word: 0, again: false, redid: false, runs: 0, held: 5, done: false, added: 0, set: 'mix', size: 2, round: -1, range: 0, bar: null, grown: true, from: 'wins', use: '', practiced: false, feed: ['You went back for “pick”', 'You asked a question at work'], latest: 'You said “blue” at the counter', seen: {json.dumps(win.SEEN)}, touched: false, draft: [], on: {json.dumps([k in (0, 9) for k in range(len(SOUNDS))])} }};
 TASTE = {json.dumps(pc.taste(), ensure_ascii=False)}; LINES = {json.dumps(LN, ensure_ascii=False)}; ALL = {json.dumps(ALL)};
 DAILY = {json.dumps(win.DAYS_)};
 BANK = {bank}; FIRST = {firsts}; LEAVES = {leaves};
@@ -223,10 +204,10 @@ point(e) {{ const box = e.currentTarget.getBoundingClientRect(); this.setState({
 pick(n) {{ this.setState({{ on: this.state.on.map((v, k) => (k === n ? !v : v)) }}); }}
 {JS}
 """ + engine(c, screens(), [[x, y] for _, _, x, y in SOUNDS])
-    plain = [k for k in S if k not in ("run", "say", "heard", "mine")]
+    plain = [k for k in S if k not in ("run",)]
     flags = ", ".join(f"is{p.capitalize()}: at === '{p}'" for p in plain)
     sounds = ", ".join(f"on{n}: at === 'practice' && on[{n}], off{n}: at === 'practice' && !on[{n}], pick{n}: () => this.pick({n})" for n in range(len(SOUNDS)))
-    script = f"""const {{ at, to, i, ni, out, easy, word, on, again, redid, runs, held, touched, seen, feed, joined, dots, ears, there, use, mine, added, latest, set }} = this.state;
+    script = f"""const {{ at, to, i, ni, out, easy, word, on, again, redid, runs, held, touched, seen, feed, use, added, latest, set }} = this.state;
 const mine_ = this.ALL.filter((_, k) => on[k]), size = this.state.size, round_ = this.state.round;
 const picked = [0, 1, 2, 3].map((n) => {{ const s = mine_[(n + round_ * 4) % Math.max(1, mine_.length)]; if (!s) return ''; const ls = this.TASTE[s][size]; return ls[(round_ * 4 + Math.floor(n / Math.max(1, mine_.length)) + n) % ls.length]; }});
 const head = (n) => (picked[n] || '').split(' ')[0].replace(/[^\\w’-]/g, '');
@@ -234,7 +215,6 @@ const [wA, wC, wB] = set === 'pick' ? [head(0), head(1), head(2)] : this.FIRST[s
 const all = seen.map((one, k) => this.check.checkIn(one, seen.slice(0, k))), now = all[all.length - 1];
 const past = (h) => all.map((r) => r[h].score).filter((v) => v !== null).slice(-6);
 const [s1, m1, s2, m2] = [[past('speech'), 74, 46, 6], [past('mind'), 74, 46, 6], [past('speech'), 342, 96, 8], [past('mind'), 342, 96, 8]].map((p) => this.curve(...p));
-const lit = (n) => (n === 4 ? mine : [1, 0, 1, 0][n] && !ears.includes(n));
 const said_ = set === 'pick' ? picked : this.LINES[set], firsts = set === 'pick' ? [0, 1, 2, 3].map(head) : this.LINES[set].map((t) => t.split(': ').pop().split(' ')[0].replace(/[^\\w’-]/g, ''));
 const range = this.state.range, wv = (r, b) => this.winsOf.winView(this.daily(), '{win.TODAY_}', r, b), cv_ = wv(this.winsOf.RANGES[range], this.state.bar);
 const turn = (list, n) => list[n % list.length];
@@ -248,7 +228,7 @@ const lab = (t) => label === t;
 const away = (group) => (out && !(group(at) && group(to)) ? 0 : 1);
 const btn = b || [676, 100, 32];
 const moves = {{
-  start: () => at === 'practice' && !mine_.length ? null : this.go('run', 0, {{ redid: false, set: at === 'practice' ? 'pick' : at in this.LEAVES ? at : at === 'today' ? 'order' : 'mix', round: at === 'practice' ? round_ + 1 : round_ }}), finish: () => this.go('done', 0, {{ practiced: true, redid: false, runs: runs + 1, added: added + 1, latest: this.LEAVES[set], feed: [latest, ...feed] }}), reply: go('you'), answer: () => this.answer(), mine: go('mine'), passed: () => this.go('comm', 0, {{ added: added + 1, latest: 'You talked with your circle', feed: [latest, ...feed] }}), sayit: go('say'), share: go('share'), comm: () => this.go('comm', 0, {{ joined: true }}), shared: () => this.go('comm', 0, {{ mine: true, added: added + 1, latest: 'You told your circle something', feed: [latest, ...feed] }}), checkin: () => this.go('ask', 0, {{ held: 5, touched: false, draft: [] }}), wins: go('wins'), ended: go('ended'), before: go('before'), after: go('after'),
+  start: () => at === 'practice' && !mine_.length ? null : this.go('run', 0, {{ redid: false, set: at === 'practice' ? 'pick' : at in this.LEAVES ? at : at === 'today' ? 'order' : 'mix', round: at === 'practice' ? round_ + 1 : round_ }}), finish: () => this.go('done', 0, {{ practiced: true, redid: false, runs: runs + 1, added: added + 1, latest: this.LEAVES[set], feed: [latest, ...feed] }}), reply: go('you'), answer: () => this.answer(), checkin: () => this.go('ask', 0, {{ held: 5, touched: false, draft: [] }}), wins: go('wins'), ended: go('ended'), before: go('before'), after: go('after'),
   next: () => (again ? this.go('takes', 0, {{ redid: true }}) : i < 3 ? this.go('run', i + 1) : this.go('takes')),
   redo: () => this.go('run', word, {{ again: true }}),
 }};
@@ -260,22 +240,18 @@ wA, wB, sz0: this.state.size === 0 ? '#E9F0EE' : 'transparent', sz1: this.state.
 hub: go('hub'), every: go('every'), {", ".join(f"{k}: go({k!r})" for k in pc.SETS)},
 praised: line(2) && !again, said: quiet ? '' : turn(this.BANK[0], runs).replace('{{w}}', wC), praise: (redid ? turn(this.BANK[2], runs) : turn(this.BANK[1], runs)).replace('{{w}}', redid && word ? wB : wA),
 {sounds},
-pageOp: out ? 0 : 1, runOp: away((p) => p === 'run' || p === 'say' || p === 'mine'), askOp: away(ask), askCol: to === 'you' ? '#FFFFFF' : '{c["ink"]}',
+pageOp: out ? 0 : 1, runOp: away((p) => p === 'run'), askOp: away(ask), askCol: to === 'you' ? '#FFFFFF' : '{c["ink"]}',
 lineOp: out ? 0 : 1, lineX: out ? 'translateX(-18px)' : 'none', lineT: out ? 'opacity 170ms linear, transform 180ms ease-in' : 'none',
-bL: (to === 'today' ? 34 : ['hub', 'wins', 'comm'].includes(to) ? 20 : 24) + 'px', bW: (to === 'today' ? 322 : ['hub', 'wins', 'comm'].includes(to) ? 350 : 342) + 'px', bTop: btn[0] + 'px', bH: btn[1] + 'px', bFs: btn[2] + 'px', bOp: !b ? 0 : to === 'ask' && !touched ? .5 : 1, bVis: b ? 'visible' : 'hidden',
+bL: (to === 'today' ? 34 : ['hub', 'wins'].includes(to) ? 20 : 24) + 'px', bW: (to === 'today' ? 322 : ['hub', 'wins'].includes(to) ? 350 : 342) + 'px', bTop: btn[0] + 'px', bH: btn[1] + 'px', bFs: btn[2] + 'px', bOp: !b ? 0 : to === 'ask' && !touched ? .5 : 1, bVis: b ? 'visible' : 'hidden',
 {", ".join(f"lab{n}: lab({t!r})" for n, t in enumerate(LABELS))},
-barOp: tab === null ? 0 : 1, barVis: tab === null ? 'hidden' : 'visible', barY: tab === null ? 'translateY(26px)' : 'none', pill: 'translateX(' + (tab || 0) * 85 + 'px)',
-{", ".join(f"t{n}: tab === {n} ? '{c['tint']}' : '{c['ink']}'" for n in range(4))},
+barOp: tab === null ? 0 : 1, barVis: tab === null ? 'hidden' : 'visible', barY: tab === null ? 'translateY(26px)' : 'none', pill: 'translateX(' + (tab || 0) * 113.3 + 'px)',
+{", ".join(f"t{n}: tab === {n} ? '{c['tint']}' : '{c['ink']}'" for n in range(3))},
 stop: go('takes'), takes: go('takes'), {", ".join(f"take{n}: () => this.go('bring', 0, {{{{ word: {n} }}}})".replace("{{", "{").replace("}}", "}") for n in range(4))},
 takesHead: redid ? 'You went back for ' + firsts[word] : 'You eased into three of four starts', {", ".join(f"t{n}: said_[{n}], note{n}: {'`Stuck on ${firsts[1]}, then finished it`' if n == 1 else '`Eased into ${firsts[' + str(n) + ']}`'}" for n in range(4))},
 wO: firsts[word], subO: word === 1 ? 'It stuck here, and you finished' : 'You eased in here', useLine: '“' + said_[2] + '”', useSays: use ? 'On Today' : 'Use it today', useIt: () => this.setState({{ use: use ? '' : said_[2] }}),
 doneHead: ['One little win', 'Two little wins', 'Three little wins', 'Four little wins', 'Five little wins', 'Six little wins'][Math.min(5, added + 1)] + ' today', latestFrom: 'Today', fromA: added > 1 ? 'Today' : 'Earlier today', fromB: added > 1 ? 'Earlier today' : 'Yesterday',
 nextWhat: use ? '“' + use + '”' : 'Call the dentist', nextWhen: use ? 'Say it for real today' : 'Tomorrow', nextDo: use ? 'I said it' : 'Rehearse', nextGo: () => {{ if (!use) return this.go('them'); this.setState({{ use: '', added: added + 1, latest: 'You said “' + use + '” for real', feed: [latest, ...feed] }}); if (this.sea) this.sea.ring(195, 348, 170, 40, .5); }},
-find: go('find'), join: go('join'), goTalk: () => (there ? this.go('table') : this.setState({{ there: true }})), going: there ? 'Join in' : 'I’ll be there',
-{", ".join(f"hear{n}: () => this.go('heard', {n}, {{{{ ears: [...ears, {n}] }}}})".replace("{{", "{").replace("}}", "}") for n in range(4))}, {", ".join(f"pn{n}: lit({n}) ? ', something new' : ''" for n in range(5))}, {", ".join(f"pb{n}: lit({n}) ? '{c['stone']}' : '{c['d3']}', pc{n}: lit({n}) ? '{c['stoneink']}' : '#fff'" for n in range(5))}, isMine: at === 'mine',
-home: () => this.go(this.state.practiced ? 'done' : 'today'), easy: () => this.setState({{ easy: true }}), practice: go('practice'), people: go(this.state.joined ? 'comm' : 'find'), comm: () => this.go('comm', 0, {{ joined: true, dots: false }}), groups: go('groups'), dots: () => this.setState({{ dots: !this.state.dots }}),
-{", ".join(f"heard{n}: at === 'heard' && i === {n}, dots{n}: at === 'heard' && i === {n} && dots && !out" for n in range(4))},
-isSay: at === 'say',
+home: () => this.go(this.state.practiced ? 'done' : 'today'), easy: () => this.setState({{ easy: true }}), practice: go('practice'),
  call: go('them'), vox: go('vox'), mind: go('mind'),
 skipAsk: () => this.answer(true), nudge: (e) => {{ const d = {{ ArrowUp: 1, ArrowRight: 1, ArrowDown: -1, ArrowLeft: -1 }}[e.key]; if (!d) return; e.preventDefault(); const to = Math.max(0, Math.min(10, Math.round(held) + d)); this.setState({{ held: to, touched: true }}); if (this.sea) this.sea.stand(566 - to * 23); }},
 grab: (e) => {{ e.currentTarget.setPointerCapture(e.pointerId); this.holding = true; this.holdTo(e); }}, drag: (e) => this.holding && this.holdTo(e), letGo: () => {{ this.holding = false; }},
