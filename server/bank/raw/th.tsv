@@ -381,7 +381,6 @@
 1	doctor	That’s helpful
 1	order	Three waters
 1	home	This is nice
-2	phone	Thanks for calling, this is Theo speaking
 2	phone	That works for me, see you Thursday
 2	phone	That’s fine, then let’s do three o’clock
 2	phone	Thursday at three is perfect for them
@@ -834,7 +833,6 @@
 3	out	Theo and Thea are meeting us at the park, then we’ll get dinner
 3	out	The museum is free on Thursday nights, so let’s go after work this week
 3	out	There’s a farmers market on Thursdays, so let’s get the fruit there
-3	out	This park is so pretty in the fall, and the trails are quieter then
 3	out	Thursday night trivia at the place down the street, are the three of you in?
 3	phone	Thanks for holding, I have the details here, and the order shipped on Thursday
 3	phone	They’re closed on the weekend, but they open at three on Thursday
@@ -916,3 +914,416 @@
 4	help	This form is confusing. The third page asks for the same thing as the first. Then there’s a box with no label. Could you walk me through it? Thanks so much.
 4	home	This weekend, let’s clean out the garage. There are things in there we haven’t touched in three years. Then we can take them to the thrift store on Thursday.
 4	shop	Thanks for holding these for me. The store across town didn’t have them in my size. That’s the third place I’ve tried. Then I saw your sign in the window.
+0	work	Therapist
+0	home	Thingy
+0	out	Thunderbolt
+0	meet	Thoughtless
+0	work	Threefold
+0	help	Thereabouts
+0	meet	Thurston
+0	meet	Thandi
+1	home	Then bath time
+1	home	That’s my sock
+1	home	The baby’s up
+1	home	This is delicious
+1	home	Thanks, sweetie
+1	home	That’s enough candy
+1	home	There’s more rice
+1	home	The sink’s clogged
+1	home	This drawer sticks
+1	home	Then wash up
+1	home	They’re asleep, finally
+1	home	The lights flickered
+1	home	Thermostat’s broken again
+1	home	That’s your chore
+1	home	The trash, please
+1	home	Three more bites
+1	home	Their dog barks
+1	home	The rent’s due
+1	home	The faucet drips
+1	home	There’s ice cream
+1	home	The oven’s hot
+1	home	The pasta’s ready
+1	home	They loved it
+1	home	This weekend, maybe
+1	home	The garden’s growing
+1	phone	They hung up
+1	phone	There in five
+1	phone	Then call me
+1	phone	The signal’s bad
+1	phone	They never called
+1	phone	This number’s new
+1	phone	Thanks for checking
+1	phone	They’re running late
+1	phone	The line’s busy
+1	phone	Three missed calls
+1	phone	Thought you forgot
+1	phone	That was quick
+1	phone	The voicemail’s full
+1	phone	Their flight landed
+1	meet	That’s hilarious
+1	meet	Then we met
+1	meet	That’s so sweet
+1	meet	There’s cake inside
+1	meet	They’re twins
+1	meet	This song again
+1	meet	That’s my husband
+1	meet	Third date, actually
+1	meet	The food’s great
+1	meet	Thought you’d come
+1	meet	Then what happened?
+1	meet	Theo’s girlfriend
+1	meet	That’s fair
+1	meet	The elevator’s slow
+1	meet	This floor, please
+1	meet	They moved away
+1	meet	That’s my stop
+1	meet	Thirty years married
+1	work	They pushed back
+1	work	This is urgent
+1	work	The draft’s attached
+1	work	Third slide, please
+1	work	Thanks, everyone
+1	work	Then we’ll regroup
+1	work	There’s a conflict
+1	work	This needs work
+1	work	Their budget’s tight
+1	work	Those are approved
+1	work	Three action items
+1	work	Thirty minute call
+1	work	That’s on Theo
+1	work	Through next week
+1	work	The client’s happy
+1	work	They want changes
+1	work	Thought so too
+1	work	The vote passed
+1	shop	Those are cute
+1	shop	The red ones?
+1	shop	That’s a bargain
+1	shop	These run big
+1	shop	The return desk?
+1	shop	They’re on sale?
+1	shop	The tag’s missing
+1	shop	There’s a hole
+1	shop	Three of those
+1	shop	This or that?
+1	shop	Thirty bucks, tops
+1	shop	The cheaper one
+1	shop	The bag’s ripped
+1	shop	Thick wool, please
+1	shop	That’s overpriced
+1	shop	These fit perfectly
+1	help	The toilet’s running
+1	help	There’s smoke
+1	help	There’s no towel
+1	help	The wifi’s down
+1	help	The app crashed
+1	help	Third time asking
+1	help	Through that gate?
+1	help	The sign’s wrong
+1	doctor	The cough’s worse
+1	doctor	Three nights now
+1	doctor	This rash itches
+1	doctor	The left ear
+1	doctor	Then it stopped
+1	doctor	They’re still sore
+1	doctor	The pills worked
+1	doctor	Thumb’s still numb
+1	doctor	This arm, please
+1	doctor	There’s some swelling
+1	doctor	Thirty milligrams?
+1	doctor	The same dose?
+1	doctor	Throat’s scratchy
+1	doctor	The test results?
+1	order	Thirty pieces, please
+1	order	The house salad
+1	order	This is cold
+1	order	The fish tacos
+1	order	Three waters, please
+1	order	The kids’ menu?
+1	order	The steak, rare
+1	order	These are amazing
+1	order	The wings, mild
+1	order	Thank you, chef
+1	order	The ribs, please
+1	order	There’s a hair
+1	order	This one’s mine
+1	out	They scored
+1	out	Third inning
+1	out	The trail’s muddy
+1	out	This view, wow
+1	out	The beach, tomorrow?
+1	out	They’re winning
+1	out	The train’s late
+1	out	There’s a rainbow
+1	out	Thunder’s rolling in
+1	out	The lake froze
+1	out	This heat, though
+1	out	The airport, please
+1	out	Through security
+1	out	The gate changed
+1	out	They upgraded us
+1	out	The hotel’s nice
+1	out	This museum’s huge
+1	out	The tickets, please
+1	out	Then the movies?
+1	out	The concert’s tonight
+1	out	Three day weekend
+1	out	Thanksgiving travel
+1	out	Theater tonight?
+1	out	That’s our exit
+1	out	The scenic way
+1	meet	Thea’s back
+1	work	Thursday standup
+1	home	The roof leaks
+1	home	They’re moving out
+2	home	The cat threw up
+2	phone	This is Thea, hi
+2	meet	The host’s over there
+2	work	They loved the pitch
+2	help	That door, or this?
+2	order	The pad thai, please
+1	home	Then teeth
+1	home	They’re bickering
+1	home	The cat puked
+1	home	Thursday’s trash night
+1	home	The neighbors, again
+1	phone	Thanks, got it
+1	phone	Thea here
+1	phone	Their line’s busy
+1	meet	The host?
+1	meet	They’re adorable
+1	meet	This is Priya
+1	meet	Theo, finally
+1	meet	They’re engaged
+1	meet	Third wheel, again
+1	work	That’s fair, though
+1	work	The numbers?
+1	work	They’re thrilled
+1	work	Thursday’s deadline
+1	work	There’s budget
+1	work	Theo’s handling it
+1	shop	This, in medium?
+1	shop	That’s a steal
+1	shop	They’re scratched
+1	shop	The gray, please
+1	help	The car’s stuck
+1	help	They locked it
+1	help	The key’s bent
+1	help	Thanks, lifesaver
+1	help	The gas light
+1	help	This line?
+1	doctor	That helped
+1	doctor	Then the fever
+1	doctor	They itch
+1	doctor	The knee again
+1	doctor	This pill?
+1	doctor	The same spot
+1	order	That’s it
+1	order	Then coffee
+1	order	That’s wrong, sorry
+1	order	The kids’ plate
+1	order	The fries, crispy
+1	order	This, please
+1	order	Three to go
+1	out	The ref, seriously?
+1	out	The bus?
+1	out	The tide’s out
+1	out	There’s our bus
+1	out	They tied it
+1	out	The finals
+1	out	This trail?
+1	out	The pool’s open
+1	out	Thirty degrees
+1	out	The parade’s today
+1	out	Theme park?
+1	out	The overlook
+1	out	The fair’s back
+1	out	Their treat
+1	home	The dryer buzzed
+1	home	Then nap time
+1	home	The toddler’s up
+1	home	This, again?
+1	home	That’s my spot
+1	home	They grew
+1	home	There’s mud everywhere
+1	home	The landlord texted
+1	meet	That tracks
+1	meet	They’re cousins
+1	meet	This couch, wow
+1	meet	The party’s upstairs
+1	meet	The music’s great
+1	work	Three slides left
+1	work	That’s locked in
+1	work	Their call
+1	work	The demo crashed
+1	phone	That’s my mom
+1	phone	They’re downstairs
+1	phone	Thursday’s better
+1	phone	There yet?
+2	help	There, by the door?
+2	home	The baby finally fell asleep on the couch
+2	home	They ate all the cookies before dinner
+2	home	The dog stole a sock from the laundry
+2	home	There’s a spider in the bathtub again
+2	home	Then the cat knocked the plant over
+2	home	That’s the third glass you’ve broken this week
+2	home	Those shoes don’t belong in the kitchen
+2	home	These leftovers should last us through Thursday
+2	home	They’re painting the house next door this week
+2	home	Thanks for taking the trash out, really
+2	home	The landlord says the heat comes on Thursday
+2	home	There’s no hot water in the shower again
+2	home	The garage door won’t close all the way
+2	home	Then we’ll paint the bedroom after the holidays
+2	home	This roommate thing is harder than I thought
+2	home	The fridge is full of their takeout boxes
+2	home	Thursday is the only night we’re all home
+2	home	The cat sleeps on the radiator all winter
+2	home	There’s flour all over the kitchen, sorry
+2	home	Then add the onions and let them brown
+2	home	Thin slices cook faster, so cut them thin
+2	home	The rice burned on the bottom, sorry
+2	home	That casserole was a hit with the kids
+2	home	Thaw the shrimp in the fridge overnight
+2	home	Those tomatoes from the garden are the best
+2	home	These plants need more sun than this
+2	home	The lawn needs mowing before the party
+2	home	They’re coming over Thursday, so tidy the place
+2	home	That’s the last time I assemble furniture alone
+2	home	The drill is in the toolbox, bottom drawer
+2	phone	There’s a voicemail from the school, check it
+2	phone	That was the dentist, they moved your appointment
+2	phone	They put me on hold for thirty minutes
+2	phone	Thursday at three works better for them
+2	phone	Then call me when you get there, okay?
+2	phone	Thought you’d want to know, the flight’s delayed
+2	phone	The plumber said he’d be there by three
+2	phone	They never called back about the apartment
+2	meet	That’s the funniest thing I’ve heard all week
+2	meet	These are my neighbors from the third floor
+2	meet	The party’s on the roof, take the stairs
+2	meet	They’re moving to Denver in the spring
+2	meet	The weather this week has been so strange
+2	meet	The coffee line is out the door again
+2	meet	Their wedding is in the mountains next June
+2	meet	The band was better than I expected
+2	meet	Then the waiter spilled water all over him
+2	meet	That joke didn’t land, but thanks for laughing
+2	meet	They’re bringing the dessert, so we’re set
+2	meet	That sounds fun, but I’ll pass this time
+2	meet	Thanks, but I have plans that night
+2	work	The client wants three more options by Thursday
+2	work	Thanks for jumping on the call so early
+2	work	That’s not in the budget this year, sorry
+2	work	Thursday’s presentation is in the big room
+2	work	Then I’ll take questions at the end
+2	work	The first thing to note is the timeline
+2	work	There are three main takeaways from the survey
+2	work	They agreed to the terms, so we’re good
+2	work	The new hire starts Thursday, so be welcoming
+2	work	Thought we agreed on the other option
+2	work	The thing is, we don’t have the staff
+2	work	That changes things, let’s talk tomorrow
+2	shop	That jacket is nice, but the price, wow
+2	shop	The fitting rooms are past the shoe section
+2	shop	They’re out of my size in this color
+2	shop	The return policy is thirty days, right?
+2	shop	Then I’ll take the blue one instead
+2	shop	Thick socks for hiking, the wool kind
+2	shop	Thrift stores have the best winter coats
+2	help	There’s water coming through the ceiling
+2	help	The key card doesn’t open the door
+2	help	They gave me the wrong room key
+2	help	Then the screen went black and stayed black
+2	help	There’s a long line, is there another desk?
+2	help	Through that door, then left, is that right?
+2	doctor	The pain is sharp, then it fades
+2	doctor	Then it started hurting on the other side
+2	doctor	This knee has been sore since the hike
+2	doctor	Thursday morning works for the follow up
+2	doctor	The test results came back, they’re fine
+2	doctor	The pharmacy didn’t have the prescription ready
+2	order	Then we’ll have the chocolate cake to share
+2	order	The kids will split the mac and cheese
+2	order	The special sounds great, I’ll have that
+2	order	Three waters and the check, please
+2	order	The burger, medium, with the sweet potato fries
+2	order	They forgot the sauce in our takeout bag
+2	order	This pizza is amazing, the crust especially
+2	out	They scored in the last thirty seconds
+2	out	The ref missed that call completely
+2	out	That was the best game of the season
+2	out	This view is worth the climb, honestly
+2	out	The train is delayed by thirty minutes
+2	out	There’s a rainbow over the bay, look
+2	out	The forecast says thunderstorms all weekend
+2	out	They closed the bridge for the parade
+2	out	This hotel has the comfiest beds ever
+2	out	Then we’ll grab dinner after the movie
+2	out	They upgraded our seats, so that was lucky
+2	out	Through the tunnel, then the second exit
+2	out	The traffic on the bridge is a nightmare
+3	home	They split the rent three ways, which seems fair
+3	home	Think the kids would like the zoo this weekend?
+3	home	The instructions say there should be three screws left over
+3	home	Then the shelf fell off the wall, of course
+3	phone	They said the delivery comes between two and three
+3	phone	The text says the package is at the door
+3	meet	The host is the tall guy by the window
+3	meet	Then we got lost on the way to the restaurant
+3	meet	The game night is at their place this time
+3	work	They pushed the launch to the end of the month
+3	work	Then we’ll send the final version to the team
+3	work	These are the three things we need to decide
+3	work	The printer on the third floor is out again
+3	shop	There’s a stain on the sleeve of this one
+3	shop	The line for the register wraps around the store
+3	shop	The sale ends Thursday, so I’ll think about it
+3	help	The elevator is stuck between the third and fourth floors
+3	out	Then we drove up the coast to the lighthouse
+3	out	Thunder woke me up at three in the morning
+3	out	There’s a farmers market in the square on Thursdays
+2	home	Their music has been going since three
+2	home	That faucet dripped through the whole night
+2	home	This lasagna needs ten more minutes, though
+2	home	The toddler opened the fridge, then the freezer
+2	home	They split the rent three ways
+2	home	Think the kids would like the zoo then?
+2	home	The bread didn’t rise, so that’s that
+2	phone	Then she said she’d call me Thursday
+2	phone	Thanks for calling back, that was fast
+2	phone	The connection is terrible, can you hear this?
+2	phone	Their office closes at three on Fridays
+2	phone	Theo says they’re running ten minutes late
+2	phone	Their voicemail is full, so I texted them
+2	meet	This is my roommate, the nurse I mentioned
+2	meet	Third floor? I’ll get that for you
+2	meet	Thought you’d be taller, from the photos
+2	meet	That’s not how I remember the story
+2	meet	Though I see the point, I still disagree
+2	meet	Then again, the beach might be better
+2	work	That’s fair, let’s think about it more
+2	work	Their team is waiting on the feedback
+2	work	This project has been fun, thanks, everyone
+2	shop	These jeans are long, do you hem them?
+2	shop	There’s a stain on this sleeve, though
+2	help	This machine took my money, then nothing
+2	help	Thanks, I’d be lost without that
+2	help	The app says they’re open, but they’re not
+2	doctor	The cough gets worse through the night
+2	doctor	Three days of fever, and then this
+2	doctor	That medicine made me so sleepy, though
+2	doctor	The swelling went down, though it’s tender
+2	doctor	They said to take it with the meal
+2	order	The fish tacos, but hold the cabbage
+2	order	That’s not the one I ordered, sorry
+2	order	There’s a hair in this soup, unfortunately
+2	order	This is cold, could you warm the plate?
+2	order	Thin crust, well done, and that’s it
+2	out	The game went into overtime, then double overtime
+2	out	Thirty degrees, and snowing, in the spring
+2	out	The concert sold out in three minutes
+2	out	The trail is muddy, so careful there
+2	out	The gate changed, it’s at the other end
+2	out	The tide comes in fast, watch the rocks

@@ -115,7 +115,6 @@
 1	phone	She’ll call you
 1	phone	Shocking, honestly
 1	phone	Shipping update
-1	phone	Sharon speaking
 1	phone	Shane here
 1	phone	She said yes
 1	phone	Shortly, I hope
@@ -240,7 +239,6 @@
 1	work	Shift’s over
 1	work	Shipping today
 1	work	Should be ready
-1	shop	Shirts are where?
 1	shop	Shoes too tight
 1	shop	Short sleeves?
 1	help	Shower’s cold
@@ -281,7 +279,6 @@
 2	phone	Should I call you back later?
 2	phone	Shall I put you on hold?
 2	phone	She’ll call you back this afternoon
-2	phone	Sharon speaking, how can I help?
 2	phone	Shane here, returning your call
 2	phone	She said yes to the offer
 2	phone	Shipping update came through this morning
@@ -381,7 +378,6 @@
 2	shop	Shawn picked out the gray sweater
 2	shop	Sheets in a queen size, cotton
 2	shop	Shopping cart has a wobbly wheel
-2	help	Shuttle stop is where, exactly?
 2	help	Shut the door behind you, please
 2	help	Should I wait here or inside?
 2	help	Show me how this machine works?
@@ -535,7 +531,6 @@
 3	order	Shaved ice with mango for her, and a chocolate shake for me, please
 3	phone	She’s not at her desk right now, but she should be back shortly
 3	phone	Shipping update says Thursday, but she needs the package by Wednesday at the latest
-3	phone	Sharon speaking, and yes, I can check on that shipment for you right now
 3	phone	Shane called about the shift on Saturday, so you should call him back
 3	phone	Shelby says the show is sold out, so we should look for another night
 3	phone	Shirley left a message about the shop, she wants to know if it’s open Sunday
@@ -609,7 +604,6 @@
 3	doctor	She needs a note for gym class, since she hurt her shoulder last week
 3	doctor	Shin is bruised from the soccer game, and she says it’s still sore
 3	doctor	Shelby’s appointment is at two thirty, so should I bring her straight from school?
-3	home	Shoes off at the door, please, she just cleaned the floors this morning
 3	home	Shut the window, it’s freezing, and should we turn up the heat?
 3	home	Shower is free, so go ahead, and there are clean towels on the shelf
 3	home	Sheets are clean and folded, so should I make up the guest bed?
@@ -647,7 +641,6 @@
 3	help	Shut the gate behind you, please, she says the dog keeps slipping out
 3	order	Shall I bring the shrimp out first, or would she like everything together?
 3	phone	She called twice this morning about the shipment, and she sounded a little worried
-3	meet	She and her husband just bought the old shop on the corner of Main
 3	work	Shane said the shipment is short three boxes, and he’s calling the warehouse now
 3	shop	Shoelaces keep coming undone on these shoes, so she wants a different pair
 3	home	She shoveled the whole driveway before breakfast, and then she made us pancakes
@@ -695,3 +688,737 @@
 4	meet	Shawn, this is my sister. She moved here from Ohio last week, and she doesn’t know anyone yet. Show her around a little, would you? She loves good coffee shops.
 4	help	Shelf in the pantry collapsed last night. Cans are all over the floor. Should I call the landlord, or can you send someone? She says the brackets look loose.
 4	work	Shane wants to show us the new shipping system on Monday. It should save us a lot of time. She asked that everyone bring a laptop and a short list of questions.
+0	out	Shark
+0	out	Shack
+0	home	Shingle
+0	home	Shiver
+0	doctor	Shock
+0	out	Shortstop
+0	work	Sheriff
+0	work	Shepherd
+0	work	Shopkeeper
+0	work	Shoemaker
+0	order	Shiitake
+0	order	Shakshuka
+0	order	Shumai
+0	home	Shrub
+0	work	Shred
+0	home	Shimmer
+0	home	Shaggy
+0	out	Shady
+0	work	Showcase
+0	out	Showtime
+0	work	Shutdown
+0	out	Shipwreck
+0	shop	Shelving
+0	phone	Shortly
+0	home	Shabby
+0	out	Sheffield
+0	out	Shenandoah
+0	out	Shasta
+0	out	Shawnee
+0	out	Sherman
+0	out	Sheridan
+0	out	Shelton
+0	meet	Shay
+0	meet	Shayla
+0	meet	Shoshana
+0	meet	Sheena
+0	meet	Shawna
+0	meet	Sheryl
+0	meet	Shiv
+0	meet	Shadi
+0	meet	Shabnam
+0	meet	Shamar
+0	meet	Sharmila
+0	help	Shove
+0	shop	Sheer
+1	home	Shoes off, kids
+1	home	Shh, baby’s asleep
+1	home	She’s teething again
+1	home	Shower’s all yours
+1	home	Shelves are up
+1	home	Shirt inside out
+1	home	She’s napping
+1	home	Shall we play?
+1	home	Shiny new bike
+1	home	Shampoo’s empty
+1	home	Shower curtain fell
+1	home	Shingles blew off
+1	home	Shed door’s stuck
+1	home	Shopping on Sunday?
+1	home	Should’ve known
+1	home	Shaky ladder
+1	home	Sheet pan dinner
+1	phone	Should I hold?
+1	phone	She texted you?
+1	phone	Short call, promise
+1	phone	Shawna called twice
+1	phone	Shipping question
+1	phone	She said maybe
+1	meet	She’s the best
+1	meet	Shy, but funny
+1	meet	Shake on it?
+1	meet	Shall we dance?
+1	meet	Should we leave?
+1	meet	She’s my neighbor
+1	meet	Shayla’s new boyfriend
+1	meet	She brought cookies
+1	meet	Shared a ride
+1	meet	Short trip, mostly
+1	meet	Show me around?
+1	meet	Sheena, long time
+1	meet	She knows everyone
+1	meet	Shoshana, my cousin
+1	meet	She’s from Ohio
+1	work	She approved it
+1	work	Shipping’s delayed again
+1	work	Shorter is better
+1	work	Showing slide two
+1	work	Shared the deck
+1	work	Shortlist of three
+1	work	Shall I present?
+1	work	Shipping manifest
+1	work	She’s out today
+1	work	Short answer, yes
+1	work	Should be quick
+1	work	Shredding these?
+1	work	Shift lead tonight
+1	work	Shipped Monday
+1	work	She’s presenting next
+1	shop	Shirt in large?
+1	shop	Shiny or matte?
+1	shop	Shipping included?
+1	shop	Shop local
+1	shop	Shirts on sale?
+1	shop	Shelf’s empty
+1	shop	Shower caddy
+1	shop	Shorter cord?
+1	shop	Sheet set, queen
+1	shop	Shoe polish?
+1	shop	Shopping cart, please
+1	shop	Shelf liner
+1	help	Shower won’t drain
+1	help	Shut off valve?
+1	help	Shelf collapsed
+1	help	Shipment’s missing
+1	help	Shower head broke
+1	help	She’s locked out
+1	doctor	Should I worry?
+1	doctor	Sharp, then dull
+1	doctor	Shoulder clicks
+1	doctor	She’s allergic
+1	doctor	Shallow breaths
+1	doctor	Shorter dose?
+1	order	Shrimp, no shells
+1	order	Shake, chocolate
+1	order	Shiitake soup
+1	order	Shumai to start
+1	order	Shakshuka, please
+1	order	Share the nachos?
+1	order	Short rib tacos
+1	order	Shrimp scampi
+1	order	Shredded cheese
+1	order	Shepherd’s pie, please
+1	order	Shaved parmesan
+1	order	Shareable fries
+1	order	Sheet cake, please
+1	order	Shall we tip?
+1	out	Shore’s calm today
+1	out	Showers later
+1	out	Shady side, please
+1	out	Shortstop’s good
+1	out	Shot clock
+1	out	Shuttle every hour
+1	out	Sharks spotted
+1	out	Shall we hike?
+1	out	Should we camp?
+1	out	Short drive
+1	out	Shopping mall?
+1	out	Shoreline trail
+1	out	Shivering out here
+1	out	Showered with rain
+1	out	Sheep everywhere
+1	out	Shaded seats
+1	out	Shoulder season
+1	out	Should be sunny
+1	out	Shut out again
+1	out	Show’s over
+1	out	Sheffield in May
+1	work	Shipping cutoff
+1	home	She’s potty training
+1	meet	She’s a riot
+2	home	Shut the gate, please
+2	home	She ate it all
+2	home	Should we get a dog?
+2	home	Shoes by the mat
+2	home	Share with your brother
+2	home	Shake the rug outside
+2	home	Should I start dinner?
+2	home	Short nap, then park
+2	phone	She’s in a meeting
+2	phone	She’ll be right back
+2	phone	Shall I call back?
+2	phone	Shay’s on line two
+2	phone	She’s on her way
+2	phone	Should be home soon
+2	phone	Shanice left a message
+2	meet	Should we split it?
+2	meet	Shame we missed you
+2	meet	Shared a desk once
+2	work	Shift change at six
+2	work	Should I loop her in?
+2	shop	Shoes come in eight?
+2	shop	Should I size up?
+2	shop	Shades for the car
+2	help	Should I call someone?
+2	help	Shuttle to terminal B?
+2	help	Shortcut to the exit?
+2	help	Shall I wait here?
+2	help	Should I restart it?
+2	help	Shelter from the rain?
+2	doctor	Shaky in the morning
+2	doctor	Should I ice it?
+2	doctor	Shot in the arm?
+2	doctor	Should I come in?
+2	doctor	She’s had a fever
+2	order	Shrimp on the side
+2	out	Show starts at eight
+2	out	Shells for the kids
+2	out	Shack by the beach
+2	home	Shopping list’s on the fridge
+2	home	She learned to swim
+2	work	She owns the account
+1	home	Shut the gate
+1	home	She ate everything
+1	home	Shoes on, buddy
+1	home	Share, please
+1	home	Shower, then bed
+1	home	Should I cook?
+1	home	Shirt’s on backwards
+1	home	She fell asleep
+1	home	Shelf’s wobbly
+1	home	Shopping tomorrow
+1	phone	She’s busy now
+1	phone	She’ll call back
+1	phone	Shall I text?
+1	phone	Shay’s holding
+1	phone	She’s outside
+1	phone	Should be soon
+1	phone	Shanice called
+1	meet	Should we split?
+1	meet	Shame, really
+1	meet	Shy guy
+1	meet	She’s hilarious
+1	meet	Show us pictures
+1	meet	Shoes are cute
+1	work	Shift change
+1	work	Shipping’s done
+1	work	Shared already
+1	work	Short version?
+1	work	Shout if stuck
+1	shop	Shoes in eight?
+1	shop	Shiny ones
+1	shop	Short sleeves, please
+1	shop	Sheets on sale
+1	help	Should I restart?
+1	help	Shuttle to B?
+1	help	Shower’s broken
+1	help	Shelter nearby?
+1	help	Shall I wait?
+1	doctor	Should I ice?
+1	doctor	Shoulder twinges
+1	doctor	She’s feverish
+1	doctor	Shaky mornings
+1	order	Shrimp, please
+1	order	Shakes all around
+1	order	Shared plates
+1	order	Shiitake, extra
+1	out	Show’s at eight
+1	out	Shells, look
+1	out	Shack’s open
+1	out	Shoreline walk
+1	out	Shady trail
+1	out	Should we swim?
+1	out	Shuttle’s full
+1	out	Sharp turn ahead
+1	home	She’s potty trained
+1	meet	She’s so sweet
+1	work	She’s on leave
+2	home	She finally slept through the night
+2	home	She won’t eat anything green, at all
+2	home	She keeps climbing out of her crib
+2	home	She learned to tie her shoes today
+2	home	She’s been humming that song all week
+2	home	Should we let the kids stay up late?
+2	home	Should the dog really be on the couch?
+2	home	Shouldn’t you be in bed by now?
+2	home	Shoes go in the bin by the door
+2	home	Shower’s free, if anyone wants it
+2	home	Shut the fridge, you’re letting the cold out
+2	home	Shelves in the garage finally came down
+2	home	Shingles came off the roof in the storm
+2	home	Shed’s full of junk we never use
+2	home	Share the remote with your sister, please
+2	home	Short walk with the dog, then dinner
+2	home	Shopping for the party on Saturday morning
+2	home	She’s our new neighbor, from the blue house
+2	home	She waved at me from her porch
+2	home	She left a casserole on our doorstep
+2	home	She’ll feed the cat while we’re away
+2	home	Shouldn’t the landlord pay for the repair?
+2	home	Shower drain is clogged with hair again
+2	home	Shelf paper for the kitchen drawers
+2	home	Should I preheat the oven now?
+2	home	Shred the chicken with two forks
+2	home	Shake the dressing before you pour it
+2	home	Sheet pan chicken again, sorry, it’s easy
+2	home	She burned the toast, but don’t tell her
+2	home	She’s allergic to cats, so the dog stays
+2	home	She found a frog in the backyard
+2	home	Should we paint the hallway gray?
+2	home	She took the last of the coffee, again
+2	home	Shut the blinds, the sun is blinding
+2	home	Shovel’s in the garage, by the bikes
+2	home	She keeps her room spotless, unlike me
+2	home	She brought home a stray kitten today
+2	phone	She’s not answering, so I’ll try later
+2	phone	She texted that she’s running late
+2	phone	She’ll call you when she lands
+2	phone	She left a voicemail, it sounded urgent
+2	phone	Should I call the landlord or email?
+2	phone	Shipping says it’ll arrive on Thursday
+2	phone	Shawna, it’s me, call me back
+2	phone	Shay says the party is still on
+2	phone	Shortly, I’m about ten minutes out
+2	phone	She’s at the dentist until four
+2	phone	She hung up before I could ask
+2	phone	Should I hold, or call back later?
+2	phone	She’s got the address, she’s on her way
+2	phone	Shop called, your glasses are ready
+2	phone	She wants to know if you’re bringing anything
+2	phone	Shelby sent the photos from the trip
+2	phone	She can’t make it, something came up
+2	phone	Should be there by seven, traffic permitting
+2	phone	She says thanks for the flowers
+2	phone	Sheryl from the clinic called about Tuesday
+2	meet	She and I go back to kindergarten
+2	meet	She moved here from Ohio last year
+2	meet	She runs the bakery on the corner
+2	meet	She makes the best guacamole, ask her
+2	meet	Should we wait for the others?
+2	meet	Should I bring anything on Saturday?
+2	meet	Shame you couldn’t come last time
+2	meet	Shy at first, but give him time
+2	meet	Show me the pictures from the wedding
+2	meet	Shayla and I met at a book club
+2	meet	Shoshana is hosting this year, at her place
+2	meet	She’s a nurse, and he teaches high school
+2	meet	She told the funniest story at dinner
+2	meet	She laughed so hard she cried
+2	meet	She’s been to every state but Alaska
+2	meet	Should we play cards or watch something?
+2	meet	Shall I pour you a glass of water?
+2	meet	She said yes, so we’re engaged
+2	meet	She picked the restaurant, so blame her
+2	meet	Sheena brought her new boyfriend, finally
+2	meet	She’s on the fifth floor, I think
+2	meet	She always holds the elevator for me
+2	meet	Shall I press four for you?
+2	meet	Shorter line at the other coffee place
+2	meet	She’s doing the half marathon in May
+2	meet	Shared a cabin with them last summer
+2	meet	She wore the same dress, which was funny
+2	meet	Shall we split the check down the middle?
+2	meet	Should we get dessert, or call it?
+2	work	She’ll present first, then we’ll take questions
+2	work	She owns the budget, so loop her in
+2	work	She’s out until Monday, so ask Mark
+2	work	Should we push the launch a week?
+2	work	Should I share my screen, or will you?
+2	work	Shall we start, or wait for Priya?
+2	work	Shipping delays are hitting every order
+2	work	Shift swap with Dana on Friday, approved
+2	work	Show me where the numbers came from
+2	work	Shut your laptops for this part, please
+2	work	Shared the deck in the team folder
+2	work	Shipment came in damaged, so I sent photos
+2	work	Should I cc the client on this?
+2	work	She disagrees, and honestly, she has a point
+2	work	She said no to the new deadline
+2	work	She changed her mind about the design
+2	work	Shall I send the recap after the call?
+2	work	Shouldn’t we ask legal first?
+2	work	Shift starts at seven, so I’ll be late
+2	work	Shipping label printer is jammed again
+2	work	Should be ready by end of day
+2	work	She’s presenting to the board on Thursday
+2	work	Shared drive is down, so email it
+2	work	Short answer, no, long answer, maybe
+2	work	She’s new, so show her the ropes
+2	work	Shelve that idea until next quarter
+2	work	Shadowing the sales team all week
+2	shop	Should I get the black or the brown?
+2	shop	Shirt fits, but the sleeves are long
+2	shop	Shower curtain rings, where are they?
+2	shop	She wants the same one in pink
+2	shop	Sheets are softer than I expected
+2	shop	Shorts are on the back wall
+2	shop	Shiny finish, or the matte one?
+2	shop	She’s buying a gift for her teacher
+2	shop	Shoe polish and some new laces, please
+2	shop	Shopping bags are ten cents each now
+2	shop	Shipping takes how long, roughly?
+2	shop	Shower head with the massage setting, please
+2	shop	Shoes for a wedding, nothing too fancy
+2	help	Shower won’t drain, and it’s overflowing
+2	help	Should I restart the router first?
+2	help	Shut off valve is under the sink, right?
+2	help	Shelf fell, and there’s glass everywhere
+2	help	She locked her keys in the car
+2	help	Shipment never showed up, can you check?
+2	help	Shall I wait here, or come back later?
+2	help	Shower head snapped off in my hand
+2	help	Shortcut to the parking garage, is there one?
+2	help	She’s lost her ticket, what can we do?
+2	help	Shades won’t come down in my room
+2	help	Should I unplug it and try again?
+2	help	Showed my ID, but it still won’t scan
+2	doctor	She’s had a fever since Tuesday night
+2	doctor	She’s allergic to penicillin, it’s on file
+2	doctor	Should I keep her home tomorrow?
+2	doctor	Shoulder hurts when I reach up high
+2	doctor	Sharp pain when I bend my knee
+2	doctor	Shallow cough that won’t go away
+2	doctor	Should I take it with food?
+2	doctor	Shot in the left arm, please
+2	doctor	She won’t take the medicine, any tricks?
+2	doctor	Should I ice it or use heat?
+2	doctor	She’s been tugging at her ear all day
+2	doctor	Should we come in, or wait and see?
+2	order	Shrimp tacos, but hold the onions
+2	order	Should we get the nachos to share?
+2	order	Shakes for the kids, chocolate and vanilla
+2	order	Shiitake soup, is that vegetarian?
+2	order	Shumai to start, then the noodles
+2	order	Shakshuka with an extra egg, please
+2	order	Shall we order for the table?
+2	order	She’ll have the kids’ pasta, plain
+2	order	Short rib with mashed potatoes, please
+2	order	Shrimp scampi, but gluten free if possible
+2	order	Shaved ice, cherry, for the little one
+2	order	Shepherd’s pie sounds perfect tonight
+2	order	She’s still deciding, give us a minute
+2	order	Should we get one more round of fries?
+2	order	Sheet cake for twenty, for Saturday pickup
+2	order	Shellfish allergy, so no shrimp, please
+2	out	Shady spot under that tree, grab it
+2	out	Showers this afternoon, so bring a jacket
+2	out	Should be sunny by the weekend
+2	out	Shall we hike the loop or the ridge?
+2	out	Should we camp here, or keep going?
+2	out	Short drive to the beach from here
+2	out	Shuttle runs every hour on the hour
+2	out	Shells all over the sand this morning
+2	out	Sharks spotted, so the beach is closed
+2	out	Show starts at eight, doors at seven
+2	out	Shortstop made an amazing catch
+2	out	Shot clock ran out, so turnover
+2	out	Shut out again, zero to four
+2	out	Shivering on the bleachers in this wind
+2	out	Shoulder season, so the hotels are cheap
+2	out	Sheep blocked the road for ten minutes
+2	out	Show’s sold out, so maybe next month
+2	out	Shoreline trail is muddy after the rain
+2	out	She booked us a cabin by the lake
+2	out	Should we take the scenic route back?
+2	out	Shopping at the outlets on the way home
+2	out	Sheffield was rainy, but we loved it
+2	out	Shenandoah in the fall is gorgeous
+2	out	Shipwreck tour leaves at ten from the pier
+2	out	Shady side of the street, please, it’s hot
+2	meet	She’s visiting from Denver for the week
+2	home	Shoes are muddy, so leave them outside
+2	home	She drew a picture of our family
+2	home	She’s learning to ride without training wheels
+2	home	She wants the purple cup, not blue
+2	home	She asked if the cat can sleep over
+2	home	Shirts are folded on your bed
+2	meet	She’s the one who found this place
+2	work	Showing the final version, can everyone see?
+2	shop	Shoes run small, so size up
+2	shop	Shelf says four, but it rang six
+2	help	Shuttle to terminal B, where is it?
+2	help	Should I call the desk about the noise?
+2	out	Shore was packed, so we left
+2	out	Shack on the beach has great tacos
+2	out	She drove the whole way, bless her
+2	out	She wants to see the falls first
+2	out	Shall we stop in the next town?
+2	home	She talks in her sleep, it’s adorable
+2	home	She’s finally tall enough for the big slide
+2	home	She swears she brushed her teeth
+2	home	She named the goldfish Pancake
+2	home	Should I wake him, or let him sleep?
+2	home	Shelter called, the puppy is ours
+2	home	She ate the whole bowl of blueberries
+2	home	Shut the bathroom door, the cat gets in
+2	home	She wrote me a card for no reason
+2	home	Shared a room with my brother for years
+2	home	Should we rent, or finally buy?
+2	home	Shelves are up, and they’re actually level
+2	phone	She sounds tired, let her rest tonight
+2	phone	Should I tell her, or will you?
+2	phone	She’s three hours behind us, remember
+2	meet	She plays the cello, and she’s amazing
+2	meet	Should we invite the new neighbors too?
+2	meet	She brought her famous banana bread
+2	meet	She’s an engineer, but she bakes on weekends
+2	meet	She won the trivia night, again
+2	meet	Shall we take a picture before everyone leaves?
+2	meet	Should I text him first, or wait?
+2	meet	She keeps a garden on her balcony
+2	work	She’s covering for me while I’m out
+2	work	Should we table this for next week?
+2	work	Shall we take a five minute break?
+2	work	Shared calendar shows you free at two
+2	shop	Shoes with good support, for walking all day
+2	shop	She’d like it gift wrapped, please
+2	shop	Shower mat, the non slip kind
+2	shop	Should I wait for the sale next week?
+2	help	She’s stuck in the elevator, call someone
+2	help	Shipping box was empty when it arrived
+2	doctor	She’s been sleeping a lot more than usual
+2	doctor	Shoulder pops when I lift my arm
+2	doctor	Should I stop running for a while?
+2	order	She’d like hers without the cheese, please
+2	order	Shall we try the special tonight?
+2	out	Should we leave early to beat traffic?
+2	out	She’s afraid of heights, so no ferris wheel
+2	out	Showed up at the wrong park, of course
+2	out	Shorter route, but it’s all hills
+2	out	She cheered so loud at the game
+3	phone	She’s in the shower, can she call you back?
+3	home	She says she’s not tired, but she’s been rubbing her eyes for an hour
+3	home	She wants a sleepover on Friday, and I said she should ask her dad
+3	home	Shoes, jacket, backpack, and then we’re out the door, so show me you’re ready
+3	home	She learned to swim this summer, and now she won’t get out of the pool
+3	home	Shower first, then pajamas, and then she can pick one short story
+3	home	She keeps asking for a puppy, and honestly, I think she’s wearing me down
+3	home	Shut the back door, the cat is trying to get out again, and she’s fast
+3	home	She found my old yearbook in the attic, and now she won’t stop laughing
+3	home	Shelves in the closet are falling apart, so should I call someone or try myself?
+3	home	Shopping list is on the fridge, so grab it, and add shampoo, we’re out
+3	home	She said the neighbors’ tree is leaning over our fence, so should we call them?
+3	home	Should we let her walk to school alone this year, or is she too young?
+3	home	She and her roommate split everything, so she says I should do the same
+3	home	Shelby’s cat had kittens, and she’s offering us one, so should we?
+3	phone	She’s in the shower, so she’ll call you back in about ten minutes
+3	phone	She texted that she missed the train, so she’ll be on the next one
+3	phone	Should I call the shop, or do you want to? They close at six
+3	phone	She left a voicemail saying she’s sorry, and she’ll explain everything tomorrow
+3	phone	She says the package came, but the shipping box was crushed on one side
+3	phone	Shipping company called, and they said they should have it to you by Friday
+3	phone	She sounded upset on the phone, so maybe you should call her tonight
+3	phone	Shall we say seven, or is that too early for you after your shift?
+3	phone	Shanice called about the shower, so she wants to know if you’re coming
+3	phone	She says the school called, and she should pick him up early today
+3	meet	She’s the one I told you about, the one who runs the flower shop downtown
+3	meet	Should we wait for Priya, or should we go ahead and get a table?
+3	meet	Shall we get together next week? She’s in town until Sunday, I think
+3	meet	Should I bring a dish on Saturday, or is she doing all the cooking?
+3	meet	She’s been to Japan six times, so she should be the one planning our trip
+3	meet	Shame you missed the party, she made a cake shaped like a guitar
+3	meet	Shy at first, but once she warms up, she’s the funniest person in the room
+3	meet	She said she’d meet us here at eight, so she should be here any minute
+3	meet	Should we split the check, or did she already say she’s paying?
+3	meet	She was a nurse for twenty years, and now she owns a bakery
+3	meet	Should I tell her I already saw the movie, or should I watch it again?
+3	meet	She keeps holding the elevator for me, so I should probably learn her name
+3	meet	Shall I press six for you? She said you were heading to the same office
+3	meet	She showed me around the city when I first moved here, so I owe her
+3	work	She’ll present first, and then I’ll share the numbers, so keep your questions
+3	work	Should we push the deadline, or should we cut the last section?
+3	work	She disagreed in the meeting, and honestly, she made some good points
+3	work	Shipping is delayed again, so we should let the client know today
+3	work	Shall we start? She’s running late, but she said to go ahead without her
+3	work	She changed her mind about the design, so we should revisit the mockups
+3	work	Should I share my screen, or do you want to show the slides yourself?
+3	work	Short version, the shipment is late, and she’s already talked to the vendor
+3	work	Should we loop in finance, or is she handling the budget on her own?
+3	work	She sent the recap, so check your inbox and see if she missed anything
+3	work	Shift starts at six tomorrow, so I should probably head home and sleep
+3	work	She’s new, so show her where everything is and introduce her around
+3	work	Shall I book the big room for Thursday? She wants the whole team there
+3	work	She can’t make the meeting, so should we record it for her?
+3	work	Shared the deck, so she should have it, but tell me if she doesn’t
+3	shop	She needs shoes for a wedding, something she can actually walk in all night
+3	shop	Should I get the medium or the large? She says I should size up
+3	shop	Shirts are buy one, get one, so she’s getting two for her brother
+3	shop	Shipping says three weeks, so should I pick it up in store instead?
+3	shop	She wants the same lamp, but in a different shade, is there one in green?
+3	shop	Should we wait for the sale? She said everything is half off next week
+3	shop	Shoes keep giving me blisters, so should I return them or break them in?
+3	help	Shower won’t drain, and she says it’s been like that since Sunday
+3	help	She locked her keys in the car, so should we call someone or wait?
+3	help	Shuttle to terminal B is late, so should we walk, or will we miss it?
+3	help	She’s stuck in the elevator on the third floor, should we call the fire department?
+3	help	Shipment came today, but she says half the items are missing from the box
+3	help	Should I unplug the fridge? It’s making a loud noise, and she’s worried
+3	help	Shades in the meeting room are stuck, so she can’t see the screen
+3	help	She lost her ticket, so should she go to the desk or the gate?
+3	doctor	She’s had a fever since Tuesday, and she’s barely eating, should we come in?
+3	doctor	Shoulder hurts when I reach for the top shelf, so should I see someone?
+3	doctor	She’s allergic to penicillin, so should we try something else this time?
+3	doctor	Sharp pain in my side when I sit up, should I be worried?
+3	doctor	She won’t take the medicine, she says it tastes like chalk
+3	doctor	Should I ice my shin, or is heat better for this kind of bruise?
+3	doctor	She says her shoulder still aches, even after six weeks of therapy
+3	order	She’ll have the shrimp tacos, and I’ll have the chicken, no onions, please
+3	order	Should we get the nachos to share, or should we each order our own?
+3	order	Shakes for the kids, one chocolate and one strawberry, and she wants a straw
+3	order	She’s allergic to shellfish, so could you check if the soup has shrimp?
+3	order	Shumai and dumplings to start, and then she’ll decide on her main
+3	order	Should I order a sheet cake for the party, or will cupcakes be easier?
+3	out	Shore was so crowded that we drove to the lake, and she loved it
+3	out	Should we hike the ridge trail, or should we take the short loop?
+3	out	She booked a cabin in the mountains, and she says there’s a hot tub
+3	out	Showers this afternoon, so we should probably head back to the car soon
+3	out	She drove the whole way, so I should at least buy her dinner
+3	out	Shall we stop for lunch? She says there’s a great diner in the next town
+3	out	Shuttle runs every hour, so we should leave the beach by four
+3	out	She caught a fish on her first try, and she won’t let me forget it
+3	out	Should we go to the show tonight, or are you too tired from the drive?
+3	out	Shady side of the stadium is sold out, so we should bring hats
+3	out	Shells all over the beach this morning, and she collected a whole bucket
+3	out	Should we take the train or drive? She hates parking in the city
+3	out	She’s afraid of heights, so the ferris wheel is out, but she’ll do the boat
+3	out	Shortstop made the catch of the year, and she jumped out of her seat
+3	out	Shall we walk along the shore? She says the sunset is best from the pier
+3	home	Should we get a real tree or a fake one? She’s allergic to pine
+3	meet	She’s a teacher, so she gets summers off, and she’s very smug about it
+3	work	She’s shadowing me this week, so she’ll sit in on all my calls
+3	phone	She says she’ll take the dog, so should I drop him off tonight?
+3	home	She’s grown so much, she should be in the next size up already
+3	shop	She’s shopping for a new couch, something she can nap on
+3	out	She said the show was sold out, but she found two seats in the back
+3	home	Should we tell the kids about the trip now, or should we wait?
+3	home	She wants to paint her room orange, and I keep saying she should wait
+3	phone	Shay, I’m outside the show, so should I wait by the door?
+3	phone	She says she’s sorry, and she’ll be there by eight, she promises
+3	work	She’s out Friday, so she asked me to cover her shift at the desk
+3	work	She said no to the extra project, and I think she should have
+3	doctor	Should I keep her home, or is she fine for school without a fever?
+3	order	Shall we order for the table? She says the short rib is great
+3	out	She signed us up for a cooking class, so I should learn some Italian
+3	home	Should the dog be sleeping in our bed? She hogs the whole blanket
+3	home	She made dinner for the whole family, and she didn’t burn a thing
+3	home	She’s been at the window all morning, she’s so excited to see her grandma
+3	home	Shake the snow off your boots, she mopped the floor this morning
+3	home	She tried the recipe twice, and she says the cake still sank
+3	home	Should I sand the table, or can I paint right over the old shine?
+3	home	She asked for help with fractions, and I should have paid more attention in school
+3	phone	Shall I tell her you called? She should be back from lunch soon
+3	phone	She’s three hours behind us, so she’s probably still asleep
+3	meet	She told the funniest story about her trip, she should write a book
+3	meet	She and her husband moved in upstairs, and she already brought us cookies
+3	meet	She brought the same dish as me, so we should probably compare notes
+3	meet	Should I text him tonight, or should I wait until tomorrow?
+3	meet	She’s my oldest friend, so be nice, and don’t show her the photos
+3	shop	Shelf tag says nine, but it rang up at twelve, should I ask?
+3	shop	She’s buying a gift for her teacher, she says something small
+3	help	Should I restart the router again? She says it’s been down since noon
+3	order	She’d like the salad, but she wants the dressing on the side
+3	out	She wants to see the falls, so we should go first thing tomorrow
+3	home	She hung all the pictures herself, and she’s proud, so don’t say they’re crooked
+3	home	She keeps stealing my hoodies, and she says she has no idea where they go
+3	home	Should we get her a bike for her birthday, or is she still too small?
+3	home	She’s finally sleeping, so shut the door quietly behind you
+3	home	Shall we order pizza tonight? She had a long day, and so did I
+3	home	She wants to learn guitar, so should we look for lessons nearby?
+3	home	She says the shower upstairs is leaking into the kitchen again
+3	home	Should I call the plumber, or should we try the shop vac first?
+3	home	She leaves her shoes in the hallway, and I trip over them every night
+3	phone	She’ll be home around six, so should I have her call you then?
+3	phone	Should I pick up the cake, or is she bringing it to the party?
+3	phone	She sent a photo of the puppy, and she says we should come meet him
+3	meet	She showed up with a cake and twelve balloons, and she barely knows us
+3	meet	Should we invite her to the barbecue? She seems a little lonely
+3	meet	She’s the funniest person I know, and she has no idea
+3	meet	Shall we take a walk after dinner? She says the park is lovely at night
+3	work	She shared the report this morning, so we should all read it before Friday
+3	work	Should we ask her to lead the project? She knows the client best
+3	work	She sent three emails about the shipping delay, so she’s on it
+3	work	Shall I send the invite, or should she since it’s her project?
+3	work	She’s great with customers, so she should take the front this weekend
+3	shop	She likes the blue shirt, but she thinks the green one looks better on me
+3	help	She can’t find her phone, so should we call it and see if it rings?
+3	help	Shuttle driver says she can’t take us, so should we wait for the next one?
+3	doctor	She says her shoulder is worse in the morning, should she stretch first?
+3	doctor	Should I give her the medicine with dinner, or should she take it at bedtime?
+3	order	She wants the shrimp, but she’s not sure about the spice, is it hot?
+3	order	Should we get a shake to share? She says she’s too full for her own
+3	out	She found a shell shaped like a heart, and she’s keeping it forever
+3	out	Should we stay for the last show, or head home before it gets dark?
+3	out	Shore is windy today, so she brought an extra sweater for everyone
+3	out	She’s never seen snow, so we should take her up to the mountains
+3	out	Shall we try the new place downtown? She says the tacos are great
+3	out	She packed the whole car herself, so I should probably unload it
+3	work	Shipping cutoff is at four, so she needs the labels before then
+3	home	She’s on the phone with her sister, so she’ll call you back later
+3	meet	She said she’s been to this show five times, and she still cries
+3	phone	Should I tell her the news, or should we wait until she’s home?
+3	shop	Should I get her the shiny one, or the plain one she liked?
+3	shop	She asked if the shoes come in a wide, since narrow ones hurt her
+3	home	Should I make extra for lunch tomorrow? She loved the chili last time
+3	meet	She runs marathons, and she says I should start with a short one
+3	work	She’s taking the lead on the launch, so she should get the credit too
+4	home	She finally slept through the night. Seven straight hours. I woke up in a panic and ran to check on her, and she was snoring. Should we celebrate, or is that bad luck?
+4	home	Shoes, coats, and backpacks, everyone. The bus comes in five minutes. She still can’t find her other glove, so check under the couch. Should I drive them today instead?
+4	home	She wants a puppy for her birthday. I said we should talk about it first. She’s already picked a name and made a schedule for walks. Honestly, she’s wearing me down.
+4	home	Shower upstairs is leaking into the kitchen again. I put a bucket under it for now. Should we call the plumber, or should I try the shop vac first? I don’t want the ceiling to give out.
+4	home	She left her shoes in the hallway again, and I tripped over them in the dark. Could you remind her? She listens to you more than me. Shelves by the door would help, too.
+4	home	Should we paint the spare room this weekend? She picked a shade of green she loves. I’ll grab the brushes and tape from the shop on Saturday morning. You can do the edges.
+4	phone	She’s in the shower right now, but she’ll call you back in ten minutes. Should I have her call your cell or the house? She said it’s about the shipping for the party supplies.
+4	phone	Shay, it’s me. I’m outside the show, by the main doors. Should I wait here, or should I go in and grab our seats? Text me when you’re close.
+4	phone	She texted that she missed her train, so she’ll be on the next one. She should land around nine. Could you pick her up? I have to work a late shift tonight.
+4	phone	Sharon from the dentist called. She says your appointment moved to Thursday at two. She asked if you could call back to confirm. Shall I write the number down for you?
+4	meet	She’s the one I told you about, from the flower shop. She and I met at a pottery class last year. She makes the most beautiful bowls. You two should talk, you’d get along.
+4	meet	Should we wait for the others, or should we get a table? She said she’d be ten minutes, but she’s always late. Let’s sit by the window and order something to share.
+4	meet	Shame you missed the party. She made a cake shaped like a guitar, and everyone sang. She asked about you, so you should text her. Next time, no excuses.
+4	meet	Shy at first, but once she warms up, she’s hilarious. She did impressions of everyone at the table last night. Should we invite her to game night on Friday?
+4	meet	She showed me around when I first moved here. She knew every shortcut and every good coffee shop. I still owe her for that. Shall we take her out for her birthday?
+4	work	She’ll present first, and then I’ll walk through the numbers. Should we save questions for the end? She has a hard stop at three, so let’s keep it short and focused.
+4	work	Shipping is delayed again, so the order won’t arrive until next week. She already called the vendor. Should we tell the client now, or wait until we have a firm date?
+4	work	She changed her mind about the design, and honestly, I think she’s right. The new version is cleaner. Should we share it with the team today, or after she makes a few more changes?
+4	work	She’s new, so please show her around. She’ll shadow me this week, and then she’ll start on her own accounts. Shall we all grab lunch with her on Wednesday?
+4	work	Should I share my screen? Okay, here’s the shipping report. She pulled the numbers this morning, so they should be current. The short version is we’re about a week behind.
+4	work	She said no to the extra project, and I support that. She’s already on three teams. Should we ask someone else, or should we push the project to next quarter?
+4	shop	She needs shoes for a wedding, something she can walk in all night. Should she go with a low heel? She’s tried six pairs already. Do you have anything with more support?
+4	shop	Shirt fits well, but the sleeves are too long. Should I size down, or is there a tailor nearby? She says she can shorten them, but I don’t trust her with my good shirt.
+4	shop	Shipping says three weeks for this couch. Should I pick it up in the store instead? She wants it before her parents visit. Is there one in the back, by any chance?
+4	help	Shower won’t drain, and the water is up to my ankles. She says it’s been slow for a week. Should I call the front desk, or is there a maintenance number? I’m in room six twelve.
+4	help	She locked her keys in the car, and the engine is still running. Should we call someone, or is there a trick? She has a spare at home, but that’s an hour away.
+4	help	Shipment came today, but half the items are missing. She ordered six chairs, and only two showed up. Should we file a claim with you, or with the shipping company?
+4	help	Shuttle to terminal B hasn’t come in twenty minutes. Should we walk? She has a flight at four, and she still has to check a bag. Shall we try a taxi instead?
+4	doctor	She’s had a fever since Tuesday, and she’s barely eating. She drinks water, but not much else. Should we bring her in today, or should we wait one more day and see?
+4	doctor	Shoulder hurts when I reach for anything on the top shelf. It started after I moved last month. Should I see someone, or should I try stretching for a while first?
+4	doctor	She won’t take the medicine. She says it tastes like chalk. Should I mix it with something? She’ll eat yogurt, so maybe that would work.
+4	doctor	Sharp pain in my shin when I run, but only on hills. It’s been about two weeks. Should I stop running for now, or should I keep going and see if it shifts?
+4	order	She’ll have the shrimp tacos, and I’ll have the chicken. Should we get some chips to share? She’s allergic to cilantro, so could you leave it off her plate?
+4	order	Shakes for the kids, please, one chocolate and one strawberry. She wants extra whipped cream on hers. Should we get the fries too, or is that too much before dinner?
+4	order	She’s allergic to shellfish, so could you check the soup for us? Should she get the chicken instead? She had a reaction last time, so we’re being careful.
+4	order	Shall we order for the table? She says the short rib is the best thing here. Let’s do that, the shumai, and a big salad. Should be plenty for four.
+4	out	Shore was packed, so we drove to the lake instead. She loved it. There were ducks and a little shack selling ice cream. Should we go back next weekend?
+4	out	She booked a cabin in the mountains for the long weekend. She says there’s a hot tub and a fire pit. Should we bring the dog? It’s pet friendly, she checked.
+4	out	Showers this afternoon, so we should head back soon. She left the windows open in the car. Should I run ahead and close them? I’ll meet you at the shuttle stop.
+4	out	She caught a fish on her very first try, and she won’t let me forget it. I didn’t catch a thing all day. Should we go out again tomorrow? She says I need a rematch.
+4	out	Shall we walk along the shore after dinner? She says the sunset is best from the pier. We should bring a blanket, it gets chilly. Maybe we grab ice cream on the way.
+4	out	She’s never seen snow, so we should take her up to the mountains this winter. She’d love sledding. Should we look for a place for New Year’s? I can check prices tonight.
+4	home	She and her roommate split everything down the middle. She says I should do the same with mine. Should we make a chart for the bills? It might save us some arguments.
+4	meet	She’s a teacher, so she gets summers off, and she’s very smug about it. She spent all of July at the shore. Should I have gone into teaching? Some days I wonder.
+4	phone	Shelby sent the photos from the trip. She says she has about six hundred more. Should I make an album for everyone? She wants copies for her parents too.
+4	work	Shift swap for Friday is approved. She’ll take my morning, and I’ll take her evening. Should I let the manager know, or does the system send it? Short notice, I know.
+4	shop	She’s shopping for a new couch, something she can nap on. Should she get the gray or the blue? She likes the shape of the blue one better. Is there a sale coming up?
+4	help	She can’t find her phone anywhere. Should we call it and see if it rings? She thinks she left it at the shop. Shall I drive back and check?
+4	doctor	She says her ear has been hurting since Sunday. She’s pulling at it all day. Should we bring her in tomorrow morning? She has no fever, if that helps.

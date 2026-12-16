@@ -198,7 +198,6 @@
 1	order	Rocky road, please
 1	order	Rainbow sprinkles
 1	order	Refills are free
-1	shop	Returns are where
 1	shop	Ring it up
 1	shop	Register four opens
 1	shop	Regular price?
@@ -207,7 +206,6 @@
 1	shop	Rain jacket aisle
 1	shop	Rewards number?
 1	shop	Razor blades
-1	shop	Rugs are where?
 1	shop	Rubber gloves
 1	shop	Roll of tape
 1	shop	Rack in back
@@ -385,7 +383,6 @@
 1	help	Right this minute
 1	phone	Ring twice
 1	meet	Riya’s roommate
-1	out	Restroom’s where?
 1	order	Rocky road cone
 2	order	Rice and beans with a roll, please
 2	order	Rye bread for the Reuben, thanks
@@ -924,22 +921,17 @@
 1	meet	Really? Since when?
 1	meet	Rough week, huh?
 1	meet	Ran into Dana
-1	meet	Rode the train in
 1	meet	Remind me again?
 1	meet	Remember the reunion?
-1	meet	Really glad you came
 1	meet	Right, the neighbor
 1	meet	Rachel’s little brother
-1	meet	Raul, good to see you
 1	meet	Ravi’s here somewhere
-1	meet	Ready when you are
 1	meet	Rarely, honestly
 1	meet	Recently, yeah
 1	meet	Rather not say
 1	meet	Remember Tuesday?
 1	meet	Reunion’s in June
 1	meet	Riley’s mom, right?
-1	meet	Rhea and her kids
 1	meet	Roommates in college
 1	out	Raining again
 1	out	Rain’s letting up
@@ -947,31 +939,21 @@
 1	out	Rough flight
 1	out	Rental’s outside
 1	out	Rest area next
-1	out	Ride’s five minutes out
-1	out	Running for the bus
-1	out	Right at the light
 1	out	Rooftop or inside?
 1	out	Reservation at eight
 1	out	Ranked third, apparently
 1	out	Rained all weekend
-1	out	Rainbow over the lake
 1	out	Rush hour already
-1	out	Ready to head out?
 1	out	Ride bikes Sunday?
 1	out	Riverwalk tonight?
-1	out	Room with a view
 1	out	Rapids are high
-1	out	Rides at the fair
 1	out	Ring the doorbell
 1	out	Rocky trail, careful
-1	out	Rows near the front
 1	out	Rink’s closing early
 1	out	Raised a hand
 1	out	Rode the ferry
-1	out	Round of mini golf?
 1	home	Rent went up
 1	home	Remote’s under you
-1	home	Recycling goes out tonight
 1	home	Rug needs vacuuming
 1	home	Roof’s leaking again
 1	home	Room’s too warm
@@ -979,30 +961,22 @@
 1	home	Rice is ready
 1	home	Roast is resting
 1	home	Rolls are warming
-1	home	Ran out of milk
-1	home	Raccoon in the trash
 1	home	Rabbit’s hiding again
 1	home	Rinse your plate
 1	home	Room for dessert?
 1	home	Reheat the leftovers?
-1	home	Recipe called for two
 1	home	Really ripe bananas
 1	home	Rented a movie
 1	home	Rearranged the kitchen
 1	home	Ready for bed?
-1	home	Read me a story
 1	home	Rinse the spinach
-1	home	Rust on the grill
 1	home	Roomba got stuck
-1	home	Right on the counter
 1	home	Raking tomorrow, maybe
 1	home	Ran the dishwasher
 1	home	Reading in bed
 1	home	Repainting the hallway
 1	home	Really quiet tonight
 1	home	Rescue dog
-1	home	Rover needs a walk
-1	home	Rags are under the sink
 1	work	Room’s booked
 1	work	Rescheduled to Thursday
 1	work	Read it twice
@@ -1013,7 +987,6 @@
 1	work	Rotating shifts
 1	work	Recruiter called
 1	work	Raise came through
-1	work	Recap’s in the channel
 1	work	Ran the numbers
 1	work	Rebooted, still frozen
 1	work	Ready for review
@@ -1021,28 +994,21 @@
 1	work	Reorder the slides?
 1	work	Rehearsal at two
 1	work	Room twelve, upstairs
-1	work	Reply when you can
 1	work	Remote today
 1	work	Rotating on call
 1	work	Revenue’s up
 1	work	Rookie mistake
 1	work	Reasonable ask
-1	work	Rubber stamp it
 1	work	Rough first pass
-1	work	Rest of the team?
 1	work	Running the meeting?
 1	work	Rachel’s out today
 1	work	Return to office
 1	work	Raised the issue
 1	shop	Rain boots?
 1	shop	Regular or large?
-1	shop	Receipt in the bag?
 1	shop	Ring these separately?
-1	shop	Rack by the window
-1	shop	Really soft, feel
 1	shop	Returns over there
 1	shop	Restocking Thursday
-1	shop	Right size, wrong color
 1	shop	Rugs on sale?
 1	shop	Red ones, please
 1	shop	Rain check, then
@@ -1050,47 +1016,35 @@
 1	shop	Ripe avocados?
 1	shop	Rice crackers
 1	shop	Raw almonds
-1	shop	Razors are locked up
 1	shop	Register three’s open
-1	shop	Rewards card? No
 1	shop	Really that much?
 1	shop	Reusable bag, thanks
-1	shop	Round ones, small
 1	shop	Rubber bands
 1	shop	Rolling pin?
-1	order	Ranch on the side
 1	order	Rice, no beans
 1	order	Rigatoni, please
 1	order	Rare, if possible
 1	order	Refill on water?
 1	order	Root vegetables, roasted
 1	order	Rice noodles
-1	order	Rocky road, two scoops
 1	order	Raspberry jam
 1	order	Rye or sourdough?
 1	order	Roasted peppers, extra
 1	order	Red pepper flakes?
 1	order	Really spicy?
 1	order	Regular is fine
-1	order	Right, the combo
 1	order	Raisin toast
 1	order	Rack of ribs
-1	order	Rolls for the table
 1	order	Room temperature water
 1	order	Ready to order
 1	order	Reservation for Reyes
 1	order	Rice pilaf
 1	phone	Right, I see
-1	phone	Really? Today?
 1	phone	Ring you tonight?
-1	phone	Rotten connection
-1	phone	Running late, sorry
 1	phone	Returning your call
 1	phone	Recording this?
-1	phone	Rebecca from the school
 1	phone	Received it, thanks
 1	phone	Read that back?
-1	phone	Right, got it
 1	phone	Rang twice, nothing
 1	phone	Rough line today
 1	phone	Rachel’s busy, sorry
@@ -1103,21 +1057,15 @@
 1	help	Ramp’s around back
 1	help	Reach that box?
 1	help	Restroom key?
-1	help	Room for one more?
-1	help	Read this for me?
 1	help	Rear entrance?
 1	help	Rental counter?
 1	help	Receipt’s right here
-1	help	Right way to go?
-1	help	Rack the bikes where?
 1	help	Rinse it first?
 1	help	Roadside assistance, please
-1	help	Recharge it where?
 1	help	Room number, please?
 1	help	Register here?
 1	help	Restart it?
 1	help	Reset my password?
-1	help	Rows, which side?
 1	doctor	Routine, I hope
 1	doctor	Rash is spreading
 1	doctor	Refill’s ready
@@ -1140,39 +1088,28 @@
 1	doctor	Remind me which
 1	meet	Rough commute
 1	meet	Real nice place
-1	meet	Remind me your name?
 1	meet	Ruben, hi
 1	meet	Rosie’s dad
-1	meet	Rodney from next door
 1	meet	Roxanne, welcome back
-1	meet	Ran a marathon? Wow
 1	meet	Rescue cat, actually
-1	out	Racing to the car
 1	out	Rows of tents
 1	out	Ride share, again
-1	out	Raft trip in July
 1	out	Rock climbing Saturday?
 1	out	Roller rink tonight
 1	out	Rained out, sadly
 1	home	Rescued a spider
-1	home	Rooster woke me up
-1	home	Root for us
-1	home	Right where you left it
 1	work	Reworked the intro
 1	work	Rescheduling the demo
 1	work	Rough timeline?
 1	work	Raising it Monday
 1	shop	Ruler and tape
 1	shop	Rotisserie’s gone
-1	order	Ramen, extra egg? No
-1	order	Rice on the side
 1	phone	Rebooking now
 1	help	Ride’s not here
 1	doctor	Rinse after eating?
 1	out	Road trip snacks
 1	meet	Really funny guy
 1	meet	Rather stay in
-1	home	Recipe’s on the fridge
 1	work	Remind the team
 1	meet	Rode in together
 1	meet	Really glad, thanks
@@ -1189,10 +1126,8 @@
 1	home	Room’s freezing
 1	home	Rent’s late
 1	home	Rinse it off
-1	home	Remote’s dead
 1	home	Recipe’s wrong
 1	home	Reading time
-1	home	Rice again?
 1	work	Room’s taken
 1	work	Rough estimate?
 1	work	Read receipts
@@ -1201,7 +1136,6 @@
 1	work	Reply sent
 1	shop	Red, please
 1	shop	Rain jackets?
-1	shop	Ring it twice?
 1	shop	Ripe enough?
 1	order	Rice, please
 1	order	Regular size
@@ -1221,226 +1155,94 @@
 1	doctor	Refill, yes
 1	doctor	Rest how long?
 1	meet	Rex, hi
-1	meet	Remind me?
-1	out	Roads closed?
 1	home	Ran late
-2	home	Room’s a disaster, but I’m too tired to care
-2	home	Recycling truck already came, we missed it
-2	home	Rinse the rice before it goes in
-2	home	Ready in ten, can you set the table?
-2	home	Really, you ate the last one?
-2	home	Rent’s going up again in the spring
-2	home	Raccoons got into the trash last night
 2	home	Read the recipe first, then start chopping
-2	home	Rugrats are finally asleep, come sit down
 2	home	Rover rolled in something gross at the park
 2	home	Roof guy says it needs replacing
-2	home	Right after dinner, you’re doing homework
-2	home	Remind your brother it’s his turn for dishes
-2	home	Rather order in than cook tonight
-2	home	Room’s too cold, is the heat on?
-2	home	Remember to water the plants while I’m gone
-2	home	Rest of the lasagna’s in the fridge
-2	home	Rainy days are for board games
-2	home	Roommate ate my leftovers again, of course
-2	home	Rain got into the basement again
-2	home	Really need to clean out the garage
-2	home	Rabbit chewed through the charger cord
-2	home	Rolled out the dough, now what?
-2	home	Roast needs another twenty minutes, I think
 2	home	Rearranging the furniture made the room feel bigger
-2	home	Ran the washer, can you move it to the dryer?
-2	home	Repainting the bedroom this weekend, want to help?
 2	home	Rice cooker clicked off, dinner’s ready
-2	home	Right now? I’m in the shower
-2	home	Rooms upstairs are always warmer
-2	home	Raking leaves with the kids is a whole production
 2	home	Raised beds are ready for tomatoes
-2	home	Reading to the kids takes forever, they want three books
 2	home	Rugs are rolled up for the movers
-2	home	Remote control’s missing again, check the couch
-2	home	Relatives are coming Friday, we need groceries
-2	home	Rooster next door starts at five every day
 2	meet	Remember me? We were roommates freshman year
 2	meet	Recognized you right away, you haven’t changed
-2	meet	Really nice to finally meet in person
-2	meet	Rode up in the elevator with your boss
 2	meet	Right, you’re the one who runs the bakery
-2	meet	Ran into your sister at the grocery store
-2	meet	Rough morning? You look like I feel
-2	meet	Rather sit inside or out on the patio?
 2	meet	Rumor has it you’re moving to Raleigh
-2	meet	Rescue dogs are the best, where’d you get her?
-2	meet	Remind me what your daughter’s studying?
 2	meet	Riley tells me you’re a really good cook
-2	meet	Raj and I go way back, we were roommates
 2	meet	Read your article, really enjoyed it
 2	meet	Racing season starts soon, are you racing again?
-2	meet	Rainy weather’s good for one thing, staying in
-2	meet	Raquel, this is my neighbor I was telling you about
-2	meet	Rented the place next to yours, actually
-2	meet	Recently moved here from Rochester
-2	meet	Really? I grew up two streets over
-2	meet	Rarely see you without your dog
-2	meet	Right on, how’s the new job treating you?
 2	meet	Roxanne’s party was a lot of fun, right?
-2	out	Rain’s supposed to start around noon
-2	out	Road’s closed, we have to go around
-2	out	Rental car smells like cigarettes, can we swap it?
-2	out	Ride’s here, grab your jacket
-2	out	Right lane ends, merge now
-2	out	Room service or should we go out?
 2	out	Ran the whole loop around the reservoir
-2	out	Rafting trip got moved to the third
 2	out	Roller coaster line is ridiculous right now
-2	out	Rain delay, they’re pulling the tarp out
 2	out	Really cold for a run this morning
 2	out	Rest area’s twenty miles up the road
 2	out	Rode bikes along the river all afternoon
-2	out	Right field seats have the best view
-2	out	Reservations are full, we’re on the wait list
 2	out	Riverside trail floods when it rains
 2	out	Road trip playlist is ready, you drive first
 2	out	Rather walk, it’s really nice out
 2	out	Rooftop bar? No, the rooftop restaurant
-2	out	Rain jackets in the trunk, just in case
 2	out	Rush hour traffic, we’ll be really late
-2	out	Ridgewood exit, then a right at the gas station
-2	out	Referee missed that call completely
 2	out	Rowing club meets Saturday mornings at the river
-2	out	Rocks are slippery, watch your step
-2	out	Resort’s nicer than the pictures, honestly
-2	out	Round of applause for the band
-2	out	Race starts at seven, we should leave by six
-2	out	Ran out of gas a mile from the exit
-2	work	Rough draft’s in the shared folder
-2	work	Room’s double booked, can we use yours?
-2	work	Reviewing it now, comments by the end of the day
 2	work	Rachel’s presenting, I’ll run the slides
-2	work	Reply to the client before lunch, please
-2	work	Really strong quarter, let’s say that first
 2	work	Rather push the launch than rush it
 2	work	Ran the report twice, same result
-2	work	Return the laptop to the front desk
-2	work	Read through my notes before the call
 2	work	Right, so the real question is budget
 2	work	Recruiter wants to set up a second round
-2	work	Raise the price and see who leaves
-2	work	Rework the timeline and send it around
 2	work	Rate went up, we need to renegotiate
-2	work	Remember to log your hours before Friday
 2	work	Rest of the slides are really rough
-2	work	Ridiculous deadline, but we’ll make it work
 2	work	Reorganizing the team again, round three this year
-2	work	Rotating the on call schedule starting Monday
 2	work	Requests go through the ticket system now, remember
-2	work	Returning from leave on the twelfth
 2	work	Results from the survey are really mixed
-2	work	Review’s pushed, the director’s out sick
 2	work	Revenue looks right, but costs are off
 2	work	Ruthie runs payroll, ask her
-2	work	Room four has the projector that actually works
 2	work	Reasonable request, let me run it by Rob
-2	work	Recording the meeting for anyone who missed it
-2	work	Running a quick test before we go live
-2	work	Right after the break, we’ll do questions
 2	work	Read receipts are on, so she’s seen it
-2	work	Real talk, this project’s behind schedule
-2	work	Rehearse it once with me before the client
 2	work	Rookie question, but where’s the recycling?
-2	shop	Rain boots in a size nine?
 2	shop	Return this without the receipt, is that okay?
-2	shop	Really need a cart, they’re all outside
 2	shop	Red ones are on sale, right?
-2	shop	Restocking the shelves later today, try tomorrow
 2	shop	Right size, but the color’s wrong
-2	shop	Register’s down, use the one by the door
 2	shop	Rug’s nice, but it’s really expensive
-2	shop	Rotisserie chickens come out at four
 2	shop	Rice is on aisle three, right side
-2	shop	Rolling pins are with the baking stuff
 2	shop	Ring up the rest separately, please
 2	shop	Rewards points cover the rest, right?
 2	shop	Rather pay cash, if that’s all right
 2	shop	Ripe peaches? These are like rocks
-2	shop	Rack in the back has the clearance stuff
-2	shop	Remember the paper towels, we’re out
-2	shop	Running shoes, the ones in the window
-2	shop	Receipt says two, but I only got one
 2	shop	Return window is thirty days, right?
 2	shop	Reading glasses are by the register
-2	shop	Really? That’s the sale price?
-2	shop	Raincoats are next to the umbrellas
-2	shop	Refund to the card, please
 2	order	Ribs come with two sides, right?
-2	order	Ranch and buffalo sauce on the side
-2	order	Rice bowl with tofu, no cilantro
-2	order	Really hungry, what’s quick?
 2	order	Right, and a large root vegetable soup
-2	order	Red sauce or white sauce on the pasta?
-2	order	Rather have the salad than fries
-2	order	Raspberry tart for dessert, please
 2	order	Reservation’s under Rao, party of five
-2	order	Refills on the iced tea are free?
 2	order	Regular coffee, room for milk
-2	order	Rolls are warm, careful
 2	order	Ramen’s really good here, get the spicy one
-2	order	Round of fries for the table
-2	order	Rib eye, medium rare, with the roasted carrots
-2	order	Right, two burgers and a kids meal
-2	order	Rye bread, toasted, please
-2	order	Rice pudding or the chocolate cake?
-2	order	Reheat this for me? It’s gone cold
-2	order	Remove the onions, if you can
-2	order	Running late, can you hold our table?
 2	order	Rainbow roll and two miso soups
-2	order	Really sorry, I ordered the chicken, not fish
 2	home	Ready in ten, the rice is almost done
 2	home	Really? You ate the last roll?
-2	home	Rent’s going up again, right when the lease renews
 2	home	Raccoons ripped open the trash bags again
-2	home	Rather order in, I’m really not up for cooking
 2	home	Room’s freezing, can you turn the radiator up?
 2	home	Remember to water the roses while I’m gone
 2	home	Rest of the roast is in the fridge
 2	home	Rainy Sundays are for reading on the couch
 2	home	Roommate ate my leftovers again, really annoying
-2	home	Really need to clear out the garage before winter
 2	home	Rabbit chewed right through the charger cord
-2	home	Rolled the dough out, now what does the recipe say?
 2	home	Repainting the living room, want to help Saturday?
-2	home	Right now? I’m in the middle of writing an email
-2	home	Raking leaves with the kids took the whole morning, really
-2	home	Read them two books, they still want one more round
 2	home	Relatives arrive Friday, we really need groceries
 2	home	Rooster next door wakes me right at five
 2	home	Remote’s in the couch, right under the cushion
-2	home	Rinse the bowls before they go in the rack
 2	home	Roof’s leaking right above the bed again
 2	home	Room for one more in the car, right?
-2	home	Really proud of your report card, by the way
-2	home	Ridiculous how fast the kids outgrow their shoes
-2	home	Rug in the hallway really needs a wash
 2	home	Rachel’s sleeping over, is that all right?
 2	home	Radio says the roads are clear now
-2	meet	Right, you’re the one who runs the bakery downtown
-2	meet	Ran into your sister at the grocery store, she looks really good
-2	meet	Rough morning? You look like you need a real coffee
 2	meet	Rather sit inside, it’s really windy out
 2	meet	Rumor is you’re moving to Raleigh, really?
 2	meet	Rescue dog? She’s really sweet
 2	meet	Riley says you’re a really good cook
-2	meet	Read your article, it was really good
 2	meet	Rented the place right next to yours, actually
 2	meet	Really? I grew up right around the corner
 2	meet	Rarely see you without your dog, where’s Rocky?
 2	meet	Right on, how’s the new role treating you?
 2	meet	Roxanne’s party was really fun, right?
 2	meet	Raquel, meet my neighbor Rob, he’s really great
-2	meet	Remember the trivia night? We came in third, right?
 2	meet	Rode up with your roommate in the elevator
 2	meet	Recognize this guy? We ran track together
-2	meet	Real estate agent, right? I think we met at the open house
 2	meet	Ruben, right? From the running club?
 2	out	Rain’s supposed to start right around noon
 2	out	Road’s closed for repairs, we’ll have to reroute
@@ -1449,212 +1251,99 @@
 2	out	Rafting got rescheduled to the third
 2	out	Roller coaster line is really long right now
 2	out	Rain delay, they’re rolling the tarp out
-2	out	Really cold for a run this morning, huh?
-2	out	Rest area’s twenty miles up the road
-2	out	Rode bikes along the river all afternoon, it was really nice
 2	out	Right field seats have a really good view
-2	out	Reservations are full, but they have room at the bar
-2	out	Rather walk, it’s really nice out tonight
 2	out	Rush hour, we’re going to be really late
-2	out	Referee missed that call, right in front of him
 2	out	Rocks are really slippery, watch your step
 2	out	Resort’s really nicer than the pictures
 2	out	Ran out of gas right before the exit
-2	out	Reroute us around the bridge, it’s really backed up
 2	work	Rough draft’s ready, it’s in the shared folder
-2	work	Room’s double booked, can we use yours for the review?
 2	work	Reviewing it right now, comments by five
-2	work	Rachel’s presenting, I’ll run the slides for her
 2	work	Reply to the client right after lunch
 2	work	Really strong quarter, lead with the revenue numbers
-2	work	Rather push the launch than rush it out
 2	work	Read my notes before the call, they’re rough
 2	work	Rework the timeline and resend it, please
-2	work	Rate went up, so we need to renegotiate
-2	work	Rest of the slides are really rough still
-2	work	Reorganizing again, round three this year
-2	work	Results from the survey are really all over the place
 2	work	Revenue looks right, but the costs seem off
 2	work	Room four has the projector that really works
-2	work	Reasonable request, let me run it by Rob
 2	work	Recording the meeting for the remote folks
 2	work	Running one more test before we release it
 2	work	Real talk, the redesign is behind schedule
-2	work	Rehearse with me once before the client call, really quick
-2	work	Rookie question, but where’s the recycling room?
-2	work	Raised it with my manager, she’s really on board
-2	shop	Return this without a receipt, is that all right?
-2	shop	Red ones are on sale too, right?
-2	shop	Right size, but the color’s really wrong
-2	shop	Register’s down, use the one right by the door
 2	shop	Rug’s really nice, but the price is rough
 2	shop	Rotisserie chickens come out right at four
-2	shop	Rice is on aisle three, right side
-2	shop	Ring up the rest separately, please
-2	shop	Rewards points cover the rest, right?
-2	shop	Rather pay cash, if that’s all right
 2	shop	Ripe peaches? These are hard as rocks
 2	shop	Rack in the rear has the clearance stuff
 2	shop	Receipt says two, but there’s really only one
-2	shop	Return window is thirty days, right?
-2	shop	Reading glasses are right by the register
 2	shop	Raincoats are right next to the umbrellas
 2	shop	Refund it to the card, right?
 2	shop	Running shoes, the red ones in the window
 2	shop	Really? That’s the regular price?
-2	order	Ribs come with two sides, right?
-2	order	Ranch dressing and hot sauce on the side, right?
-2	order	Rice bowl with tofu, really light on the sauce
-2	order	Really hungry, what comes out the fastest, the ramen?
-2	order	Red sauce or the rosé sauce on the pasta?
 2	order	Rather have the rice than the fries
 2	order	Raspberry tart, and the rice pudding too
 2	order	Refills on the iced tea, right?
-2	order	Regular coffee with room for milk, please
 2	order	Rolls are really warm, careful
-2	order	Ramen’s really good here, get the spicy one
 2	order	Reheat this, please? It’s gone cold really fast
 2	order	Running late, can you hold our reservation?
-2	doctor	Rash showed up right after I started the new soap
 2	doctor	Really sore when I raise my arm
 2	doctor	Right knee clicks when I run downstairs
 2	doctor	Refill went to the wrong pharmacy
-2	doctor	Results should be ready by Wednesday, right?
-2	doctor	Rest for a week, then return to running slowly
-2	doctor	Rather not take anything that makes me drowsy
 2	doctor	Recently my wrist aches after typing
 2	doctor	Room three, the nurse will be right in
-2	doctor	Reading glasses or a real eye exam, which first?
 2	doctor	Remind me what the red pills are for
-2	doctor	Ran a slight fever last night, it’s gone now
-2	doctor	Rough cough, mostly when I lie down
-2	doctor	Records from my old doctor in Richmond should be here
-2	doctor	Reschedule my cleaning? Something came up at work
 2	doctor	Ringing in my right ear on and off
-2	doctor	Rarely get headaches, but this week it’s every day
 2	doctor	Retainer feels really tight since the last visit
 2	doctor	Raised blood pressure, so let’s recheck in March
-2	doctor	Rotator cuff, probably, from carrying the kids around
-2	doctor	Rinse with warm water and rest your voice? Got it
-2	doctor	Right before bed or with breakfast?
 2	doctor	Referral to a specialist, is that really needed?
-2	doctor	Running a little behind, have a seat in the waiting room
-2	doctor	Really itchy, especially at night
 2	doctor	Return in six weeks for a recheck
 2	doctor	Ready for you now, right this way
 2	doctor	Roughly how long is the recovery?
-2	help	Reach the top shelf for me? I’m really short
-2	help	Restroom’s locked, is there a key at the register?
-2	help	Ramp’s around the side, right past the bike rack
-2	help	Remind me how to get back to Route nine
 2	help	Really lost, is the river walk this way?
-2	help	Rear tire’s low, is there air around here?
-2	help	Right turn or left at the light?
-2	help	Read this sign for me? I left my reading glasses
 2	help	Return desk, is that upstairs or right here?
-2	help	Room two oh four, is it this floor or the next?
-2	help	Ride didn’t show, can you call me a cab?
-2	help	Router keeps dropping, I really need it for work
 2	help	Rental return, where do I leave the keys?
 2	help	Reset my password? It keeps saying it’s wrong
-2	help	Running late for a flight, which terminal is Rapid Air?
 2	help	Ring the buzzer for Ruiz? Nobody answers
-2	help	Rug got wet, how do I dry it without ruining it?
-2	help	Roof’s dripping, who do I call this late?
-2	help	Rotate the screen? It’s stuck sideways
-2	help	Really sorry, could you hold the door?
-2	help	Rinse it first or does it go straight in?
 2	help	Rack the weights when you’re done, right?
-2	help	Registration line, is it really this long every year?
 2	help	Ready to help whenever, I’m right over here
 2	phone	Returning your call from this morning, it’s Rita
-2	phone	Right, so Tuesday at ten, then
 2	phone	Really bad reception, I’m on the train
-2	phone	Rang earlier, no one picked up
-2	phone	Remind me tomorrow, I’ll write it down
 2	phone	Reaching out about the room you listed
 2	phone	Received the package, really appreciate it
 2	phone	Rather text? I’m in a really loud room
-2	phone	Read me the address again, slowly this time
 2	phone	Recording says you’re closed, are you really?
 2	phone	Rough line, can you call me right back?
 2	phone	Robin from the rental office, about your lease
-2	phone	Running behind, start the meeting without me
 2	phone	Really quick question about my refund
-2	phone	Ring me when you’re ready to leave
-2	phone	Real person, finally, thank you
-2	phone	Rebooked us on the red eye, is that okay with you?
-2	phone	Remember to call Grandma for her birthday
-2	phone	Rest of the family’s here, want to say hi?
-2	phone	Right now’s not great, can I call you back?
 2	phone	Rescheduling my appointment, the first one’s really early
 2	phone	Rhonda said to ring you about the rent
 2	phone	Repeat the code? I wrote the wrong number
-2	phone	Rental agency, this is Rosa, how can I help?
 2	phone	Ryan’s driving, I’ll read your text to him
 2	phone	Really? They cancelled the recital?
 2	work	Running the numbers again, something’s wrong
 2	work	Rather meet in person, if the room’s free
-2	work	Rewrote the intro, read it when you get a chance
-2	work	Really not sure the client will go for this
-2	work	Room’s freezing, who keeps turning the air on?
-2	work	Review cycle starts in two weeks, get your notes ready
 2	work	Rosa wrote the proposal, she should present it
 2	work	Respond to the recruiter, she’s waiting on us
-2	work	Right, I’ll take the first half of the deck
-2	work	Rough day, the server went down twice
-2	work	Reminder, the retreat is the second week of May
 2	work	Raise is effective next month, retroactive to March
 2	work	Remote on Fridays, right? Or did that change?
 2	work	Read the room, he really wasn’t happy
-2	work	Rather not commit to a date we can’t hit
-2	work	Rookie numbers, we can do better than that
 2	work	Recap went out, reply if I missed anything
 2	work	Rachel’s retiring in June, we’re throwing a party
 2	work	Reorder toner? The printer’s really low
-2	work	Running a little long, can we take five?
-2	work	Really appreciate you covering my shift Saturday
-2	shop	Rice cooker, the small one, is it in stock?
 2	shop	Really looking for something in a warmer red
-2	shop	Return policy on sale items, is it the same?
 2	shop	Rolls of tape are right behind you
-2	shop	Rack of jackets by the door, are those reduced?
-2	shop	Restroom for customers, or employees only?
 2	shop	Ring these up first, I’m in a rush
-2	shop	Right, and do you have it in a medium?
-2	shop	Ran out of the large size already?
-2	shop	Reusable bags are a quarter each, right by the register
 2	shop	Rather go with the cheaper one, really
 2	shop	Rugs this size usually run more, right?
-2	shop	Rings are in the case near the front
-2	shop	Refund or store credit, your choice
 2	shop	Radishes look really fresh today
-2	order	Rice or noodles with the curry?
 2	order	Rare is too red for me, medium rare
-2	order	Ready to order, or need a few more minutes?
-2	order	Reuben with the slaw on the side, please
-2	order	Room for dessert? The rice pudding is really good
-2	order	Really sweet of you, but we already ordered
 2	order	Rather split the ribs, we’re not that hungry
 2	order	Right, the veggie burger, not the regular
-2	order	Raw onions on the side, please
 2	order	Refills are free, right? I’ll get more lemonade
 2	order	Roasted chicken with rice and greens, please
 2	order	Rigatoni with red sauce for the little one
 2	order	Red curry, how spicy is it really?
 2	order	Reservation at seven, we’re running really late
-2	order	Rolls with butter, and two waters, please
-2	order	Rewards card, can I use it on the app order?
-2	meet	Raised in Ohio, but I’ve lived here forever, really
 2	meet	Recently retired, so now I’m reading a lot
 2	meet	Right, we met at Riya’s wedding
 2	meet	Rode with Ray to the game, he’s parking
-2	meet	Rather not talk shop, how’s the family?
-2	meet	Really love your jacket, where’d you get it?
 2	meet	Remember the summer we rented that lake house?
-2	meet	Running the bake sale this year, want to help?
-2	meet	Rooting for the home team, or are you visiting?
-2	meet	Relocated for work, so I’m still learning the roads
 2	meet	Rahul’s wife, right? We met at the reunion
 2	meet	Rocco runs the hardware store on Rivera Street
 2	out	Ride the ferry over, it’s really pretty
@@ -1663,30 +1352,16 @@
 2	out	Room’s ready early, we can check in
 2	out	Really windy on the ridge, bring a layer
 2	out	Rapids were rough, we flipped once
-2	out	Reserved seats are in row R, right behind the dugout
-2	out	Running out of daylight, let’s head back
 2	out	Riverside park has a really good playground
 2	out	Rest stop coming up, anyone need the restroom?
-2	out	Rangers say the road to the lake is closed
-2	out	Rather sit near the aisle, if that’s all right
-2	out	Rally’s at the town square, it starts at noon
 2	out	Roller rink was packed, we waited an hour
-2	home	Rent’s due Friday, can you send your half?
-2	home	Really tired of takeout, let’s cook tonight
 2	home	Remember where we put the rain boots?
 2	home	Recipe says rest the dough for an hour
-2	home	Rex rolled in the mud right after his bath
 2	home	Rather paint it white than that weird red
-2	home	Raining too hard for the park, movie instead?
-2	home	Read the instructions before you put the rack together
 2	home	Roomba got stuck under the radiator again
 2	home	Really need to call someone about the roof
-2	home	Rinse the strawberries, I’ll start the shortcake
-2	home	Ready or not, we leave in five minutes
 2	home	Rugs from Grandma’s really brighten the room
 2	home	Ran the bath, tell the kids it’s ready
-2	home	Return the library books before Saturday, they’re overdue
-2	home	Right, who left the fridge open all night?
 2	home	Replacing the faucet ourselves, really?
 2	home	Raccoon was sitting right on the porch rail
 3	doctor	Rest for a week, then return to running slowly
@@ -1751,7 +1426,6 @@
 2	order	Rice or noodles with the red curry?
 2	order	Ready to order, or need a real minute?
 2	order	Reuben, with the slaw on the side, right
-2	order	Room for dessert? The rice pudding’s really good
 2	order	Rolls with butter for the table, right away?
 2	order	Rather have the rice with the ribs
 2	order	Rewards card works on the app, right?
@@ -1767,7 +1441,6 @@
 2	out	Ride over or walk? It’s really close
 2	out	Rows near the front are really loud
 2	out	Rerouted around the river, it added an hour
-2	out	Rapids were really rough, we flipped once
 2	home	Rent’s due Friday, so send your half, right?
 2	home	Really tired of takeout, I’ll make the rice
 2	home	Raining really hard, so movie at home instead?
@@ -1775,7 +1448,6 @@
 2	home	Rinse the raspberries, I’ll whip the cream
 2	home	Ready or not, we really need to leave
 2	home	Return the library books, they’re really overdue
-3	home	Rex rolled in the mud right after his bath
 2	home	Rearranged the kids’ room, they really like it
 3	home	Recipe calls for ricotta, we have cottage cheese, right?
 2	home	Rather paint the room gray than red
@@ -1815,7 +1487,6 @@
 2	out	Rafting on the river, then dinner in town
 2	out	Reunion’s at the restaurant by the river
 2	out	Rainbow came out right after the storm
-2	work	Report’s ready, I’ll send it right over
 2	work	Running the review with Rachel at two
 2	work	Read the room before you raise the price
 2	work	Return calls before you leave, right?
@@ -1829,7 +1500,6 @@
 2	work	Retirement party for Rita is Thursday
 2	work	Raise your hand if the room can’t hear
 2	work	Request came in right before the weekend
-2	work	Recruiting season starts right after the holidays
 2	work	Running numbers for the regional report all day
 2	work	Remind the team the reviews are due
 2	work	Rearranged the agenda, the roadmap goes first
@@ -1875,3 +1545,464 @@
 2	phone	Rosa says the rent check bounced, really?
 2	phone	Read your text, really funny
 2	phone	Ringing about the room for rent
+3	home	Right after dinner the kids want to read, so I run the bath first
+3	home	Remind me to ring the roofer, the leak in the bedroom is really bad
+3	home	Rent went up again, so I’m really thinking about getting a roommate
+3	home	Rinse the rice three times, or it comes out really sticky
+3	home	Raccoons got into the recycling, there’s trash all over the driveway right now
+3	home	Recipe says roast it for an hour, but ours runs hot, so check it early
+3	home	Rex ran right out the door when the delivery guy rang the bell
+3	home	Remember when we rented that tiny place with the red kitchen?
+3	home	Rather spend the money on a real couch than another rug
+3	home	Ready for school? Your ride’s here and you still need your raincoat
+3	home	Rachel and Rob are coming for dinner, so I’m making the roast
+3	home	Read me the recipe while I get the rest of the ingredients out
+3	home	Robin wants a rabbit for her birthday, and I’m really not ready
+3	work	Running the review right after lunch, so read the report before then
+3	work	Rachel’s out, so I’ll run the meeting and record it for her
+3	work	Really think we should revisit the rollout date, it feels rushed
+3	work	Respectfully, I’d rather not rewrite the whole thing two days before the release
+3	work	Room’s reserved until three, then the recruiting team has it
+3	work	Results are really promising, but the sample is small, so let’s run it again
+3	work	Reply to the vendor and remind them the rates were agreed in writing
+3	work	Right, so on the next slide you’ll see revenue by region
+3	work	Revised the roadmap, the redesign moves to the second half of the year
+3	work	Ruth is retiring, so we’re collecting for a gift, round the hat
+3	work	Recruiter wants references, can I really put your name down?
+3	work	Rebooted the server twice and it’s still running really slow
+3	work	Ran the survey again and the response rate went way up
+3	work	Reworked the budget, we’re roughly ten percent under, which is really nice
+3	shop	Return this for me? The receipt’s right here, and it’s really never been worn
+3	shop	Rack by the registers has the reading glasses, right next to the batteries
+3	shop	Really hoping you have this rug in a bigger size in the back room
+3	shop	Ring up the red one, and I’ll return the other one later
+3	shop	Running shoes run really narrow, so you might want to try a half size up
+3	shop	Restroom is right past the registers, the door with the red sign
+3	shop	Really need a gift for my sister, she’s really into running
+3	order	Ribs are really good, but the roast chicken is what I always get
+3	order	Ready to order, we’ll start with the rolls and the roasted peppers
+3	order	Reservation under Ramirez, we’re really early, is the table ready?
+3	order	Really sorry, I ordered the rigatoni and this looks like the ravioli
+3	order	Refills are free, and the rolls are right out of the oven
+3	order	Right, the spicy ramen, but really mild for the kids, please
+3	order	Room for dessert? Our rhubarb pie is really popular this time of year
+3	doctor	Rash on my right arm showed up after I raked the leaves Saturday
+3	doctor	Results from the bloodwork are ready, and they all look really normal
+3	doctor	Right shoulder’s been really stiff since I rearranged the garage
+3	doctor	Recovery room is right down the hall, your ride can wait in reception
+3	doctor	Retainer cracked right down the middle, can you replace it this week?
+3	doctor	Routine checkup, really, nothing’s wrong, I’m due for a refill too
+3	help	Roadside assistance? My car broke down on Route nine, right by the river
+3	help	Reach the router for me? The reset button is right on the back
+3	help	Read this form with me? I really can’t tell which box is right
+3	help	Rental car has a flat, who do I ring about a replacement?
+3	help	Right, so I turn at the red barn and keep going to the river?
+3	help	Room key stopped working, can you reset it for room four ten?
+3	help	Really need a ride to the airport tomorrow, can you run me over?
+3	help	Running really late for the train, which platform for Rochester?
+3	phone	Returning your call about the room, is it still for rent?
+3	phone	Really bad reception here, I’ll ring you right back from the car
+3	phone	Rescheduling the repair, the earliest they have is really next Thursday
+3	phone	Rosa, it’s me, the restaurant’s running late, so we’ll be there around eight
+3	phone	Right, so the refund should show up in roughly a week?
+3	phone	Ring the school and remind them Riley’s getting picked up early
+3	phone	Recording says your hours are really limited, are you open right now?
+3	phone	Remember to bring the receipt, they won’t do a return without it
+3	phone	Read me the confirmation number, I’ll write it right down
+3	phone	Ryan here, returning your message about the rental, ring me back
+3	meet	Remember Raj? He’s running the marathon this year, really impressive
+3	meet	Rachel and I were roommates for three years, right after college
+3	meet	Really nice to meet you, Rob’s told me about your restaurant
+3	meet	Recently moved here from Raleigh, still learning the roads and everything
+3	meet	Right, you’re Rosa’s brother, the one who races bikes, right?
+3	meet	Rafael said you run the robotics team at the high school
+3	out	Rain’s really coming down, let’s wait it out in the restaurant
+3	out	Ride to the game leaves at six, so be ready right after work
+3	out	Roads up to the lake are really rough after all the rain
+3	out	Rode the roller coaster three times, then the kids were really done
+3	out	Reservation’s at eight, but the restaurant is right around the corner
+3	out	Rest stop in twenty miles, and then we’re really close to Reno
+3	out	Room has a really nice view of the river, right over the bridge
+3	out	Route through town is really slow, let’s take the ring road instead
+2	meet	Rented the house with the red door
+2	out	Running the river trail Saturday, want to come?
+2	doctor	Rest the knee, then try running again
+2	shop	Raincoats are really picked over right now
+2	order	Rice comes with it, or roasted potatoes
+2	meet	Really love the roses in your yard
+2	meet	Retired last spring, now I read constantly
+2	home	Roommate leaves dishes everywhere, it’s really annoying
+2	work	Rough start, but a really strong finish
+2	work	Report’s due Friday, realistically Monday
+2	home	Really proud of you for reading that
+2	home	Rearrange the fridge, leftovers right in front
+2	doctor	Really sore throat, three days running
+2	shop	Rewards points expire soon, use them right away
+2	help	Return desk is really backed up
+2	out	Rather take the ferry, the ride’s gorgeous
+2	work	Rather sort this out in writing
+2	shop	Refund takes roughly a week to show up
+2	work	Right now the release is the priority
+2	help	Really sorry, is there a restroom around here?
+3	home	Rachel’s reading in her room, and Ryan’s supposed to be doing homework right now
+3	home	Remember to run the dishwasher before bed, the rack’s really full
+3	home	Really need a new rug for the hallway, this one’s ripped right down the middle
+3	home	Rabbit got out again and ran right under the neighbor’s porch
+3	home	Roommate wants to repaint the kitchen red, and I’d really rather not
+3	home	Raking the yard, then I’m running to the store, need anything for the recipe?
+3	home	Rinse the rice, then rest it in the pot with the lid on, right?
+3	home	Rent’s going up in the spring, so we’re really rethinking our budget
+3	home	Rover rolled around in the rain and came right back inside, muddy everywhere
+3	home	Ready for a really easy dinner? Rice, roasted vegetables, and leftover chicken
+3	home	Replaced the remote batteries, and it’s still really not working right
+3	home	Raised beds are ready, so this weekend we’re really planting the rest of the seeds
+3	home	Robbie’s room is right above the kitchen, so he hears every word we say
+3	home	Rearranged the living room and now the couch is right in front of the radiator
+3	home	Really cold in the basement, so I’m running a space heater down there right now
+3	work	Raj is running late, so let’s start the review without him and catch him up
+3	work	Rachel wrote a really clear summary, read it before you reply to the client
+3	work	Revenue is right on target, but our returns are running a little high this quarter
+3	work	Room three’s projector is broken again, can we really move to room four?
+3	work	Remind me to request the new laptop, mine restarts every hour or so
+3	work	Rather not rush the redesign, it’s the first thing customers really see
+3	work	Reviews are due Friday, and I’m really behind on writing mine
+3	work	Respectfully, the report reads really well, but the numbers on page two are wrong
+3	work	Ran into the regional manager in the elevator, she remembered the proposal
+3	work	Rescheduling the retro, half the team is out for the holiday, right?
+3	work	Rough idea of the timeline? The client really wants a release date
+3	work	Rachel and Rob are presenting, so I’ll run the slides and take questions
+3	work	Realistically we need two more weeks, so let’s reset expectations with the client right away
+3	work	Raise it with Ruth, she runs the budget and really knows the rules
+3	shop	Return line wraps around the store, is there really no other register open?
+3	shop	Right size, wrong color, do you have the same one in red?
+3	shop	Really nice rug, but I’d rather wait until it goes on sale
+3	shop	Rice, rolled oats, and raisins, that’s really all I need today
+3	shop	Register three is open right now, so you can come right over
+3	shop	Really want the running shoes, but I’m not ready to spend that much
+3	shop	Receipt’s in my email, I can read you the order number right now
+3	shop	Rack in the back has the returns, they’re really marked down
+3	shop	Rotisserie chickens are really popular, they’re usually gone right after five
+3	order	Right, so that’s two ramen, one rice bowl, and a round of rolls
+3	order	Reservation was for seven, but we’re running really late, can you hold it?
+3	order	Ribs or the roast chicken? I really can’t decide, what do you recommend?
+3	order	Really hungry, so I’ll get the rice bowl and a side of roasted carrots
+3	order	Refill the rolls, please, and could we get the ranch on the side?
+3	order	Rather not have the red onions, can you leave them off the wrap?
+3	order	Rice pudding’s really good here, we always order it right at the end
+3	doctor	Recovery’s been rough, really sore in the mornings, better by lunch
+3	doctor	Right wrist is really swollen, I fell on it running for the bus
+3	doctor	Remind me what the results mean, is that range really normal?
+3	doctor	Refill the red inhaler, please, I’m really running low
+3	doctor	Routine visit, but my right ear’s been ringing for a week
+3	doctor	Rest and fluids, and ring us right away if the fever comes back
+3	doctor	Records should arrive from my old doctor, she was really great, Dr. Reyes
+3	help	Right lane or left lane for the river road? I’m really lost
+3	help	Reach the rice on the top shelf for me? I really can’t get it
+3	help	Room’s really warm and the radiator won’t turn off, can someone come up?
+3	help	Ride never showed, and I really need to get to Rockville by noon
+3	help	Rental return closes at ten, is there really nowhere to leave the keys?
+3	help	Router’s blinking red, I restarted it twice, really not sure what’s wrong
+3	help	Really sorry, I’m looking for room twelve, is it right up these stairs?
+3	help	Read the label for me? The writing’s really small and I left my readers
+3	phone	Rosa, it’s Ray, I’m running late, I’ll be there right around eight
+3	phone	Remember the reservation’s at Rico’s, right by the river, not the other place
+3	phone	Right, so we’ll ring you when the repair is done, roughly Thursday
+3	phone	Received the refund, really appreciate you sorting that out so fast
+3	phone	Rachel left a message, she’s running a few minutes late for the review
+3	phone	Returning a call about a rental, a red sedan, reservation for Friday
+3	meet	Ran into Rosa at the store, she says the reunion is really happening
+3	meet	Remember the race last spring? It rained the whole time, right?
+3	meet	Rented a cabin up by the river with some friends, it was really relaxing
+3	meet	Right, we met at the restaurant opening, you were with Raul
+3	meet	Recently started running again, slowly, the river path is really nice
+3	meet	Roommate from college, Ravi, he’s really the reason I moved here
+3	out	Rain’s really picking up, so let’s run to the car right now
+3	out	Road trip to Richmond, then a couple of days at the river, really excited
+3	out	Route along the river is really pretty, but the road is pretty rough
+3	out	Really windy at the race, my number nearly ripped right off
+3	out	Rode the ferry over, rented bikes, and rode around the whole island
+3	out	Room’s ready, so we can drop our bags and run back out
+3	out	Rafting trip was rough, we got really soaked, but the kids loved it
+3	out	Rest stop’s right ahead, then we’re really only an hour from the resort
+3	home	Ready for bed? Brush your teeth, then read for twenty minutes in your room
+3	home	Roof’s leaking right over the dresser, grab a bucket and move the rug
+3	home	Rather we rent a moving truck than pay movers, it’s roughly half the price
+3	home	Remote’s right next to you, under the remains of your popcorn
+3	home	Rearranged the garage and now there’s room for the bikes and the rake
+3	home	Ran into the neighbor’s recycling bin backing out, I need to go apologize right now
+3	home	Remind your sister the recital’s Friday, and she promised to wear the red dress
+3	work	Requests for time off go to Rachel, and she really needs two weeks’ notice
+3	work	Right, I’ll write the recap and send it around before the end of the day
+3	work	Round of introductions first? There are a few really new faces in the room
+3	work	Read receipts say he read it Monday, and still no reply, really
+3	work	Raise the issue in the review, rather than in the hallway afterward
+3	work	Roughly how many rooms do we need for the retreat, twenty or thirty?
+3	work	Renewal’s coming up, and the client really wants a lower rate this year
+3	shop	Running out of rice and raisins, can you grab some on your way home?
+3	shop	Ring this up separately? It’s a return gift for my roommate
+3	shop	Really sorry, the reward discount didn’t come off, can you run it again?
+3	shop	Rugs are really heavy, can someone help me carry it to the car right now?
+3	shop	Restocking the rice aisle right now, give me a minute and I’ll grab you one
+3	shop	Receipt is required for returns, but we can look it up with your rewards number
+3	order	Rather do takeout tonight, the restaurant’s really loud on a Friday
+3	order	Ramen for me, and a rice bowl with roasted tofu for my roommate
+3	order	Right, and could we get the rib special for the table, really well done?
+3	order	Reservation for six under Rivera, right around seven, is that still all right?
+3	doctor	Rash on my right leg, red and raised, and it really itches at night
+3	doctor	Running a fever since Friday, and my throat is really raw
+3	doctor	Recheck the blood pressure in a month, and remember to reduce the salt, right?
+3	doctor	Rather get the flu shot right now, while I’m already in the room
+3	help	Really need to reach the rental office before they close, are they on this road?
+3	help	Right, so I go around the roundabout and take the road toward the river?
+3	help	Ride share driver dropped me at the wrong entrance, which way to reception?
+3	phone	Running a little behind, the roads are really icy, I’ll ring when I’m close
+3	phone	Rosa called, she said the rent’s really going up, ring her back tonight
+3	phone	Remind me tomorrow morning to ring the roofer, right after breakfast
+3	phone	Really can’t talk right now, I’m in a meeting, I’ll ring you around four
+3	phone	Repair shop says the car’s ready, but the bill is really rough
+3	phone	Rang the restaurant, they really can’t move our reservation to eight
+3	meet	Right, you’re the one who restored that red truck down the street
+3	meet	Raised on a ranch, really, out in Wyoming, and now I live right downtown
+3	out	Rained on our whole road trip, but the restaurants were really worth it
+3	out	Roller coaster was rough, I’m really not riding that again, ever
+3	out	Rangers closed the road, so we rerouted through the forest and it was beautiful
+3	out	Rental cabin had no reception, so we read books and rested all weekend
+3	out	Ride with us to the game, there’s really plenty of room in the van
+3	out	Reservations are really hard to get, so I booked the restaurant a month out
+3	out	Rough flight, really bumpy, but we landed right on time
+3	meet	Rafael’s really into rock climbing, he goes to the gym right after work
+3	meet	Rachel’s daughter is really into robots, she won the regional competition
+3	work	Ran the reports right before lunch, the revenue numbers really look strong
+3	home	Rabbit’s run needs a real roof, the hawks have been circling all week
+3	home	Remember where the receipts are? I really need them for the tax return
+3	home	Repaint the railing before winter, or it’s really going to rust
+3	shop	Really can’t find the rolling pins, are they near the baking aisle or the registers?
+3	doctor	Right eye’s been red and really watery since I rubbed it on Sunday
+3	phone	Ryan, ring me when you read this, the rental fell through
+3	work	Recruiter rang twice, I really need to reply before the end of the day
+3	meet	Rode in with Raj, he’s parking, he’ll be right in
+3	out	Rapids look really rough today, right? Maybe we rent kayaks instead
+3	home	Rice cooker broke, so I’m making the rice on the stove, really slowly
+3	home	Really think the kids are ready to ride their bikes to school alone?
+3	home	Roasted the red peppers last night, they’re right there in the fridge
+3	work	Rehearsed it twice, and I’m still running really long on the results section
+3	work	Reorg was announced this morning, and nobody really knows what the new roles are
+3	help	Restroom on this floor is really out of order, is there one right upstairs?
+3	meet	Really good to see you, it’s been ages, since Rob’s retirement party, right?
+3	meet	Remember Rita from the running club? She got a really great role in Raleigh
+3	meet	Ran into your brother at the rec center, he really looks like you, right?
+3	out	Really cold at the rink, so bring real gloves and a warm hat
+3	out	Riverside’s really crowded on Saturdays, so let’s ride over Sunday morning
+3	order	Regular fries or the really crispy ones? The crispy ones take a while, right?
+3	out	Rock wall’s really tall, right? The kids want to race right up it
+3	work	Remind the team the room rate for the retreat is due Friday
+3	home	Rent the carpet cleaner, the rug in the living room is really ruined
+3	work	Review’s been moved to Tuesday, so you really have the weekend to revise
+3	phone	Robin from the rental office, returning your call about the broken railing
+3	doctor	Right ankle rolled on the stairs, and it’s really bruised and swollen this morning
+3	meet	Rosa runs the farmers market, she really knows everyone in town
+3	out	Ride’s really long, so remember snacks, water, and the travel games for the kids
+3	home	Raining sideways, so I really don’t think the recycling truck is coming today
+3	help	Remind me where the recycling goes? This building really has a lot of rules
+3	phone	Running really late, the train’s stuck right outside the station, sorry
+3	meet	Recently joined the rowing club, the river’s really beautiful at sunrise
+3	shop	Return the red sweater and the rain jacket, I’ll keep the running tights
+3	order	Really nice place, right? The rice dishes are what everyone raves about
+3	doctor	Results should be ready Wednesday, and we’ll ring you right away either way
+3	home	Rolled the rugs up so the floor guy can refinish the room on Monday
+3	out	Restaurant ran out of the ribs, so we really had to settle for burgers
+4	home	Rent’s due on the first, and I really can’t cover your half again. I know work’s been rough. Can we sit down this weekend and figure out a real plan for the rest of the year?
+4	home	Right, so here’s the plan for Saturday. Ryan has a race at nine, Rosie has a recital at two, and somebody has to pick up the rental car. I really think we need a whiteboard.
+4	home	Remember that recipe Grandma used to make, the one with rice and roasted red peppers? I found it in an old box. Let’s try it Sunday and see if it really tastes the same.
+4	home	Rex ran right through the screen door again. I’ve repaired it twice this month. I’d really rather replace the whole thing than keep patching it every week.
+4	home	Rain’s supposed to last all weekend, so the yard work is off. I’d really like to repaint the bathroom instead. We have the roller and most of the paint, right?
+4	home	Rachel wants her room repainted purple. I said we’d talk about it after her report card comes home. Really, I think she’s earned it, but don’t tell her that yet.
+4	home	Roommate update. Ravi’s moving out at the end of the month, so the room’s really up for grabs. Rent is reasonable and the radiator works, mostly. Know anyone who’s looking?
+4	home	Read the kids two chapters tonight and they still wanted more. Riley really loves the one about the river otter. I think we’re going to need the next book in the series right away.
+4	home	Repair guy came about the fridge. He says it’s really the compressor, and replacing it costs roughly what a new fridge costs. I’d rather buy new. What do you think?
+4	home	Ruby’s rabbit got loose in the yard right before dinner. We ran around for twenty minutes and finally caught him under the rosebush. Everyone’s fine, but the roses are really not.
+4	work	Right, quick recap before we wrap up. Rachel owns the report, Raj owns the rollout, and I’ll reply to the client. Let’s regroup Thursday and really nail down the release date.
+4	work	Really appreciate everyone staying late for this. The redesign is rough in places, but the response from the client was really positive. Rest up this weekend, and we’ll review the remaining changes Monday.
+4	work	Rather than rewrite the whole proposal, can we revise the first two sections? The rest is really strong. I think the client mostly wants a clearer price and a realistic timeline.
+4	work	Regarding the review, I’d really like more time. The results came in late, and I want to run them again before we share anything. Would next Wednesday work for the room?
+4	work	Recruiter rang me this morning about a role in Raleigh. It’s really interesting, but I’m not ready to relocate right now. I said I’d rather stay remote, and she’s going to ask.
+4	work	Reminder for everyone, the retreat starts Thursday at ten. Rooms are reserved at the resort by the river. Bring a raincoat, because the forecast really looks rough for Friday.
+4	work	Remote folks, can you hear the room all right? Raise your hand if not. We’re going to run through the roadmap first, then take questions at the end.
+4	work	Ruth’s retiring after twenty years, and we’re throwing her a really nice party on Friday. Please sign the card at the reception desk. And remember, it’s a surprise, so don’t reply all.
+4	work	Results from the survey are really mixed. People love the new room booking tool, but they really don’t like the rollout of the new rules. Let’s present both sides honestly.
+4	shop	Really sorry, but I need to return this rug. It looked right online, but the red is really more of an orange in person. I have the receipt right here, and it’s never been used.
+4	shop	Running shoes are on the right wall, and the race gear is in the back. Really, the best ones for road running are the blue pair. They’re on sale through the weekend.
+4	shop	Rewards members get ten percent off today, so I’d really recommend signing up. It takes about a minute. Then I can ring everything up and take it right off the total.
+4	shop	Right, so I’d like the red one in a medium, and I’ll return the large I bought last week. Do I need the receipt, or can you really look it up with my number?
+4	order	Ready to order? Right, so we’ll have the ribs for the table, a rice bowl for me, and the ramen for him. Really spicy, please. And could we get some rolls while we wait?
+4	order	Reservation’s under Ramirez, for seven, but we’re running really late. Is there any way you can hold the table for twenty minutes? We’re right around the corner, I promise.
+4	order	Rather than three entrées, could we order a few small plates and share? The roasted carrots, the risotto, and the red pepper dip sound really good. Then maybe dessert after.
+4	doctor	Right knee has been really sore since I started running again. It’s fine when I rest, but it really aches on the stairs. Should I stop running for a while, or can I keep going slowly?
+4	doctor	Rash showed up on my right arm about three days ago. It’s red and raised and really itchy at night. I haven’t changed soaps, but I did rake a lot of leaves Saturday.
+4	doctor	Results came back, and really, everything looks normal. Your iron is a little low, so I’d recommend more red meat or leafy greens. Let’s recheck in three months, all right?
+4	doctor	Running low on my refill, and the pharmacy said they need a new request from you. Could you send it right over? I really only have about three days left.
+4	help	Really sorry to bother you, but I think I’m on the wrong road. I’m trying to reach the river trail parking lot. Is it right up ahead, or did I miss the turn?
+4	help	Rental car has a flat, right in the middle of the parking garage. I rang the roadside number, but they said it’s really busy. Is there anyone here who could help me change it?
+4	help	Room four ten, the radiator’s running really hot and the window won’t open. I’ve tried everything. Could someone come up and take a look, or move me to another room?
+4	help	Right, so I restarted the router and it’s still blinking red. I really need the internet for a call at ten. Is there anything else I can try, or should someone come out?
+4	phone	Rosa, it’s Ray. I’m running really late, the roads are a mess with all this rain. Order without me, and I’ll be there right around eight. Save me a roll, please.
+4	phone	Returning your call about the room for rent. I’m really interested, and I could come see it right after work tomorrow. Ring me back at this number when you get a chance.
+4	phone	Remember, the recital starts at six, and Rosie really wants you there. Park right behind the school, because the front lot fills up fast. Ring me when you’re close.
+4	meet	Really nice to meet you. Rachel’s told me so much about you. Right, you’re the one who runs the bakery on River Street? I’ve been meaning to try the raspberry rolls for months.
+4	meet	Remember me? We were roommates in Rochester, right after college. I’m really sorry I lost touch. I moved around a lot, but I’m back now, and I’d really like to catch up.
+4	meet	Recently moved here from Raleigh, so I’m still learning the roads. Really, any restaurant recommendations would help. We’ve eaten at the same ramen place three times this week.
+4	meet	Rafael and I met at a rock climbing gym, of all places. He was really good, and I was really not. He offered to show me the ropes, and the rest is history.
+4	out	Rain’s really coming down, so the race is delayed an hour. Let’s grab a coffee at the restaurant right by the start line. We can watch the radar from there and run when it clears.
+4	out	Road trip update. We reached Reno around noon, rested at a really nice park, and now we’re back on the road. Right now the kids are asleep, so we’re enjoying the quiet.
+4	out	Rented bikes and rode along the river all afternoon. Really the best day of the whole trip. Then we ate at a restaurant right on the water and watched the sunset.
+4	out	Reservations at the resort restaurant are really hard to get, so I booked one for Friday. Right after, there’s a show by the river. Remember to bring a warm jacket, it gets cold.
+4	out	Rafting was rough. We hit a really big rapid right at the start, and Ryan fell out. He was fine, and he really wants to go again tomorrow. I’m less sure.
+4	out	Running club meets right outside the library on Saturday mornings. It’s really relaxed, all paces are welcome. Afterward, we usually grab breakfast at the restaurant across the road.
+4	home	Recycling goes out tonight, right? I really can’t remember if it’s this week or next. Read me the calendar on the fridge, would you? I’ll roll the bins out after dinner.
+4	order	Really craving ramen tonight. Want to order from the place on Ridge Road? Right, the one with the really good broth. I’ll get the regular, and you get whatever you want.
+4	meet	Rarely make it to these parties, but I’m really glad I came. Rob makes the best rib sliders. Right, have you tried them yet? They’re right over there by the drinks.
+4	doctor	Remind me again, the round white pill is in the morning, and the red one is at night? I really don’t want to mix them up. Could you write it down for me?
+4	shop	Rice is on aisle three, right next to the beans. Raisins are on the same aisle, by the cereal. Really, if you can’t find something, ring the bell at the register and someone will come.
+4	help	Ride share dropped me at the wrong entrance. I’m really trying to reach the reception desk for a meeting at ten. Right, is it through these doors or around the back?
+4	out	Rangers closed the ridge trail after all the rain, so we took the river route instead. Really muddy, but really pretty. We saw a heron right by the bridge.
+4	work	Running late for the review, really sorry. The train’s stuck right outside the station. Start without me, and I’ll read the notes when I get in. Should be twenty minutes.
+4	home	Robbie asked if we could get a rescue dog. I said we’d really think about it. Right now, between work and school, I’m not sure we have the room or the time. What do you think?
+4	meet	Rosie’s birthday party is at the rec center on Saturday, right after lunch. RSVP to me by Thursday. There’ll be a rock wall, so remember real shoes, not sandals.
+4	work	Really proud of this release. Remember, three months ago we weren’t sure we’d make it. Right now the reviews are really strong. Take Friday off if you can.
+4	phone	Right, I wrote everything down. The repair is Thursday, between ten and noon, and the rate is ninety an hour. Really appreciate you fitting us in so fast.
+4	order	Refills on the lemonade are free, right? Great. Then I’ll have the rice bowl, and my roommate will have the ribs. Really hungry, so whatever comes out fastest.
+4	out	Really windy on the ferry ride over, and Rosa’s hat flew right off. A kid on the rail caught it. We laughed the rest of the way across.
+4	order	Really sorry, but this isn’t what I ordered. I asked for the roasted chicken with rice, and this is the rib plate. Whenever you get a chance, could you swap it? We’re in no real hurry.
+4	home	Rather than argue about the remote again, here’s the rule. Ryan picks Monday, Rosie picks Tuesday, and we rotate the rest of the week. Really, that’s the deal.
+4	work	Rachel, quick request. Could you review the report before it goes out? Really only the numbers on page three. Revenue looks right, but the returns seem really high to me.
+4	home	Raccoons ripped open the bag of rice in the garage last night. It’s really a mess out there. Can you help me clean it up right after breakfast, before the kids see it?
+4	work	Rough week, honestly. The server went down twice and the release slipped. But the team really rallied, and the customers barely noticed. I’d call that a real win, right?
+4	home	Really sorry about the racket last night. We were rearranging the living room and the rug got wedged right under the couch. It won’t happen again, at least not that late.
+4	out	Rode the train up the river for my birthday. Really relaxing, and the restaurant at the end of the line was right on the water. Remind me to take you next spring.
+4	meet	Raj, right? Rachel’s brother? We met at her wedding, at the restaurant by the river. Really good to see you again. Are you still running those long races every fall?
+4	work	Requests for the new laptops go through Rob now. Read his email for the rules, and reply with your room number. Realistically they’ll arrive in about three weeks.
+4	doctor	Recovery’s going really well. The swelling’s down and I can raise my right arm over my head again. Should I keep resting it, or can I return to rowing next week?
+0	home	Raccoon
+0	out	Racket
+0	out	Raft
+0	home	Rag
+0	home	Range
+0	work	Ranking
+0	home	Rattle
+0	meet	Reason
+0	home	Recess
+0	out	Recital
+0	home	Recycling
+0	out	Referee
+0	work	Region
+0	work	Rehearsal
+0	meet	Relative
+0	home	Remodel
+0	out	Replay
+0	help	Rescue
+0	out	Resort
+0	work	Respect
+0	out	Retreat
+0	meet	Reunion
+0	home	Riddle
+0	out	Rider
+0	out	Rival
+0	home	Robot
+0	out	Rocket
+0	out	Rookie
+0	home	Rooster
+0	home	Rose
+0	out	Row
+0	home	Ruler
+0	work	Rumor
+0	out	Runway
+0	out	Runner
+0	home	Rust
+0	out	Wreck
+0	shop	Wristwatch
+0	work	Writing
+0	meet	Raquel
+0	meet	Raul
+0	meet	Ravi
+0	meet	Rex
+0	meet	Rhea
+0	meet	Riley
+0	meet	Robbie
+0	meet	Rodney
+0	meet	Rosie
+0	meet	Roxanne
+0	meet	Ruben
+0	meet	Rocco
+0	out	Rockville
+0	out	Racine
+0	out	Redding
+0	out	Roswell
+0	order	Rutabaga
+0	order	Rapini
+0	order	Rugelach
+0	doctor	Radiologist
+0	work	Rep
+0	meet	Random
+0	shop	Ripe
+0	home	Rotten
+0	meet	Ridiculous
+0	meet	Rarely
+0	meet	Relieved
+0	work	Reasonable
+0	out	Rainstorm
+0	out	Raffle
+0	out	Rapids
+0	out	Rooftop
+0	out	Roadwork
+1	order	Rice cake
+2	home	Rice again? We really had rice last night
+2	home	Right, whose turn is it to walk Rex?
+2	home	Room’s finally clean, don’t ruin it
+2	work	Rather wait for Rachel before we decide
+2	work	Running behind on the report, sorry
+2	work	Right, let’s regroup after lunch
+2	shop	Really like these, are they returnable?
+2	shop	Rain boots for kids, any in red?
+2	order	Rice with the curry, or roti?
+2	meet	Remember me from Rosa’s barbecue?
+2	meet	Really, you two were roommates?
+2	out	Rain stopped, let’s run for it
+2	out	Rented kayaks and rowed across the lake
+2	out	Ride’s really bumpy on this road
+2	phone	Ring me after the recital
+2	phone	Right, I’ll remind her tonight
+2	doctor	Really tired lately, even after resting
+2	doctor	Right side hurts when I reach up
+2	help	Recycling or regular trash for this?
+2	help	Rinse these before they go in recycling?
+2	work	Really good point, Rob, write that down
+3	out	Ran the race in under an hour, really happy
+2	meet	Rodney’s really funny, have you met him?
+2	phone	Received the photos, really cute
+2	shop	Ripe tomatoes? These are really green
+2	order	Rib special’s really good, I recommend it
+2	help	Right turn after the red building?
+2	home	Raining, so the recycling can wait till tomorrow
+1	home	Rex, come here
+1	home	Recycling’s full
+1	home	Ruined the sauce
+1	home	Rice is burning
+1	out	Rained all night
+1	out	Ride or walk?
+1	out	Rooftop’s closed
+1	work	Rewrite it?
+1	work	Room’s free now
+1	work	Results by Friday?
+1	shop	Rewards number, please
+1	shop	Return or exchange?
+1	order	Rice on top
+1	order	Really good soup
+1	meet	Really? No way
+1	meet	Rosie, hi
+1	meet	Right, of course
+1	phone	Ring me tomorrow
+1	phone	Reply when free
+1	help	Restroom, please?
+1	help	Right this door?
+1	doctor	Results look fine?
+1	out	Race you there

@@ -189,7 +189,6 @@
 1	order	Extra pickles
 1	order	Espresso to go
 1	order	Enough for four
-1	phone	Ethan speaking
 1	phone	Emma here
 1	phone	Eric, it’s me
 1	phone	Erin, quick question
@@ -409,7 +408,6 @@
 2	order	Every dish here is good, honestly
 2	order	Eli wants his fries extra crispy
 2	order	Eat in, and a table by the window
-2	phone	Ethan speaking, how can I help
 2	phone	Emma here, returning your call
 2	phone	Eric, it’s me, are you free
 2	phone	Erin, quick question about Friday
@@ -522,7 +520,6 @@
 2	work	Expenses over fifty need a receipt
 2	work	Ella starts on the team next week
 2	work	Eric’s presenting the quarterly results
-2	work	Engineering has a fix ready tomorrow
 2	work	Events team needs an answer today
 2	shop	Earrings like these, but in gold
 2	shop	Earbuds are on sale this week
@@ -726,7 +723,6 @@
 3	order	Extra sauce for the wings, and could you make them a little extra crispy
 3	order	Eli wants his fries extra crispy, and a lemonade with easy ice
 3	order	Every dish we’ve had here is great, so what else would you suggest for us
-3	phone	Ethan speaking, how can I help you this evening, are you calling about an order
 3	phone	Emma here, returning your call from earlier about the estimate for the kitchen
 3	phone	Erin, quick question about Friday, is the event still starting at eight
 3	phone	Elena calling back about the order, I think there was an error with the address
@@ -928,3 +924,1089 @@
 4	meet	Eva, this is my neighbor Edgar. He’s lived in this building for eleven years and knows everyone. Edgar, Eva moved in last week, on the eighth floor. Any tips for her?
 4	help	Excuse me, I left my bag on the train this evening. It’s a black backpack with an envelope inside, and my name is on it, Eric Evans. Is there a lost and found here?
 4	home	Ella, your lunch is on the counter. There’s an egg sandwich, an apple and some extra crackers. Eat everything this time, please. And don’t forget your jacket, it’s cold early in the morning.
+0	home	Eat
+0	home	Eaten
+0	home	Eldest
+0	meet	Elder
+0	out	Elk
+0	out	Eel
+0	order	Eclair
+0	order	Escarole
+0	order	Elote
+0	order	Enoki
+0	phone	Emoji
+0	help	Empathy
+0	out	Encore
+0	out	Energetic
+0	work	Enroll
+0	out	Entertainment
+0	work	Enthusiasm
+0	home	Entryway
+0	work	Environment
+0	out	Epic
+0	home	Episode
+0	work	Equal
+0	work	Erase
+0	work	Escalate
+0	shop	Essential
+0	meet	Etiquette
+0	out	Exciting
+0	shop	Exclusive
+0	home	Exhausted
+0	out	Exhibit
+0	out	Expedition
+0	shop	Expiration
+0	help	Extinguisher
+0	out	Excursion
+0	shop	Expire
+0	out	Explore
+0	work	Extend
+0	out	Extreme
+0	meet	Exaggerate
+0	doctor	Examine
+0	work	Exception
+0	out	Excitement
+0	out	Enormous
+0	home	Entire
+0	work	Entry
+0	meet	Envy
+0	work	Endless
+0	meet	Engagement
+0	out	Enjoyable
+0	work	Evidence
+0	meet	Edwin
+0	meet	Eden
+0	meet	Elias
+0	meet	Ellis
+0	meet	Eloise
+0	meet	Emerson
+0	meet	Emery
+0	meet	Emmett
+0	meet	Enzo
+0	meet	Erik
+0	meet	Ernest
+0	meet	Estelle
+0	meet	Evelyn
+0	meet	Everett
+0	meet	Ezekiel
+0	out	Evansville
+0	out	Edmonton
+0	out	Englewood
+0	out	Elkhart
+0	out	Emporia
+1	order	Eggs, scrambled soft
+1	order	Extra lemon
+1	order	Extra crispy, please
+1	order	Eggs on rye
+1	order	Everything on it
+1	order	Egg whites only
+1	order	Eggplant, no cheese
+1	order	Espresso, single
+1	order	Extra foam
+1	order	Elote, extra lime
+1	order	Enchilada platter
+1	order	Each one separately
+1	order	Eat in, please
+1	order	Egg drop soup
+1	order	Eclair and coffee
+1	order	Extra dressing
+1	order	Extra ice
+1	order	Eight wings
+1	order	Eleven of us
+1	order	Everything bagel, toasted
+1	order	Egg tarts, two
+1	order	Endless fries?
+1	order	Enough for everyone?
+1	phone	Emma, call back
+1	phone	Eric, you around?
+1	phone	Ethan, it’s Dad
+1	phone	Evan, pick up
+1	phone	Eli, good news
+1	phone	Erin, you there?
+1	phone	Ella, it’s Mom
+1	phone	Eddie, call me
+1	phone	Emmett’s phone
+1	phone	Evelyn, hi
+1	phone	Eight o’clock?
+1	phone	Eleven thirty?
+1	phone	Evening, anyone?
+1	phone	Email’s fine
+1	phone	Exactly, see you
+1	phone	Everything alright?
+1	phone	Even tomorrow?
+1	phone	Each Sunday
+1	phone	Enrique, hey
+1	phone	Elias calling
+1	phone	Excellent, thanks
+1	phone	Expect me soon
+1	phone	Ended up home
+1	meet	Emma’s fiance
+1	meet	Eric’s roommate
+1	meet	Ethan’s mom
+1	meet	Evan, right?
+1	meet	Eli from soccer
+1	meet	Erin’s neighbor
+1	meet	Enzo, welcome
+1	meet	Estelle, hello
+1	meet	Ellis, hey
+1	meet	Emery’s dad
+1	meet	Ezekiel, nice
+1	meet	Every year, right?
+1	meet	Ever been here?
+1	meet	Enjoying yourself?
+1	meet	Envy that view
+1	meet	Early birds
+1	meet	Even you?
+1	meet	Excuse me, hi
+1	work	Email incoming
+1	work	Edits attached
+1	work	Each Friday
+1	work	Exactly as planned
+1	work	Ethan’s out
+1	work	Emma’s presenting
+1	work	End of quarter
+1	work	Early draft
+1	work	Excellent question
+1	work	Extend the deadline?
+1	work	Eight slides
+1	work	Eleven attendees
+1	work	Every other week
+1	work	Escalate it
+1	work	Everyone’s muted
+1	work	Ending early
+1	work	Enough for today
+1	work	Expect delays
+1	work	Expense approved
+1	work	Exit ticket
+1	work	Enroll by Friday
+1	work	Erin’s team
+1	work	Eric approved it
+1	work	Entry level
+1	work	Equal shares
+1	shop	Extra bags?
+1	shop	Exchange or refund?
+1	shop	Expired already?
+1	shop	Eggs, large brown
+1	shop	Earrings, silver
+1	shop	Every size?
+1	shop	Electric kettle
+1	shop	Exact change, here
+1	shop	Ending today?
+1	shop	Even exchange
+1	shop	Envelopes, padded
+1	shop	Extension cords
+1	shop	Easter baskets
+1	shop	Each or both?
+1	shop	Emergency kit
+1	help	Extra hands?
+1	help	Exit’s blocked
+1	help	Emma knows
+1	help	Eric has tools
+1	help	Either works
+1	help	Empty the trap
+1	help	Enter here
+1	help	Every light’s out
+1	help	Engine won’t start
+1	doctor	Elbow’s sore
+1	doctor	Earache, left side
+1	doctor	Every few hours
+1	doctor	Early morning, mostly
+1	doctor	Exercise helps
+1	doctor	Eating less
+1	doctor	Even at night
+1	doctor	Ethan’s checkup
+1	doctor	Emma’s shots
+1	doctor	Exhausted lately
+1	home	Eat your peas
+1	home	Everyone, dinner
+1	home	Elbows off
+1	home	Emma, bath
+1	home	Ethan, shoes
+1	home	Eggs again?
+1	home	Everybody up
+1	home	Early night
+1	home	Eight already?
+1	home	Evening, love
+1	home	Entire pizza?
+1	home	Even the dog
+1	home	Eli’s sleeping
+1	home	Episode two?
+1	home	Erin’s home
+1	home	Everything’s wet
+1	home	Eat something
+1	home	Enough screen time
+1	home	Eleven, bedtime
+1	out	Exit fourteen
+1	out	Elk crossing
+1	out	Early flight
+1	out	Every weekend
+1	out	Encore, please
+1	out	Ethan’s game
+1	out	Emma’s recital
+1	out	Exhibit opens Friday
+1	out	Even colder today
+1	out	Edmonton in winter
+1	out	Evansville road trip
+1	out	Exploring downtown
+1	out	Each way
+1	out	Eastbound train
+1	out	Empty beach
+1	out	Escape room Saturday?
+1	out	Eight miles
+1	out	Elevation’s brutal
+1	out	Englewood exit
+0	meet	Edwina
+0	out	Elmhurst
+0	out	Edgewater
+0	shop	Emollient
+1	order	Even milder?
+1	order	Extra spicy
+1	order	Eggs, poached
+1	order	Earl Grey, hot
+1	order	Entrees now
+1	order	Enough, thanks
+1	order	Every side?
+1	order	Eggplant curry
+1	order	Extra rice
+1	order	Elbow pasta
+1	order	English breakfast tea
+1	phone	Emery, call me
+1	phone	Ellis, hey there
+1	phone	Erik, quick one
+1	phone	Estelle, hi dear
+1	phone	Ezekiel, you up?
+1	phone	Evening works better
+1	phone	Eight tomorrow?
+1	phone	Emailing it now
+1	phone	Exactly, yeah
+1	phone	Everyone’s fine
+1	phone	Ended the call
+1	phone	Errands, call later
+1	phone	Eli, voicemail again
+1	phone	Emma’s at school
+1	meet	Elias, hey
+1	meet	Emmett’s wife
+1	meet	Evelyn, welcome back
+1	meet	Ella’s boyfriend
+1	meet	Eddie’s cousin
+1	meet	Ever met Emma?
+1	meet	Excited, honestly
+1	meet	Elevator buddies
+1	meet	Envy your shoes
+1	meet	Every party, right?
+1	meet	Enjoy the cake
+1	meet	Eric, my brother
+1	work	Email me later
+1	work	Everyone agree?
+1	work	Edits by noon
+1	work	Ethan’s presenting
+1	work	Extra hour
+1	work	Early access
+1	work	Eight sharp, everyone
+1	work	Everything’s ready
+1	work	Exactly, next slide
+1	work	Emma’s call
+1	work	Elevator again
+1	work	Each quarter
+1	work	Enrollment closes Friday
+1	work	Excellent progress
+1	work	Ending at noon
+1	shop	Eggs, organic
+1	shop	Extra small
+1	shop	Electric toothbrush
+1	shop	Earbuds, wireless
+1	shop	Every flavor?
+1	shop	Exchange policy?
+1	shop	Ends Sunday?
+1	shop	Exactly this one
+1	shop	Eight pack
+1	help	Elevator’s jammed
+1	help	Empty, sorry
+1	help	Eric’s ladder
+1	help	Easier this way
+1	help	Emma’s got it
+1	help	Entire shelf fell
+1	help	Exit, left side
+1	doctor	Ear feels full
+1	doctor	Elbow again
+1	doctor	Every night, almost
+1	doctor	Eating fine
+1	doctor	Exercise, yes
+1	doctor	Eleven days
+1	home	Emma, dinner’s ready
+1	home	Ethan, bedtime
+1	home	Eggs or cereal?
+1	home	Everyone’s asleep
+1	home	Eli, homework
+1	home	Erin’s cooking
+1	home	Extra pillow?
+1	home	Even the cat
+1	home	Early dinner tonight
+1	home	Evening walk, buddy
+1	home	Episode three
+1	out	Early start
+1	out	East River
+1	out	Evening show
+1	out	Emma’s birthday
+1	out	Eight blocks
+1	out	Eighth row
+1	out	Entire weekend
+1	out	Elevation gain?
+1	out	Excellent view
+1	out	Erie in August
+2	home	Everyone out of the bathroom, please
+2	home	Even the dog is sick of the rain
+2	home	Every single sock is missing its partner
+2	home	Enough with the drums, it’s nine o’clock
+2	home	Emma wants to paint her room purple
+2	home	Ethan forgot his lunch on the counter
+2	home	Early bedtime tonight, we have a long drive
+2	home	Eggs are boiling, keep an eye on them
+2	home	Either you walk the dog or I do
+2	home	Everything in the fridge smells like onions
+2	home	Eli spilled cereal all over the couch
+2	home	Ever since the move, the cat hides
+2	home	Erin is coming home for the weekend
+2	home	Eleven already, how did that happen
+2	home	Extra blankets are in the hall closet
+2	home	Empty your pockets before the wash
+2	home	Eight people for dinner, we need chairs
+2	home	Everybody grab a bag from the car
+2	home	Ella lost another mitten at school
+2	home	Eddie from next door wants his rake back
+2	home	Even the baby is asleep, finally
+2	home	Every time I sit down, the doorbell rings
+2	home	Enough cookies, you’ll ruin your dinner
+2	home	Eat something before you head out
+2	home	Ethan, did you feed the fish
+2	home	Emma’s friends are sleeping over again
+2	home	Exactly where did you put the scissors
+2	home	Extra chores for whoever broke the lamp
+2	home	Early dinner, then a movie on the couch
+2	home	Everyone needs to clean up their own dishes
+2	home	Eggs, toast and fruit for breakfast
+2	home	Either the sink is leaking or the dishwasher
+2	home	Ever notice the neighbors mow at seven
+2	home	Eli wants a hamster for his birthday
+2	home	Erin says the rent is going up
+2	home	Evan finally finished the bookshelf
+2	home	Excited for the long weekend, honestly
+2	home	Expect the plumber around noon tomorrow
+2	home	Explain to me why the milk is warm
+2	home	Exhausted, I’m going to bed early
+2	home	Even with the heat on, it’s freezing
+2	home	Emma helped me make the pancakes
+2	home	Everything is packed except the kitchen
+2	home	Easier to order pizza than cook tonight
+2	home	Entire weekend of rain, so board games
+2	home	Each of you gets one slice of cake
+2	home	Episode four, then we’re going to sleep
+2	out	Every bench in the park was taken
+2	out	Early flight tomorrow, so I’m staying in
+2	out	Even in the rain, the hike was great
+2	out	Eli scored his first goal today
+2	out	Emma’s team plays at ten on Saturday
+2	out	Exit fourteen, then a left at the light
+2	out	Everyone’s meeting at the diner after
+2	out	Ethan wants to try the escape room
+2	out	Enough sun for one day, let’s head in
+2	out	Either the lake or the beach this weekend
+2	out	Ever been to the market on Sundays
+2	out	Erin got us into the comedy club
+2	out	East side has better tacos, trust me
+2	out	Eight miles in, and my legs are done
+2	out	Evening tide comes in around six
+2	out	Everybody brought a dish to the picnic
+2	out	Extra innings, and we’re still here
+2	out	Evan rented a cabin for the long weekend
+2	out	Even the cab driver got lost
+2	out	Elk walked right across the road
+2	out	Empty beach, at seven in the morning
+2	out	Emmett caught three fish before breakfast
+2	out	Every year we do the same trip
+2	out	Ella’s recital starts at four
+2	out	Easter brunch at my aunt’s again
+2	out	Everyone in line was so friendly
+2	out	Expect snow on the drive back
+2	out	Exploring the old town on foot today
+2	out	Ended up at a tiny pizza place
+2	out	Enjoyed the show, but the seats were tight
+2	out	Eleven hours on the train, never again
+2	out	Excited to see the fireworks tonight
+2	out	Each ticket comes with a free drink
+2	out	Eddie wants to bike along the river
+2	out	Erie is lovely in the summer
+2	work	Everyone, can you see my screen
+2	work	Email me the deck when you can
+2	work	Ethan is presenting the budget today
+2	work	Even with the delay, we’re on track
+2	work	Exactly, that’s the point I was making
+2	work	Every Monday at nine, without fail
+2	work	Early numbers look good for the quarter
+2	work	Emma, you’re on mute again
+2	work	Either way, we need an answer today
+2	work	Enough slides, let’s talk about the plan
+2	work	Eric asked if we can meet earlier
+2	work	Extra hands on the project would help
+2	work	Each team gets ten minutes to present
+2	work	Expect the contract by end of week
+2	work	Eli’s camera is frozen again
+2	work	Erin, could you take notes today
+2	work	Eight people on the call, and one agenda
+2	work	Ever since the update, the app crashes
+2	work	Elevator small talk with the new boss
+2	work	Ending a few minutes early today
+2	work	Everybody gets Friday off, apparently
+2	work	Edits are due by three
+2	work	Evan, I see it a little differently
+2	work	Emailing the client now, give me a minute
+2	work	Everything is in the shared drive
+2	work	Exhausted after that presentation, honestly
+2	work	Explain the timeline one more time
+2	work	Even the intern found the typo
+2	work	Excited about the new office, mostly
+2	work	Expense reports are due on Thursday
+2	work	Eleven is better for me than ten
+2	work	Every slide needs a source
+2	work	Emma, I’ll have to say no this time
+2	work	Except for Friday, I’m free all week
+2	work	Early in the week works best for Eric
+2	work	Enjoy your vacation, we’ll handle it
+2	work	Eventually they agreed to the price
+2	work	Either Ethan or I can cover it
+2	work	Every client loved the new logo
+2	phone	Emma, it’s Mom, call me back
+2	phone	Eric, I’m outside, come on down
+2	phone	Everything okay, I saw you called
+2	phone	Evening, is this a good time
+2	phone	Eight o’clock still works for me
+2	phone	Email me the address, I’ll be there
+2	phone	Erin, you’re breaking up a little
+2	phone	Eli, your mom wants you home
+2	phone	Exactly, I’ll see you there
+2	phone	Every time I call, it’s voicemail
+2	phone	Early dinner Sunday, are you in
+2	phone	Evan, the game is on at eight
+2	phone	Ella, did you get my text
+2	phone	Eddie, it’s me, about the car
+2	phone	Ended up working late, sorry I missed you
+2	phone	Emmett, I’m in the elevator, losing you
+2	phone	Evelyn, happy birthday from all of us
+2	phone	Excuse the noise, I’m at the airport
+2	phone	Eleven thirty is a little late for me
+2	phone	Elias, the movie starts at seven
+2	phone	Everyone says hi from the beach
+2	meet	Emma and I met in college
+2	meet	Ethan lives in the apartment upstairs
+2	meet	Ever been to one of these before
+2	meet	Everyone here seems to know each other
+2	meet	Eric, this is my neighbor Priya
+2	meet	Even the host doesn’t know everyone
+2	meet	Erin and I take the same bus
+2	meet	Every year this party gets bigger
+2	meet	Evan, love the jacket, is it new
+2	meet	Eli and my son play baseball together
+2	meet	Ella is the one who made the cake
+2	meet	Enjoying the party, or ready to leave
+2	meet	Envy your garden, it’s so pretty
+2	meet	Eddie, how do you know the host
+2	meet	Each time I see you, new haircut
+2	meet	Elevator small talk is my specialty
+2	meet	Emmett, didn’t we meet at the wedding
+2	meet	Evelyn, this is my date, Marcus
+2	meet	Early to the party, as usual
+2	meet	Exactly, that’s how we met too
+2	meet	Ernest and I coach the same team
+2	meet	Estelle, it’s been ages, how are you
+2	shop	Eggs, milk and bread, that’s all
+2	shop	Extra large, if you have it
+2	shop	Even on sale, that’s too much
+2	shop	Every size is sold out online
+2	shop	Exchange this for a smaller one, please
+2	shop	Earbuds for my son, nothing fancy
+2	shop	Electric kettles, are they over there
+2	shop	Either color is fine, whichever is cheaper
+2	shop	Envelopes and stamps, do you sell those
+2	shop	Expired last week, can I still return it
+2	shop	Emma likes the green, I like the blue
+2	shop	Everything in this aisle is half off
+2	shop	Exactly what I needed, thank you
+2	shop	Easter candy is already on the shelves
+2	shop	Each one, or for the pack
+2	shop	Eight dollars for one avocado, wow
+2	shop	Extension cords, the long kind
+2	shop	Ethan needs new cleats by Saturday
+2	shop	Ever had the store brand, is it good
+2	shop	Enough paper towels for a month
+2	help	Elevator is stuck between floors again
+2	help	Eric has a ladder, ask him
+2	help	Every light on the street is out
+2	help	Even after the reset, it won’t connect
+2	help	Easy, lift with your knees
+2	help	Emma knows how to work the printer
+2	help	Extra hands for the move on Saturday
+2	help	Either push or pull, it’s stuck
+2	help	Empty the lint trap first, then try again
+2	help	Ethan can watch the kids for an hour
+2	help	Ever replaced a faucet before
+2	help	Error message again, any ideas
+2	help	Entire shelf came down in the night
+2	doctor	Earache started on Sunday night
+2	doctor	Every morning I wake up stiff
+2	doctor	Even after resting, my knee is sore
+2	doctor	Emma needs a form signed for camp
+2	doctor	Ethan has a rash on his arm
+2	doctor	Eating less, but not losing weight
+2	doctor	Exercise makes the ache worse
+2	doctor	Eight hours of sleep and still tired
+2	doctor	Either day works for the follow up
+2	doctor	Eleven days with this cough
+2	doctor	Eli is due for his checkup
+2	doctor	Erin drove me, she’s in the lobby
+2	doctor	Exactly where does it hurt, can you point
+2	order	Eggs over medium and wheat toast
+2	order	Extra hot, and no foam
+2	order	Even a small one is fine
+2	order	Espresso and a slice of the lemon cake
+2	order	Either the soup or the salad, you pick
+2	order	Each of us wants our own check
+2	order	Eight of us, is there a table
+2	order	Emma will have the pancakes
+2	order	Extra napkins, we have kids
+2	order	Eggplant parm, and a side of greens
+2	order	Enough bread for the table, please
+2	order	Eat here, and could we sit outside
+2	order	Earl Grey with milk, please
+2	order	Excuse me, we’re ready to order
+2	order	Enchiladas, but with the green sauce
+2	order	Eric is running late, start without him
+2	home	Every bill came on the same day
+2	home	Even after rent, we’re doing okay
+2	home	Electric bill doubled this month, somehow
+2	home	Eighty dollars for a parking ticket, ugh
+2	home	Extra money goes into the trip fund
+2	home	Each roommate pays a third of the internet
+2	home	Ethan owes me twenty for the pizza
+2	home	Emma’s saving up for a new bike
+2	home	Expensive week, so we’re cooking at home
+2	home	Eventually we’ll pay off the car
+2	home	Emma has a spelling test on Friday
+2	home	Ethan’s science fair project is a volcano
+2	home	Every page of the homework is wrinkled
+2	home	Eli needs help with his math worksheet
+2	home	Erin starts college in the fall
+2	home	Exams are next week, so it’s quiet here
+2	home	Eighth grade graduation is in June
+2	home	Essay due tomorrow, and he hasn’t started
+2	home	Even the teacher said it was hard
+2	home	Everyone in his class got the flu
+2	home	Enough knitting for today, my hands hurt
+2	home	Every weekend he works on that old car
+2	home	Emma’s learning guitar, slowly, and loudly
+2	home	Ethan built a birdhouse in the garage
+2	home	Either the bread rises or it doesn’t
+2	home	Eggs need to be room temperature, apparently
+2	home	Extra garlic, always, in everything
+2	home	Every recipe says thirty minutes, never true
+2	home	Edges are burnt, but the middle is perfect
+2	home	Empty the pan before it smokes
+2	home	Evan is trying to make sourdough again
+2	home	Elbow grease and a sponge, that’s all
+2	home	Even the stove has a light out
+2	home	Every drawer in the kitchen sticks
+2	home	Eric patched the hole in the wall
+2	home	Each step on the porch creaks
+2	home	Electrician comes Thursday between eight and noon
+2	home	Ever since the storm, the gutter leaks
+2	home	Entire basement smells like wet carpet
+2	home	Emma’s dog chewed through the cable again
+2	home	Elderly neighbor needs help with her groceries
+2	home	Everybody on the street is out shoveling
+2	home	Ellen across the hall brought us soup
+2	out	Even the pond froze over last night
+2	out	Eighty degrees in March, I’ll take it
+2	out	Every forecast says something different
+2	out	Early snow, and I don’t have boots yet
+2	out	Evening thunderstorms all week, apparently
+2	out	Enough wind to knock over the grill
+2	out	Ethan wants to go sledding before it melts
+2	out	Every flight out of here is delayed
+2	out	Exit row seats, and lots of leg room
+2	out	Even the hotel lobby was beautiful
+2	out	Eight countries in two weeks, never again
+2	out	Emma lost her passport, then found it
+2	out	Eli slept the whole flight, thank goodness
+2	out	Ever tried the street food in Mexico City
+2	out	Early check in, if they have it
+2	out	Every museum was closed on Monday
+2	out	Erin planned the entire trip on a napkin
+2	out	Evan’s first time on a plane
+2	out	Eastern time, so we lost three hours
+2	out	Enormous waves at the beach today
+2	out	Every seat on the bus was taken
+2	out	Emma’s soccer game got rained out
+2	out	Extra time, and it’s still tied
+2	out	Eli made the swim team, finally
+2	out	Everyone on the team got a trophy
+2	out	Even the coach was laughing
+2	out	Ethan ran his first five K
+2	out	Each lap is a quarter mile
+2	out	Evening league starts back up in April
+2	work	Everyone, give me two minutes to set up
+2	work	Eight slides, and I’ll keep it short
+2	work	Ending with questions, so hold that thought
+2	work	Exactly how much time do I have
+2	work	Every chart is from the last quarter
+2	work	Even if we miss Friday, it’s fine
+2	work	Emma, could you advance the slide for me
+2	work	Early feedback has been pretty positive
+2	work	Each of these numbers is a little rough
+2	work	Ethan will walk you through the details
+2	work	Elevator pitch, thirty seconds, go
+2	work	Except for the last slide, it’s ready
+2	work	Excellent, then let’s move to the demo
+2	work	Erin pushed back, and she was right
+2	work	Ever heard the one about the stapler
+2	work	Eli tells the worst jokes on the team
+2	work	Every joke at this meeting falls flat
+2	work	Everyone laughed, even the client
+2	work	Exactly why I said no the first time
+2	work	Email me again next month, and I’ll see
+2	work	Enough on my plate already, sorry
+2	work	Eric changed his mind about the launch
+2	work	Eventually I agreed, but I wasn’t thrilled
+2	work	Every time we plan, the plan changes
+2	work	Emma got the promotion, finally
+2	work	Engineering found the bug this morning
+2	work	Elevator was packed, so I took the stairs
+2	work	Everyone is on video except Ethan
+2	work	Eleven people, and only one is talking
+2	phone	Ethan texted, he says he’s on his way
+2	phone	Emma’s text says call me when you’re up
+2	phone	Eric left a voicemail about the dog
+2	phone	Everyone in the group chat says yes
+2	phone	Even his texts sound tired
+2	phone	Erin’s voicemail says call after six
+2	phone	Every text from Mom ends with love you
+2	phone	Eli wrote back, he can’t make it
+2	phone	Evan says he’s running ten minutes late
+2	phone	Exactly what she said was, see you soon
+2	phone	Eight missed calls, what happened
+2	phone	Email from the school, field trip forms
+2	phone	Ella’s message says the cake is ready
+2	phone	Eddie says the game got moved to Sunday
+2	phone	Expect my call around lunch
+2	phone	Emmett, I changed my mind, let’s do Friday
+2	phone	Evening plans changed, call me
+2	phone	Everything’s fine, I promise
+2	meet	Emma, your date is here early
+2	meet	Ever tried the bar on the corner
+2	meet	Eric picked the restaurant for our first date
+2	meet	Everyone at the table ordered the same thing
+2	meet	Ethan asked me out after the game
+2	meet	Even our first date was a little awkward
+2	meet	Exactly one year since our first date
+2	meet	Erin’s party starts at eight, bring something
+2	meet	Everybody is in the kitchen at this party
+2	meet	Eli brought his famous seven layer dip
+2	meet	Each guest brings one dish, that’s the rule
+2	meet	Evan is the one by the punch bowl
+2	meet	Elevator small talk, how about this weather
+2	meet	Early again, I’m always the first one
+2	meet	Emmett lives on twelve, I’m on fourteen
+2	meet	Evening, are you headed to the lobby
+2	meet	Every morning we end up in this elevator
+2	meet	Ella, you look great, how’s the new job
+2	shop	Expensive, but it’ll last forever
+2	shop	Even the clearance rack is pricey
+2	shop	Every coupon I have is expired
+2	shop	Exactly the same, but ten dollars cheaper
+2	shop	Eight ninety nine, plus tax
+2	shop	Eggs went up again, unbelievable
+2	shop	Electric blankets, are they in bedding
+2	shop	Earrings for my sister, something simple
+2	shop	Emma needs school supplies, the whole list
+2	shop	Ethan grew out of every pair of jeans
+2	shop	Eraser, glue sticks and a ruler
+2	shop	Exchange this, it was a gift
+2	shop	Ever had these cookies, are they good
+2	help	Eric, can you look at my sink
+2	help	Emma, hold the flashlight a little higher
+2	help	Every screw in this thing is stripped
+2	help	Even the landlord couldn’t open it
+2	help	Ethan knows a good mechanic
+2	help	Easiest way to unclog a drain
+2	help	Electrician says it’s the breaker, not the outlet
+2	help	Eli can help carry the couch
+2	help	Elevator’s out, so the stairs it is
+2	doctor	Ethan sprained his ankle at soccer
+2	doctor	Emma bumped her head on the slide
+2	doctor	Even small stairs make my knee ache
+2	doctor	Every pollen season is worse than the last
+2	doctor	Eczema flares up every winter
+2	order	Eggs scrambled, and bacon extra crispy
+2	order	Extra syrup on the side, please
+2	order	Earl Grey for her, coffee for me
+2	order	Everything comes with fries, right
+2	order	Each kid wants something different, of course
+2	order	Even the kids’ menu looks good
+2	order	Egg salad on wheat, and a pickle
+3	home	Everyone out of the bathroom, please, we’re leaving at eight and nobody has eaten
+3	home	Even the dog is sick of the rain, he won’t go out after eleven
+3	home	Every single sock in this house is missing its partner, every one of them
+3	home	Enough with the drums, it’s nine o’clock and the neighbors have an early morning
+3	home	Emma wants to paint her room purple, and Ethan wants his to be black
+3	home	Early bedtime tonight, everyone, we have a long drive in the morning
+3	home	Ever since the move, the cat hides under the bed every evening
+3	home	Erin is coming home for the weekend, so the extra room needs clean sheets
+3	home	Eight people for dinner and only six chairs, can we borrow some from Eddie
+3	home	Eat something before you head out, there’s extra pasta in the fridge
+3	home	Excited for the long weekend, even if we end up staying home
+3	home	Expect the plumber around noon, and if he’s early, Emma can let him in
+3	home	Explain to me why the milk is warm and the eggs are on the counter
+3	home	Exhausted, I’m going to bed early, so everyone keep it down after ten
+3	home	Everything is packed except the kitchen, and the movers come at eight
+3	home	Easier to order pizza tonight, everyone is tired and nobody wants to cook
+3	home	Each of you gets one slice of cake, and Eli, that means one
+3	home	Electric bill doubled this month, and I think it’s the heater in Emma’s room
+3	home	Extra money this month goes into the trip fund, even the birthday checks
+3	home	Each roommate pays a third of the internet, and Eric still owes for March
+3	home	Exams are next week, so Erin needs the house quiet every evening
+3	home	Essay due tomorrow, and Eli hasn’t even picked a topic yet
+3	home	Every weekend Evan works on that old car, and it still doesn’t run
+3	home	Emma’s learning guitar, and she plays the same three chords every evening
+3	home	Eggs need to be room temperature for the cake, so take them out early
+3	home	Every recipe says thirty minutes, and it always ends up taking an hour
+3	home	Evan is trying to make sourdough again, and the entire kitchen smells like vinegar
+3	home	Electrician comes Thursday between eight and noon, can anyone be home early
+3	home	Ever since the storm, the gutter leaks right over the back door, every time
+3	home	Elderly neighbor on the corner needs help with her groceries every Saturday, I said yes
+3	out	Early flight tomorrow, so I’m staying in and eating leftovers tonight
+3	out	Even in the rain, the hike was great, and Emma found a frog
+3	out	Emma’s team plays at ten on Saturday, and everyone is bringing snacks
+3	out	Everyone’s meeting at the diner after the movie, even Eric, if he’s off work
+3	out	Enough sun for one day, let’s head in and get something to eat
+3	out	Either the lake or the beach this weekend, and I’m fine with either one
+3	out	Ever been to the market on Sundays, they have the best empanadas
+3	out	East side has better tacos, trust me, and they’re open until eleven
+3	out	Eight miles in, and my legs are done, how much farther to the end
+3	out	Evening tide comes in around six, so let’s pack up early
+3	out	Extra innings, and we’re still here at eleven, everyone else went home
+3	out	Evan rented a cabin for the long weekend, and it has an enormous fireplace
+3	out	Elk walked right across the road in front of us, and Emma screamed
+3	out	Every year we do the same trip, and every year Eric forgets his sunglasses
+3	out	Easter brunch at my aunt’s again, and she always makes enough for an army
+3	out	Expect snow on the drive back, so leave early if you can
+3	out	Ended up at a tiny pizza place on the east side, and it was excellent
+3	out	Eleven hours on the train, and I read every magazine they had
+3	out	Expecting rain all weekend, so much for the beach, even the kids are bummed
+3	out	Even the pond froze over last night, and everyone was out skating by eight
+3	out	Eighty degrees in March, and everyone is outside in shorts
+3	out	Every flight out of here is delayed, so we’re eating at the airport again
+3	out	Exit row seats, and so much leg room, it’s the best flight I’ve ever had
+3	out	Emma lost her passport, then found it in her coat pocket, at the very end
+3	out	Eli slept the whole flight, and woke up when we landed, every single time
+3	out	Erin planned the entire trip on a napkin, and it was the best one ever
+3	out	Eastern time, so we lost three hours, and everyone is starving early
+3	out	Enormous waves at the beach today, so even the surfers stayed out of the water
+3	out	Everyone on the team got a trophy, even the kids who missed every game
+3	out	Ethan ran his first five K, and he finished before everyone in our group
+3	out	Evening league starts back up in April, and Eric wants to sign up early
+3	work	Eight slides, and I’ll keep it short, so we can end on time
+3	work	Exactly how much time do I have, ten minutes or fifteen, before Emma goes
+3	work	Even if we miss Friday, it’s fine, the client said early next week works
+3	work	Emma, could you advance the slide for me, the clicker isn’t working, every time
+3	work	Early feedback has been positive, and even the skeptics are coming around
+3	work	Each of these numbers is a little rough, so expect them to change
+3	work	Ethan will walk you through the details, and Erin will take questions at the end
+3	work	Excellent, then let’s move to the demo, and everyone can try it after
+3	work	Erin pushed back on the deadline, and she was right, we needed the extra week
+3	work	Ever heard the one about the stapler, Eli tells it at every meeting
+3	work	Everyone laughed, even the client, and that’s when I knew we had them
+3	work	Evan, I have to pass on the extra shift, I already have plans this evening
+3	work	Eric changed his mind about the launch, and now it’s back to early April
+3	work	Eventually I agreed to the plan, but I wasn’t thrilled about the extra work
+3	work	Either we hire someone else, or we drop a project, there isn’t enough time
+3	work	Every time we make a plan, the plan changes by the end of the week
+3	work	Emma got the promotion, finally, and everyone is taking her to lunch
+3	work	Elevator was packed this morning, so I took the stairs, all eleven floors
+3	work	Everyone is on video except Ethan, and he says his camera broke again
+3	work	Eleven people on the call, and only one is talking, every single time
+3	work	Expense reports are due Thursday, so get everything in early, please
+3	work	Early in the week works best for Eric, and Emma prefers Tuesday
+3	work	Enjoy your vacation, we’ll handle everything, and we won’t email you
+3	phone	Ethan texted, he says he’s on his way, and he’ll be here by eight
+3	phone	Emma’s text says call me when you’re up, and it’s from early this morning
+3	phone	Eric left a voicemail about the dog, he says she ate an entire sock
+3	phone	Everyone in the group chat says yes to Saturday, even Erin
+3	phone	Erin’s voicemail says call after six, so I’ll try again this evening
+3	phone	Every text from Mom ends with love you, even the ones about the electric bill
+3	phone	Eli wrote back, he can’t make it, something about an exam on Monday
+3	phone	Evan says he’s running ten minutes late, so order without him, and extra fries
+3	phone	Email from the school says the field trip forms are due early next week
+3	phone	Ella’s message says the cake is ready, and we can pick it up after eleven
+3	phone	Eddie says the game got moved to Sunday evening, and everyone is fine with it
+3	phone	Emmett, I changed my mind, let’s do Friday instead, and maybe eat early
+3	phone	Evening plans changed, so call me when you can, it’s about Emma’s party
+3	phone	Everything’s fine, I promise, the car made a noise, and then it ended
+3	phone	Emma, it’s Mom, call me back, and don’t forget Grandpa’s birthday is Thursday evening
+3	phone	Eric, I’m outside, come on down, and bring the extra chairs
+3	phone	Everything okay, I saw you called three times, even after midnight
+3	phone	Evening, is this a good time, I have a quick question about the estimate
+3	phone	Every time I call, it’s voicemail, so I’m going to email you instead
+3	meet	Emma and I met in college, and we’ve been friends ever since
+3	meet	Ethan lives in the apartment upstairs, and he’s always up early
+3	meet	Everyone here seems to know each other, except me and the guy by the door
+3	meet	Eric, this is my neighbor Priya, she’s the one who makes the excellent bread
+3	meet	Erin and I take the same bus every morning, and we finally said hello
+3	meet	Every year this party gets bigger, and every year the food runs out early
+3	meet	Ella is the one who made the cake, and she’s an excellent baker
+3	meet	Emmett, didn’t we meet at Erin’s wedding, you were at the kids’ table
+3	meet	Evelyn, this is my date, Marcus, and he’s visiting from the East Coast
+3	meet	Ernest and I coach the same team, and we’ve lost every game this season
+3	meet	Emma, your date is here early, and he brought flowers, everyone is watching
+3	meet	Eric picked the restaurant for our first date, and it was excellent
+3	meet	Ethan asked me out after the game, and I said yes before he even finished
+3	meet	Erin’s party starts at eight, so bring something to eat or drink
+3	meet	Everybody is in the kitchen at this party, even with the entire living room empty
+3	meet	Each guest brings one dish, that’s the rule, and Eli always brings dessert
+3	meet	Elevator small talk, how about this weather, every morning, same conversation
+3	meet	Emmett lives on twelve, and I’m on fourteen, so we see each other every day
+3	shop	Eggs, milk and bread, that’s all, and maybe an extra bag of coffee
+3	shop	Even on sale, that’s too much for a lamp, let’s look elsewhere
+3	shop	Exchange this for a smaller one, please, it was a gift for Emma
+3	shop	Earbuds for my son, nothing fancy, he loses everything
+3	shop	Everything in this aisle is half off, even the electric kettles
+3	shop	Exactly what I needed, thank you, I’ve been looking everywhere for this
+3	shop	Easter candy is already on the shelves, and it isn’t even February
+3	shop	Eight dollars for one avocado, and the eggs went up again, every week
+3	shop	Extension cords, the long kind, and enough outlets for everything in my office
+3	shop	Ethan grew out of every pair of jeans, so we need everything new
+3	shop	Expensive, but it’ll last forever, and Erin says it’s worth every penny
+3	shop	Every coupon I have is expired, even the one from last week
+3	help	Elevator is stuck between floors again, and Eddie from the fourth floor is in it
+3	help	Eric has a ladder, ask him, he’s home every evening after six
+3	help	Every light on the street is out, even the one by the entrance
+3	help	Even after the reset, it won’t connect, and the error message is the same
+3	help	Easy, lift with your knees, and I’ll take this end of the couch
+3	help	Emma knows how to work the printer, ask her, she’s here early every day
+3	help	Extra hands for the move on Saturday would be amazing, even for an hour
+3	help	Engine makes a clicking sound when I turn it, every time, even when it’s warm
+3	help	Ethan can watch the kids for an hour this evening, if that helps
+3	help	Ever replaced a faucet before, because I’ve watched every video and I’m still lost
+3	help	Electrician says it’s the breaker, not the outlet, and that’s an easy one
+3	help	Eli can help carry the couch, and Emma can hold the door
+3	doctor	Elbow hurts when I lift anything heavy, even a bag of groceries
+3	doctor	Earache started on Sunday evening, and it’s worse every night
+3	doctor	Every morning I wake up stiff, and it eases by the end of the day
+3	doctor	Even after resting all week, my knee is still sore every time I bend it
+3	doctor	Ethan has a rash on his arm, and it’s spreading a little every day
+3	doctor	Early appointment, if you have one, even seven thirty would be great
+3	doctor	Eating less, but not losing any weight, even with the exercise
+3	doctor	Exercise makes the ache worse, especially in the evening
+3	doctor	Eight hours of sleep and I’m still exhausted every afternoon
+3	doctor	Ever since the fall, my wrist clicks every time I turn it
+3	doctor	Eleven days with this cough, and it’s worse early in the morning
+3	doctor	Eli is due for his checkup, and Emma needs her eye exam
+3	doctor	Erin drove me, she’s in the lobby, and she has my insurance card and everything
+3	order	Eggs over medium and wheat toast, and extra butter on the side
+3	order	Extra hot, and no foam, and could you make it an extra large
+3	order	Everything bagel with cream cheese, and an extra one for my sister Emma
+3	order	Espresso and a slice of the lemon cake, and that’s everything for me
+3	order	Each of us wants our own check, if that’s easy, there are eight of us
+3	order	Ethan wants the chicken fingers, no sauce, and Emma wants the same
+3	order	Extra napkins, we have kids, and they get everything everywhere
+3	order	Eggplant parm, and a side of greens, and extra bread if you have it
+3	order	Eat here, and could we sit outside, even if it’s a little cold
+3	order	Enchiladas with the green sauce, and an extra side of rice and beans
+3	order	Eric is running late, start without him, he’ll eat whatever’s left
+3	order	Eggs scrambled, bacon extra crispy, and an English muffin
+3	order	Earl Grey for her, coffee for me, and two of the eclairs
+2	work	Eric bowled a two hundred, no joke
+2	work	Evan, I’ll pass on the extra shift
+2	work	Either we hire, or we drop a project
+2	home	Every towel in the house is damp
+2	out	Early tee time, so no late night
+2	phone	Expect a text when I land
+2	shop	Each pair is twenty, or two for thirty
+2	help	Eric, the breaker flipped again
+2	order	Extra pickles and no onions, please
+2	out	Every trail in the park is muddy
+2	work	Ending the call, I have a hard stop
+2	home	Ella fell asleep in the car again
+2	meet	Everyone brought their dogs to the party
+2	phone	Eli, I’m at the corner, where are you
+2	shop	Everything fits except the shoes
+2	home	Evan’s turn to pick the movie
+2	out	Even the ducks look cold today
+2	work	Everybody vote, pizza or tacos for Friday
+2	home	Every plant on the porch is drooping
+2	out	Elevator at the hotel takes forever
+2	order	Egg rolls for the table, and two soups
+2	phone	Emma, I’ll call you right after dinner
+2	out	Eight inches of snow, and no school
+3	home	Ella fell asleep in the car again, so Eric carried her up to bed
+3	home	Errands first, then the park, and maybe ice cream at the end if everyone behaves
+3	home	Eli wants eggs for dinner, and honestly, that sounds easy enough
+3	home	Even with two fans going, Emma’s room is the hottest in the house
+3	home	Ethan finally cleaned his room, and we found eleven cups under the bed
+3	home	Every Sunday we call Grandma, even when she forgets it’s Sunday
+3	home	Extra key is under the flowerpot, and Eric knows the code for the garage
+3	home	Eddie’s band plays in the garage every Friday evening, and it’s actually not bad
+3	home	Each kid gets one friend over this weekend, and Emma already picked hers
+3	home	Easy dinner tonight, eggs and toast, and everyone can make their own
+3	home	Erin texted that she’s bringing her boyfriend home for Easter, so that’s exciting
+3	out	Early tee time on Saturday, so no late night, even if Eric begs
+3	out	Elevator at the hotel takes forever, so everyone takes the stairs, even with bags
+3	out	Eight inches of snow, and no school, so everyone is out sledding by nine
+3	out	Emma and Eli built a snowman on the front lawn, and it’s enormous
+3	out	Every restaurant on the east side was packed, so we ended up at the diner
+3	out	Erin took us to the new exhibit, and even the kids loved it
+3	out	Ever been to a minor league game, they’re cheap and the hot dogs are excellent
+3	out	Evan wants to hike the entire trail in one day, and I said no, twice
+3	out	Exactly one bar of signal at the cabin, so I read every book I brought
+3	out	Ethan’s team won the tournament, and the coach cried at the end
+3	out	Everyone wore green to the parade, except Eric, who forgot what day it was
+3	out	Eat early, the restaurant gets slammed after six on Fridays, every week
+3	out	Each bus stop has a little map, so even I couldn’t get lost
+3	out	Eastbound traffic is backed up for miles, so we’re taking the exit and eating somewhere
+3	work	Ending the call early, I have a hard stop at eleven, sorry everyone
+3	work	Everybody vote, pizza or tacos for Friday, and Emma, you can’t vote twice
+3	work	Each department gets ten minutes, and Ethan’s team goes first
+3	work	Exactly what the client asked for, and they still want to change everything
+3	work	Every quarter we say we’ll start early, and every quarter we end up rushing
+3	work	Early meetings are fine, but eight is the earliest I can do
+3	work	Eric, can we talk after the call, I have some feedback on the estimate
+3	work	Emma’s farewell lunch is Thursday, and everyone is invited, even the other floor
+3	work	Elevator was out again, so the entire team was late to the eight o’clock
+3	work	Eventually we’ll get a new printer, but until then, everyone prints on four
+3	work	Excellent question, and I don’t have an answer yet, so let me email you
+3	work	Ethan, I see your point, but I’d rather wait until the end of the month
+3	work	Every new laptop comes with an extra charger, so ask Emma for yours
+3	phone	Expect a text when I land, and if it’s late, I’ll call you early tomorrow
+3	phone	Eli, I’m at the corner, where are you, everyone else is already here
+3	phone	Eric’s voicemail says he’s on vacation until the eleventh, so I’ll try Emma
+3	phone	Every number I have for her is wrong, so I’m emailing instead
+3	phone	Exactly ten minutes away, and I have the extra chairs in the trunk
+3	phone	Erin, your package came to our place again, and it’s enormous
+3	phone	Evening, this is a reminder about your appointment on the eighth at eleven
+3	phone	Ethan, it’s Dad, the game starts at eight, so eat something first
+3	meet	Erin’s brother is the tall one by the door, the one eating every meatball
+3	meet	Elevator again, are we the only two people who leave at eight every day
+3	meet	Eli, this is Rosa, she lives in the apartment at the end of the hall
+3	meet	Even after ten years, Emma and I still argue about the same movie
+3	meet	Each time we come here, Eric orders something new and regrets it
+3	meet	Excuse me, are you Erin’s sister, you look exactly like her
+3	meet	Expect a lot of questions from my mom, she’s excited to finally meet you
+3	meet	Every guest at the wedding got a little jar of honey, even the kids
+3	shop	Each pair is twenty, or two for thirty, and the sale ends this evening
+3	shop	Everything fits except the shoes, so can I exchange them for a size up
+3	shop	Even with the coupon, it’s still over eighty dollars, which seems like a lot
+3	shop	Eggs are on sale, so let’s get extra and make a frittata this weekend
+3	shop	Electric blankets, are they in bedding, or with the heaters at the end
+3	shop	Emma needs everything on the school supply list, even the colored pencils
+3	shop	Exactly the same sweater, but ten dollars cheaper at the other store, even online
+3	shop	Earrings for my sister’s birthday, something simple, and could you wrap them, even small
+3	help	Eric, the breaker flipped again, and every light in the kitchen is out
+3	help	Every time I run the dishwasher, the floor gets wet, any ideas, Eric
+3	help	Emma, can you reach the top shelf, I need the extra blanket
+3	help	Easier if you hold that end, and I’ll guide it through the entrance
+3	help	Elevator is out, so we’re carrying everything up eight floors, any volunteers
+3	help	Ethan knows a good mechanic, and he’s open early every weekday
+3	doctor	Ethan sprained his ankle at soccer, and it’s swollen even after ice
+3	doctor	Emma bumped her head on the slide, and she seems fine, but she’s extra sleepy
+3	doctor	Every pollen season is worse than the last, and this year even my eyes swell
+3	doctor	Eczema flares up every winter, and the cream helps, but not enough
+3	doctor	Elbow is better, but it still aches early in the morning, every day
+3	order	Extra pickles and no onions, please, and an extra side of ketchup
+3	order	Egg rolls for the table, and two soups, and everything else can come after
+3	order	Everything comes with fries, right, because Eli eats nothing else
+3	order	Even the kids’ menu looks good, so I might get the grilled cheese, extra crispy
+3	order	Egg salad on wheat, a pickle, and an iced tea, and that’s everything
+3	order	Each kid wants something different, of course, so let’s start with Emma
+3	home	Every light in the house is on, and nobody is even home, again
+3	out	Even the bakery was out of bagels, so we ended up with muffins
+3	work	Everyone gets an extra day off in July, so plan early
+3	meet	Emma said you moved here in the spring, how are you finding everything
+3	phone	Eric, the estimate came in, and it’s less than we expected
+3	shop	Everything on this rack is final sale, even the jackets
+3	help	Even with the extra light, I can’t see the screw, can you look
+3	order	Espresso for me, and Emma will have the hot chocolate, extra whipped cream
+3	doctor	Every few weeks the headaches come back, mostly in the evening
+3	out	Eli and Erin are racing to the end of the pier, and Eli is losing
+4	home	Everyone out of the bathroom, please. We’re leaving at eight, and nobody has eaten breakfast yet. Emma, that means you. Eggs are on the stove.
+4	home	Every single sock in this house is missing its partner. I don’t understand it. Ethan, are you eating them? There has to be an explanation.
+4	home	Emma wants to paint her room purple, and Ethan wants his to be black. I said we’d talk about it at the end of the month. Either way, I’m not doing the painting.
+4	home	Ever since the move, the cat hides under the bed every evening. The vet says she’ll get used to it. Emma has been leaving treats under there, so maybe that helps.
+4	home	Eight people for dinner and only six chairs. Can we borrow two from Eddie? And we need more plates, unless everyone wants to eat off napkins.
+4	home	Electric bill doubled this month. I think it’s the heater in Emma’s room. She says she turns it off, but every time I walk by, it’s on. We need to talk.
+4	home	Ethan’s science fair project is a volcano. The kitchen is covered in baking soda, and Eli is somehow involved. Everything is fine. Mostly. Don’t go in there yet.
+4	home	Every recipe says thirty minutes, and it always ends up taking an hour. Tonight was no exception. Dinner is going to be late, so everyone grab a snack.
+4	home	Erin texted that she’s bringing her boyfriend home for Easter. We’ve never met him. Emma is already planning a list of questions, and I think she might be scarier than Dad.
+4	out	Every bench in the park was taken, so we ate lunch on the grass. Ethan found a frisbee, and Emma fell asleep in the sun. It was honestly the best afternoon in weeks.
+4	out	Even in the rain, the hike was great. Emma found a frog, Eli found a stick he swears is a wand, and everyone came home soaked. We’re going again next weekend.
+4	out	Eli scored his first goal today. He ran down the entire field, and the whole bench went crazy. He hasn’t stopped smiling since. We got pizza to celebrate, extra cheese.
+4	out	Exit fourteen, then a left at the light. It’s the third house on the east side, the one with the red door. If you get lost, call Eric, he’s already there.
+4	out	Ethan wants to try the escape room on Saturday. I’ve heard it’s hard, and only half of the teams get out. Are you in? We need eight people, and we have five.
+4	out	Every year we do the same trip to the lake, and every year Eric forgets his sunglasses. This year I packed an extra pair. He still forgot them, because they were in my bag.
+4	out	Easter brunch is at my aunt’s again. She always makes enough for an army, so bring containers. Everyone leaves with leftovers, even the neighbors.
+4	out	Eleven hours on the train. I read every magazine they had, ate every snack I packed, and watched the entire coast go by. Honestly, I’d do it again, but maybe not soon.
+4	out	Emma lost her passport an hour before the flight. We emptied every bag at the gate. It was in her coat pocket the entire time. I need a vacation from this vacation.
+4	out	Expecting rain all weekend, so much for the beach. Everyone wants to go to the movies instead. Either that, or the bowling alley. Eric votes bowling, of course.
+4	out	Enormous waves at the beach today. Even the surfers stayed out of the water. We walked along the edge and watched them crash for an hour. Eli collected every shell he could find.
+4	work	Everyone, give me two minutes to set up. My screen is frozen. Okay, here we go. I’ll start with the early numbers and end with the plan for next quarter.
+4	work	Even if we miss Friday, it’s fine. The client said early next week works. I’d rather send it late and right than early and wrong. Emma, do you agree?
+4	work	Ethan will walk you through the details, and Erin will take questions at the end. If we run out of time, email us. We’ll answer everything by the end of the day.
+4	work	Evan, I have to pass on the extra shift. I already have plans this evening, and I’ve worked every weekend this month. Could you ask Emma? She mentioned wanting the hours.
+4	work	Eric changed his mind about the launch again. Now it’s early April, not the end of March. I know, I know. I’ll update everyone and move the meetings.
+4	work	Every quarter we say we’ll start early, and every quarter we end up rushing. This time I made a plan with real dates. Each person owns one piece. Any questions?
+4	work	Excellent question. I don’t have an answer yet, but I’ll find out. Let me email Erin after the call, and I’ll get back to you by the end of the week.
+4	work	Elevator was out again this morning, so the entire team was late to the eight o’clock. Even the boss. We started at eight fifteen, and nobody said a word about it.
+4	work	Except for the last slide, the deck is ready. I need the final numbers from Ethan, and then I’ll send everything over. Expect it by eleven.
+4	phone	Emma, it’s Mom. Call me back when you can. Don’t forget Grandpa’s birthday is Thursday evening, and we’re eating at seven. Bring Eric if he’s free.
+4	phone	Eric left a voicemail about the dog. Apparently she ate an entire sock and then acted like nothing happened. The vet says she’s fine. Everyone in the family is laughing about it.
+4	phone	Everyone in the group chat says yes to Saturday, even Erin, who never says yes to anything. So it’s happening. I’ll book the table for eight at seven thirty.
+4	phone	Ethan, it’s Dad. The game starts at eight, so eat something before you come. I have your ticket. Meet me at the east entrance, by the big sign.
+4	phone	Evening, this is a reminder about your appointment on the eighth at eleven. If you need to change it, please call us back. Otherwise, we’ll see you then.
+4	phone	Eli, I’m at the corner. Where are you? Everyone else is already here, and they’re about to order. Should I get you the usual, or are you eating somewhere else?
+4	phone	Erin, your package came to our place again. It’s enormous, and the label has your name on it. I’ll leave it by the door, or Eric can drop it off this evening.
+4	phone	Every time I call, it goes straight to voicemail, so I’m leaving a message. It’s about the estimate for the roof. Call me when you can, even after six is fine.
+4	meet	Emma and I met in college. We were both late to the same exam, and we ended up sitting outside the room together for an hour. We’ve been friends ever since.
+4	meet	Ever been to one of these before? Me neither. Everyone seems to know each other already. Let’s grab a drink and pretend we do too. I’m Ethan, by the way.
+4	meet	Erin and I take the same bus every morning. For a year, we only nodded at each other. Then the bus broke down, and we ended up walking the entire way together.
+4	meet	Every year this party gets bigger. Eric invites everyone he meets, even the guy who delivers his groceries. Honestly, that guy is great. He brought the best dessert.
+4	meet	Eli and my son play baseball together. They’re both terrible, and they love it. Every game, they spend the entire time in the outfield picking dandelions. It’s the highlight of my week.
+4	meet	Excuse me, are you Erin’s sister? You look exactly like her. I’m Emma, I work with Erin. She talks about you all the time. Is it true you live in Edinburgh?
+4	meet	Early to the party, as usual. I always am. I helped set up the chairs and ate half the chips before anyone else got here. Every host loves me and hates me a little.
+4	meet	Exactly one year since our first date. We’re going back to the same place, and Eric says he’s ordering the same thing. Even the same table, if they have it.
+4	shop	Everything fits except the shoes. Could I exchange them for a size up? I have the receipt. Even a half size would probably be enough, if you have it.
+4	shop	Even with the coupon, it’s still over eighty dollars. That seems like a lot for a lamp. Do you have anything else like it? Something a little less expensive?
+4	shop	Eggs are on sale, so let’s get extra and make a frittata this weekend. Emma likes it with spinach, Eli likes it with nothing. We’ll make two, I guess.
+4	shop	Emma needs everything on the school supply list. Even the colored pencils and the special notebooks. Do you have all of it in one place, or are we walking every aisle?
+4	shop	Each pair is twenty, or two for thirty. Ethan needs two pairs, and Eli needs one. So that’s three. Is there a deal for three, or should I buy four?
+4	help	Elevator is stuck between floors again, and Eddie from the fourth floor is in it. He says he’s fine, but he’s been there twenty minutes. Can someone call the emergency number?
+4	help	Eric, the breaker flipped again. Every light in the kitchen is out. I tried flipping it back, and it keeps going off. Is it the toaster, or is something else wrong?
+4	help	Even after the reset, it won’t connect. The error message is the same, every time. I’ve tried everything I can think of. Could you take a look when you have a minute?
+4	help	Easy, lift with your knees. I’ve got this end. On three, we go through the entrance and up the stairs. Emma, can you hold the door? Okay, everyone ready?
+4	help	Engine makes a clicking sound every time I turn the key. Even when it’s warm. It started last week. Ethan says it’s the battery, but I want someone else to check.
+4	help	Ever replaced a faucet before? Because I’ve watched every video and I’m still lost. I have all the parts. I need someone who knows what they’re doing, and some extra hands.
+4	doctor	Elbow hurts when I lift anything heavy, even a bag of groceries. It started about a month ago. Exercise makes it worse, especially in the evening. Ice helps for a while.
+4	doctor	Earache started on Sunday evening, and it’s worse every night. No fever. I’ve been taking something for it, and it helps a little, but it comes back every few hours.
+4	doctor	Ethan sprained his ankle at soccer. It’s swollen even after ice, and he can’t put much weight on it. He says it’s fine, but he says that about everything. Could you take a look?
+4	doctor	Every pollen season is worse than the last. This year, even my eyes are swelling. I take the allergy pills every morning, but they wear off by evening. Is there anything stronger?
+4	order	Eggs over medium and wheat toast, please. And extra butter on the side. Emma will have the pancakes, and Eli wants the French toast, but with no powdered sugar.
+4	order	Each of us wants our own check, if that’s easy. There are eight of us. Sorry, I know that’s a pain. We’ll leave an extra big tip to make up for it.
+4	order	Ethan wants the chicken fingers, no sauce, and Emma wants the same. Everything for me, please, on the burger. And could we get extra napkins? The kids get everything everywhere.
+4	order	Espresso for me, please. And Emma will have the hot chocolate with extra whipped cream. Actually, make that two. Eric will want one as soon as he sees hers.
+4	home	Even the dog is sick of the rain. He stood at the door, looked outside, and went right back to bed. Honestly, Eric and I did exactly the same thing.
+4	home	Early bedtime tonight, everyone. We have a long drive in the morning, and I want to leave by seven. Bags by the door before you go to sleep, even yours, Eli.
+4	work	Emma got the promotion. Finally. She’s been doing the job for a year already. Everyone is taking her to lunch on Thursday, so put it on your calendar early.
+4	shop	Expired last week, I know. Is there any way I could still return it? Even store credit would be fine. It’s never been opened, and I have every receipt.
+4	doctor	Emma bumped her head on the slide at the park. She seems fine, but she’s extra sleepy and a little grumpy. Is that something to watch for this evening, or is she exhausted?
+4	out	Everyone wore green to the parade except Eric. He forgot what day it was and showed up in a red sweater. Emma has already put the photo in the family group chat.
+4	meet	Evan, this is Rosa. She lives at the end of the hall, and she’s the one who makes the excellent bread every Sunday. Rosa, Evan is new to the building.
+4	work	Every new laptop comes with an extra charger. If you didn’t get one, ask Emma. She has a box of them at her desk. Even the old ones still work.
+4	phone	Exactly ten minutes away. I have the extra chairs in the trunk and the cake on the front seat. Everyone else can start eating. Save me a plate, Eli.
+4	home	Eli wants eggs for dinner. Honestly, that sounds easy enough. Everyone can make their own, and I’ll do the toast. Emma, can you set the table?
+4	help	Emma, can you reach the top shelf? I need the extra blanket for the guest room. Erin is staying tonight, and the closet is the only place I haven’t looked. Even the attic is a mess.
+4	out	Exactly one bar of signal at the cabin, so I read every book I brought. Eric fished all day, and Emma learned to play chess. Everyone came home relaxed, even me.

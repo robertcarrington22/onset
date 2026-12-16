@@ -388,7 +388,6 @@
 3	out	Zara found a quiet spot by the zebra exhibit, so we had lunch there
 3	work	Zero budget left for travel, so Zander will join the meeting by phone
 3	doctor	Zara’s rash cleared up with the zinc cream, so she’s back at school
-3	out	Zone C is where the shuttle stops, so meet Zach by the zone sign
 4	order	Zucchini fries for the table, please. Zoe will have the chicken sandwich, and I’ll take the salmon. Zach is running late, so could we order for him too? He likes the burger.
 4	order	Zero sugar in my iced tea, please. And could I get a slice of the zucchini bread to go? Zara says it’s the best thing on the menu, so I have to try it.
 4	order	Zesty wings and the veggie pizza for the table. Zane wanted the zucchini on half of it. Could we also get some extra napkins? These wings look messy.
@@ -416,3 +415,362 @@
 4	out	Zone four seats are way up top, but Zane says you can see the whole field from there. Zero complaints from me. Should we get there early and grab food first?
 4	meet	Zahra and Zaid met at a cooking class in Zurich. Now they run a little cafe on the corner. Zero pretension, great coffee. You have to stop by sometime.
 4	home	Zip your coat, it’s close to zero out there. Zach, find your gloves. Zoe, grab your hat. The bus comes in ten minutes, so let’s move, everyone.
+0	order	Ziti
+0	work	Zoologist
+0	out	Zion
+0	out	Zambia
+0	out	Zimbabwe
+0	out	Zanesville
+0	meet	Zack
+0	meet	Zev
+0	meet	Zola
+0	meet	Zadie
+0	meet	Xavier
+0	home	Zen
+0	home	Zap
+0	order	Zeppole
+0	meet	Zayden
+1	order	Ziti, extra cheese
+1	order	Zesty or plain?
+1	order	Zucchini or squash?
+1	order	Ziti to go
+1	order	Zero sugar added?
+1	order	Zero leftovers
+1	order	Zucchini again?
+1	order	Zesty’s fine
+1	phone	Zero replies yet
+1	phone	Zero texts back
+1	phone	Xavier’s calling
+1	phone	Zola’s mom, hi
+1	phone	Zero battery left
+1	phone	Zip code first?
+1	phone	Zero voicemails
+1	meet	Zack, over here
+1	meet	Zev’s birthday
+1	meet	Zero regrets
+1	meet	Zero complaints here
+1	meet	Zoo date?
+1	work	Zero takers
+1	work	Zero for three
+1	work	Zero chance
+1	work	Zone one only
+1	work	Zipped and sent
+1	work	Zillion emails
+1	work	Zero wait time
+1	shop	Zip or buttons?
+1	shop	Zero interest?
+1	shop	Zero dollars down
+1	shop	Zero stars
+1	shop	Zippers are tricky
+1	shop	Zigzag stitch
+1	help	Zoom in more
+1	help	Zipper’s caught
+1	help	Zero idea
+1	help	Zone two lot?
+1	doctor	Zero cavities
+1	doctor	Zinc oxide
+1	doctor	Zero sleep, honestly
+1	doctor	Zero swelling now
+1	home	Zadie, sit down
+1	home	Zoned out again
+1	home	Zapped it twice
+1	home	Ziti night
+1	home	Zen mode
+1	home	Zero snacks left
+1	home	Zoo again, kids?
+1	out	Zoo tickets
+1	out	Zoo membership
+1	out	Zone defense
+1	out	Zero to zero
+1	out	Zero degrees
+1	out	Zoomed right past
+1	out	Zero snow yet
+1	out	Zion this summer?
+1	out	Zip lining, anyone?
+2	home	Zip up your jacket before we go
+2	home	Zero sleep last night, the baby was up
+2	home	Zoe, put your shoes on, we’re late
+2	home	Zach, feed the cat before school
+2	home	Zadie lost her first tooth today
+2	home	Zap it in the microwave for a minute
+2	home	Ziti for dinner, with a big salad
+2	home	Ziti or lasagna, what sounds good?
+2	home	Zucchini again? We had it Tuesday
+2	home	Zucchini from the neighbor’s garden, so many
+2	home	Zest the lemon before you juice it
+2	home	Zero room in the fridge for that
+2	home	Zero desire to leave this couch today
+2	home	Zero tolerance for phones at dinner
+2	home	Zelda’s cat had kittens last night
+2	home	Zola wants to adopt a kitten so badly
+2	home	Zeke’s dog keeps digging under our fence
+2	home	Zander’s parents are visiting next week
+2	home	Zack and I split the rent evenly
+2	home	Zara is moving in on the first
+2	home	Zora fell asleep in the car again
+2	home	Zipper on the couch cushion came off
+2	home	Zapped my coffee three times this morning
+2	home	Zen garden on my desk, very calming
+2	home	Zero chores until the game is over
+2	home	Zillion toys on the floor, and no kids
+2	home	Zinnias are finally coming up in the yard
+2	home	Zoe’s turn to pick the movie tonight
+2	home	Zev is learning to ride a bike
+2	home	Zipped his coat wrong, so it’s crooked
+2	phone	Zero chance the store is still open
+2	phone	Zero texts from him since Friday
+2	phone	Zero calls back from the landlord yet
+2	phone	Zero luck reaching anyone at the bank
+2	phone	Zip code for the order is wrong
+2	phone	Xavier is bringing the folding chairs
+2	phone	Xavier’s flight got moved to Sunday
+2	phone	Zayden needs a ride to soccer at four
+2	phone	Zahra is in Lisbon until next week
+2	phone	Zoey’s recital is Saturday at two
+2	phone	Zero minutes left on my plan this month
+2	phone	Zola, it’s your aunt, call me back
+2	phone	Zuri texted, she’s running ten minutes late
+2	phone	Zainab says the dinner is still on
+2	meet	Zero plans this weekend, thankfully
+2	meet	Zero regrets about the haircut, honestly
+2	meet	Zero points for that joke, sorry
+2	meet	Zoe and I met in a pottery class
+2	meet	Zainab is teaching me to knit, slowly
+2	meet	Zuri brought the best dessert to the party
+2	meet	Zack, you remember my sister, right?
+2	meet	Zadie’s mom, right? I’m Priya
+2	meet	Zero interest in camping, but thanks
+2	meet	Zero clue who half these people are
+2	meet	Zillion people here tonight, it’s packed
+2	meet	Zoo was a fun first date, actually
+2	meet	Zeppole at the street fair, want some?
+2	work	Zipped the files, check your email
+2	work	Zero people showed up to the training
+2	work	Zero bugs reported since the last update
+2	work	Zone three needs another person on Saturday
+2	work	Zoning board meets on Tuesday night
+2	work	Zoom in on the chart, it’s tiny
+2	work	Zillion emails waiting for me on Monday
+2	work	Zero patience left for this printer
+2	work	Zero overtime approved for next month
+2	work	Zara is out, so I’ll cover her calls
+2	work	Zach presents first, then we open it up
+2	work	Zero objections, so we’ll move ahead
+2	work	Zoe owns the budget, so ask her
+2	work	Zahra, can you share your screen?
+2	work	Zone managers, please stay after the meeting
+2	shop	Zippers on these pockets are so handy
+2	shop	Zipper broke on my favorite boots
+2	shop	Zero cash on me, can I tap?
+2	shop	Zero dollars left on this gift card
+2	shop	Zero stars, I would not buy again
+2	shop	Zinc sunscreen or the regular kind?
+2	shop	Zip ties are by the hardware counter
+2	shop	Zesty seasoning is on the top shelf
+2	shop	Zero waste store opened on Elm Street
+2	shop	Zip code for the receipt, please
+2	shop	Zucchini looks great today, how much?
+2	shop	Zebra print or plain black, which one?
+2	help	Zipper on the tent is stuck again
+2	help	Zero luck finding a parking spot here
+2	help	Zero clue what this button does
+2	help	Zero hot water again this morning
+2	help	Zero spots left in the visitor lot
+2	help	Zoomed past our exit, so now what?
+2	help	Zip code isn’t working on the form
+2	help	Zinc pills, do you have the store brand?
+2	doctor	Zero cavities, the dentist said
+2	doctor	Zero sleep since the new medicine started
+2	doctor	Zinc supplements, any brand you recommend?
+2	doctor	Zero pain when I walk, finally
+2	doctor	Zoe’s cough is worse at night
+2	doctor	Zach needs a note for gym class
+2	doctor	Zero improvement since last week, honestly
+2	out	Zero snow so far this winter
+2	out	Zero wins so far this season, but hope
+2	out	Zero for three on free throws tonight
+2	out	Zoo membership pays for itself in two visits
+2	out	Zoo tickets are cheaper online, by the way
+2	out	Zoo closes early on Mondays in winter
+2	out	Zookeeper let the kids feed the goats
+2	out	Zoo was packed, but the kids loved it
+2	out	Zip line was terrifying, but so fun
+2	out	Zipping through the city on a scooter
+2	out	Zone defense isn’t working tonight
+2	out	Zoned out during the whole second half
+2	out	Zion was the best trip we’ve taken
+2	out	Zurich has the cleanest trains I’ve ever seen
+2	out	Zev’s team won their first game today
+2	out	Zola wants to sit by the window
+2	out	Zero chance we get a table here tonight
+2	out	Zack is grilling, so come hungry
+2	out	Zeke saved us seats in the third row
+2	meet	Zadie, this is Sam
+2	help	Zoom out a bit
+2	home	Zip up, it’s cold
+2	out	Zero wins so far
+1	meet	Zadie, meet Sam
+1	help	Zoom out more
+1	home	Zip up, kiddo
+1	out	Zero wins yet
+1	order	Ziti, please
+1	order	Zero onions
+1	order	Zesty fries
+1	phone	Zero news, sorry
+1	meet	Zara’s plus one
+1	work	Zero budget
+1	work	Zone captain
+1	shop	Zip pouch, please
+1	shop	Zero returns?
+1	home	Zoe’s asleep, finally
+1	home	Zucchini again, sorry
+1	out	Zoo’s closed today
+1	out	Zero lines, nice
+1	doctor	Zero fever today
+1	help	Zipper’s stuck again
+1	meet	Zev, hey
+1	home	Zero homework tonight?
+2	home	Zev and his wife had twins in March
+2	home	Zip the suitcase, it’s about to spill
+2	home	Zipped the kids into their snowsuits, finally
+2	home	Zero clean socks in this house, somehow
+2	home	Zoe wants a hamster, and I said maybe
+2	home	Zero excuses, the dishes are yours tonight
+2	home	Zach, the dog needs to go out
+2	home	Zucchini bread is cooling on the counter
+2	home	Zest some orange into the batter too
+2	home	Zero chance I’m painting the ceiling myself
+2	home	Zipper on the sleeping bag finally broke
+2	phone	Zero answers when I call the office
+2	phone	Zach, the plumber is coming at noon
+2	phone	Zoe says she’ll bring the cake
+2	phone	Zero bars in the basement, call you upstairs
+2	meet	Zero plans tonight, so I’m in
+2	meet	Zara and I go way back
+2	meet	Zeke is the tall guy by the window
+2	work	Zero updates from the client since Monday
+2	work	Zeke will send the agenda tonight
+2	work	Zoning approval could take another month
+2	work	Zero meetings on Friday, please and thank you
+2	work	Zone two is short a driver today
+2	shop	Zero sales tax on groceries here
+2	shop	Zippered bags are by the register
+2	help	Zero signal on this floor, is there wifi?
+2	help	Zipper on my backpack split, any tape?
+2	doctor	Zero side effects so far, which is good
+2	doctor	Zinc lozenges helped the sore throat a bit
+2	out	Zero clouds today, perfect for the beach
+2	out	Zoo trip got rained out, so next week
+2	out	Zigzag path up to the lookout is steep
+2	out	Zip line closes at five on weekdays
+2	out	Zurich in winter is so pretty
+2	phone	Zach’s on his way
+3	home	Zoe wants to go to the zoo again this weekend, so I said maybe Sunday
+3	home	Zip up your coat, it’s almost zero outside and the bus is late
+3	home	Zach finished his zucchini without a single complaint, which might be a first
+3	home	Ziti is in the oven, so set the table and tell Zoe it’s ready
+3	home	Zadie keeps zoning out at dinner, so I think she’s overtired this week
+3	home	Zola named the new kitten Zipper, since it zooms around the apartment all night
+3	phone	Zero luck with the landlord, so I’m calling the zoning office tomorrow instead
+3	phone	Zoe called to say the zipper on her suitcase broke at the airport
+3	phone	Zainab, I’m outside zone B at the airport, the one by the taxi stand
+3	phone	Xavier says the party is still on, so bring the zucchini dip you made
+3	meet	Zara, this is Zev, he lives in my building and plays in a band
+3	meet	Zero people I know at this party, so I’m sticking close to Zoe
+3	meet	Zach and I met at the zoo, of all places, by the penguins
+3	meet	Zahra brought homemade zeppole to the party, so go grab one before they’re gone
+3	meet	Zoey, have you met Zander? He moved here from Ohio last spring
+3	work	Zach is out today, so Zoe will take the client call at two
+3	work	Zone three had zero accidents this year, so let’s thank the whole team
+3	work	Zane, can you cover zone four on Saturday? Two people called out
+3	shop	Zipper on this jacket feels cheap, so do you have one with a better zip?
+3	help	Zone two parking is full, so is there another lot close to the zoo?
+3	help	Zach locked his keys in the car, and we’re stuck in zone C
+3	doctor	Zero fever since yesterday, but Zoe still has a cough when she lies down
+3	out	Zip line was closed for repairs, so we hiked the zigzag trail instead
+3	out	Zurich was lovely, but zero chance I’m paying those prices for coffee again
+3	out	Zero clouds, zero wind, so it’s a perfect day to be on the lake
+3	order	Ziti with meatballs for me, and Zoe will have the zucchini soup, please
+3	order	Zero ice in mine, please, and could we get the zesty fries for the table?
+3	order	Zesty chicken, but zero heat for my son, if the kitchen can do that
+3	order	Zach wants the burger, but with zero onions and the sauce on the side
+3	order	Zero dairy for her, so could you check if the ziti has cheese baked in?
+3	meet	Zoe changed her mind about the trip, so now it’s zero for three on plans
+3	work	Zero objections from the client, so Zach will send the contract tonight
+3	phone	Zara texted that the zoo is free on Tuesdays, so maybe we try then
+3	meet	Zeke and Zara are hosting this year, so dinner is at their place
+3	work	Zip the folder and send it to Zane, he’s handling the printing
+3	home	Zero chance the kids are asleep, I can hear Zoe giggling upstairs
+3	home	Zero clean towels left, so can somebody zip down and run the dryer?
+3	home	Zucchini from the garden again, and zero people in this house want more soup
+3	home	Zeke from next door offered to watch the dog, which is zero trouble for him
+3	home	Zara left her keys here again, so Zach will drop them off tonight
+3	phone	Zach, the zoo tickets are on the counter, so grab them on your way
+3	phone	Zero messages all day, and then six from Zoe at once, so what happened?
+3	phone	Zev lands at noon, so can you get him at zone C?
+3	meet	Zero complaints from me, the food was great and Zara was a great host
+3	meet	Zola got me into running, so blame her and Zach for my knees
+3	meet	Zeke tells the same joke every year, and zero people have ever laughed
+3	work	Zero errors in the final draft, so Zach can send it to the client
+3	work	Zoning review got pushed, so zero work starts on the site until spring
+3	work	Zero new tickets since Friday, so the update seems to be working, thanks Zane
+3	work	Zip the photos into one folder, Zoe, the files are huge
+3	shop	Zinc sunscreen is the only kind Zach can use, so I buy it in bulk
+3	shop	Zucchini is on sale, so I bought a zillion of them, as usual
+3	shop	Zip code for the rewards account is the old one, it ends in zero
+3	help	Zero signal in this part of the building, so is there a zone with wifi?
+3	help	Zipper on my tent split open, and there’s zero chance it holds through the rain
+3	help	Zero hot water since Tuesday, so Zane from the office said to call you
+3	doctor	Zinc and rest, the doctor said, so Zoe is staying home tomorrow
+3	doctor	Zach has his checkup at three, and he’s asking zero questions except about shots
+3	out	Zoo trip on Sunday, so pack snacks, and make sure Zoe wears sneakers
+3	out	Zero snow all winter, and then it dumps a foot in March, of course, Zach
+3	out	Zeke rented a cabin for the weekend, and there are zero chores, so who’s in?
+3	order	Zucchini fries to start, and Zoe will decide on her main in a minute
+3	home	Zero luck finding a sitter for Friday, so maybe Zach and I stay in
+3	help	Zero idea how this machine works, so could you show Zach and me once?
+3	home	Zero chance we finish this puzzle tonight, Zoe, it’s two thousand pieces
+3	out	Zero wind on the lake today, so Zach wants to take the kayaks out
+3	meet	Zoe, meet Xavier, he’s the one who planned this whole zoo trip
+3	home	Zoe zipped her brother into his snowsuit backwards, and he loved it
+3	phone	Zara called, and the zoning office said zero chance before May
+3	work	Zane, the printer says zero toner again, so could you order more?
+3	shop	Zero luck with the zipper on this coat, so could I try another one?
+3	meet	Zev is a zookeeper, so ask him anything about penguins
+3	home	Zero laundry got done today, since Zadie had a fever all afternoon
+3	order	Ziti for the table, and zero garlic on half of it, please
+3	out	Zurich or Zagreb next spring, we can’t decide, so what do you think?
+3	work	Zoom in on the second slide, Zach, the numbers are way too small
+3	out	Zero bars up here, so leave a message with Zara if you need me
+3	doctor	Zero pain in my knee now, Zoe, but it still clicks on the stairs
+3	out	Zoe’s team won by a goal, and she’s had zero sleep from the excitement
+3	home	Zachary, your zipper is open, and zero people want to see that at dinner
+3	phone	Zip code on my account is wrong, so it still shows zone four
+4	home	Zoe, it’s almost bedtime. Brush your teeth and zip up your pajamas. Zach already picked the story, so you get to pick tomorrow. Zero arguing tonight, please.
+4	home	Zucchini from the neighbor again. That’s six this week, and zero ideas left. I’m thinking zucchini bread for the school bake sale. Can you grab more flour on your way home?
+4	home	Zero clean dishes, zero clean towels, and the dryer is making that noise again. I’m calling the repair guy tomorrow. Zara, can you hand wash a few plates for dinner?
+4	phone	Zainab, it’s me. I’m outside zone B at the airport, by the taxi stand. Zero sign of your car yet. Text me when you’re close, and I’ll wave you down.
+4	phone	Zev, sorry I missed your call. The zoo is closed Monday, so let’s go Tuesday instead. Zoe says she wants to see the giraffes first. Call me back and we’ll pick a time.
+4	meet	Zack, this is my friend Priya. We met at a cooking class last year. Priya, Zack lives upstairs and plays in a band. Zero pressure, but you two should go to one of his shows.
+4	meet	Zuri and I go way back. We were roommates for three years, and she taught me to cook. Zero complaints, except she still steals my sweaters. Right, Zuri?
+4	work	Zero errors in the final draft, which is a first. Thanks, Zoe. Zach, could you send it to the client before lunch? Let’s check in at three about next steps.
+4	work	Zoning approval is delayed again. The board meets next month, so the build won’t start until spring. Zane, could you let the crew know? Zero overtime until we hear back.
+4	work	Zoom in on the second chart, please. See the drop in March? That’s zone three, after the store closed. Zara has a plan to win those customers back, so let’s hear it.
+4	shop	Zipper on this jacket broke the second time I wore it. I have the receipt here. Zero damage otherwise. Could I swap it for the same one, or do you have the zip hoodie in navy?
+4	shop	Zinc sunscreen, please, the one for kids. Zach burns so easily, and the regular kind gives him a rash. Do you have it in the big bottle? Zero fragrance, if possible.
+4	help	Zipper on my suitcase split open, and my clothes are falling out. Is there a store nearby with zip ties or tape? Zoe is meeting me at the station in twenty minutes.
+4	doctor	Zoe’s fever broke last night, finally. Zero fever this morning, but she still has a cough. Should she stay home another day, or is she okay for school? Zach had the same thing last week.
+4	out	Zoo trip on Sunday, who’s in? Zach wants to see the new baby elephant. We could go early, before the crowds, and have lunch by the pond. Zero cost for kids under three.
+4	out	Zion was amazing. We hiked every day and saw zero rain the whole week. Zara climbed the scary trail with the chains. I stayed at the bottom with the snacks, happily.
+4	out	Zurich was beautiful, but so expensive. Zero regrets, though. The trains run on time, the lake is gorgeous, and the chocolate is unreal. Zagreb next, I think. It’s cheaper.
+4	order	Ziti with meatballs for me, please. Zoe will have the zucchini soup. And could we get zero ice in the lemonades? The kids say it waters them down. Thanks so much.
+4	order	Zesty chicken bowl, please, but zero heat for my son. He’ll have it plain with rice. Zach wants the burger with no onions. Could you bring it all out at once?
+4	home	Zadie lost her first tooth at school today. She came home holding it in a zip bag, so proud. Zero tears, which surprised me. Now she wants to know how much the tooth fairy pays.
+4	meet	Zahra brought zeppole to the party, and they were gone in ten minutes. Zero left for me, of course. She says she’ll teach me how to make them. Want to come?
+4	work	Zach is out today, so Zoe will run the client call at two. The slides are in the shared folder. Please zip them up and send them over by noon, so she has time to review.
+4	home	Zach, the dog got out again. He’s somewhere on the block, probably at Zeke’s, since they have the chickens. Could you go look? Zoe and I will stay here in case he comes back.
+4	work	Zero new tickets since Friday, so the update seems to be holding. Zach will keep an eye on it this weekend. If anything breaks, call him first, then Zara.
+4	help	Zero hot water since Tuesday. I’ve called the office twice. Zane from downstairs said his is out too, and so is Zoe’s. Could someone come look at the boiler today?
+4	doctor	Zero side effects so far from the new medicine. I’m sleeping better, too. Zinc seems to help with the colds, and Zach says I look less tired. Should I keep taking both?
+4	out	Zero snow all winter, and then a foot of it on the first day of spring. Zoe is thrilled. School’s closed, so she and Zach are going sledding. Want to bring the kids?
+4	meet	Zero chance I’m doing karaoke tonight. I’ll cheer for everyone else, though. Zoe, you go first. Or Zach, since he loves this stuff.

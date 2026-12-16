@@ -961,3 +961,1007 @@
 4	out	Bowling with Ben and Bianca on Friday. Book a lane early, because it gets busy. After that, maybe burgers at the bistro? They’re open until midnight on weekends.
 4	out	Baseball game starts at seven, but the gates open by six. Let’s be early and grab a bite. Bring a jacket, it gets cold by the water once the sun goes down.
 4	out	Block party on our street this Saturday. Bring a dish and a folding chair. There’ll be a band by the bakery and a bounce house for the kids. Should be a blast.
+0	order	Brie
+0	shop	Beets
+0	order	Barley
+0	order	Biryani
+0	order	Bruschetta
+0	order	Brioche
+0	shop	Babka
+0	order	Biscotti
+0	order	Butterscotch
+0	order	Bulgogi
+0	home	Bathrobe
+0	home	Bookmark
+0	shop	Beanie
+0	out	Bicycle
+0	home	Balloon
+0	home	Banjo
+0	out	Bear
+0	out	Bee
+0	out	Butterfly
+0	home	Bulldog
+0	out	Barn
+0	home	Bamboo
+0	out	Blossom
+0	home	Bush
+0	out	Boulder
+0	out	Bloomington
+0	out	Billings
+0	out	Biloxi
+0	out	Bismarck
+0	out	Bangor
+0	out	Bellevue
+0	meet	Becky
+0	meet	Blake
+0	meet	Bonnie
+0	meet	Brad
+0	meet	Brenda
+0	meet	Bryce
+0	meet	Barbara
+0	meet	Binh
+0	meet	Bushra
+0	work	Babysitter
+0	work	Bellhop
+0	work	Biologist
+0	work	Bricklayer
+0	work	Bookseller
+0	home	Bored
+0	out	Bumpy
+0	out	Breezy
+0	order	Bitter
+0	help	Bank
+0	out	Barber
+0	order	Booth
+0	out	Ballet
+0	out	Band
+0	home	Batch
+0	shop	Bunch
+0	help	Bump
+0	help	Brakes
+1	home	Be right back
+1	home	Back already?
+1	home	Better not
+1	home	But why?
+1	home	Beats me
+1	home	Bedtime, kiddo
+1	home	Bring it here
+1	home	Bath’s ready
+1	home	Bottle’s warm
+1	home	Baby’s up
+1	home	Bed’s made
+1	home	Bowls are clean
+1	home	Bread’s gone stale
+1	home	Bacon’s burning
+1	home	Bake or fry?
+1	home	Bowl or plate?
+1	home	Blankets are upstairs
+1	home	Backyard needs mowing
+1	home	Broke another glass
+1	home	Bulb’s flickering
+1	home	Basement smells weird
+1	home	Bin day tomorrow
+1	home	Bring the bins
+1	home	Boots off, please
+1	home	Bathroom’s free
+1	home	Bigger slice?
+1	home	Brother’s calling
+1	home	Brought you soup
+1	home	Better than nothing
+1	home	Bought more milk
+1	home	Book club tonight
+1	home	Birdfeeder’s empty
+1	home	Bark, bark, okay
+1	home	Barking again
+1	home	Bring your plate
+1	home	Bedroom’s freezing
+1	home	Burnt the toast
+1	home	Better clean up
+1	phone	Bad time?
+1	phone	Busy, call later?
+1	phone	Barely hear you
+1	phone	Breaking up again
+1	phone	Bye, love you
+1	phone	Buzz me in?
+1	phone	Busy line again
+1	phone	Brandon’s calling
+1	phone	Brief question
+1	phone	Best time tomorrow?
+1	phone	Before nine, please
+1	phone	Busy until four
+1	phone	Bring it Friday?
+1	phone	Booked it
+1	phone	Basically yes
+1	meet	Been forever
+1	meet	Back so soon?
+1	meet	Busy day?
+1	meet	Big weekend plans?
+1	meet	Beautiful dog
+1	meet	Born and raised
+1	meet	Barely made it
+1	meet	Boots look great
+1	meet	Been there twice
+1	meet	Bianca’s neighbor
+1	meet	Better late, right?
+1	meet	Bumped into Bao
+1	meet	Babysitting tonight
+1	meet	Back from vacation?
+1	meet	Bring the kids
+1	work	Block my calendar
+1	work	Booked the room
+1	work	Bump this up
+1	work	Bigger picture, though
+1	work	Budget’s tight
+1	work	Bit behind today
+1	work	Bring snacks Friday
+1	work	Builds are green
+1	work	Briefing at nine
+1	work	Best guess? Thursday
+1	work	Both teams agree
+1	work	Bandwidth’s gone
+1	work	Big win today
+1	work	Boss is out
+1	work	Back from lunch
+1	work	Bullet points, please
+1	work	Bottom line?
+1	work	Busy season
+1	work	Batch them up
+1	work	Booked through Friday
+1	shop	Bag’s fine
+1	shop	Bigger one, please
+1	shop	Basket, please
+1	shop	Blue suits you
+1	shop	Bit too tight
+1	shop	Black, size medium
+1	shop	Bananas, ripe ones
+1	shop	Bread, sliced
+1	shop	Bulk bin?
+1	shop	Best seller?
+1	shop	Barely used
+1	shop	Bought it online
+1	shop	Batteries, triple A
+1	shop	Bottle of bleach
+1	shop	Brown paper, please
+1	shop	Budget’s blown
+1	shop	Back in stock?
+1	order	Burger, no bun
+1	order	Bring the menu?
+1	order	Bring two forks
+1	order	Basil on top
+1	order	Brown sugar, please
+1	order	Bowl of soup
+1	order	Bacon egg cheese
+1	order	Bill, please
+1	order	Bring water, please
+1	order	Breakfast for dinner
+1	order	Blueberry pancakes
+1	help	Bit stuck here
+1	help	Bring a flashlight
+1	help	Bathroom key?
+1	help	Battery cables?
+1	help	Bag’s too heavy
+1	help	Bus number?
+1	help	Bridge is out
+1	help	Back door’s jammed
+1	help	Breaker tripped
+1	help	Bike chain broke
+1	help	Brakes are squeaking
+1	help	Basement’s leaking
+1	help	Buzzer’s broken
+1	help	Box cutter?
+1	help	Bucket and mop
+1	help	Bit lost, sorry
+1	doctor	Bad back again
+1	doctor	Bit better, thanks
+1	doctor	Blurry vision lately
+1	doctor	Bee sting
+1	doctor	Burned my hand
+1	doctor	Back by Friday
+1	doctor	Before bed?
+1	doctor	Both ears hurt
+1	doctor	Bleeding stopped
+1	doctor	Bad allergies
+1	doctor	Blood test today
+1	doctor	Booster next month
+1	out	Bundle up
+1	out	Bring a coat
+1	out	Bus is packed
+1	out	Big storm coming
+1	out	Beach was packed
+1	out	Bike lane’s closed
+1	out	Back in town
+1	out	Bags are checked
+1	out	Boarding now
+1	out	Big game tonight
+1	out	Box seats
+1	out	Basketball at six
+1	out	Brutal heat today
+1	out	Breezy out
+1	out	Blue skies finally
+1	out	Bowling Friday?
+1	out	Brunch spot?
+1	out	Bakery’s closed
+1	out	Barbecue Sunday
+1	out	Birthday dinner
+1	out	Booked the cabin
+1	out	Back roads, please
+1	out	Bridge traffic
+1	home	Bring the dog
+1	home	Bunny’s out again
+1	home	Bigger pot, please
+1	home	Babysitter cancelled
+1	home	Bake sale Friday
+1	home	Bus at seven
+1	home	Bedtime story?
+1	home	Bananas are brown
+1	home	Blender’s too loud
+1	home	Basket of laundry
+1	phone	Be there shortly
+1	phone	Busy tonight, sorry
+1	phone	Beep, then talk
+1	phone	Big news, actually
+1	phone	Buzzing you up
+1	phone	Backing out now
+1	phone	Barely awake
+1	meet	Be my guest
+1	meet	Bet you’re tired
+1	meet	Best of luck
+1	meet	Biked here, actually
+1	meet	Been here long?
+1	work	Back at it
+1	work	Bring it Monday
+1	work	Bumped to Friday
+1	work	Barely started
+1	work	Before the demo
+1	work	Box it off
+1	work	Blocked on legal
+1	shop	Boxes, please
+1	shop	Belts are where?
+1	shop	Best price today?
+1	shop	Bundle deal?
+1	order	Bagel, cream cheese
+1	order	Bread first?
+1	order	Bigger cup, please
+1	order	Booth, please
+1	order	Beans, extra
+1	order	Bun’s toasted?
+1	help	Bit of help?
+1	help	Break room’s locked
+1	help	Bin’s overflowing
+1	doctor	Bit feverish
+1	doctor	Bed rest, really?
+1	doctor	Bad dreams lately
+1	out	Boat leaves soon
+1	out	Band’s on
+1	out	Bonfire tonight
+1	out	Best view here
+1	out	Blocked in
+1	out	Big hill ahead
+1	out	Bags are packed
+1	out	Beach or pool?
+1	out	Bus or walk?
+1	out	Bit drizzly
+1	out	Baseball tonight?
+2	out	Bonfire on the beach tonight, bring a blanket
+2	home	Boxes by the door are for the basement
+3	out	Blocked in by a delivery truck, be there soon
+2	home	Bring the bins back in, would you?
+2	home	Bed by nine, because school’s tomorrow
+2	home	Bought a bigger table for the backyard
+2	home	Basement flooded a bit, but it’s drying out
+2	home	Brother’s coming by later, be nice
+2	home	Bread’s in the oven, be ready by six
+2	home	Breakfast is on the table, both of you
+2	home	Backyard looks better since we cut the bushes
+2	home	Bowls go on the bottom shelf, please
+2	home	Bunny chewed through the cable box again
+2	home	Bring your laundry down before bed
+2	home	Bigger bedroom goes to whoever pays more rent
+2	home	Bought the wrong bulbs, they’re way too bright
+2	home	Burnt the bacon, but the eggs are fine
+2	home	Bit more salt, but not much
+2	home	Butter the pan before the batter goes in
+2	home	Brown the beef, then add the beans
+2	home	Beagle got into the trash, big mess
+2	home	Bird outside the window is back again
+2	home	Babysitter’s here at six, be home by eleven
+2	home	Bus comes at seven, be at the corner
+2	home	Backpack’s by the door, don’t forget it
+2	home	Book report is due before break
+2	home	Bring home the permission slip, signed by both
+2	home	Bought her a bike for her birthday
+2	home	Balloons are in the back of the car
+2	home	Bills are paid, the budget’s back on track
+3	home	Borrowed a drill from the neighbor, bring it back
+2	home	Busted pipe in the basement, call the plumber
+2	home	Bathroom fan’s been buzzing all week
+2	home	Bolted the shelf in, it’s not budging now
+3	home	Bookcase is wobbly, better bolt it to the wall
+2	home	Borrowed your charger, I’ll bring it back
+2	home	Big storm tonight, bring the cushions in
+2	home	Barely slept, the baby was up all night
+2	home	Bathroom’s free, but the hot water’s gone
+2	home	Bigger fridge would be nice, but where?
+2	home	Be back by dinner, okay?
+2	home	Both cats are hiding under the bed
+2	home	Bunny needs fresh bedding before the weekend
+2	home	Basically, the roommate ate all the bagels
+2	home	Busy week, but we’ll get by
+2	phone	Back in five, but text if it’s urgent
+2	phone	Breaking up, I’m in the basement
+2	phone	Barely hear you, the bus is loud
+2	phone	Battery’s low, I’ll call back from home
+2	phone	Bianca says the brunch is at ten
+2	phone	Bilal’s voicemail is full, believe it or not
+2	phone	Bobby texted, he’s running a bit late
+3	phone	Bring a bag, the text says, for the books
+2	phone	Busy line, I’ll try back in a bit
+2	phone	Buzz me in, I’m by the front door
+2	phone	Back from the doctor, she’s doing better
+2	phone	Be there by eight, traffic’s bad
+2	phone	Big favor to ask, are you busy?
+2	phone	Brother’s birthday is Sunday, did you forget?
+2	phone	Bank called about a charge, I’ll call back
+2	phone	Busy all morning, but free after lunch
+2	phone	Best to call before noon, he’s busy after
+2	meet	Been a while, how’s the new baby?
+2	meet	Born in Boise, but I grew up here
+2	meet	Big family, but we’re all pretty close
+2	meet	Brought a pie, but I didn’t bake it
+2	meet	Been in the building about two years
+2	meet	Back from vacation, still a bit sunburned
+2	meet	Bianca’s told me so much about you both
+2	meet	Brutal commute this morning, the bridge was closed
+2	meet	Busy weekend? We had two birthday parties
+2	meet	Basically grew up on this beach
+2	meet	Bet you didn’t expect this big a crowd
+2	meet	Bring your kids by, ours would love it
+2	meet	Beautiful garden, how long has it been?
+2	meet	Bumped into Ben at the bakery this morning
+2	meet	Been to the new brunch place yet?
+3	meet	Bundle up, the wind off the bay is brutal
+2	meet	Best part of the party was the band
+2	meet	Bunch of us are going bowling Friday
+2	meet	Brianna and I met in a book club
+2	meet	Bao’s brother, right? We met at the barbecue
+2	work	Back at my desk, but busy until two
+2	work	Bit of a stretch, but let’s try it
+2	work	Bring it up Monday, in the big meeting
+2	work	Budget review got bumped to Friday
+3	work	Bandwidth is tight, but I can help a bit
+2	work	Better to ask now than be surprised later
+2	work	Both options work, but the second is cheaper
+2	work	Bottom line, we’re a bit behind
+2	work	Boss wants the brief before the board meeting
+2	work	Build is broken, but we’re on it
+2	work	Bug in the billing page, top priority
+2	work	Book a room for the brainstorm, please
+2	work	Big client call at ten, be on time
+2	work	Bring your laptop, we’re building the slides together
+2	work	Break for lunch, then back at one
+2	work	Busy morning, but the backlog is shrinking
+2	work	Blocked on legal, but it should be quick
+2	work	Bump this ticket up, it’s blocking the team
+2	work	Bullet points in the brief, please, not paragraphs
+2	work	Back to back meetings until four, sorry
+2	work	Badge isn’t working at the back door
+2	work	Bigger team next quarter, if the budget holds
+2	work	Batch the emails and send them by noon
+2	work	Bianca’s leading the call, I’m backing her up
+3	shop	Bag in the car, but I’ll take a box
+2	shop	Bought these last week, but they’re too big
+2	shop	Bring back the receipt, and we’ll refund it
+2	shop	Basket’s getting heavy, be right back
+2	shop	Better price online, but I need it today
+2	shop	Budget’s blown, but the bike was worth it
+2	shop	Bananas are buy two, get one free
+2	shop	Bread’s baked fresh, before eight each morning
+2	shop	Blue one’s nicer, but the black is cheaper
+2	shop	Bottle of bleach and a big sponge, please
+2	shop	Batteries are behind the counter, by the gum
+3	shop	Bulk bags of rice are on the bottom shelf
+2	shop	Bought a gift card for my brother
+2	shop	Bed sheets, the queen size, in beige
+3	shop	Bike helmets are in the back, by the tires
+2	shop	Been looking for this blender for weeks
+2	shop	Better get the bigger bag of dog food
+2	order	Burger, no bun, with a side of beans
+2	order	Both of us want the breakfast special
+2	order	Black coffee, but a big one, please
+2	order	Booth in the back, if one’s open
+2	order	Basil lemonade, and bring a bit of ice
+2	order	Biscuits on the side, but no gravy
+2	order	Beef or bean, which burrito is better?
+2	order	Bacon, but not burnt, please
+2	order	Bubble tea, but less sugar, please
+2	order	Barbecue sauce on the side, both of them
+2	order	Bill, please, and we’ll split it by two
+2	help	Bring a flashlight, the basement’s dark
+2	help	Bathroom key is behind the counter?
+2	help	Bag’s too heavy, can you grab the bottom?
+2	help	Bus number to the beach, by any chance?
+2	help	Breaker tripped, the box is in the basement
+2	help	Bike chain broke, any shop nearby?
+2	help	Brakes are squeaking, but they still work
+2	help	Back door’s jammed, give it a bump
+2	help	Buzzer’s broken, but the door’s open
+2	help	Box cutter, by any chance?
+2	help	Bucket and a mop, the bathroom flooded
+2	help	Bit lost, which way to the bridge?
+2	help	Bring the ladder, the bulb’s up high
+2	help	Bumped my car backing out, can you look?
+3	help	Blocked in by a black truck, whose is it?
+2	help	Big box, but it’s light, I’ve got it
+2	help	Better call a tow, the car won’t budge
+2	doctor	Bad back again, since I moved the bed
+2	doctor	Bit better, but still a bit sore
+3	doctor	Bit of a fever since Sunday, but better today
+2	doctor	Blurry vision lately, mostly before bed
+2	doctor	Bee sting on my arm, it’s pretty big
+2	doctor	Burned my hand on the baking sheet
+2	doctor	Both ears hurt, but the left is worse
+2	doctor	Bleeding stopped, but it’s bruised
+2	doctor	Bad allergies, but only in the spring
+2	doctor	Brace for my wrist, but only at night
+2	doctor	Blood test before breakfast, so no coffee
+2	doctor	Booster for the baby, the big one
+2	doctor	Bring your list of medicines, both bottles
+2	doctor	Breathing’s been better since the inhaler
+2	doctor	Blister on my heel from the new boots
+3	doctor	Bruise on my leg, but I don’t remember bumping it
+2	out	Bring a coat, it’s breezy by the water
+3	out	Bus is packed, but the next one’s behind it
+2	out	Big storm coming, better head back
+2	out	Beach was packed, but the water was beautiful
+2	out	Bike lane’s closed, so take the back road
+3	out	Boat leaves at ten, be at the dock by nine
+2	out	Back in town for the week, brunch?
+2	out	Bags are checked, boarding in twenty minutes
+2	out	Big game tonight, both teams are unbeaten
+2	out	Box seats, but we’re behind a pole
+2	out	Bottom of the ninth, bases loaded
+2	out	Basketball at six, bring your own ball
+2	out	Brutal heat today, bring a big water bottle
+2	out	Blue skies finally, beach day?
+2	out	Bowling Friday, but bring your own shoes
+2	out	Bakery’s closed, but the bagel place is open
+3	out	Band starts at nine, but get there by eight
+2	out	Barbecue at Ben’s on Sunday, bring a side
+2	out	Birthday dinner for my brother, book a table?
+3	out	Best view in town, but the climb is brutal
+3	out	Booked the cabin by the lake for both weekends
+2	out	Back roads are better, the highway’s backed up
+2	out	Bridge traffic is bad, be there by seven
+2	out	Bench by the fountain, be there at noon
+3	out	Busy downtown, but parking is better by the bank
+2	out	Boston for the weekend, by train
+2	out	Baggage claim is by the back exit
+2	out	Beautiful hike, but my legs are done
+2	out	Big crowd at the ballpark, believe me
+2	out	Better seats in the second half, be patient
+2	out	Bought tickets for the ballet, both nights
+2	out	Bit drizzly, but we’ll be fine with umbrellas
+2	out	Blanket and a basket, picnic by the bay
+2	out	Booked brunch at the bistro by the beach
+2	out	Bumpy flight, but we landed on time
+3	out	Bus tour was boring, but the food was great
+3	out	Beat them by two, best game of the season
+1	home	Bikes are inside
+1	home	Bird’s loose
+1	home	Brother’s here
+1	meet	Bought a house
+1	shop	Bigger than expected
+2	home	Better put a coat on, it’s brutal out
+2	home	Better double the recipe, they’re big eaters
+2	home	Brushed the dog, but the couch is covered
+2	home	Better grades this term, big improvement
+2	home	Better close the windows before it pours
+2	home	Bye, be good at school
+2	home	Before you ask, the dog’s been fed
+2	phone	Better if you text, I’m busy
+2	phone	Bought the tickets, sending them back to you
+2	phone	Best number to reach you, besides this one?
+2	phone	Booking for two, Friday, by the bar
+2	phone	Before you hang up, bring the blender back?
+2	phone	Bear with me, I’m pulling up your bill
+2	phone	Bet you can’t guess who I bumped into
+2	phone	Bye for now, be safe
+2	phone	Bit of a long story, but basically yes
+2	phone	Booked the cabin, the last one, believe it
+2	meet	Better weather today, but bring an umbrella
+2	meet	Both of ours go to Brookside Elementary
+2	meet	Big fan of your dog, what breed?
+2	work	Benefits enrollment ends Friday, be sure to sign
+2	work	Better slides this time, big improvement
+2	work	Broke the spreadsheet, but I backed it up
+2	order	Brown rice, but instead of beans, the salad
+2	order	Best thing on the menu, besides the burger?
+2	order	Bring the kids’ meals out before ours
+2	help	Bit stuck, but I think it’s the battery
+2	help	Battery’s flat, any jumper cables in the back?
+2	home	Bed’s too big for this room, believe me
+2	home	Backyard’s a mess, but the beans are growing
+2	home	Bring a bowl, the berries are ready
+3	home	Baked bread for the first time, it’s a brick
+2	home	Bought a bread machine, best decision ever
+2	home	Banana pancakes, because the bananas were brown
+3	home	Bugs got into the basil, but the tomatoes are fine
+2	home	Better wipe your boots before you come in
+3	home	Bunk beds for the boys, but who gets the top?
+2	home	Bring your brother, but be home before dark
+2	home	Bigger bowl, please, this one’s too small
+2	home	Bathtub’s draining slowly, but it’s draining
+2	home	Buying a new blender, this one’s broken
+2	home	Bought a used bike, but it needs brakes
+2	home	Basement’s cold, bring a blanket down
+2	home	Busy Saturday, but Sunday is wide open
+2	home	Behind on laundry, but caught up on dishes
+3	home	Bought her a book, but she wants a bike
+2	home	Baby said bye bye for the first time
+2	home	Bedtime’s at eight, but she’s up by six
+2	home	Building a birdhouse with the kids this weekend
+3	home	Bills on the counter, but the big one’s paid
+2	home	Budget’s tight, so brunch at home this week
+2	home	Better start saving, the car needs brakes
+3	home	Borrowed fifty bucks from my brother, paid it back
+2	home	Bought groceries, but forgot the bread
+2	home	Bike tire’s flat, but the pump is broken
+2	home	Bolt on the back gate is busted
+2	home	Bathroom tile is cracked, but barely
+2	home	Built a bookshelf, but it leans a bit
+3	home	Back porch light’s burned out, I’ll buy a bulb
+2	home	Bedroom door sticks, but only when it rains
+3	phone	Be there in a bit, I’m on the bus
+2	phone	Back home now, call me before bed
+2	phone	Busy signal again, I’ll try back later
+3	phone	Babysitter’s running late, can you be here by six?
+2	phone	Bilal says bring a blanket for the beach
+2	phone	Bianca’s voicemail, so I’ll text her instead, bye
+2	phone	Brianna texted back, she’s bringing the cake
+2	phone	Ben’s message says the bus broke down
+2	phone	Bobby’s on the other line, be right back
+2	phone	Bad signal by the bridge, I’ll call back
+2	phone	Booking’s confirmed, but the room isn’t ready
+2	phone	Before I forget, Mom’s birthday is next week
+2	phone	Bring the baby on the video call, please
+2	phone	Better connection now, you’re back
+2	phone	Background’s a beach? Nice, where are you?
+2	phone	Back to you, Bianca, go ahead
+2	meet	Been here before? The burgers are the best
+2	meet	Bought the place next door back in May
+2	meet	Big change from Boston, but we love it
+2	meet	Both kids are in the band at school
+2	meet	Been meaning to bring you some bread
+2	meet	Busy line, but it moves pretty fast
+2	meet	Brutal day, but it’s Friday, at least
+2	meet	Better start bringing an umbrella to work
+3	meet	Building’s elevator is broken, but the stairs are fine
+2	meet	Bottom floor, please, I’m headed to the bank
+2	meet	Been on this bus route for years
+2	meet	Back again? You must love this bakery
+2	meet	Bet the beach is packed today
+2	meet	Bianca’s birthday party, are you going?
+2	meet	Brought my brother, I hope that’s okay
+2	meet	Beautiful wedding, the band was great
+2	meet	Big game Sunday, who are you backing?
+2	meet	Blind date, but it’s going better than expected
+2	meet	Book club picked a big one this month
+2	meet	Bring a dish, but nothing with nuts
+2	work	Bit behind on the brief, but close
+2	work	Back from leave, but still catching up
+2	work	Busy week, but the board deck is done
+2	work	Budget is approved, but barely
+2	work	Block an hour before the client call
+2	work	Better to be early on this one
+2	work	Bring Bao into the thread, he built it
+2	work	Billing question for you, when you’re back
+2	work	Booked the big room for the brainstorm
+2	work	Bug reports go to Brandon, not me
+2	work	Bottom slide needs a better title
+2	work	Back up a bit, what’s the budget?
+2	work	Beat the target by ten percent, big win
+2	work	Busy season starts, so book time off before
+2	work	Bit of feedback, before you send it
+2	work	Bounce it off Bianca before the meeting
+2	work	Bandwidth’s back, I can take the billing work
+2	work	Board meeting got bumped to next week
+3	work	Badge photos are by the front desk, bring ID
+2	work	Bonus depends on the big deal closing
+2	work	Better title, but the body needs work
+2	work	Breakroom coffee is back, the machine was broken
+2	work	Brought donuts, they’re by the printer
+3	work	Busy, but I can be on the call briefly
+2	work	Building a better tracker for the backlog
+3	shop	Bought the wrong size, but I have the box
+2	shop	Black or brown boots, which is better?
+2	shop	Bigger bag, please, these are breakable
+2	shop	Bulk discount if I buy ten?
+3	shop	Bring it back within thirty days, with the box
+3	shop	Bought it online, but it broke in a week
+3	shop	Back in stock by Thursday, but I can hold one
+2	shop	Bananas, berries, and a bag of bagels
+2	shop	Beige or blue for the bathroom towels?
+2	shop	Bed’s on sale, but delivery is extra
+2	shop	Best seller this month, believe it or not
+3	shop	Bike’s a bit big for her, but she’ll grow
+2	shop	Baby wipes and a box of diapers, please
+2	shop	Better batteries last longer, but they cost more
+2	shop	Bubble wrap’s by the boxes, near the back
+2	shop	Bag, but I brought my own, thanks
+2	shop	Bottle deposit, can I bring these back?
+2	order	Burger, medium, but no onions, please
+2	order	Basket of fries for the table, to begin
+2	order	Big glass of water, before anything else
+2	order	Bacon cheeseburger, but on a lettuce bun
+2	order	Bring more napkins, the baby’s a bit messy
+2	order	Breakfast till noon? Perfect, the big breakfast, then
+2	order	Black bean soup, but in a bread bowl
+2	order	Both plates to go, but the soup separately
+3	order	Booth for four, but we have a baby seat
+2	order	Brisket sandwich, but on white bread
+2	order	Bowl of chili, but hold the beans
+2	order	Banana split for the birthday boy, please
+2	help	Big favor, could you watch my bag?
+2	help	Bring the jumper cables, my battery’s gone
+2	help	Bulb’s burned out in the back hallway
+2	help	Bathroom sink is backed up again
+2	help	Bit of a leak by the back door
+2	help	Bus stop for the beach, by the bank?
+2	help	Before I forget, where’s the bathroom?
+2	help	Bring a broom, there’s broken glass everywhere
+2	help	Bump the heat up a bit, would you?
+2	help	Basement door’s locked, but I have the key
+2	help	Bridge is closed, any better way around?
+2	doctor	Back pain, but only when I bend down
+2	doctor	Bruised my ribs, but nothing’s broken, I think
+2	doctor	Blood pressure was better this time
+2	doctor	Bring the baby back before her birthday
+2	doctor	Bedtime dose, but not on an empty stomach
+2	doctor	Broke my toe, but it’s healing
+2	doctor	Braces come off before summer break, hopefully
+2	doctor	Back again, but the rash is better
+2	doctor	Booster shot, but the arm’s a bit sore
+2	doctor	Bites on my ankles, but they barely itch
+2	doctor	Better after the antibiotics, but still tired
+3	doctor	Bring a book, the wait might be a bit long
+2	out	Bring a hat, the beach has no shade
+2	out	Bus leaves at noon, be on time
+2	out	Big crowd, but the line’s moving
+2	out	Bridge is beautiful at night, believe me
+2	out	Bike path by the bay is the best
+2	out	Bakery by the station has the best bagels
+2	out	Busy airport, but security was a breeze
+3	out	Boarding group B, so a bit of a wait
+2	out	Brought the board games for the cabin
+2	out	Barbecue’s off, but brunch is still on
+2	out	Beautiful day, but a bit windy
+3	out	Bundle up, the wind by the water is brutal
+2	out	Basketball court’s busy, but the field is open
+2	out	Batting cages after lunch, bring a helmet
+2	out	Beat the traffic, but barely
+2	out	Behind a slow bus, be there soon
+2	out	Booked a boat tour, but it might rain
+3	out	Bonfire got rained out, but the burgers were good
+2	out	Brunch with my brother, then the bookstore
+2	out	Bowling alley’s booked, but the arcade is open
+2	out	Band was loud, but they were brilliant
+2	out	Best seats we’ve ever had, behind home plate
+3	home	Bake the cookies, but leave a batch for Ben
+2	home	Basil’s doing better by the window
+2	home	Brought the bikes in before the rain
+2	home	Bedroom upstairs is the biggest, but the coldest
+2	home	Bring me a bandage, the baby’s fine
+2	phone	Bilal, it’s me, call me back
+2	phone	Busy, but call back by five
+2	meet	Been in Baltimore before? Best crab cakes
+2	meet	Bought a boat, believe it or not
+2	meet	Betty from book club, nice to meet you
+2	work	Back by two, but message me if needed
+2	work	Busy, but I’ll be brief
+2	work	Better numbers than last month, by a lot
+2	work	Bring both reports to the budget meeting
+2	shop	Bought two, but I only needed one
+2	shop	Bag the bread separately, please
+2	order	Bagel, butter, and a big iced coffee
+2	help	Bring the big ladder, the branch is high
+2	doctor	Bad back, but better since the massage
+3	out	Bus was late, but we made it by noon
+3	out	Bring binoculars, the birds by the lake are beautiful
+2	out	Beach by noon, back by four
+2	out	Big wave knocked me over, best day ever
+3	out	Brunch was busy, but the biscuits were worth it
+2	out	Bridge walk at sunset, bring a jacket
+2	home	Brother borrowed the car, but brought it back
+3	home	Bigger kids walk, but the little ones take the bus
+2	work	Brief meeting, but bring your laptop
+2	order	Burrito bowl, but brown rice, please
+2	shop	Better batteries, the bigger pack
+2	meet	Big birthday this weekend, the big four oh
+2	home	Bread’s better toasted, believe me
+2	out	Boston by train is better than by car
+2	help	Bathroom’s busy, but there’s another by the back
+3	home	Bring the bikes inside before the storm, the back porch floods every time
+3	home	Baby’s been fussy all day, but she finally fell asleep in the car
+3	home	Better start dinner, because your brother’s bringing his new girlfriend by at seven
+3	home	Bought a bunch of bananas, but the kids ate them all before lunch
+3	home	Backyard’s a mess, but the beans and the basil are both doing great
+3	home	Bedtime is at eight, but she always asks for one more book
+3	home	Basement flooded a bit last night, but the boxes on the shelves are fine
+3	home	Bathroom fan’s been buzzing for a week, can you take a look before the weekend?
+3	home	Bigger bedroom goes to whoever pays a bit more of the rent, that’s fair
+3	home	Board games after dinner, but nobody’s allowed to be a sore loser this time
+3	home	Bills are paid, the budget’s back on track, and there’s even a bit left over
+3	home	Borrowed a drill from the neighbor, so be sure to bring it back by Sunday
+3	home	Bookcase is wobbly, better bolt it to the wall before the baby starts walking
+3	home	Brought in the mail, and a big box came for you, it’s by the door
+3	home	Birthday party at the bowling alley on Saturday, but we need a gift by then
+3	home	Bake it at three fifty, but check it a bit early, my oven runs hot
+3	home	Busy week at work, but I’ll be home by six every night, I promise
+3	home	Before bed, please bring your dishes to the sink and brush your teeth
+3	home	Both cats are hiding under the bed because the vacuum is out
+3	home	Bunny chewed through the cable again, so the box is back to blinking
+3	home	Better close the back windows, it’s about to pour and the bedroom carpet is new
+3	home	Brother called, he’s bringing the kids by on Sunday, so be around
+3	home	Big storm tonight, bring the cushions in and put the bikes in the basement
+3	home	Barely slept because the baby was up, but I’m better after coffee
+3	home	Budget’s tight this month, so maybe brunch at home instead of the bistro
+3	home	Bought groceries on the way back, but I forgot the bread, again
+3	home	Bike tire’s flat and the pump is broken, so I’ll take the bus
+3	home	Bedroom door sticks when it rains, but a bit of soap on the hinge helps
+3	phone	Back in five, but text me if it’s urgent, I’m between meetings
+3	phone	Bad time, I’m on the bus, can I call you back in a bit?
+3	phone	Breaking up, I’m in the basement, be right back after I go upstairs
+3	phone	Barely hear you, the bus is loud, but I think you said Tuesday
+3	phone	Battery’s at two percent, so I’ll call you back from my brother’s place
+3	phone	Brandon left a voicemail, but it’s basically about the boat on Saturday
+3	phone	Bianca says brunch is at ten, but she’s bringing her boyfriend, be nice
+3	phone	Bobby texted that he’s a bit behind, because the bridge is backed up
+3	phone	Bought the tickets, they’re in your inbox, but bring your ID to the box office
+3	phone	Best number to reach you is this one, but after five it’s better to text
+3	phone	Before you hang up, could you bring back the blender when you come by?
+3	phone	Bear with me, I’m pulling up your bill, but the system’s a bit slow today
+3	phone	Big favor to ask, could you babysit on Friday, but only if you’re not busy?
+3	phone	Bank called about a charge, but it was me buying the bike, so it’s fine
+3	phone	Busy all morning, but free after lunch, so call back before three
+3	phone	Brother’s birthday is Sunday, did you buy a card, or should I?
+3	phone	Be there by eight, but traffic’s bad by the bridge, so maybe eight fifteen
+3	phone	Bring the baby on the video call, because Grandma’s been asking all week
+3	phone	Better connection now, but if you freeze again, I’ll call you back by phone
+3	meet	Been a while, how’s the new baby, and are you both getting any sleep?
+3	meet	Bought the house on the corner, the blue one by the bus stop
+3	meet	Born in Boise, but I’ve been here long enough to call it home
+3	meet	Brought a pie, but to be honest, the bakery by the bank made it
+3	meet	Been in the building about two years, but I barely know anyone on our floor
+3	meet	Back from vacation, still a bit sunburned, but it was the best week
+3	meet	Bianca’s told me so much about you both, I feel like we’ve met before
+3	meet	Busy weekend? We had two birthday parties and a baseball game, back to back
+3	meet	Bring your kids by on Saturday, ours have been begging for someone to play with
+3	meet	Bumped into Ben at the bakery, and he said you’re back in town
+3	meet	Been to the new brunch place by the bridge? The biscuits are the best
+3	meet	Bunch of us go bowling on Fridays, but we’re pretty bad, so come by
+3	meet	Building’s elevator is broken again, but at least we’re all getting a workout
+3	meet	Bottom floor, please, I’m heading to the bank before it closes
+3	meet	Big game Sunday, but my brother and I are backing different teams
+3	meet	Been dating about a year, believe it or not, but it feels like longer
+3	meet	Blind date, but it’s going better than either of us expected, honestly
+3	meet	Book club picked a big one this month, but I’m behind already
+3	meet	Bring a dish to the block party, but nothing with nuts, because of the kids
+3	work	Back at my desk, but I’m busy until two, so let’s talk before the call
+3	work	Bit of a stretch, but if we both push, we can be done by Friday
+3	work	Budget review got bumped to Friday, but bring your numbers anyway
+3	work	Better to ask now than be surprised later, so what’s the real budget?
+3	work	Both options work, but the second is cheaper and a bit faster to build
+3	work	Bottom line, we’re a bit behind, but we can still hit the big date
+3	work	Boss wants the brief before the board meeting, so it’s due by noon
+3	work	Big client call at ten, so be on time and bring the latest numbers
+3	work	Busy morning, but the backlog is finally shrinking, which is a big relief
+3	work	Bump this ticket up, because it’s blocking both teams from finishing the build
+3	work	Badge isn’t working at the back door, so I’ve been buzzing in every morning
+3	work	Bigger team next quarter, but only if the budget holds and the board agrees
+3	work	Bianca’s leading the call, but I’m backing her up on the billing questions
+3	work	Brought donuts for the team, they’re by the printer, but the blueberry ones are mine
+3	work	Bandwidth’s back, so I can take on the billing work, but not before Monday
+3	work	Board meeting got bumped to next week, which buys us a bit more time
+3	work	Bit of feedback before you send it, the second paragraph could be a bit shorter
+3	shop	Bag in the car, but I’ll take a box, because these are a bit fragile
+3	shop	Buy one, get one half off, but only on the brown and black boots
+3	shop	Boxes by the door are free, but bring them back if you don’t use them
+3	shop	Bought these last week, but they’re a bit big, can I swap them for smaller?
+3	shop	Bring back the receipt and the box, and we can refund it by card
+3	shop	Basket’s getting heavy, so I’ll be back with a cart in a bit
+3	shop	Better price online, but I need the blender by Saturday for a birthday
+3	shop	Budget’s blown for the month, but the bike was worth every penny, honestly
+3	shop	Blue one’s nicer, but the black is cheaper and it goes with both jackets
+3	shop	Bought it online, but it broke in a week, can I bring it back here?
+3	shop	Bike’s a bit big for her, but she’ll grow into it by next summer
+3	shop	Baby wipes, a box of diapers, and the bigger bottle of baby shampoo, please
+3	shop	Better batteries last longer, but they cost a bit more, so it’s up to you
+3	order	Both of us want the breakfast special, but one with bacon and one without
+3	order	Black coffee, but a big one, please, because it’s been a long morning
+3	order	Booth in the back, if one’s open, but a table is fine too
+3	order	Biscuits on the side, but no gravy, and could I get a bit of butter?
+3	order	Beef or bean, which burrito is better, in your opinion? Be honest
+3	order	Bring a box for the leftovers, please, and the bill when you get a chance
+3	order	Banana bread, the last slice, if it’s still there, but no butter, thanks
+3	order	Bubble tea, but less sugar, and could you put the boba on the bottom?
+3	order	Bring the kids’ meals out before ours, because they’re a bit hungry
+3	order	Bill, please, and we’ll split it by two, because my brother lost a bet
+3	order	Bacon cheeseburger, but on a lettuce bun, because I’m trying to be good
+3	help	Bring a flashlight, the basement’s dark and the bulb by the stairs is burned out
+3	help	Bathroom key is behind the counter, but be sure to bring it back
+3	help	Bus number to the beach, by any chance? I’ve been waiting a bit
+3	help	Breaker tripped again, and the box is in the basement, behind the boiler
+3	help	Bike chain broke, but I think there’s a bike shop by the bridge
+3	help	Back door’s jammed, but if you give it a bump, it usually opens
+3	help	Bring the ladder, because the bulb is way up high above the bed
+3	help	Bumped my car backing out, can you look and see if there’s a big dent?
+3	help	Better call a tow, the car won’t budge, and the battery’s not the problem
+3	doctor	Bad back again, ever since I moved the bed, but it’s a bit better today
+3	doctor	Bit of a fever since Sunday, but it’s been better since last night
+3	doctor	Blurry vision lately, mostly before bed, but it’s been getting a bit worse
+3	doctor	Bleeding stopped, but the bruise is big, and it hurts when I bend my knee
+3	doctor	Blood test before breakfast, so no coffee, but water is fine, believe it or not
+3	doctor	Back in two weeks, but call before then if the cough gets worse
+3	doctor	Breathing’s been better since the inhaler, but I still get winded on the bike
+3	doctor	Blister on my heel from the new boots, but I’ve been wearing a bandage
+3	doctor	Bring the baby back before her birthday for the booster, if you can
+3	doctor	Bit dizzy when I stand up, but it passes after a minute, is that bad?
+3	doctor	Braces come off before summer break, but she’ll need a retainer at bedtime
+3	out	Bring a coat, because it gets breezy by the water once the sun goes down
+3	out	Bus is packed, but the next one’s right behind it, so let’s be patient
+3	out	Big storm coming, better head back before the beach gets washed out
+3	out	Beach was packed, but the water was beautiful, and the kids built a big sandcastle
+3	out	Bike lane’s closed for repairs, so take the back road by the bakery
+3	out	Boat leaves at ten, so be at the dock by nine, and bring sunscreen
+3	out	Back in town for the week, but busy until Wednesday, brunch on Thursday?
+3	out	Bags are checked, and boarding starts in twenty minutes, so be quick at the bathroom
+3	out	Big game tonight, both teams are unbeaten, and the ballpark is sold out
+3	out	Box seats, but we’re behind a big pole, so we keep leaning to see
+3	out	Bottom of the ninth, bases loaded, and my brother has to go to the bathroom
+3	out	Basketball at six, but bring your own ball, the one at the gym is flat
+3	out	Brutal heat today, so bring a big water bottle and maybe a hat
+3	out	Bowling on Friday, but bring your own shoes, the rentals are a bit gross
+3	out	Bakery’s closed, but the bagel place by the bank is open until two
+3	out	Band starts at nine, but get there by eight, because the line gets big
+3	out	Barbecue at Ben’s on Sunday, bring a side, but nothing with beans, he hates beans
+3	out	Birthday dinner for my brother, but he’s picky, so book somewhere with burgers
+3	out	Best view in town, but the climb to the top is brutal, so bring water
+3	out	Booked the cabin by the lake for both weekends, before the prices went up
+3	out	Back roads are better on Saturdays, because the highway gets backed up by noon
+3	out	Bridge traffic is bad, so be there by seven if you want a good spot
+3	out	Busy downtown, but parking is usually better behind the bank on Broad Street
+3	out	Beautiful hike, but my legs are done, and we’re only halfway back
+3	out	Bought tickets for the ballet, both nights, because the kids couldn’t decide
+3	out	Bit drizzly, but we’ll be fine with umbrellas, and the beach will be empty
+3	out	Booked brunch at the bistro by the beach, but they only had a ten o’clock
+3	out	Bumpy flight, but we landed on time, and the bags came out first
+3	out	Bus tour was a bit boring, but the food stops made it worth it
+3	out	Beat them by two in the last minute, best game of the season by far
+3	out	Bench players won it for us, believe it or not, because the starters were exhausted
+3	home	Bread’s in the oven, so be ready by six, before it gets cold
+3	home	Bake the cookies, but leave a batch for Ben, he’s been asking all week
+3	home	Brother’s staying with us for a bit, so the basement is his bedroom now
+3	home	Better hide the birthday presents before she gets back from the bus stop
+3	home	Bought a new blender, but the old one was better, believe it or not
+3	home	Bath time, but be quick, because we’re both exhausted and it’s past bedtime
+3	home	Basically, the roommate ate my bagels, and I’m buying a lock for my shelf
+3	home	Before you leave, bring the bins to the curb, because the truck comes by early
+3	phone	Bilal’s voicemail is full, so I’ll text him, but tell him to call me back
+3	phone	Brianna texted back, she’s bringing the cake, but she’ll be a bit late
+3	phone	Back home now, so call me before bed, but not after ten, the baby’s asleep
+3	meet	Been meaning to bring you some bread, but the week got away from me
+3	meet	Better start bringing an umbrella, because the forecast has been wrong all week
+3	meet	Brought my brother along, I hope that’s okay, he’s been bored all weekend
+3	work	Book the big room by the break room for the brainstorm, if it’s free
+3	work	Back to back meetings until four, but I can be on a call briefly after
+3	work	Bonus depends on the big deal closing, so fingers crossed before the break
+3	shop	Bike helmets are in the back, by the tires, but kids’ sizes are up front
+3	order	Barbecue sauce on the side for both of them, but extra for the big one
+3	help	Bag’s too heavy, but if you grab the bottom, I can get the door
+3	doctor	Both ears hurt, but the left is worse, especially in bed at night
+3	out	Bus was late, but we made it by noon, before the big crowd showed up
+3	out	Bring binoculars, because the birds by the lake are beautiful this time of year
+3	out	Brunch was busy, but the biscuits were worth the wait, believe me
+3	out	Beach in the morning, back by lunch, and then a nap before the barbecue
+3	out	Better book the boat early, because the summer weekends fill up fast
+3	out	Bowling alley’s booked for the birthday, but the arcade next door is open
+3	out	Big hill, but the view at the top is worth it, bring your best shoes
+3	out	Band was a bit loud, but they were brilliant, best show I’ve been to
+3	out	Back seat’s yours, but no feet on the window, and be nice to your brother
+3	meet	Building’s elevator is broken, but the stairs are fine, believe it or not
+3	work	Badge photos are by the front desk, so bring an ID before lunch
+3	help	Belt’s caught in the bike chain, can you help me before it breaks?
+3	doctor	Bring a book, because the wait might be a bit long, but not too bad
+3	work	Billing bug is the top priority, so please be on it before lunch
+3	work	Best case, we launch by month end, but probably the beginning of next
+3	shop	Bed’s on sale, but delivery is extra, and it can be a bit slow
+3	order	Booth for four, but we brought a baby seat, so a bit more room?
+3	order	Bring it all at once, because we’re a bit behind for the movie
+3	help	Bit stuck, can you help me with this box? It’s bigger than it looks
+3	out	Bundle up, the wind is brutal, but the bridge is beautiful at night
+3	home	Bought a big rug for the bedroom, but it’s a bit too long
+3	home	Bedtime’s been a battle all week, but tonight she went down by eight
+3	phone	Be back in a bit, the baby needs a bottle
+3	phone	Buzz me when you’re by the building, and I’ll come down
+3	meet	Been here a bit, but I still get lost by the big roundabout
+3	meet	Brought a bottle of sparkling water, but I’ll be honest, it was on sale
+3	work	Both drafts are good, but the second one is a bit better
+3	work	Back from the client, and the big news is they both signed
+3	shop	Bigger box, please, because the bowl has to go back to Boston
+3	order	Bacon on the side, but both eggs scrambled, please, and brown toast
+3	help	Bring the bucket by the back door, the basement’s leaking again
+3	doctor	Bad headache since breakfast, but better after I lay down for a bit
+3	out	Beach umbrellas are by the boardwalk, but bring cash, because they don’t take cards
+3	out	Best burgers in town are by the bridge, but the line can be brutal
+4	home	Bedtime in ten minutes. Brush your teeth, put your pajamas on, and bring me the book you want. But only one book tonight, because it’s already past nine and we both have a big day tomorrow.
+4	home	Basement flooded a bit last night. Boxes on the bottom shelf are soaked, but the ones up high are fine. Better call the landlord before it gets worse, because the forecast says more rain by Friday.
+4	home	Brother’s coming to stay for a bit, so the back bedroom is his for now. Be nice, he’s been through a rough month. Bring the extra blanket up from the basement before he gets here.
+4	home	Bought a bread machine on a whim, and it’s the best thing in the kitchen. Basically you dump everything in before bed and wake up to fresh bread. Better than any bakery, honestly.
+4	home	Baby took her first steps today, right by the back door. Both of us missed it, but the babysitter got a video. Better than nothing, but I’m a bit sad we weren’t there.
+4	home	Bills are paid and the budget’s back on track. But the car needs new brakes before winter, so let’s be careful this month. Brunch at home instead of the bistro, maybe.
+4	home	Bunny got out of the cage again and hid behind the bookcase. Took both of us an hour to get her back. Better put a lock on that door before she does it again.
+4	home	Backyard is finally looking better. Beans are up, the basil is big, and the tomatoes are blooming. But something keeps eating the lettuce, and I bet it’s the rabbits from next door.
+4	home	Before you go to bed, bring the bins to the curb. Big pickup tomorrow, so the truck comes by early. Be sure the lids are on, because the raccoons got into them last week.
+4	home	Built a bookshelf for the bedroom this weekend. But it leans a bit to the left, so I’m bolting it to the wall before the baby starts climbing. Better safe than sorry.
+4	home	Birthday party is Saturday at the bowling alley. Bring a gift, but nothing big, because the kids are only six. Be there by two, and bring socks, because the shoes are rentals.
+4	home	Bathroom sink is backed up again. Better not use it until I can get the drain cleaner. Brush your teeth in the kitchen for now, but be sure to rinse the sink after.
+4	home	Bought groceries on the way back, but I forgot the bread and the bananas. Basically the two things we needed most. Be a sweetheart and grab them on your way home, would you?
+4	phone	Bianca here. Brunch is at ten on Sunday, at the bistro by the bridge. Bring your brother if he’s back in town. Be there a bit early, because they don’t hold tables for long.
+4	phone	Bilal here, calling back about the boat. Both weekends are booked, but the first one has better weather in the forecast. Be sure to let me know by Friday, because the deposit is due.
+4	phone	Bad connection, so I’ll be quick. Bus broke down by the bank, and we’re waiting for another one. Be there by seven, probably, but start dinner without me if I’m not back.
+4	phone	Brandon, it’s me. Big news, we bought the house on Birch Street. Both of us are thrilled, but a bit tired. Call me back when you’re not busy, and I’ll tell you everything.
+4	phone	Before you hang up, one more thing. Bring the blender back when you come by on Sunday. But no hurry, because we’re eating out all weekend anyway, believe it or not.
+4	phone	Busy all morning, but free after lunch. Best to call before three, because I’m picking up the baby at four. Be sure to have the booking number ready, it makes it a lot faster.
+4	phone	Bobby, you froze again. Better now? Basically I was saying the budget is approved, but the board wants a briefing before Friday. Be ready to present, because they’ll have questions.
+4	phone	Brianna texted the group. Bring a dish to the barbecue, but nothing with beans, because Ben is allergic. Be there by five, and bring chairs if you have them.
+4	phone	Bank called about a big charge on my card. But it was me, buying the bike for the kids. Better to be safe, I guess, but I was on hold for twenty minutes before anyone picked up.
+4	meet	Born in Boise, but I’ve been here about ten years now. Both kids were born here, so it’s home. But I still miss the mountains, and the bagels here are better, so it balances out.
+4	meet	Big game Sunday, and my brother and I are backing different teams. Basically the whole family is split. Bring a snack and come by, because it’s going to be a battle either way.
+4	meet	Bumped into Ben at the bakery this morning. He said you’re back in town for a bit. Best news I’ve heard all week. Brunch before you leave? Pick a day and I’ll be there.
+4	meet	Brought a pie, but I have to be honest, I didn’t bake it. Bakery by the bank made it. But I did carry it all the way here without dropping it, so that counts for something.
+4	meet	Blind date, but it’s going better than either of us expected. Both of us ordered the same thing, both of us hate cilantro, and both of us think the band is too loud. Basically a match.
+4	meet	Book club picked a big one this month, and I’m already behind. Be honest, has anyone actually finished it? Because I’m barely past chapter two, and we meet on Tuesday.
+4	work	Budget review got bumped to Friday. But bring your numbers to the briefing anyway, because the boss wants a preview before the board sees anything. Better to be ready a bit early.
+4	work	Back to back meetings until four, but I can be on a call briefly after. Best if you send the brief before then, so I can read it between meetings. Be sure to include the billing numbers.
+4	work	Build is broken again, but Bao is on it. Best guess, it’s back up by noon. Better hold off on any big changes until then, because we don’t want to break it a second time.
+4	work	Big client call at ten. Be on time, bring the latest numbers, and be ready for questions about billing. But don’t bring up the budget, because that conversation is for next week.
+4	work	Bonus checks go out before the break, but only if the big deal closes by Friday. Both teams have been working hard on it. Be sure to thank Bianca, she basically carried the last month.
+4	work	Bandwidth is back, so I can take the billing work. But not before Monday, because I’m buried in the board deck until then. Better to give it to Brandon if it can’t wait.
+4	work	Bug in the billing page is the top priority. Be sure to drop everything else, but tell the client first. Both teams should be on the call at two, because we need a plan by the end of the day.
+4	work	Best case, we launch by the end of the month. But realistically, it’s the beginning of next. Better to tell the client now than be the bad guys later. Be honest with them, they’ll understand.
+4	shop	Bought these boots last week, but they’re a bit big. Both pairs, actually. Be honest, can I bring them back without the box? Because I think I threw the box out by mistake.
+4	shop	Buy one, get one half off on all the boots, but only the brown and black ones. Blue ones are already on sale. Be sure to bring them both to the register at the same time.
+4	shop	Basket’s getting heavy, so I’ll be back with a cart in a bit. Bananas, bread, a bag of rice, and the big box of cereal so far. But we still need everything for the barbecue.
+4	shop	Bike’s a bit big for her, but she’ll grow into it by next summer. Better to buy one size up, the guy said, because they outgrow them so fast. But she needs a helmet too.
+4	shop	Better price online, but I need the blender by Saturday for my brother’s birthday. Be honest, is this the best one you have? Because the last one I bought broke in a week.
+4	order	Both of us want the breakfast special. But one with bacon and one without, and could we both get brown toast? Bring two coffees too, please, and a big glass of water for me.
+4	order	Burger, no bun, with a side of beans. Be sure the beans are the black ones, not the baked. But if you’re out, the salad is fine. Bring the dressing on the side, please.
+4	order	Booth for four, but we brought a baby seat, so a bit of extra room would be great. Bring a couple of crayons if you have them, because the kids get bored before the food comes.
+4	order	Bill, please, and we’ll split it by two. But put the dessert on mine, because my brother lost a bet and I want to be gracious about it. Bring the box for the leftovers too.
+4	order	Banana bread, if there’s any left, and a big black coffee. But warm the bread a bit, please, and bring a little butter on the side. Best breakfast I’ve had all week, probably.
+4	help	Battery’s flat, and I’m blocked in by a big truck. Be a lifesaver and give me a boost? Cables are in the back, under the blanket. Both cars are facing the same way, so it should be easy.
+4	help	Breaker tripped again, and the box is in the basement, behind the boiler. Bring a flashlight, because the bulb by the stairs is burned out too. Be careful on the bottom step, it’s loose.
+4	help	Bike chain broke halfway back from the beach. Basically I’m stuck by the bridge. Be honest, is there a bike shop around here, or should I call my brother for a ride?
+4	help	Back door’s jammed again. But if you give it a big bump with your shoulder, it usually opens. Be careful, because the bottom hinge is a bit loose, and the whole door might come off.
+4	help	Bathroom key is behind the counter, but be sure to bring it back. Both bathrooms are busy right now, though. Better to wait a bit, or there’s another one by the bus station.
+4	doctor	Bad back again, ever since I moved the bed. But it’s a bit better today. Bending down is the worst part, and I can barely put my boots on. Be honest, should I be worried?
+4	doctor	Bring the baby back before her birthday for the booster. Both shots can be done at the same visit. But call before then if the rash comes back, or if she gets a big fever.
+4	doctor	Bit of a fever since Sunday, but better since last night. Body aches are mostly gone. But the cough is still bad, especially before bed, and it keeps both of us up at night.
+4	doctor	Blister on my heel from the new boots. Been wearing a bandage, but it broke open yesterday. Better to leave it alone, or put something on it? Because I have to be on my feet all week.
+4	doctor	Blood test before breakfast tomorrow, so no food after midnight. But water is fine, and so is black coffee, believe it or not. Be sure to bring your insurance card and a book.
+4	out	Boat leaves at ten, so be at the dock by nine. Bring sunscreen, a big hat, and a bottle of water each. But don’t bring a lot of bags, because there isn’t much room on board.
+4	out	Big storm coming this afternoon. Better head back to the car before the beach gets washed out. Bring the blanket and the bags, and I’ll get the kids. But first, one more picture by the water.
+4	out	Back roads are better on Saturdays, because the highway gets backed up by noon. But they’re a bit bumpy, so be careful with the coffee. Best to leave by eight, before the traffic builds.
+4	out	Bottom of the ninth, bases loaded, and my brother has to go to the bathroom. Best timing ever. But he made it back before the big hit, so he didn’t miss a thing. Both of us were screaming.
+4	out	Bus tour was a bit boring, but the food stops made it worth it. Best part was the bakery by the bay. Bought a box of pastries for the hotel, but they were gone before we got back.
+4	out	Booked the cabin by the lake for both weekends, before the prices went up. Bring board games, because there’s no TV. But there’s a boat, a big porch, and a beach right below the cabin.
+4	out	Barbecue at Ben’s on Sunday. Bring a side, but nothing with beans, because he hates beans. Be there by four, and bring a chair if you have one. Burgers, but he’s doing a veggie option too.
+4	out	Best view in town is from the top of the bluff. But the climb is brutal, so bring water and wear good boots. Be there before sunset, because the bridge lights up and it’s beautiful.
+4	out	Beach was packed, but the water was beautiful. Both kids built a big sandcastle by the boardwalk, and a wave took it back before lunch. Basically the best day of the summer so far.
+4	out	Bowling on Friday, but bring your own shoes, because the rentals are a bit gross. Best score wins dinner. But no bumpers this time, Ben, we’re all adults here.
+4	out	Brunch was busy, but the biscuits were worth the wait. Best ones I’ve had since Boston. But next time, let’s book a table, because we stood by the door for almost an hour.
+4	out	Bought tickets for the ballet, both nights, because the kids couldn’t decide. But the second night has better seats, so be sure to bring the right tickets. Big night, so dress up a bit.
+4	out	Bumpy flight, but we landed on time, and our bags came out first, which never happens. Brother picked us up at the curb. Be home by dinner, probably, if the bridge isn’t backed up.
+4	meet	Been in the building about two years, but I barely know anyone on our floor. Bunch of us are doing a potluck on the roof next Saturday. Bring something if you can, but be sure to come either way.
+4	work	Brief update before the board meeting. Both clients signed, the budget is back on track, and the build is stable. But we’re a bit behind on billing, so Brandon will be helping out this week.
+4	home	Brought home a stray cat, but before you say anything, he’s very sweet. Basically he followed me from the bus stop. Be nice to him, and we’ll put up signs by the bakery tomorrow.

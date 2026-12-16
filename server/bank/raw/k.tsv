@@ -298,7 +298,6 @@
 1	shop	Candles on sale
 1	shop	Coffee filters
 1	shop	Kitchen towels
-2	shop	Cushions for the couch
 1	help	Can you help?
 1	help	Quick favor?
 2	help	Could you call someone?
@@ -598,7 +597,6 @@
 2	out	Car’s parked in the corner lot
 2	out	Come with us to the coast
 2	out	Crowd’s crazy, can we find a corner?
-2	out	Cabin has a cozy fireplace, come
 2	out	Can you pick me up in Queens?
 2	out	Cool little cafe on the corner
 2	out	Could be cold, bring a coat
@@ -622,7 +620,6 @@
 2	order	Cookies and cream, in a cup
 2	order	Coleslaw instead of corn, could you?
 2	order	Kitchen’s closing soon? Can we still order?
-2	order	Custard tart and a caramel coffee
 2	phone	Kevin, can I call you back?
 2	phone	Connor called, he wants a callback
 2	phone	Confirmation code is K C two
@@ -704,27 +701,19 @@
 2	home	Coffee in the cupboard, top shelf
 2	home	Kids can clear the table tonight
 2	home	Comforter is in the closet
-2	home	Clothes can go in the closet
 2	home	Cooking curry, come taste this
 2	home	Crockpot chili’s ready, come eat
-2	home	Cozy blanket on the couch, come
 2	home	Curtains came, can you hang them?
 2	home	Kitten keeps climbing the curtains
 2	home	Keep the kids out of the kitchen
 2	out	Cool concert, can we come back?
 2	out	Kayak or canoe? Kayak, definitely
-2	out	Cabin in Colorado, come with us
-2	out	Coast is cold this time of year
 2	out	Carnival closes at ten, come on
-2	out	Coffee cart by the corner, come
 2	out	Comedy club, cover is ten bucks
-2	out	Camping by the creek, so cool
 2	out	Crowds at the concert were crazy
-2	out	Cleveland is cold, bring a coat
 2	out	Kansas City for the weekend, can’t wait
 2	out	Cab or car? Cab’s quicker
 2	out	Corner cafe has the best croissants
-2	out	Columbus Day weekend, cabin trip
 3	order	Can I get a large cold brew with a little cream on the side?
 3	order	Could we have the crab cakes and a Caesar salad to share?
 3	order	Coffee for me, and could you bring the kids some crackers?
@@ -1647,3 +1636,461 @@
 2	doctor	Can we keep the dose the same?
 2	doctor	Couple of stitches, can they come out Friday?
 2	doctor	Cold compress helped, kind of
+3	home	Car seat goes in the back, can you clip it in?
+3	home	Cable bill went up again, can you call them?
+3	home	Comforter’s too warm, can we get a cooler one?
+3	home	Kindergarten field trip is next week, can you come?
+3	meet	Coming to the block party? Kids can come too
+3	help	Key broke off in the lock, can you call someone?
+3	help	Can’t figure out this shelf, can you come look?
+3	meet	Couldn’t believe who I ran into, Kevin from college
+3	meet	Couple more people are coming, keep the door open
+3	work	Company holiday party is the fifteenth, can you come?
+3	doctor	Kept me up most of the night, couldn’t get comfortable
+3	home	Could you keep the kids busy for an hour?
+3	home	Clean clothes are on the couch, can you fold?
+3	home	Kids cleaned their rooms without being asked, can you believe it?
+3	meet	Keith’s the one in the cap, by the cake
+3	meet	Congrats on the house, can we come see it?
+3	work	Customer’s been waiting a couple days, can we call?
+3	phone	Can you call back after the kids are asleep?
+3	doctor	Clinic closes at five, can I come at four?
+3	home	Kids can stay up a little later tonight, it’s kind of a special occasion
+3	home	Could you call the vet in the morning? The cat keeps coughing
+3	home	Came home to find the kids had cleaned the whole kitchen
+3	home	Couldn’t find a babysitter, so I can’t come to the game
+3	home	Cat climbed into the closet and fell asleep on my coat
+3	home	Keep the kitchen window cracked, the smoke alarm keeps going off
+3	home	Can you come grab the car seat out of my car?
+3	home	Kinda thinking we skip cooking and order curry tonight, cool?
+3	home	Couch is comfy, but the cushions keep sliding off the frame
+3	home	Kids keep coming in our room at night, can we talk about it?
+3	home	Cousin Kara’s coming for a couple days, can she have the couch?
+3	home	Clean the counter before you start cooking, it’s covered in crumbs
+3	home	Can we cut back on takeout? It’s costing us a fortune
+3	home	Coffee’s in the cabinet over the kettle, help yourself
+3	home	Kayla wants a kitten for her birthday, and I kind of caved
+3	home	Cooper keeps chewing the couch cushions when we leave him alone
+3	home	Kept the leftovers in the fridge, the curry is in the blue container
+3	home	Calvin can’t find his cleats, can you check the car?
+2	home	Kids, come eat, the corn is getting cold
+3	home	Cleaning out the closet this weekend, can I toss your old coats?
+3	home	Could we keep the heat a couple degrees higher? I’m freezing
+3	home	Can somebody come catch this spider? It’s on the kitchen ceiling
+3	home	Caught the kids building a fort out of the couch cushions again
+3	home	Kitchen light’s flickering again, could you climb up and check it?
+3	home	Couple of the cabinet doors won’t close all the way anymore
+3	home	Called your mom, she can come Thursday to watch the kids
+3	home	Keep the cat out of the guest room, my cousin’s allergic
+3	home	Cookies came out kind of flat, but they taste great
+3	home	Can you quiz me on these questions before my class tomorrow?
+3	home	Kinda craving cocoa, can you make a couple of cups?
+3	home	Could you clean the cat box? It’s kind of your turn
+3	home	Came back from the store and couldn’t find my keys anywhere
+3	home	Kids have a half day Friday, can you cover pickup?
+3	home	Can’t believe how quick the kids are growing, it’s crazy
+3	home	Coach called, the game’s canceled because of the rain
+3	home	Kept telling him to wear a coat, and now he’s cold
+3	home	Couldn’t sleep, so I cleaned the kitchen at two in the morning
+3	home	Can we keep the kids’ bikes in the garage, not the hallway?
+3	home	Curtains are kind of see through, can we get thicker ones?
+3	out	Cold out, so I’d bring a coat and maybe a cap
+3	out	Could we catch the early ferry? Crowds get crazy by noon
+3	out	Kids can come too, the cafe has a corner with games
+3	out	Car broke down on the way, so we called a cab
+3	out	Couple of us are heading to the coast, care to come?
+3	out	Kept walking until we came across this cute little market
+3	out	Can’t believe the line for the concert, it’s around the corner
+3	out	Coach called a timeout and the crowd kind of lost it
+3	out	Camping got canceled, the forecast says it’s going to be cold
+3	out	Coffee and a walk around the park, can you come?
+3	out	Kayak rentals close at four, so we can’t take long at lunch
+3	out	Couldn’t believe the score, they came back in the last couple minutes
+3	out	Clouds came in quick and we had to cut the hike short
+3	out	Can we stop for coffee? I can’t keep my eyes open
+3	out	Kids loved the carousel, we went around a couple times
+3	out	Cancun was crowded, but the beaches were kind of perfect
+3	out	Car rental counter had a line, so we called ahead next time
+3	out	Cool little cabin up north, we can go in the fall
+3	out	Coastal towns are kind of quiet this time of year, which I like
+3	out	Kept score the whole game, we came out ahead by a couple
+3	out	Comedy show was a blast, we couldn’t stop cracking up
+3	meet	Couldn’t make your party, can I take you out for coffee instead?
+3	meet	Congrats on the new place, can’t wait to come see it
+3	meet	Kids are getting so big, can you believe Kayla’s in kindergarten?
+3	meet	Calvin, come meet Keith, you two can talk about cars
+3	meet	Cute dog, can I ask what kind he is?
+3	meet	Couple of us are getting coffee after, can you come?
+3	meet	Kind of a funny story, actually, we met in a cooking class
+3	meet	Cool to finally meet you, Kareem talks about you constantly
+3	meet	Came with Corey, he said it was cool to bring a friend
+3	meet	Kind of new in town, could you recommend a good coffee place?
+3	meet	Coworkers of mine, Kelsey and Kai, they came straight from the office
+3	meet	Couldn’t agree more, the commute here is kind of brutal
+3	meet	Keith keeps saying he can cook, but I’ve never seen it
+3	meet	Can you come early to help set up the cake and candles?
+3	meet	Couldn’t believe it when Kendra called, it’s been years
+3	meet	Kids are with my mom, so we can stay a couple hours
+3	meet	Come on, one more song, then we can call it
+3	meet	Caught up with Colleen at the coffee shop, she says hi
+3	work	Client called and kind of wants the whole thing changed by Friday
+3	work	Couldn’t get the slides to load, can we cancel and reschedule?
+3	work	Can I grab a couple minutes to walk you through the contract?
+3	work	Customer complaints came down quite a bit this quarter, which is good
+3	work	Kinda think we can cut the second phase and keep the timeline
+3	work	Calendar’s clear after three, can we catch up then?
+3	work	Coworker’s out, so I’m covering her calls the rest of the week
+3	work	Conference room’s booked, can we take the call in the kitchen?
+3	work	Can everyone keep their cameras on for the first couple minutes?
+3	work	Correct, the client signed, so we can kick off Monday
+3	work	Couldn’t hear the last part, can you come back to it?
+3	work	Key thing to keep in mind is the client’s budget
+3	work	Cutting the meeting short, can everyone send comments by email?
+3	work	Company picnic is coming up, can you collect the signups?
+3	work	Can you keep me in the loop on the Kendall account?
+3	work	Costs came in a couple thousand under, so we’re in good shape
+3	work	Caught a typo on slide four, can you correct it before the call?
+3	work	Kickoff’s at ten, can someone grab coffee for the client?
+3	work	Called the vendor twice, they keep saying it’s coming
+3	work	Kim can cover the desk while I’m at the conference
+3	phone	Calling to cancel my appointment on Thursday, can I come Monday instead?
+3	phone	Can you call me back when you get a couple minutes?
+3	phone	Couldn’t catch your name, can you spell it for me?
+3	phone	Kayla, it’s me, call me when you can, kind of important
+3	phone	Could I get a callback about my claim? I keep getting cut off
+3	phone	Can’t talk long, I’m in the car, can I call you tonight?
+3	phone	Calling from the clinic to confirm your appointment, can you call us back?
+3	phone	Kevin here, I can come by Tuesday to look at the cabinets
+3	phone	Courtney from the cafe calling, your catering order is confirmed
+3	phone	Called a couple times, can you check your phone?
+3	phone	Can we keep this quick? I’m about to catch a train
+3	phone	Cancel my card, please, I can’t find it anywhere
+3	phone	Kids are fine, they’re with my cousin, call when you land
+3	phone	Could you text me the code? I can’t hear you well
+3	order	Could we get the kids’ menu and a couple of crayons?
+3	order	Coffee for me, and can I get a cup of hot water too?
+3	order	Can you cut the quesadilla in quarters for the kids?
+3	order	Kinda hungry, can I add a side of corn and coleslaw?
+3	order	Couple of croissants to go, can you warm them up?
+3	order	Can I swap the kale for the cucumber salad?
+3	order	Coffee cake looks good, can I get a slice to go?
+3	order	Kids want cookies, can we get a couple for the car?
+3	order	Club sandwich, but could you cut it into quarters?
+3	order	Kimchi on the side, and can I get a cold water?
+2	order	Cobb salad, no egg, could you add chicken?
+3	shop	Can you check if this comes in a kid’s size?
+3	shop	Coupon’s on my phone, can you scan it at the counter?
+3	shop	Couldn’t find the cat food, can you point me to the right aisle?
+3	shop	Card keeps getting declined, can I try cash instead?
+3	shop	Coat fits, but can I get it in a darker color?
+3	shop	Cashier says the coupon expired, can a manager come check?
+3	shop	Can you hold this for me? I’ll come back with my car
+3	shop	Kitchen chairs come in a set of four, can I buy two?
+2	shop	Can I return this candle? It came cracked
+3	help	Couldn’t get the key to turn, can you come try?
+3	help	Kitchen sink keeps clogging, can someone come take a look?
+3	help	Could you help me carry these boxes to the car?
+3	help	Can’t connect to the printer, can you check my computer?
+3	help	Kids are locked in the car, can you call someone quick?
+3	help	Cable guy can come Thursday, can you let him in?
+3	help	Could you keep an eye on my cat while I’m away?
+3	help	Car’s making a clicking noise, can you come listen to it?
+3	help	Can someone come hold the ladder while I climb up?
+3	help	Couple of cabinet hinges came loose, can you tighten them?
+3	help	Keys are in the cupboard, can you come let the dog out?
+3	doctor	Can I come in this week? This cough keeps coming back
+3	doctor	Kids have a cold, can I bring both of them in?
+3	doctor	Can you check my calf? It keeps cramping when I walk
+3	doctor	Copay came out higher, can you check my coverage?
+3	doctor	Can we keep the follow up on Thursday? I can’t come Monday
+3	doctor	Cut my hand cooking, can someone take a quick look?
+3	doctor	Couldn’t keep anything down last night, can I come in today?
+3	home	Car’s kind of low on gas, can you fill it up on your way back?
+3	out	Climbing was kind of scary, but the view at the top was crazy cool
+3	out	Could we catch a cab back? My feet can’t take another block
+3	out	Can’t tell if it’s going to rain, could you check, quick?
+3	meet	Kendra, can I introduce you to my cousin Cody? He’s new in town
+3	meet	Keep in touch, okay? Call me when you come back to the city
+3	meet	Can’t stay long, but I couldn’t miss your birthday cake
+3	meet	Cake was incredible, could I get the recipe? I’m kind of obsessed
+3	meet	Can I be honest? I kind of forgot your name, could you remind me?
+3	meet	Kinda think we should call it, it’s getting kind of late
+3	meet	Cool if I bring my cousin? She kind of doesn’t know anyone
+3	work	Keep the cost breakdown in the deck, the client will ask about it
+3	work	Kinda swamped today, could we push our catch up to tomorrow?
+3	work	Could we come back to this once the numbers come in?
+3	work	Can’t commit to Thursday until I check with my manager, can I confirm tomorrow?
+3	phone	Calling about the car you’re selling, can I come see it?
+3	phone	Coming to pick you up, can you come out front in ten?
+3	order	Could we get the check? We’ve got to catch a cab
+3	order	Cappuccino with caramel, and can you make it extra hot?
+3	order	Can we get a couple more minutes? Kids can’t decide
+3	shop	Keep the receipt in the bag in case the coat doesn’t fit
+3	shop	Cost is a little more than I wanted, can you come down any?
+3	doctor	Couple of days now, it comes and goes, kind of worse at night
+3	doctor	Kind of dizzy when I stand up, could it be caused by the medicine?
+3	home	Kids keep asking for a cat, and honestly, I kind of want one too
+3	home	Could you cook tonight? I came home kind of late and I’m beat
+3	home	Coffee table’s covered in crayons, can the kids clean it up?
+3	home	Can’t believe the cat figured out how to open the cabinet
+3	home	Kayla keeps calling her cousin Kai on my phone, can you stop her?
+3	home	Cleaned the car, vacuumed the couch, and the kitchen’s still a mess
+3	home	Come look, the kids made a castle out of cardboard boxes
+3	home	Kinda want to repaint the kitchen, could we pick a color this weekend?
+3	home	Couldn’t get the kids to bed until ten, they kept coming downstairs
+3	home	Cat keeps knocking the keys off the counter, it’s a whole thing
+3	home	Kids’ class is collecting cans for the food drive, can you grab a couple?
+3	home	Cooking for eight on Sunday, can you help me come up with a menu?
+3	home	Kept the receipt for the crib, in case the color’s wrong
+3	home	Called the cable company and they can’t come until Thursday
+3	out	Cool weather’s coming, can we finally go camping before it gets too cold?
+3	out	Car’s parked kind of far, can you wait here with the kids?
+3	out	Couldn’t believe how crowded the coast was, we could barely find a spot
+3	out	Kickoff’s at one, can we get there early and grab a couple of seats?
+3	out	Came across a cute little coffee shop on the corner, we should go
+3	out	Coach kept him out the second half, and the kids were kind of crushed
+3	out	Cold front’s coming in, can you bring the cushions in from the porch?
+3	out	Kayaks come with life jackets, so we can head out whenever
+3	out	Can’t believe we caught the last ferry, that was close
+3	meet	Kofi, come over here, I want you to meet my coworker Kendall
+3	meet	Couldn’t remember if we met at Kim’s party or the cookout
+3	meet	Kinda crazy that we grew up a couple streets apart and never met
+3	meet	Can I call you this week? I’d love to catch up properly
+3	meet	Come for dinner Sunday, I can cook, and the kids would love it
+3	meet	Congrats on the promotion, Corey, you completely earned it
+3	work	Can you cover my calls Thursday? I have the kids’ conference at school
+3	work	Client wants a quick call before the contract goes out, can you join?
+3	work	Kinda need you to look at the cost numbers before the call
+3	work	Couldn’t make the kickoff, can someone catch me up quick?
+3	work	Can I keep working from home on Fridays? It’s kind of a big help
+3	work	Copy the client on that email, they asked to be kept in the loop
+3	phone	Calling about the cabin rental, can we come a couple days early?
+3	phone	Kids want to say hi, can I put you on speaker in the car?
+3	phone	Couldn’t get through earlier, can I confirm my order for pickup?
+3	order	Can we get a couple of kids’ cups with lids?
+3	order	Coffee’s kind of cold, could I get a fresh cup?
+3	order	Could we get the corner table? My cousin’s coming with a stroller
+3	shop	Can I put the couch on hold until I can come back with my car?
+3	shop	Kids’ coats are kind of hard to find, can you check the back?
+3	help	Couldn’t carry it all, can you come down and grab a couple bags?
+3	help	Key card stopped working, can you come let me in?
+3	doctor	Can I come in today? The kids have a cough that keeps getting worse
+3	doctor	Could you check my coverage before the visit? Costs came out kind of high
+2	home	Kids cleaned up without being asked, crazy
+2	home	Cat’s curled up on the clean laundry
+2	home	Kitchen’s closed, I’m done cooking for today
+3	home	Couch or bed? I can’t keep my eyes open
+2	home	Cold in here, can I close the window?
+2	home	Kept a couple cookies for you
+3	home	Coming down in a sec, keep the coffee hot
+2	home	Cleaning day, everybody grab a closet
+2	home	Kids’ bikes are blocking the car again
+2	home	Couple loads of laundry, then we can go
+2	home	Kinda love this quiet, can we stay home?
+2	home	Cooper ate a whole cupcake off the counter
+2	home	Calvin’s got a cold, keep him home
+2	home	Cozy night, cocoa and a movie?
+2	home	Closet’s packed, can we donate some coats?
+2	home	Kinda late for coffee, but I can’t resist
+2	home	Called the plumber, he can come Thursday
+2	home	Cabinets look great, you could do this professionally
+2	home	Kids colored on the couch again
+2	home	Count the forks before your cousins come
+2	out	Crowd went crazy when they scored
+2	out	Coach called his name, he couldn’t believe it
+2	out	Kids’ game is at the county park
+2	out	Clear night, we could see every star
+2	out	Cold, but the coffee helped
+2	out	Cabin was cute, kind of tiny though
+2	out	Coast is kind of foggy this morning
+2	out	Cutting through the park is quicker
+2	out	Couple of seats open by the corner
+2	out	Car’s packed, kids are buckled, let’s go
+2	out	Cool museum, the kids could stay all day
+2	out	Corner store closes at ten, come on
+2	meet	Corey’s cousin is kind of hilarious
+2	meet	Kayla and Kai are coming, cool?
+2	meet	Coffee sometime next week? I can do Wednesday
+2	meet	Cute place, we should come back
+2	meet	Caught me at a good time, come in
+2	meet	Cool to see you again, Quentin
+2	meet	Can’t believe you came all this way
+2	meet	Kinda tired, I think I’ll call it
+2	meet	Calvin brought a cake, of course
+2	meet	Cousin Kiran, this is my coworker Kim
+2	meet	Can’t tonight, can we try next week?
+2	meet	Kidding, I’d love to come
+2	meet	Count us in for the cookout
+2	meet	Couldn’t say no to free cake
+2	meet	Curious what you thought of the concert
+3	work	Client call moved to Thursday, can you make it?
+2	work	Kinda need a quick decision on the colors
+3	work	Costs came in under, which is kind of huge
+2	work	Copied you on the contract, can you sign?
+2	work	Coverage for Friday? Keith can’t come in
+2	work	Kicking off the call in a couple minutes
+2	work	Customer wants a callback before noon
+2	work	Couple of quick questions before we close
+2	work	Commute was crazy, I’m coming in late
+2	work	Cool, I can take the second half
+2	work	Completely agree, let’s keep it simple
+2	work	Kim’s covering the client call today
+2	phone	Calling you back, I couldn’t pick up
+2	phone	Kids are with me, can I call tonight?
+2	phone	Coffee later? Call me
+2	phone	Courier couldn’t find the building, can you call?
+2	phone	Kinda hard to hear, can you call back?
+2	phone	Can’t tonight, kids have a concert
+2	phone	Cousin called, she can come Friday
+2	phone	Clinic called, they can see you at two
+2	order	Coffee, cream, and a couple sugars
+2	order	Cake slice and two cold milks, please
+2	order	Curry for two, kind of spicy
+2	order	Cup of chowder and a crab cake
+2	order	Kids’ pasta, can it come plain?
+2	order	Calamari and a couple of cokes
+2	order	Corn tortillas, can I get extra?
+2	shop	Costs a couple bucks more online
+2	shop	Kinda need this in a king size
+2	shop	Card works, I can tap
+2	shop	Cleaning stuff on clearance, cool
+2	help	Kinda stuck, can you come quick?
+2	help	Can’t carry the couch alone, come help
+2	help	Couldn’t reach the cabinet, grab a chair
+2	help	Code’s not working, can you call the office?
+2	help	Cat’s stuck up the tree, can you come?
+2	help	Car keys fell in the couch somewhere
+2	doctor	Coughing kept me up, can I come in?
+2	doctor	Kids keep catching colds, is that normal?
+2	doctor	Calf’s kind of swollen since yesterday
+2	doctor	Copay’s covered, can I check out?
+2	doctor	Cold hands, kind of numb in the morning
+3	out	Came in second, kind of crazy for our first race
+2	out	Kind of a long drive, but it’s cool
+2	out	Course had a couple of crazy hills
+3	out	Can’t find the car, which level? Can you check?
+2	meet	Came straight from work, kind of a mess
+2	meet	Keep me posted on the baby, call anytime
+2	meet	Cards after dinner, can you stay?
+2	work	Calendar invite’s out, can you confirm?
+3	work	Keep the deck to ten slides, the client’s kind of busy
+3	work	Can’t get the camera to work, can you give me a sec?
+2	phone	Car’s ready, can you come pick it up?
+2	shop	Kids’ coats, are they upstairs?
+2	home	Kinda feel bad, I ate the last cookie
+2	home	Clean sheets, cold pillow, can’t beat it
+2	out	Car got a ticket, can you believe it?
+2	out	Kayla scored a goal, she couldn’t stop smiling
+2	out	Coffee’s better at the corner place, come on
+2	meet	Kinda surprised you remembered my name, cool
+2	work	Contract’s with legal, could take a couple days
+2	work	Comments are in, can you take a look?
+4	home	Kids asked for a kitten again at dinner. I said we could talk about it after the holidays. Now they’ve made a calendar and they’re counting down the days.
+4	home	Couldn’t sleep last night, the cat kept walking across my face. I finally put her in the kitchen with a couple of treats. She cried at the door for an hour.
+4	home	Can we talk about the dishes? I keep coming home to a sink full of cups. I don’t mind cooking, but could we take turns cleaning up?
+4	home	Called the landlord again about the heat. He says someone can come Thursday, but he said that last week too. I’m keeping track of every call.
+4	home	Kitchen’s finally clean. Can we keep it like this for more than a day? I’m begging you, put the cups in the dishwasher, not next to it.
+4	home	Couch is coming Saturday between nine and one. Could you be home for it? I’ve got the kids’ game, and I can’t miss another one.
+4	home	Kayla lost her first tooth at school today. She came home with it taped to a card from her teacher. Can you be the tooth fairy tonight? I keep forgetting.
+4	home	Cousins are coming for the long weekend, so the kids will be on the couch. Can you grab extra blankets from the closet? It gets kind of cold down there.
+4	home	Car’s making that clicking noise again. I called the shop and they can take it Monday. Could you drive me to work that day? I can cover lunch.
+4	home	Cooper got into the kitchen trash again. Coffee grounds everywhere, a couple of chewed up containers. I can’t even be mad, he looked so proud of himself.
+4	home	Cooking for both families this year is kind of a lot. Could your mom bring the cornbread and the cranberry sauce? I can handle the rest if I start early.
+4	home	Cleaned out the closet and found your old college sweatshirt. Can I keep it? It’s kind of perfect for cold mornings, and you never wear it.
+4	out	Came across the cutest little cafe on the walk back. They had a corner table by the window and the coffee was incredible. We should go Sunday.
+4	out	Camping was kind of a disaster. It rained the whole second night, and the tent leaked. But the kids keep calling it the best trip ever, so I guess it counts.
+4	out	Couldn’t believe the game last night. They were down by twelve with a couple of minutes left, and they came all the way back. The crowd went crazy.
+4	out	Cold snap’s coming this weekend, so the cookout might move inside. Keep an eye on your email. If it’s too cold, we can do it in the garage with a couple of heaters.
+4	out	Kyoto was incredible. We could have stayed a couple more weeks. The temples were beautiful, the food was cheap, and the trains were so clean. Can’t wait to go back.
+4	out	Coach called a timeout with ten seconds left. Everybody knew who was getting the ball. Kendra caught it at the corner and calmly knocked it down. Crazy finish.
+4	out	Car rental place had a line out the door. We waited almost an hour, and then they gave us a tiny compact car instead of the van. The kids kept complaining.
+4	out	Couple of us are going kayaking Saturday morning if the weather holds. Come along if you can. They have extra kayaks, and we’re grabbing coffee after.
+4	out	Climbing gym has a kids’ class on Thursdays now. Calvin keeps asking to go. It’s kind of pricey, but he could use something to burn off energy.
+4	meet	Kendra, this is my cousin Cody. He moved here a couple weeks ago and doesn’t know a soul. Could you introduce him around? He’s really into climbing, like you.
+4	meet	Congrats on the new job. Kind of a big move, right? Come by Sunday and tell us everything. I’ll cook, and the kids can show you their new kittens.
+4	meet	Keith and I go way back. We were in the same class in college and kept in touch after. He’s the one who convinced me to come to the city.
+4	meet	Can’t stay long, I’ve got the kids in the car with my mom. But I couldn’t miss your birthday. Happy birthday, Colleen. Call me this week, okay?
+4	meet	Coffee was great, thanks for coming all this way. Can we make this a regular thing? Maybe once a month, same corner table, same cold coffee.
+4	meet	Kind of funny how we met, actually. Our dogs kept crashing into each other at the park. Couple of months later, we were getting coffee every Saturday.
+4	meet	Couldn’t believe it when I saw Kareem at the party. We haven’t talked since high school. He’s a cook now, has a kid, lives a couple blocks from me.
+4	meet	Coming to the potluck? Can you bring a dessert? Kelsey’s doing the cake, so maybe cookies or something cold. Kids are welcome, there’ll be a craft table.
+4	work	Client wants to move the kickoff to Thursday. Can everyone make that work? If not, we can keep Monday and catch them up after. Let me know by end of day.
+4	work	Costs came in a couple thousand over the estimate. I think we can cover it if we cut the second round of revisions. Could we talk about it before the client call?
+4	work	Kinda behind on the contract review. I can have comments back by Thursday, but I couldn’t get to it this week with the conference. Can that work for you?
+4	work	Copier on the second floor keeps jamming. I called facilities twice and they keep saying they’ll come. Could someone with more patience give them a call?
+4	work	Quick update before the call. The client signed off on the colors, and the copy’s close. Keith is cleaning up the last couple of slides. We should be good to go.
+4	work	Can we keep cameras on for the first few minutes? It’s kind of nice to see faces. After that, cameras can go off if your connection’s acting up.
+4	work	Customer complaints dropped a lot this quarter. I think the callback program is working. Can we keep it going and maybe add a couple more people to cover weekends?
+4	work	Kim’s out sick, so I’m covering her calls today. If a client comes looking for her, could you send them to me? I can handle most of it.
+4	work	Couldn’t join the kickoff, my kid’s school called. Can somebody catch me up quick? I saw the calendar change, but I couldn’t find the notes.
+4	work	Coffee machine’s broken again. I know it’s a small thing, but it’s kind of crushing morale. Can we get a new one, or at least a couple of kettles?
+4	phone	Calling about the couch you posted. Is it still available? I can come by tonight with my car if that works. Call me back at this number when you can.
+4	phone	Kevin here, calling from the clinic about your appointment. We had a cancellation and can get you in Thursday at ten. Could you call us back to confirm?
+4	phone	Coming home late, so don’t wait on dinner. Kids can eat the curry in the fridge. Call me if Kayla won’t go to bed, I can talk her down.
+4	phone	Couldn’t pick up, I was in a meeting. Can you call me back around four? Kind of need to talk about the car before the weekend.
+4	phone	Calling to cancel my cable. I know there’s a contract, but I moved and they can’t service the new place. Could someone call me back about the cost?
+4	phone	Courtney from the bakery, calling about your cake order. Can you come by Friday after two? We can do the cupcakes too, if you still want them.
+4	phone	Can’t talk long, I’m about to catch a cab. Quick question about the cabin. Can we check in a couple hours early? Call me back if that’s a problem.
+4	order	Can we get a couple of coffees to start? Kids will have the cocoa. And could we get the corner booth? We’ve got a car seat and a lot of coats.
+4	order	Cobb salad for me, no egg. Can he get the kids’ chicken with corn instead of fries? And could we get some crayons for the table? Thanks so much.
+4	order	Curry for two, kind of mild, please. Could we also get the coconut rice and a couple of samosas? We’re going to share everything, so extra plates would be great.
+4	shop	Can you check if this coat comes in a smaller size? I couldn’t find it on the rack. My kid keeps growing, so I’m kind of guessing at this point.
+4	shop	Couch looks great, but can it fit through a narrow door? Our hallway is kind of tight. Could I get the measurements before I commit to anything?
+4	shop	Card got declined, which is kind of awkward. Can I try it again? If not, I can pay cash. Could you keep the bag behind the counter for a second?
+4	help	Can you come help? The car won’t start, and I’m kind of stuck in the grocery store lot. Could you bring the cables from the garage? Kids are with me.
+4	help	Kitchen sink’s backing up again. I tried the plunger a couple of times, and it’s kind of worse now. Can someone come take a look before the weekend?
+4	help	Couldn’t get the crib together. The instructions are a joke, and there’s a couple of extra screws. Can you come over tonight? I’ll cook, and you can bring the drill.
+4	help	Key’s under the mat, the code for the gate is four four two one. Can you come feed the cat around seven? Kind of a picky eater, the can is on the counter.
+4	doctor	Cough’s been hanging on for a couple of weeks now. It kind of comes and goes, but it’s worse at night. Can I come in this week? I can do any morning.
+4	doctor	Calf keeps cramping when I run, usually a couple of miles in. It’s kind of sharp, then it calms down. Could you take a look? I can come in Thursday.
+4	doctor	Kids both have a cold, and now I can feel it coming on. Can we come in together? I know it’s a lot, but I couldn’t get anyone to watch them.
+4	doctor	Could you check my coverage before the appointment? Last time the copay came out a lot higher than I expected. I can call back if it takes a while.
+4	home	Kinda proud of myself today. Cleaned the kitchen, cooked a real dinner, and got both kids to bed by eight. Can somebody give me a medal or at least a cookie?
+4	home	Can’t find the car keys anywhere. I checked the couch, the coat pockets, the kitchen counter. Could you call my phone? I think they’re with it in my bag.
+4	out	Couldn’t believe how crowded the coast was this weekend. We drove around for an hour looking for parking. Came home, ordered curry, and called it a day.
+4	meet	Cool to finally meet you. Kim talks about you all the time. She said you’re the one who taught her to cook? Can you teach me next? I can barely make toast.
+4	work	Can I keep working from home on Fridays? It’s kind of a big help with the kids’ pickup, and I can still make every call. I’m happy to come in Mondays instead.
+3	home	Kids keep leaving their cleats in the car, and it kind of smells
+3	home	Couldn’t find a single clean cup, so I’m drinking coffee out of a bowl
+3	home	Can’t believe the cat caught a mouse in the kitchen last night
+3	home	Keep the closet door closed, or the cat climbs in and sheds on everything
+3	home	Came downstairs and the kids were cooking pancakes, kind of a mess but cute
+3	out	Could we catch a later train? The kids are kind of dragging
+3	out	Cool little campground, quiet, clean, a couple of miles from the coast
+3	out	Cold out, but the kids can’t wait to build a snowman
+3	meet	Coffee with Kendra was nice, she’s coming to the cookout Sunday
+3	meet	Couldn’t believe how big the kids got, Kayla’s taller than me
+3	work	Client keeps asking for changes, can we cap the revisions at a couple?
+3	work	Couple of us are grabbing coffee before the call, care to come?
+3	work	Kickoff went well, the client kind of loved the concept
+3	phone	Calling to check on the cake order, can I come get it at four?
+3	phone	Kids are at Cora’s, can you collect them after class?
+3	order	Coffee for me, cocoa for the kids, and could we get a couple cookies?
+3	help	Can somebody come quick? The kitchen faucet came off in my hand
+3	doctor	Cough’s kind of better, but can I come back if it keeps going?
+3	home	Cooking class was kind of chaotic, but the curry came out great
+3	out	Clouds kept coming and going, so we couldn’t quite catch the eclipse
+3	meet	Can’t make the party, Kai’s got a cold, can we come by Sunday?
+3	work	Correct, the contract’s with the client, they can sign by Thursday
+3	phone	Couldn’t catch the address, can you text it to me quick?
+3	order	Cold brew for here, and can I get a croissant to go?
+3	shop	Cushions are kind of flat, can I return them without the box?
+3	help	Car’s stuck in the snow, could you come give us a push?
+3	doctor	Kids’ shots are due, can we come in before school starts?
+3	home	Cat’s been kind of quiet today, could she be sick?
+3	meet	Kinda crazy running into you here, I was coming to call you
+3	home	Kids can pick the movie, but keep it under two hours
+3	home	Kitchen’s kind of cold in the morning, can we get a rug?
+3	home	Couldn’t decide on a color, so the kids picked a kind of loud green
+3	home	Cooper keeps scratching at the back door, can someone let him out?
+3	home	Coffee’s on, kids are up, and the car’s already warm
+3	home	Called my cousin, she can keep the cat while we’re in Canada
+3	home	Clean the crumbs off the couch before your cousins come over
+3	home	Kept the kids’ drawings, there’s a whole box in the closet
+4	home	Can you keep Saturday free? My cousin’s coming in from Kansas with her kids, and I kind of promised we’d take them to the aquarium. I’ll cook Friday so we can leave early.
+4	out	Caught the tail end of the game at the bar by my place. Couldn’t believe the comeback. Kids were jumping on the couches, strangers were hugging, the whole place went crazy.
+4	meet	Can I say something kind of awkward? I think we met at Kim’s wedding a couple years ago. You gave a toast and made everybody cry. Could that have been you?
+4	work	Quick heads up before the presentation. The client’s CFO is coming, so expect a couple of hard questions on cost. Keep the answers short and we can follow up in writing.
+4	phone	Calling back about the kitchen cabinets. I can come take measurements Thursday morning, if that works. Could you text me the address and a good time? Kind of booked after noon.
+4	order	Could we get a couple of kids’ meals and the curry for the table? Keep the spice low on the curry, if you can. Kids are kind of picky tonight.
+4	help	Can somebody come look at my car? It keeps cutting out at red lights. I called the shop and they can’t see me until next week. Could you take a quick look?

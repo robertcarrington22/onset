@@ -923,3 +923,477 @@
 4	out	Football Sunday at Frank’s. He’s got four TVs and a fridge full of food. Feel free to bring friends, there’s room for a few more folks.
 4	out	Florida in February was fantastic. We spent four days on the beach and found a fish shack that fried everything fresh. Five stars, honestly.
 4	out	Farmers market on Friday has the best fresh flowers. Fiona and I go first thing, before the crowds. Feel free to join us, we get coffee after.
+0	home	Photo
+0	shop	Pharmacy
+0	home	Physics
+0	doctor	Physician
+0	doctor	Floss
+0	out	Flute
+0	out	Frost
+0	out	Fog
+0	out	Fox
+0	out	Frog
+0	home	Feather
+0	home	Fern
+0	order	Flour
+0	home	Fluff
+0	doctor	Freckle
+0	doctor	Forehead
+0	doctor	Fingernail
+0	home	Fuzzy
+0	home	Furry
+0	order	Foam
+0	out	Folk
+0	out	Fossil
+0	out	Flamingo
+0	home	Ferret
+0	out	Finch
+0	home	Flea
+0	home	Fly
+0	order	Fruitcake
+0	order	Fusilli
+0	order	Farro
+0	order	Fava
+0	out	Frankfurt
+0	out	Florence
+0	out	Fairbanks
+0	out	Fairfax
+0	out	Fayetteville
+0	out	Flint
+0	out	Fremont
+0	out	Fullerton
+0	meet	Fabian
+0	meet	Faisal
+0	meet	Fallon
+0	meet	Faye
+0	meet	Federico
+0	meet	Felicia
+0	meet	Flora
+0	meet	Floyd
+0	meet	Forrest
+0	meet	Francine
+0	meet	Francis
+0	meet	Frida
+0	meet	Fritz
+0	meet	Phillip
+0	work	Fisherman
+0	work	Freshman
+0	work	Facilitator
+0	out	Fiddle
+0	home	Fable
+0	work	Forklift
+0	shop	Fashion
+0	out	Fitness
+0	meet	Feast
+0	meet	Fiesta
+0	meet	Favorite
+0	home	Fishbowl
+1	home	Food’s getting cold
+1	home	Fold your clothes
+1	home	Found the remote
+1	home	Full house tonight
+1	home	Fish needs feeding
+1	home	Fridge is humming
+1	home	Freezer’s full
+1	home	Fire alarm again
+1	home	Fresh towels?
+1	home	Forgot the milk
+1	home	Floor’s wet
+1	home	Family movie night
+1	home	Feeling lazy today
+1	home	Phone’s upstairs
+1	home	Front porch light
+1	home	Furnace guy’s here
+1	home	Fan’s too loud
+1	home	Fell asleep early
+1	home	For dinner? Pasta
+1	home	Field trip forms
+1	home	Fourth grade already
+1	home	Fractions homework
+1	home	Flashcards tonight?
+1	home	Finished my homework
+1	home	Feed the dog
+1	home	Fur everywhere
+1	home	Fleas again?
+1	home	Fetch, buddy
+1	home	Frying some eggs
+1	home	Flip the pancakes
+1	home	Fresh bread’s out
+1	home	Fridge smells funny
+1	home	Phone bill’s due
+1	home	Forty bucks left
+1	home	Faucet’s leaking
+1	home	Fuse blew again
+1	home	Fence gate’s stuck
+1	home	Furniture’s coming Friday
+1	out	Foggy this morning
+1	out	Freezing out there
+1	out	Forecast says snow
+1	out	First snow
+1	out	Fall’s here
+1	out	Fifty degrees
+1	out	Feels like summer
+1	out	Flight’s on time
+1	out	Flight got canceled
+1	out	Found our gate
+1	out	Four hour layover
+1	out	Foreign currency
+1	out	Fanny pack?
+1	out	Fishing at dawn
+1	out	Final score?
+0	out	Fumble
+1	out	Field goal
+1	out	Free throw
+1	out	Foul ball
+1	out	Fourth quarter
+1	out	Fans are loud
+1	out	Fantasy league
+1	out	Five K Saturday
+1	out	Finish line
+1	out	Fitness class
+1	out	Food truck lunch?
+1	out	Farmers market Sunday
+1	out	Fair’s this weekend
+1	out	Folk concert
+1	out	Front row tickets
+1	out	Find parking?
+1	out	Free parking
+1	out	Fill it up
+1	meet	Fun party
+1	meet	Feel free
+1	meet	Fancy meeting you
+1	meet	Fine, and you?
+1	meet	Fair point
+1	meet	First date?
+1	meet	For real?
+1	meet	Frankly, no
+1	meet	Free Friday?
+1	meet	Fun, let’s go
+1	meet	Forget it
+1	meet	Fine, you win
+1	meet	Figured as much
+1	meet	Feeling better?
+1	meet	Fabian’s girlfriend
+1	meet	Faye from upstairs
+1	meet	Family’s visiting
+1	meet	Folks are coming
+1	meet	Famous last words
+1	meet	Fingers crossed
+1	meet	Fashionably late
+1	meet	Fiesta at Flora’s
+1	meet	Fun costume
+1	meet	Favorite song?
+1	meet	Fond memories
+1	meet	Few more minutes
+1	meet	Found a babysitter
+1	meet	Forget I asked
+1	meet	Fine, I’ll come
+1	meet	Fair, I’ll pass
+1	meet	Full disclosure
+1	work	Follow up?
+1	work	Fresh start Monday
+1	work	First slide
+1	work	Final slide
+1	work	Feedback welcome
+1	work	Few questions
+1	work	Fast forward
+1	work	Focus on this
+1	work	Figures look off
+1	work	Filing it today
+1	work	Finished early
+1	work	Free after lunch
+1	work	Full agenda
+1	work	Future plans
+1	work	Friday deadline
+1	work	Fourth floor
+1	work	Forgot my badge
+1	work	Found the bug
+1	work	Frozen screen
+1	work	Feed’s lagging
+2	work	First come, first served
+1	work	Fair question
+1	work	Phone screen
+1	work	Phone interview
+1	phone	Found my phone
+1	phone	Forgot to call
+1	phone	Facetime later?
+1	phone	Fine, see you
+1	phone	Fifteen minutes
+1	phone	Free to talk?
+1	phone	Phoned the office
+1	phone	For you, actually
+1	phone	From my cell
+1	phone	Fiona again
+1	phone	Funny text
+1	phone	Forwarded it
+1	phone	Fell through
+1	phone	Forgot my password
+1	phone	Phone number?
+1	order	Fish sandwich
+1	order	Fruit smoothie
+1	order	Fried shrimp
+1	order	Fresh mozzarella
+1	order	French onion soup
+1	order	Fries, extra crispy
+1	order	Funnel cake
+1	order	Fried green tomatoes
+1	order	Fresh mint tea
+1	order	Fudge brownie
+1	order	Four forks, please
+1	order	Fill it halfway
+1	order	Fried, please
+1	order	Few more napkins
+1	order	Family style
+1	order	Feta, no olives
+1	shop	Fitting room four
+1	shop	Fits perfectly
+1	shop	Feels cheap
+1	shop	Final price?
+1	shop	Free returns?
+1	shop	Flip flops
+1	shop	Furniture polish
+1	shop	Fly swatter
+1	shop	Fan in white
+1	shop	Frame in black
+1	shop	Fake plants
+1	shop	Fleece blanket
+1	shop	Film camera
+1	shop	Found it cheaper
+1	shop	Floor model?
+1	shop	Phone case
+1	help	Fallen tree
+1	help	Flooded basement
+1	help	Fuse box?
+1	help	Fence blew down
+1	help	Found a wallet
+1	help	Flat battery
+1	help	Phone’s locked
+1	help	Forgot the code
+1	help	Faucet won’t stop
+1	help	Furnace is out
+1	help	Fridge stopped working
+1	help	Fire extinguisher?
+1	doctor	Feeling dizzy
+1	doctor	Fainted earlier
+1	doctor	Fever’s gone
+1	doctor	Feet are swollen
+1	doctor	Fingers tingling
+1	doctor	Food allergy
+1	doctor	Flu symptoms again
+1	doctor	Feels better today
+1	doctor	Fasting since midnight
+1	doctor	Phone consult?
+1	doctor	Follow up Friday
+1	doctor	Few more days
+1	home	Feet off, please
+1	home	First day jitters
+1	home	Folded, finally
+1	home	Fresh start
+1	out	Frosty windshield
+1	out	Front seats
+1	out	Ferry’s late
+1	out	Find a bench
+1	meet	Fair enough
+1	meet	Four of us
+1	meet	Fun night, thanks
+1	meet	Friends from college
+1	meet	Felt like ages
+1	meet	Fancy, huh?
+1	meet	Fine, fine
+1	work	Fifteen minute break
+1	work	Forgot the charger
+1	work	First draft
+1	work	Face to face?
+1	work	Final round
+1	work	Few edits
+1	phone	Free tonight?
+1	phone	Feeling okay?
+1	order	Fresh berries
+1	order	Fried oysters
+1	order	Fish taco plate
+1	order	For the table
+1	order	Fries for him
+1	shop	Fifty bucks?
+1	shop	For my dad
+1	help	Fridge is leaking
+1	doctor	Feeling foggy
+1	doctor	Food poisoning, maybe
+1	doctor	Fine, thank you
+1	doctor	Few weeks now
+1	doctor	First appointment
+2	home	Fresh laundry, fresh sheets
+1	out	Fast lane
+1	meet	Feel better soon
+1	shop	Fits fine, thanks
+1	out	Fall foliage
+1	order	Fennel salad
+1	out	First snowfall
+1	home	Family game night
+1	work	Feedback by Friday
+1	doctor	Funny rash
+3	home	Found your phone in the freezer, for some reason
+2	home	Forgot to feed the fish, can you?
+2	home	Fridge is full of food nobody eats
+2	home	Fell asleep on the couch, four hours
+2	home	Feel like family dinner Friday?
+2	home	Fold the towels first, then the fitted sheets
+3	home	Found a frog in the backyard, the kids flipped
+3	home	Forgot it’s my turn for the dishes, my fault
+2	home	Feels freezing in here, is the furnace off?
+2	home	Front door’s sticking again, feels swollen
+2	home	Family’s coming for the Fourth, fair warning
+2	home	Finished the laundry, folded it for you, too
+2	home	Fan in the bedroom makes a funny noise
+2	home	Fridge filter needs changing, it’s been forever
+3	home	For dinner? Fish tacos, if you’re fine with that
+2	home	Fell behind on bills, I’ll figure it out
+3	home	Found forty bucks in my coat, feels like a win
+2	home	Feeding the cat first, she’s furious
+2	home	Football’s on, family’s coming over at four
+3	home	Fourth grade field trip is Friday, forms are due
+2	home	Final exams start next week, feeling the pressure
+2	home	Flashcards on the fridge, quiz me after dinner
+2	home	Found the dog in the flower bed again
+3	home	Fleas, again, I found a few on the couch
+2	home	Fresh bread from the farmers market, still warm
+2	home	First time making falafel, fingers crossed
+3	home	Fried rice for dinner, using up the fridge stuff
+2	home	Freezer’s full of frozen pizzas, for emergencies
+2	home	Fifty bucks left for the week, feels tight
+2	home	Phone bill’s up again, I’ll call them Friday
+2	home	Furnace guy found the problem, it’s a filter
+2	home	Fence came down in the storm, fun times
+2	home	Fireplace smells funny, should we have it checked?
+3	home	Feeling lazy, let’s order food from the Thai place
+2	out	Foggy drive in, couldn’t see five feet ahead
+3	out	Freezing for a fall day, I forgot my gloves
+2	out	Forecast says flurries Friday, fingers crossed
+2	out	First frost last night, the flowers are done
+2	out	Feels like fall finally, I love it
+2	out	Flight’s delayed four hours, fantastic
+2	out	Found a great flight, five hundred round trip
+2	out	Front row on the ferry, fun ride
+2	out	Four hour layover in Phoenix, any food tips?
+3	out	Fishing at the lake, first fish of the day
+2	out	Final score was four to five, close one
+2	out	Field goal from fifty, the fans went wild
+2	out	Fourth quarter comeback, feels good
+2	out	Fantasy football draft is Friday, are you in?
+2	out	Finished my first five K, felt great
+2	out	Fitness class at five, want to come?
+2	out	Food trucks at the park on Fridays, fun
+2	out	Farmers market has fresh figs this week
+2	out	Fair’s in town, kids want the Ferris wheel
+2	out	Folk band at the brewery, pretty fun
+2	out	Free parking after five, find a spot
+2	out	Found a funny little shop by the ferry
+2	out	Finally made it to Florence, it’s fantastic
+2	out	Feels like forever since we went out
+2	meet	Funny seeing you here, how’s the family?
+2	meet	Fun party, thanks for having us, Faye
+2	meet	Fancy meeting you at the farmers market
+2	meet	Felt like I knew you from somewhere, school?
+2	meet	Frankly, I forgot we even made plans, sorry
+3	meet	Free Friday? A few of us are getting food
+2	meet	Forget I asked, I figured you’d be busy
+2	meet	Figured you’d be here, Felicia said you’d come
+2	meet	Feeling better? Faye said you had the flu
+2	meet	Family’s visiting for the holidays, full house
+3	meet	Folks are flying in Friday, first time in years
+3	meet	Fingers crossed for your interview, feel good about it?
+2	meet	For old times’ sake, one more photo
+2	meet	Fashionably late, as always, Fabian
+2	meet	Fiesta at Flora’s place, bring a friend
+2	meet	Favorite song? Mine changes every few days
+3	meet	Fond of this place, we came here for our first date
+2	meet	Few more minutes, then I have to fly
+2	meet	Found a babysitter, so we’re free Friday
+2	meet	First round’s on me, for the birthday girl
+2	meet	Full disclosure, I’m not a fan of football
+2	meet	Felix and I go way back, fifth grade
+2	meet	Phone number? I’ll text you the photos
+3	meet	Feel free to bring your friend, the more the merrier
+2	meet	Forgot your name, so sorry, Fallon, right?
+2	meet	Frankly, I’d rather stay home, if that’s fine
+2	meet	Figured I’d say no this time, I’m fried
+2	work	Follow up from the call, the file’s attached
+2	work	Fresh start Monday, let’s focus on the forecast
+2	work	First slide is the forecast, then the figures
+2	work	Final slide has the four next steps
+2	work	Feedback’s welcome, feel free to jump in
+2	work	Few questions from finance on the figures
+2	work	Fast forward to the last few months
+2	work	Focus on the first two, forget the rest
+2	work	Figures look off, can you find the formula?
+2	work	Filing the report Friday, first thing
+2	work	Finished early, feel free to send more
+2	work	Free after four, if that’s fine
+2	work	Future plans are in the folder, feel free
+2	work	Friday deadline, so we’ve got four days
+2	work	Fourth floor conference room, five minutes
+3	work	Forgot my badge, can you buzz me in from the front?
+2	work	Found the problem, it was a formatting thing
+2	work	Frozen screen, I’ll be back in a few
+2	work	First come, first served on the free lunch
+2	work	Fair question, I’ll find out and follow up
+2	work	Phone screen went fine, final round is Friday
+2	work	Few of us are working from home Friday
+2	work	Fifteen minute break, then we’ll finish up
+2	work	Face to face would be better, free Thursday?
+2	work	Feeling good about the forecast for the fall
+2	work	Forwarded you the files from Felipe
+3	phone	Found my phone, it was in the fridge, don’t ask
+2	phone	Forgot to call you back, sorry, free now?
+2	phone	Facetime later? The family wants to say hi
+2	phone	Fine, see you at five
+2	phone	Fifteen minutes out, find us a table?
+2	phone	Free to talk for a few minutes?
+2	phone	Phoned the front desk, they’ll call you back
+2	phone	Fiona again, calling about the flight
+2	phone	Funny text from Felix, I’ll forward it
+2	phone	Phone number for the furniture place?
+2	phone	Felt like forever on hold, finally got someone
+2	order	Fish sandwich and fries, for here
+2	order	Fruit smoothie with a few strawberries on top
+2	order	Fried shrimp for four, please
+2	order	Fresh mozzarella on the flatbread, please
+2	order	Fries, extra crispy, for the kids
+2	order	Funnel cake for the table, five forks
+2	order	Fried green tomatoes, first time trying them
+2	order	Fish of the day, is it fresh?
+3	order	Fresh mint tea, and a fudge brownie for later
+2	order	Family style, a few plates for the table
+2	order	Feta on the side, if that’s fine
+3	order	Forgot to ask, is the fish fried or grilled?
+2	order	Fill my water, please, the food’s spicy
+3	order	Four coffees and a fruit plate for the table
+2	shop	Fitting room four is free, follow me
+2	shop	Fits perfectly, feels great, I’ll take it
+2	shop	Feels cheap for the price, I’ll pass
+2	shop	Final price with the five percent off?
+2	shop	Free returns for thirty days? Fantastic
+2	shop	Flip flops for the family, four pairs
+2	shop	Fly swatter and a fan, that’s it
+2	shop	Frame in black, fits a five by seven
+2	shop	Fleece blanket for the couch, the fuzzy one
+2	shop	Floor model for fifty off? I’ll take it
+2	shop	Phone case that fits this one, please
+2	shop	For my father, he’s impossible to shop for
+2	help	Flooded basement, the furnace is underwater
+2	help	Found a wallet on the floor, front desk?
+3	help	Flat battery, could you give me a jump? For five minutes?
+2	help	Phone’s locked, forgot the code, any ideas?
+2	help	Faucet won’t stop running, find the shutoff?
+2	help	Fridge stopped working, all the food’s going bad
+2	help	Fire extinguisher’s under the sink, front left
+2	doctor	Feeling dizzy when I first stand up
+2	doctor	Fainted earlier, felt fine after a few minutes
+2	doctor	Fever’s gone, feeling a lot better
+2	doctor	Fingers tingling, mostly first thing in the morning
+2	doctor	Food allergy, I think, my face got puffy
+2	doctor	Flu symptoms again, fever and a cough
+2	doctor	Fasting since midnight, is that fine?
+2	doctor	Phone consult for the follow up?
+2	doctor	Fell on my wrist, feels sprained
+3	doctor	Few weeks of physical therapy, then a follow up
+2	doctor	First time here, forms are filled out

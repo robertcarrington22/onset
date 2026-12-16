@@ -109,7 +109,6 @@
 1	order	Jambalaya, please
 1	order	Jelly or jam
 1	order	Joe’s usual
-1	phone	Jenny speaking
 1	phone	Jordan here
 1	phone	Jake calling back
 1	phone	Jot this down
@@ -287,7 +286,6 @@
 2	order	Jerky and a bottle of water
 2	order	Jumbo or regular for the popcorn
 2	phone	Jenny here, returning your call
-2	phone	Jordan from the front desk speaking
 2	phone	Jot down my number, ready
 2	phone	Jason told me to call you
 2	phone	June fourth works for me
@@ -658,7 +656,6 @@
 3	out	Joe’s place has the best tacos in town, and it’s never crowded in January
 3	out	Jet skis are rented for noon, Jill, so don’t be late this time
 3	out	Jordan’s meeting us at the park with the kids, the juice and the snacks
-3	out	Jason’s saving us seats at the game, so take your time, Jenny
 3	out	Jacket weather is finally here, let’s take a long walk after dinner, Joe
 4	work	Jordan, quick update on the June launch. The copy is done, but Jill still needs the photos. Can we push the review to Thursday so she has time to finish them?
 4	work	Jury duty starts Monday, so I’ll be out for at least three days. Jason has my calls and Julie has the schedule. If anything big comes up, text me at lunch.
@@ -752,7 +749,6 @@
 1	order	Jasmine tea, hot
 1	order	Jam, not butter
 1	order	Juice for two
-1	order	Jerky, the spicy one
 1	order	Jumbo, to go
 1	order	Jumbo, iced
 1	order	Juice for her
@@ -766,7 +762,6 @@
 1	order	Jam packets?
 1	phone	Jen, it’s me
 1	phone	Jim here
-1	phone	Jeff, got a sec?
 1	phone	Johnny, call me
 1	phone	Jules, you up?
 1	phone	Jay, you there?
@@ -793,9 +788,7 @@
 1	meet	Jealous, honestly
 1	meet	Jet lagged, sorry
 1	meet	Joking, joking
-1	meet	Jinx, you owe me
 1	meet	Jamar’s girlfriend
-1	meet	Juliet, this is Ben
 1	meet	Jillian’s plus one
 1	meet	Jumped right in
 1	meet	Johnny’s here
@@ -816,7 +809,6 @@
 1	work	Joined in March
 1	work	Juggling three projects
 1	work	Janelle’s team
-1	work	Jot it down?
 1	shop	Jeans, size ten
 1	shop	Jumbo pack
 1	shop	Jackets on sale?
@@ -833,12 +825,9 @@
 1	help	Jump my car?
 1	help	Jar’s stuck
 1	help	Jiggle it
-1	help	Jammed again?
 1	help	Jacket’s caught
 1	help	Join you?
-1	help	Jumper cables?
 1	help	Jamb’s cracked
-1	help	Jot it for me?
 1	help	Jen can help
 1	help	Jeff knows how
 1	help	Jumpstart it
@@ -893,20 +882,13 @@
 1	order	Jumbo’s fine
 1	phone	Jules, you free?
 1	order	Jerky, spicy one
-1	phone	Jeff, got a minute?
-1	meet	Jinx, you owe me
 1	meet	Juliet, meet Ben
-1	help	Jot it for me
 1	work	Jen’s presenting first
-1	home	Jake’s bus is late
 1	out	Jog or bike?
 1	home	Jam’s sticky
 1	out	Jumbo pizza night
-1	meet	Jules, you made it
-1	phone	Jay, I’ll call back
 1	work	Jumping in here
 1	home	Junk food night
-1	out	Jacket’s in the car
 1	shop	Jeans run big
 1	order	Jasmine, no sugar
 1	doctor	Jaw’s fine now
@@ -914,7 +896,6 @@
 1	work	Job went fine
 1	home	Joey, bath time
 1	out	July’s too hot
-1	meet	Jealous of that tan
 1	phone	Jen, any news?
 1	shop	Jacket in medium
 1	home	Juggling everything today
@@ -928,7 +909,6 @@
 2	home	Jar of treats is on the counter
 2	home	Jammies first, then we can read a book
 2	home	Junk drawer ate my tape measure again
-2	home	Jim from next door is here for his ladder
 2	home	Jules is borrowing my car this weekend
 2	home	Judging by the smell, dinner is burning
 2	home	Joking, I already took the trash out
@@ -943,7 +923,6 @@
 2	home	Jumped when the smoke alarm went off
 2	home	Jeff texted, he’s bringing dessert
 2	home	Joanna wants to swap rooms next semester
-2	home	Juggling two kids and a puppy is a lot
 2	home	Jen, your mom is on the phone
 2	home	Jules ate the last of my yogurt
 2	home	Jars of baby food are on sale
@@ -964,12 +943,10 @@
 2	home	Jay wants to paint the hallway blue
 2	home	Joey finished all of his homework already
 2	home	Jar of coins is almost full
-2	home	Jim’s band practices in his garage every Tuesday
 2	out	Jet lag hit me hard this time
 2	out	Jumped in the lake, it was freezing
 2	out	Jog along the river, then breakfast
 2	out	Jacket weather finally, I love it
-2	out	Jazz in the park starts at seven
 2	out	Joanna found us a cabin for July
 2	out	Jules says the hike is pretty steep
 2	out	Jumbo slices are half off tonight
@@ -994,7 +971,6 @@
 2	out	Jumbo shrimp at the boardwalk, every summer
 2	out	Joanna and I split a cab home
 2	out	Jeff caught the biggest fish of the day
-2	out	Jumpers on the ice rink, look at them go
 2	out	Jules lost her sunglasses on the ferry
 2	out	Jet skis are twenty bucks an hour
 2	out	Jen, grab a table on the patio
@@ -1010,12 +986,10 @@
 2	work	Jen, you’re on mute again
 2	work	Joining from my car, sorry about the noise
 2	work	Jot down any questions for the end
-2	work	Judging by the numbers, it worked
 2	work	Juggling too much this week, honestly
 2	work	Jeff wants the slides by tomorrow morning
 2	work	Jules is out, so I’m covering her desk
 2	work	Job description still needs a second look
-2	work	Jumped the gun on that email, sorry
 2	work	Joanna is leading the presentation on Friday
 2	work	Jim’s camera is frozen again
 2	work	Join whenever you can, we’re starting now
@@ -1057,7 +1031,6 @@
 2	phone	Jeff, it’s me, call me when you can
 2	phone	Jules, your voicemail is full again
 2	phone	Jay, I’m in an elevator, losing you
-2	phone	Jen, I got your text, I’m on my way
 2	phone	Jim, I can’t do Thursday after all
 2	phone	Joanna, quick question about Saturday
 2	phone	Joey, Mom wants you home by nine
@@ -1078,7 +1051,6 @@
 2	phone	Jen, I’ll have to pass on Friday
 2	phone	Jim says the game is on channel four
 2	phone	Joey, did you get my message earlier
-2	phone	Jeff, sorry I missed you, phone was dead
 2	phone	Jumping on a train, I’ll lose you
 2	phone	Juliet, it’s Grandpa, happy birthday sweetheart
 2	phone	Jamar, are you picking up the cake
@@ -1091,7 +1063,6 @@
 2	meet	Jules, this is my roommate Priya
 2	meet	Jay and I met in a cooking class
 2	meet	Jen’s my neighbor from two doors down
-2	meet	Jim, I’ve heard so much about you
 2	meet	Joanna, how do you know the host
 2	meet	Jeff and I coach the same soccer team
 2	meet	Joey, say hi to Mrs. Lopez
@@ -1103,25 +1074,17 @@
 2	meet	Jay, I didn’t know you ran
 2	meet	Jim lives on the fourth floor, I think
 2	meet	Joining the book club next month
-2	meet	Jeff, nice to finally put a face to it
-2	meet	Judging by the line, this place is good
-2	meet	Joanna and I went to the same high school
 2	meet	Jamar, have you tried the dumplings yet
 2	meet	Janelle’s new puppy is the cutest thing
 2	meet	Jillian, this is my date, Marcus
 2	meet	Jerry from the third floor, right
 2	meet	Jeremy, didn’t we meet at the wedding
 2	meet	Johnny is the one who made the cake
-2	meet	Jaden and my son are in the same class
 2	meet	Juliet, I like your earrings, are they new
 2	meet	Jet lag is making me so tired tonight
 2	meet	Jumped at the invite, I love a party
-2	shop	Jeans in a slimmer fit, if you have them
 2	shop	Jacket’s nice, but it’s out of my budget
-2	shop	Jumbo pack of paper towels, where would that be
-2	shop	Jerseys for the kids’ team, do you do those
 2	shop	Jars for canning, are they in housewares
-2	shop	Jeff wants the blue one, I like the gray
 2	shop	Jewelry is buy one get one today
 2	shop	Jogging shoes, but something with more support
 2	shop	Junior sizes, are they on this rack
@@ -1131,7 +1094,6 @@
 2	shop	Jeans like these, but without the holes
 2	shop	Jumper cables, do you keep those in stock
 2	shop	Jigsaw puzzles for a seven year old
-2	shop	Jules said this place takes returns for a month
 2	shop	Jacket for my dad, he’s a large
 2	shop	Jumbo bags of dog food, where are they
 2	shop	Jay needs new cleats before Saturday
@@ -1142,8 +1104,6 @@
 2	shop	Jacket and the scarf, that’s everything
 2	shop	Junk food aisle, the kids found it
 2	shop	Jewelry cleaner, do you sell that
-2	help	Jumper cables are in my trunk, hold on
-2	help	Jar won’t open, can you give it a try
 2	help	Jiggle the key a little and it opens
 2	help	Jacket got caught in the car door
 2	help	Jammed the drawer, it won’t close now
@@ -1158,7 +1118,6 @@
 2	help	Juggling all these boxes, could you grab one
 2	help	Joining you in a minute, keep going
 2	help	Jagged edge on that shelf, be careful
-2	help	Judging by the sound, it’s the belt
 2	help	Jacket zipper is stuck, can you pull it
 2	help	Joanna is great with computers, ask her
 2	help	Jumped the fence to get our ball back
@@ -1200,7 +1159,6 @@
 2	help	Jar won’t open, can you try
 2	work	Jotted down the numbers from the call
 2	home	Jules is cooking tonight, thank goodness
-2	out	Jumbo fries and a shake on the way home
 2	phone	Joey, your ride is downstairs
 2	home	Jacket pockets are full of rocks again
 2	meet	Jealous, my neighbors never throw parties
@@ -1218,200 +1176,73 @@
 2	order	Jack cheese instead of cheddar, if you can
 2	order	Jumbo wings, half hot and half mild
 2	order	Jug of water for the table, please
-2	meet	Jay’s girlfriend is the one in the red dress
 3	home	Jake wants a dog, but Jen says not until we get a yard
 3	home	Jumping on the bed again, Joey, that’s the third time today
 3	home	Jules is moving out in June, so we’ll need a new roommate
 3	home	Juice is all gone because somebody left the jug open in the fridge
-3	home	Jen’s parents land at noon, can you pick them up from the airport
-3	home	Jeans go on the line outside, they shrink in the dryer, remember
 3	home	Joking aside, the kitchen sink has been dripping since July
-3	home	Jim keeps parking in our spot, should I say something to him
 3	home	Jar of change on the shelf is for the kids’ trip in June
 3	home	Jacket, hat and gloves, Joey, it’s snowing out there
-3	home	Judging by the mess, the dog got into the trash again
 3	home	Jules made jam with the berries from the backyard, try some
-3	home	Joey has a science project due, and we need poster board tonight
 3	home	Junk in the garage has to go before the yard sale in June
-3	home	Jay’s birthday is Saturday, and I still haven’t wrapped his present
 3	home	Jumped out of my skin when the cat knocked the jar off the shelf
-3	home	Jen wants to repaint the kitchen, I think it looks fine
-3	home	Jim from upstairs said his sink leaked into our ceiling
-3	home	January is when we finally get the heater looked at
 3	home	Jogging stroller won’t fold, the latch is jammed again
-3	home	Joanna’s studying for finals, so let’s keep the TV low
 3	home	Jules, can you feed the fish while we’re away in July
-3	home	Jeff texted that he’s bringing his kids, so set two more plates
-3	home	Jumbo box of cereal is gone already, how is that possible
 3	home	Juggling work and the kids’ schedules is a full time job
 3	home	Joey wants pizza, Jake wants tacos, and I want quiet
 3	home	Jen found the spare key in the pocket of her jacket
 3	home	Jigsaw puzzle has been on the dining table since January
-3	home	Jay said the dryer is making that noise again, did you hear it
-3	home	Jules, the landlord is coming Tuesday to look at the window
-3	home	Jim’s dog barks every time the mail comes, every single day
-3	home	Joking, I didn’t eat your leftovers, they’re in the back of the fridge
-3	home	Jacket’s got a hole in the elbow, can it be patched
 3	home	Jen and I are splitting the rent fifty fifty starting in June
 3	home	Joey, put your jeans in the hamper, not on the floor
-3	out	Jet lag kept me up all night, but the trip was worth it
-3	out	Jumped in the pool at the hotel the minute we got there
-3	out	Jules found a great little place for brunch near the beach
 3	out	Jacket and an umbrella, Jen, it’s supposed to pour all afternoon
-3	out	Jogging along the lake is my favorite way to start the day
 3	out	Jay and I are driving up to see his parents in June
 3	out	Joey’s soccer game got moved to the field by the junior high
-3	out	Jim got us seats right behind home plate, can you believe it
 3	out	Jazz brunch on Sunday, Joanna, do you want to come with us
-3	out	Judging by the sky, we have about an hour before the storm
-3	out	July in the city is too hot, let’s go to the mountains instead
-3	out	Jen picked the movie last time, so it’s my turn tonight
-3	out	Jumbo slices on the corner, then the show at nine
 3	out	Joined a hiking group, and the first hike is in June
-3	out	Jules lost a sandal on the ferry, and we laughed about it all day
-3	out	Jeff caught a fish this big and then let it go
-3	out	Junction by the old mill is where the trail splits
 3	out	Jay wants to try skiing in January, I’m not so sure
 3	out	Joking with the waiter, Jen got us a free dessert
-3	out	Jacket was too warm for that hike, I carried it the whole way
 3	out	Jogged to the farmers market and came back with jam and bread
 3	out	Jim is bringing the grill, Jules is bringing the burgers
-3	out	Jumped the puddle and landed right in another one
-3	out	June weddings are lovely, but the parking is always a nightmare
-3	out	Joanna drove the whole way, so I’m buying her dinner tonight
-3	out	Jen’s team made the playoffs, so the game is on Saturday
-3	out	Jet ski rental closes at six, we have time if we hurry
-3	out	Jules and I tried the new ramen place, it was so good
-3	out	Jay got lost on the way to the party, again
 3	out	Joey wants to see the jellyfish at the aquarium this weekend
 3	work	Jumping on a video call, Jen, can you take my notes
-3	work	Jeff’s presentation ran long, so we pushed the budget review to Friday
-3	work	Joining the meeting from the airport, so I might cut out
-3	work	Jules asked a fair question, and I don’t have a good answer yet
-3	work	Jot down anything you want me to bring up with the client
 3	work	Judging by the survey, people want more flexible hours in July
-3	work	Jim, I see your point, but I think the timing is wrong
 3	work	Joanna wants us to present the plan to the whole team in June
-3	work	Job candidates are coming in all day Thursday, so book the room
-3	work	Jay, I have to say no to this one, my plate is full
 3	work	Jen changed her mind about the launch date, it’s back to July
-3	work	Juggling three projects is fine, but four is too many for me
-3	work	Jeff, your camera is on, but we can’t hear you
-3	work	January numbers came in, and they’re better than we thought
 3	work	Jules is out next week, so Jay will run the Monday call
 3	work	Joking aside, the client loved the first draft of the job ads
-3	work	Jumped from the old system to the new one over the weekend
-3	work	Jim brought his dog to the office, and nobody got any work done
-3	work	Joey from the front desk says your package is downstairs
-3	work	Jen and I can split the presentation, she takes the first half
 3	work	Junior staff get the training in June, and the rest of us in July
 3	work	Jeff wants the job posting live by Friday, can we make that happen
-3	work	Joanna pushed back on the price, and honestly, she had a point
-3	work	Jay, could you share the deck in the chat after the call
-3	work	Jumping ahead to the last slide, because we’re short on time
-3	work	Jules found the error in the spreadsheet, so the totals are right now
-3	work	Jot down who is coming to the party so I can order food
 3	work	Judging from the reply, they want to move the meeting to June
-3	work	Jim ran into the client in the elevator and they talked about golf
 3	work	Joining a new team is hard, but Jen made it really easy
-3	work	Jen’s on a video call with the Tokyo office until ten
 3	work	Jeff and Joanna disagree about the plan, so let’s hear them both out
-3	work	Jumped in to help with the move, and now I own the project
-3	work	January is slow, so it’s a good time to take a few days off
-3	phone	Jen, it’s me, call me back when you get a chance, no hurry
 3	phone	Jay, this is your mom, did you get the package I sent in June
-3	phone	Jules, I’m in line at the bank, I’ll call you right after
-3	phone	Jim, the game is on at seven, you want to come over and watch
-3	phone	Joanna, I got your voicemail about Saturday, and I can still make it
-3	phone	Jeff, my train is late, so start the meeting without me
 3	phone	Joey, did you remember your jacket, it’s getting cold tonight
-3	phone	Jot down this address, it’s a little tricky to find in the dark
-3	phone	Jumping on the highway now, so I’ll be there in twenty minutes
 3	phone	Juggling a few things here, Jen, can I call you back in ten
-3	phone	Jules, the vet called, and the dog can come home tomorrow
 3	phone	Jay, I have to cancel dinner, something came up at my job
-3	phone	Jen, I texted you the photos from the trip, did they come through
-3	phone	Jim, it’s Dave from the garage, your car is ready to go
 3	phone	Joking, I’m not lost, I’m taking the scenic route, Jules
 3	phone	Jeff, I changed my mind, let’s do the beach in July instead
 3	phone	Joanna, this is a reminder about your appointment on the ninth of June
-3	phone	Judging by the noise, you’re at the game, call me later
-3	phone	Jen, sorry, you broke up, could you say that one more time
-3	phone	Jules, can you put the kids on, I want to say good night
 3	phone	Jay, the plumber can come Tuesday, does that work for your job
-3	phone	Jim, I’m outside your building, buzz me in when you can
-3	phone	Joey, call Grandma back, she left you a voicemail on Sunday
-3	meet	Jules, this is my roommate Ana, she’s the one who cooks
-3	meet	Jay and I met on a plane to Denver, he had the window seat
 3	meet	Jen, I think we met at Joanna’s birthday last June
 3	meet	Jim, how’s the new job going, are they treating you well
-3	meet	Joking aside, how do you two know each other
-3	meet	Jealous of your garden, I can’t keep a single plant alive
-3	meet	Jeff, nice to see you, how are the kids doing
 3	meet	Joanna said you’re the one who makes the jam, it’s so good
 3	meet	Jumped at the chance to meet you, Jen talks about you all the time
-3	meet	Jules is the only person I know here, so I’m sticking with her
-3	meet	Jay, what floor are you on, I always see you in this elevator
-3	meet	Jen and I take the same yoga class on Tuesdays
-3	meet	Jim, is this your first time at one of these parties
-3	meet	Joey and my son play on the same soccer team, small world
 3	meet	Jeff, I loved your joke at the wedding, everyone was laughing
-3	meet	Judging by the line at the bar, this party is a hit
-3	meet	Joanna, what do you do for work, if you don’t mind me asking
-3	meet	Jay’s neighbor is the one with the big dog, right
 3	meet	Jen, your jacket is great, where’d you find it
 3	meet	Jet lag is real, I flew in from Japan this morning
 3	meet	Jim and Joanna met at a job fair, and now they’re married
-3	meet	Joining the neighborhood group was the best thing we did this year
-3	meet	Jumping into the conversation, but are you talking about the new bakery
-3	shop	Jeans in a thirty, but a little looser in the leg
-3	shop	Jacket is great, but do you have it in a darker color
-3	shop	Jumbo box of diapers, and do you have the wipes too
-3	shop	Jen wants the green one, but I think the blue is nicer
-3	shop	Jerseys for the whole team, is there a discount for twelve
 3	shop	Jars for jam, the small ones with the gold lids
-3	shop	Jogging shoes that are good for flat feet, do you have any
 3	shop	Jules said this store does free alterations if you join the club
-3	shop	Jumper cables and a flashlight, I want them in the car for winter
 3	shop	Joey needs a new jacket for school, something that’s warm but light
-3	shop	Judging by the tag, this is half off, is that right
-3	shop	Jim, we came for paper towels, not a new grill
-3	shop	Jewelry for my mom’s birthday, something simple, maybe a necklace
-3	shop	Jay needs a new phone case, the old one is cracked
-3	shop	Jeans are a little long, can I get them hemmed here
-3	shop	Joking, I’m not buying the giant teddy bear, put it back
-3	shop	Jen found the same lamp online for less, can you match the price
-3	shop	Junior sizes are on this rack, and the kids’ sizes are over there
-3	shop	Jacket fits, but I changed my mind about the color, can I swap it
-3	help	Jumper cables are in my trunk, let me pull the car around
 3	help	Jar of pickles won’t open, Jim, can you give it a try
-3	help	Jiggle the handle on the toilet, and it should stop running
-3	help	Jen, could you hold the ladder while I change the bulb
-3	help	Jacket got stuck in the zipper, can you help me get it out
-3	help	Jeff knows a guy who does roofs, I’ll get you his number
 3	help	Jules, could you watch the dog while we’re away in June
 3	help	Jammed the printer again, and I have to print this job today
-3	help	Joey, can you help me carry the groceries up the stairs
-3	help	Jay, can you drive me to the airport on Thursday morning
-3	help	Jot down the wifi password for me, the label is worn off
-3	help	Joanna, the sink is backed up, do you have a plunger
-3	help	Jim’s brother is a plumber, so he might be able to come tonight
-3	help	Jumped the car this morning, but the battery died again at lunch
 3	help	Jen, the jar of screws is in the garage, top shelf on the left
-3	doctor	Jaw has been clicking when I chew, mostly on the left side
-3	doctor	Jogging was fine until last week, now my knee hurts on the stairs
-3	doctor	Joints feel stiff in the morning, but it gets better by noon
 3	doctor	Jet lag is messing with my sleep, I got back from Japan on Sunday
 3	doctor	Jen made the appointment, she said I’ve been putting it off since June
-3	doctor	Jumped off the last step and rolled my ankle pretty good
 3	doctor	Jules needs a school form signed before the July camp starts
-3	doctor	Jay’s due for his checkup and a flu shot, can we do both today
-3	doctor	Joey’s had a cough for about a week, and it’s worse at night
-3	doctor	January works for the follow up, the earlier in the month the better
 3	doctor	Jim drove me here, he’s waiting in the lobby with my jacket
 3	doctor	Jeff’s allergies have been bad since the trees bloomed in June
-3	doctor	Juice before the blood test, or should I have water only
-3	doctor	Joanna is the nurse who did my last visit, is she in today
 3	home	Jen’s parents land at noon in June, can you pick them up
 3	home	Jeans go on the line outside, Joey, they shrink in the dryer
 3	home	Jim keeps parking in our spot, should I joke about it or say something
@@ -1426,14 +1257,12 @@
 3	home	Jumbo box of cereal is gone already, Jake, how is that possible
 3	home	Jay said the dryer is making that noise again, maybe the drum is jammed
 3	home	Jules, the landlord is coming Tuesday to look at the window, can you join
-3	home	Jim’s dog barks every time the mail comes, and Jen thinks it’s a joke
 3	home	Joking, I didn’t eat your leftovers, Jules, they’re in the back of the fridge
 3	home	Jacket’s got a hole in the elbow, Joey, can it be patched
 3	out	Jet lag kept me up all night, but Japan was worth it
 3	out	Jumped in the pool at the hotel the minute Jen got the key
 3	out	Jules found a great little place for brunch near the beach, join us
 3	out	Jogging along the lake in June is my favorite way to start the day
-3	out	Jim got us seats right behind home plate, can you believe that job
 3	out	Judging by the sky, we have an hour before the storm, grab your jacket
 3	out	July in the city is too hot, let’s go up to Jen’s cabin instead
 3	out	Jen picked the movie last time, so it’s my turn tonight, Jay
@@ -1460,7 +1289,6 @@
 3	work	Jeff, your camera is on, but we can’t hear you, Jen says check your mic
 3	work	January numbers came in, Jim, and they’re better than we thought
 3	work	Jumped from the old system to the new one in January, all at once
-3	work	Jim brought his dog to the office, and nobody got any job done
 3	work	Joey from the front desk says your package and jacket are downstairs
 3	work	Jen and I can split the presentation, she takes the first half, I join after
 3	work	Joanna pushed back on the price, Jeff, and honestly, she had a point
@@ -1471,17 +1299,14 @@
 3	work	Jim ran into the client in the elevator and they joked about golf
 3	work	Jen’s on a video call with the Tokyo office until ten, Jay
 3	work	Jumped in to help with the move, and now the whole job is mine
-3	work	January is slow, so it’s a good time to take a few days off before June
 3	phone	Jen, it’s me, call me back about July when you get a chance
 3	phone	Jules, I’m in line at the bank, I’ll call you right after, Jay says hi
-3	phone	Jim, the game is on at seven, you and Jen want to come over and watch
 3	phone	Joanna, I got your voicemail about the June party, and I can still make it
 3	phone	Jeff, my train is late, so start the meeting without me, Jen has the deck
 3	phone	Jot down this address, Jules, it’s a little tricky to find in the dark
 3	phone	Jumping on the highway now, Jen, so I’ll be there in twenty minutes
 3	phone	Jules, the vet called, and the dog can come home tomorrow, Jay can grab him
 3	phone	Jen, I texted you the photos from Jamaica, did they come through
-3	phone	Jim, it’s Dave from the garage, your Jeep is ready to go
 3	phone	Judging by the noise, you’re at the game, Jay, call me later
 3	phone	Jen, sorry, you broke up, could you say the part about June again
 3	phone	Jules, can you put the kids on, I want to tell Joey good night
@@ -1492,30 +1317,22 @@
 3	meet	Joking aside, Jen, how do you two know each other
 3	meet	Jealous of your garden, Jules, I can’t keep a single plant alive
 3	meet	Jeff, nice to see you, how are Jake and the girls doing
-3	meet	Jules is the only person I know here, so Jay and I are sticking with her
-3	meet	Jay, what floor are you on, I always see you in this elevator in your jacket
 3	meet	Jen and I joined the same yoga class on Tuesdays
 3	meet	Jim, is this your first time at one of Joanna’s parties
 3	meet	Joey and my son play on the same soccer team, Jen, small world
-3	meet	Judging by the line at the bar, Jay’s party is a hit
-3	meet	Joanna, what do you do for work, if you don’t mind me asking, Jen wasn’t sure
 3	meet	Jay’s neighbor is the one with the big dog, right, Jules
 3	meet	Joining the neighborhood group in June was the best thing we did this year
 3	meet	Jumping into the conversation, but is the new bakery the one by Jen’s
-3	shop	Jeans in a thirty, but a little looser in the leg, like these jeans
 3	shop	Jacket is great, but do you have it in a darker color, Jen hates beige
 3	shop	Jumbo box of diapers, and the wipes too, Jay forgot them last time
 3	shop	Jen wants the green one, but I think the blue jacket is nicer
-3	shop	Jerseys for the whole team, is there a discount for twelve, Jim asked
 3	shop	Jogging shoes that are good for flat feet, Jules says you have some
 3	shop	Jumper cables and a flashlight, Jen wants them in the car for January
-3	shop	Judging by the tag, this jacket is half off, is that right
 3	shop	Jim, we came for paper towels, not a new grill, and not a jacket either
 3	shop	Jewelry for my mom’s birthday in June, something simple, maybe a necklace
 3	shop	Jay needs a new phone case, the old one cracked in January
 3	shop	Jeans are a little long, can I get them hemmed by June
 3	shop	Joking, I’m not buying the giant teddy bear, Jules, put it back
-3	shop	Jen found the same lamp online for less, can you match it, Jay asked
 3	shop	Junior sizes are on this rack, and the kids’ jeans are over there
 3	shop	Jacket fits, but I changed my mind about the color, can Jen swap it
 3	help	Jumper cables are in my trunk, Jen, let me pull the car around
@@ -1528,15 +1345,11 @@
 3	help	Jot down the wifi password for me, Jules, the label is worn off
 3	help	Joanna, the sink is backed up, does Jim have a plunger
 3	help	Jim’s brother is a plumber, Jen, so he might be able to come tonight
-3	help	Jumped the car this morning, but the battery died again at lunch, Jay
 3	doctor	Jaw has been clicking when I chew since June, mostly on the left side
-3	doctor	Jogging was fine until last week, now my knee hurts on the stairs, Jen noticed
 3	doctor	Joints feel stiff in the morning since January, but it gets better by noon
 3	doctor	Jumped off the last step and rolled my ankle, Jen drove me in
-3	doctor	Jay’s due for his checkup and a flu shot, can we do both today, Jen asked
 3	doctor	Joey’s had a cough for about a week, and Jen says it’s worse at night
 3	doctor	January works for the follow up, Jen, the earlier in the month the better
-3	doctor	Juice before the blood test, or should I have water only, Joanna said juice
 3	doctor	Joanna is the nurse who did my last visit in June, is she in today
 3	home	Jake spilled juice on the couch, and the cushion covers don’t come off
 3	out	Jogged past the new juice bar on the corner, it opens in June
@@ -1551,61 +1364,24 @@
 3	work	Juggling a new job and a new puppy, so I’m tired but happy
 3	order	Juice for Jake, he likes apple, and the kids’ pancakes with jam
 4	home	Jake, your jacket is on the floor again. Hang it up before dinner, please. And tell Joey the juice is for tomorrow’s lunches, not for right now.
-4	home	Jen called from work. She’s running late, so she wants us to start the jambalaya without her. Can you chop the peppers while I get the rice going?
 4	home	Jules is moving out at the end of June. We need to find a new roommate before July, or we’re both paying more rent. Do you know anyone looking?
-4	home	Jim from next door stopped by again. His dog dug under the fence and got into our garden. I wasn’t mad, but I asked him to check the fence this weekend.
-4	home	Joey wants a puppy for his birthday in January. I told him we’d think about it. Honestly, I think he’s old enough, but I don’t want to be the one walking it at six in the morning.
 4	home	Jar of change on the counter is finally full. Let’s take it to the bank and put it toward the trip in June. Joey can count it first if he wants.
 4	home	Jeans, sweaters and the big jacket all go to the donation box. If you haven’t worn it since last January, it goes. Deal? I’ll do my closet too.
-4	home	Joking aside, the faucet really is dripping again. I tried the trick with the handle, but it didn’t help. Should we call Jim’s brother, or the landlord?
 4	out	Jet lag was rough, but the trip to Japan was amazing. We ate at a tiny noodle place every night. Jen wants to go back next June, and I’m already looking at flights.
-4	out	Jules and I hiked the ridge trail on Saturday. It was supposed to take two hours, and it took five. We got lost at the junction, but the view at the top made it worth it.
-4	out	Jogging by the river this morning, I saw the biggest heron. It just stood there. Okay, maybe not the biggest, but Jay didn’t believe me until I showed him the photo.
 4	out	July weekends at the lake are the best. Jim brings the grill, Jen brings the games, and I bring the jumbo bag of chips. Want to come this year?
-4	out	Jen got us tickets to the jazz show on Friday. It starts at eight, so let’s grab dinner nearby first. I’ll text you the name of the place.
-4	out	Joey’s team won their first game of the season. He scored the winning goal and wouldn’t stop talking about it. We got ice cream after, and he fell asleep in the car.
 4	work	Jumping on a video call in five minutes. Jen, could you take notes and send them to the group after? I’ll also need the June numbers before the client asks for them.
-4	work	Jeff, I see where you’re coming from, but I think July is too soon. The team needs another month to test it. Could we set the launch for August instead?
-4	work	Joanna gave a great presentation today. She kept it short and answered every question. If you missed it, I can send you the slides. It might help with your job interview prep.
 4	work	Jury duty starts Monday, so I’ll be out for most of the week. Jules has my clients, and Jay can sign anything that can’t wait. I’ll check email at lunch.
 4	work	Juggling the new hire and the June deadline is a lot. I’m going to say no to the extra project for now. If it’s still open in July, I’ll take another look.
 4	work	January was slow, but we picked up a lot in the last two weeks. Jen thinks it’s the new ad. Jim thinks it’s the weather. Either way, I’ll take it.
 4	work	Jen, sorry, you froze for a second. Could you say the last part again? I caught the budget, but not the date. Was it June or July?
-4	phone	Jules, it’s me. I’m stuck in traffic on the bridge and the car in front of me hasn’t moved in ten minutes. Start dinner without me, and save me some of the jambalaya.
-4	phone	Jay, this is your mom. I got the photos from the trip, and the one of the kids on the jetty is my favorite. Call me this weekend, okay? Love you.
-4	phone	Jim, it’s Dana from the shop. Your bike is ready. We replaced the chain and the brake pads, and the total came to less than we quoted. We’re open until six.
-4	phone	Jen, I changed my mind about Saturday. Let’s skip the movie and do the farmers market instead. I want to get more of that jam from the stand by the fountain.
-4	phone	Joey, it’s Dad. I’m going to be about twenty minutes late to pick you up from practice. Wait inside with Coach Jill, and don’t forget your jacket.
-4	phone	Joanna, I got your voicemail. Yes, I can still help you move on Sunday. I’ll bring my truck and some extra boxes. Should I bring lunch too, or are we ordering pizza?
-4	meet	Jules, this is my roommate, Ana. We met in a cooking class last January and have been living together ever since. She makes the best dumplings, so stay on her good side.
-4	meet	Jay and I met in an elevator, of all places. It got stuck between floors for twenty minutes. By the time it started moving again, we had a dinner date planned.
-4	meet	Jealous of your garden, honestly. I’ve tried tomatoes three summers in a row and gotten maybe four. What’s your secret? Is it the soil, or do you talk to them?
 4	meet	Jen, so good to see you. It’s been since the wedding in June, right? How’s the new job going? Jim said you love it, but I want to hear it from you.
-4	meet	Joking aside, this is the best party I’ve been to all year. Jim’s playlist is great, and whoever made the dip deserves an award. I might need the recipe.
-4	meet	Jeff, I think we were on the same flight from Jackson last week. You were the one reading the giant mystery novel, right? Was it any good?
-4	shop	Jeans like these, but in a darker wash. I need a pair for work. If you don’t have my size, could you order them? Jen said you usually get stuff in by Thursday.
-4	shop	Jacket fits great, but I changed my mind about the color. Could I swap it for the navy one? I have the receipt. My wife Jules says navy goes with everything.
-4	shop	Jerseys for the whole team, twelve of them. The kids picked green. Can you put numbers on the back, and how long would that take? We have a game in June.
 4	shop	Jumbo pack of paper towels, the dog food, and a jar of peanut butter. That’s all on my list, but Jay keeps adding things. I think we’re done, Jay. Really done.
-4	shop	Junior sizes run small here, so I’d go up one. Joey is in a ten, so try the twelve. If it doesn’t fit, you can bring it back within thirty days.
-4	help	Jumper cables are in my trunk. Pull your car up close, and pop the hood. I’ll hook them up and we’ll give it a few minutes. If it doesn’t start, I’ll drive you to work.
-4	help	Jar of pickles won’t budge. I’ve tried hot water and a towel. Jim, you want to give it a shot? Okay, you got it. Of course you got it on the first try.
-4	help	Jen, could you watch the kids for an hour on Thursday? I have a job interview at two, and the sitter cancelled. I can bring you lunch as a thank you.
-4	help	Jiggle the handle a little, and the toilet should stop running. If it doesn’t, the chain is probably caught. Jules showed me how to reach in and loosen it.
-4	help	Jay, can you help me carry the couch up? It won’t fit in the elevator, so it has to go up the stairs. It’s only three floors. I’ll buy you dinner in June.
-4	doctor	Jaw has been clicking when I chew, mostly on the left side. It started in January. It doesn’t really hurt, but it’s getting louder. My wife Jen says she can hear it.
-4	doctor	Jogging was fine until last week. Now my knee hurts going down stairs, but not going up. I iced it, and that helped a little. Should I stop jogging for now?
-4	doctor	Joey has had a cough for about a week. It’s worse at night and first thing in the morning. No fever. He’s eating fine and running around, so I’m not too worried, but I wanted to check.
-4	doctor	Jet lag is my main problem. I flew back from Japan on Sunday and I’ve been up at three every morning since. Is there anything I can take, or do I wait it out?
-4	doctor	January works for the follow up. Could we do the second week? Jen has a work trip the first week, and she drives me. Mornings are better if you have any.
 4	home	Jen called from her job. She’s running late, so she wants us to start the jambalaya without her. Can you chop the peppers while I get the rice going?
-4	home	Jim from next door stopped by again. His dog dug under the fence and got into our garden, and Jules was not amused. I asked him to check the fence this weekend.
 4	home	Joey wants a puppy for his birthday in January. I told him we’d think about it. Honestly, I think he’s old enough, but I don’t want the job of walking it at six in the morning.
 4	home	Joking aside, the faucet really is dripping again. I tried jiggling the handle, but it didn’t help. Should we call Jim’s brother, or the landlord?
 4	out	Jules and I hiked the ridge trail in June. It was supposed to take two hours, and it took five. We got lost at the junction, but the view at the top made it worth it.
 4	out	Jogging by the river this morning, I saw the biggest heron. It stood there like a statue. Jay didn’t believe me until I showed him the photo, and now he wants to join me tomorrow.
 4	out	Jen got us tickets to the jazz show on Friday. It starts at eight, so let’s grab dinner nearby first. Bring a jacket, the club is always freezing.
-4	out	Joey’s team won their first game of the season. He scored the winning goal and wouldn’t stop talking about it. We got ice cream after, and he fell asleep in the car still wearing his jersey.
 4	work	Jeff, I see where you’re coming from, but I think July is too soon. The team needs another month to test it. Could we set the launch for August, and check in again in June?
 4	work	Joanna gave a great presentation today. She kept it short and answered every question. If you missed it, I can send you the slides. Jules said they helped with her job interview.
 4	phone	Jules, it’s me. I’m stuck in traffic on the bridge, and nobody has moved in ten minutes. Start dinner without me, and save me some of the jambalaya, please. Joey can have the rest.
@@ -1615,7 +1391,6 @@
 4	phone	Joey, it’s Dad. I’m going to be about twenty minutes late to pick you up from soccer. Wait inside with Coach Jill, and don’t forget your jacket this time.
 4	phone	Joanna, I got your voicemail. Yes, I can still help you move in June. I’ll bring my truck and some extra boxes. Should I bring lunch too, or is Jim ordering pizza?
 4	meet	Jules, this is my roommate, Ana. We met in a cooking class last January and have been living together ever since. She makes the best dumplings, so stay on her good side, Jules.
-4	meet	Jay and I met in an elevator, of all places. It got stuck between floors for twenty minutes. By the time it started moving again, we had a dinner date planned for June.
 4	meet	Jealous of your garden, honestly. I’ve tried tomatoes three summers in a row and gotten maybe four. What’s your secret, Jen? Is it the soil, or do you tell them jokes?
 4	meet	Joking aside, this is the best party I’ve been to all year. Jim’s playlist is great, and whoever made the dip deserves an award. Jen, was it you?
 4	meet	Jeff, I think we were on the same flight from Jackson last week. You were the one reading the giant mystery novel, right? Was it any good? I always judge a book by its cover.
@@ -1630,7 +1405,6 @@
 4	help	Jay, can you help me carry the couch up? It won’t fit in the elevator, so it has to go up the stairs. It’s only three floors. I’ll buy you dinner in June, and Jen will owe you too.
 4	doctor	Jaw has been clicking when I chew, mostly on the left side. It started in January. It doesn’t really hurt, but it’s getting worse. My wife Jen notices it at dinner.
 4	doctor	Jogging was fine until last week. Now my knee hurts going down stairs, but not going up. I iced it, and that helped a little. Should I stop jogging until June?
-4	doctor	Joey has had a cough for about a week. It’s worse at night and first thing in the morning. No fever, and he’s eating fine and jumping around, so I’m not too worried, but I wanted to check.
 4	doctor	Jet lag is my main problem. I flew back from Japan on Sunday and I’ve been up at three every morning since. Is there anything I can take, or do I wait it out? Jen says melatonin.
 4	doctor	January works for the follow up. Could we do the second week? Jen has a work trip the first week, and she drives me. Mornings are better, since Joey has school pickup at three.
 4	work	Jen, sorry, you froze for a second there. I caught the budget, but not the date. Was it June or July? And is Jim still joining the call on Friday?
@@ -1639,3 +1413,74 @@
 4	work	Jules, I’m going to say no to the extra project for now. The June deadline is tight, and I’d rather do one job well than two badly. If it’s still open in July, I’ll take it.
 4	meet	Jim, have you met Jen? She lives on the fifth floor, and she’s the one who organized the rooftop party in June. Jen, Jim is the guy with the two corgis.
 4	phone	Jay, it’s Jules. Your package came to our place by mistake. It looks like the jacket you ordered. I’ll leave it with the doorman, or you can come grab it after work.
+1	order	Juice, large
+1	order	Jam and toast
+1	order	Jelly, grape
+1	phone	Jen, call me
+1	phone	Jay, voicemail again
+1	phone	Jules, sorry, busy
+1	meet	Jeff’s brother?
+1	meet	Joanna, welcome back
+1	meet	Jealous, seriously
+1	work	Jen’s presenting
+1	work	Joining late
+1	work	Jumping to questions
+1	work	Job’s on hold
+1	work	January, probably
+1	shop	Jeans, petite
+1	shop	Jackets, kids’ size
+1	shop	Jerseys, team order
+1	help	Jumpstart, maybe?
+1	doctor	Jaw’s tight
+1	doctor	Joints, mostly knees
+1	home	Jules is cooking
+1	home	Juice or milk?
+1	home	Jake, homework
+1	home	Jen, the dog
+1	home	Joey, bedtime
+1	out	Jogging later?
+1	out	Jacket or no?
+1	out	Jules is driving
+1	out	July, maybe
+1	out	June’s booked
+1	meet	Joey’s mom
+1	phone	Jim, running late
+1	work	Juggling, as usual
+2	order	Jumbo coffee and two jelly donuts
+2	order	Juice for Joey, apple please
+2	order	Jambalaya, but go easy on the heat
+2	phone	Jules, the kids want to say hi
+2	phone	Jen, your mom left you a voicemail
+2	phone	Jay, I’ll be there by six
+2	phone	Jim, did my text come through
+2	meet	Jen, how was the honeymoon
+2	meet	Jay, you look great, new haircut
+2	meet	Jules, we should get dinner sometime
+2	meet	Joey, come say hi to Jim
+2	work	Jen, could you take this one
+2	work	Jules, I’d rather wait until June
+2	work	Jay, I’m with you on that
+2	work	Jim’s right, let’s push it a week
+2	work	Joanna has the numbers, ask her
+2	work	Jumping off, I have another call
+2	shop	Jeans, but in a lighter wash
+2	shop	Jacket in a size up, please
+2	shop	Jen wants to look at the couches
+2	shop	Jars, lids and labels, that’s it
+2	help	Jim, could you lift the other side
+2	help	Jen, where do we keep the flashlight
+2	help	Jules, can you give me a ride
+2	doctor	Jay’s ear has been hurting since Tuesday
+2	doctor	Jen’s on my insurance, same plan
+2	doctor	Joey needs his shots before camp
+2	home	Jules, it’s your turn for dishes
+2	home	Jay, the bathroom light is out again
+2	home	Jen, the kids want a sleepover
+2	home	Jim borrowed the drill and never returned it
+2	home	Joey left his jacket at school again
+2	out	Jen found a great spot for the picnic
+2	out	Jay is bringing the frisbee and the dog
+2	out	Jules wants to walk, I want a cab
+2	out	Jim and I rode the ferry back
+2	out	Jogging in the snow is surprisingly fun
+2	out	July has a long weekend, let’s plan something

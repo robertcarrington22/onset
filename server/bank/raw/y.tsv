@@ -684,3 +684,473 @@
 4	meet	Yasmin, this is my neighbor, Dana. Dana, Yasmin and I went to college together. Yes, a long time ago. You two would get along. You both love to garden.
 4	meet	You must be Yusuf. I’ve heard so much about you. Your sister says you moved here from Denver last month. How are you liking the city so far?
 4	shop	Yarn for a baby blanket, something soft and washable. My niece is due in June. Yes, the pale yellow is perfect. You think four skeins will be enough for a small one?
+1	meet	You made it
+1	meet	Yeah, long time
+1	meet	You look different
+1	meet	Your hair’s shorter
+1	meet	Yes, the neighbor
+1	meet	You moved, right?
+1	meet	You know Priya?
+1	meet	Your dog’s adorable
+1	meet	Yeah, small world
+1	meet	You live nearby?
+1	meet	Years, honestly
+1	meet	You two related?
+1	meet	Your daughter’s grown
+1	meet	Yeah, same school
+1	meet	You staying long?
+1	meet	You remember me?
+1	meet	Young at heart
+1	meet	Yes, finally
+1	meet	Your shirt, nice
+1	meet	You hosting again?
+1	meet	Yeah, I’m Sam
+1	meet	Yonatan, hi
+2	meet	Yesterday at the gym
+1	out	You ready?
+1	out	Your pick tonight
+1	out	Yeah, I’m starving
+1	out	You drive, okay?
+1	out	Yellow line, then
+1	out	Yard sale Saturday
+1	out	You win
+1	out	Yes, we’re here
+1	out	Yeah, it’s packed
+1	out	You want popcorn?
+1	out	Yikes, that line
+1	out	You’re next
+1	out	Your exit
+1	out	Yeah, turn left
+1	out	Years since Paris
+1	out	Yesterday was wild
+1	out	Yeah, rain again
+1	out	You cold?
+2	out	Yelling at the ref
+1	out	Yeah, they scored
+1	out	Your seat’s there
+1	out	You got tickets?
+1	home	You home?
+2	home	Your room’s a mess
+1	home	Yes, it’s bedtime
+2	home	Yeah, I fed her
+1	home	You want leftovers?
+1	home	Your turn, dishes
+1	home	Yogurt’s expired
+1	home	Yard needs mowing
+1	home	You locked up?
+1	home	Yellow paint, final?
+1	home	Your mom called
+1	home	Yesterday’s mail
+1	home	Yes, I checked
+1	home	Yeah, ten minutes
+2	home	You took out trash?
+1	home	Your laundry’s done
+1	home	Yawning at seven?
+1	home	You brushed teeth?
+1	home	Your homework, please
+1	home	Yes, two cookies
+2	home	Yeah, the heat’s on
+1	home	You smell that?
+1	home	Yikes, the floor
+1	home	You hear that?
+1	home	Your boots, outside
+1	work	You presenting?
+1	work	Yes, on mute
+1	work	Your screen froze
+1	work	Yeah, I’ll join
+1	work	You’re muted
+1	work	Year to date?
+1	work	Your slides, please
+1	work	Yes, Tuesday works
+2	work	Yeah, I saw it
+2	work	You have a second?
+1	work	Your input, please
+1	work	Yes, I’ll cover
+1	work	You take notes?
+1	work	Yep, on it
+1	work	Yeah, makes sense
+1	work	Your recap, thanks
+1	work	Yearly goals
+1	work	Year in review
+2	work	You good with that?
+1	shop	You have larger?
+2	shop	Yes, a receipt, please
+1	shop	Yellow ones, please
+1	shop	Your cheapest one?
+1	shop	Yeah, the blue
+1	shop	You have smaller?
+2	shop	Yes, I found it
+1	shop	You price match?
+2	shop	Yarn, the soft kind
+1	shop	Yes, debit
+1	shop	Yogurt, plain
+1	shop	Yeah, no bag
+1	order	Yes, medium rare
+1	order	Yeah, extra sauce
+2	order	You have oat milk?
+1	order	Your veggie burger?
+1	order	Yes, the combo
+1	order	Yogurt bowl, granola
+1	order	Yeah, for two
+1	order	Yes, outside’s fine
+1	order	Your spiciest dish?
+1	order	Yeah, iced, please
+1	order	Yes, still water
+1	order	Yellow rice, please
+1	order	Your dessert menu?
+1	order	You split checks?
+2	phone	Yes, this is Kim
+1	phone	Yeah, I’m here
+1	phone	You’re cutting out
+2	phone	Yes, I got it
+2	phone	You still there? Hello?
+1	phone	Your voicemail’s full
+2	phone	Yeah, call me back
+1	phone	Yes, Tuesday’s good
+1	phone	You home yet?
+1	phone	Your flight landed?
+1	phone	Yeah, five minutes
+2	phone	Yes, I can hold
+1	phone	Your number again?
+1	phone	Yep, got it
+1	phone	You called earlier?
+1	help	Yes, it’s free
+1	help	You need directions?
+1	help	Your stop’s next
+2	help	Yeah, I’ll show you
+1	help	You go straight
+1	help	Yes, that elevator
+2	help	You want my seat?
+1	help	Yeah, it’s broken
+1	help	Your phone, sir
+1	help	You’re in line?
+2	help	Yes, the restroom’s there
+2	help	You need a hand?
+1	doctor	Yes, since Monday
+1	doctor	Yeah, it’s worse
+1	doctor	Your weight, please
+1	doctor	Your arm, please
+1	doctor	Yes, allergies
+1	doctor	You smoke?
+1	doctor	Yeah, sometimes
+1	doctor	Yes, every night
+1	doctor	Your pharmacy?
+1	doctor	You’re fine
+1	doctor	Yes, my knee
+1	doctor	Yearly bloodwork
+1	doctor	Yesterday morning
+1	doctor	Your birthday, please?
+1	doctor	You allergic?
+1	doctor	Yeah, penicillin
+1	meet	Yeah, totally
+1	out	You ready yet?
+1	work	Yes, you’re up
+1	meet	You’re kidding
+1	meet	Yeah, me too
+1	meet	Your wife’s here?
+1	meet	Yes, the wedding
+1	meet	You’re Dana’s brother
+1	out	Yeah, let’s walk
+1	out	You choose
+1	out	Your treat?
+1	out	Yes, two tickets
+1	out	Yeah, front row
+1	home	You awake?
+1	home	Yes, I’m coming
+2	home	Your lunch, don’t forget
+1	home	Yeah, tomorrow
+1	home	Yard looks rough
+1	home	You want tea?
+1	work	You around?
+1	work	Yes, approved
+1	work	Your call, honestly
+1	work	Yeah, after lunch
+2	work	You saw the email?
+1	shop	Yes, that one
+1	shop	You carry batteries?
+1	shop	Yeah, two please
+1	order	Yes, everything
+1	order	Yeah, to stay
+1	order	Your soup today?
+1	phone	Yes, hi, Mom
+1	phone	Yeah, running late
+1	phone	You landed?
+1	help	Yes, go ahead
+2	help	You dropped your glove
+2	help	Yeah, it’s this way
+1	doctor	Yes, both knees
+1	doctor	Yeah, mostly mornings
+1	doctor	You’re healing well
+1	meet	Yikes, what happened?
+1	out	You hungry yet?
+2	home	You left the stove on again
+2	home	Your sister’s coming for dinner Sunday
+2	home	Yesterday the dog ate a whole sock
+2	home	Yeah, I already took the trash out
+2	home	Yes, you can have one more cookie
+2	home	Your backpack’s still in the car
+2	home	Yard’s full of leaves again, of course
+2	home	You said you’d call the plumber
+2	home	Your dad’s picking you up at three
+2	home	Yep, the washer’s broken again
+2	home	You know where the tape measure went?
+2	home	Yogurt and fruit for breakfast, okay?
+2	home	Years since we’ve had a real vacation
+2	home	Yikes, who tracked mud through the hall?
+2	home	You can stay up till nine tonight
+2	home	Your room needs cleaning before the sleepover
+2	home	Yes, I saw the bill, we’ll pay it
+2	home	Yeah, the landlord finally answered
+2	home	You fed the cat, or should I?
+2	home	Yesterday’s mail is on the counter
+2	home	Young ones are asleep, finally
+2	home	Your grandma’s sending cookies again
+2	home	You promised to help with the garage
+2	home	Yeah, we’re out of coffee
+2	home	You want to plant tomatoes this year?
+2	home	Your shoes are by the front door
+2	home	Yes, the heat’s on, it’s an old house
+2	home	You broke it, you tell your mother
+2	home	Yard sale this weekend, start a pile
+2	home	You’ll love the new couch, I promise
+2	home	You’ve got flour on your nose
+2	meet	You must be Priya’s husband
+2	meet	Your garden is the best on the block
+2	meet	Yes, we moved in last month
+2	meet	Yeah, I think we met at the pool
+2	meet	You look exactly like your mom
+2	meet	Years ago we worked at the same café
+2	meet	You’re the one with the beagle, right?
+2	meet	Your kids are so polite, seriously
+2	meet	Yesterday I saw you running by the park
+2	meet	You coach the soccer team, don’t you?
+2	meet	Yeah, we’re neighbors, two doors down
+2	meet	You haven’t changed one bit
+2	meet	Your new haircut looks great
+2	meet	You two should meet, you’d get along
+2	meet	Yes, I’m Maya, Tom’s sister
+2	meet	You’re from Ohio too? Where in Ohio?
+2	meet	Your party was so much fun last week
+2	meet	You came all the way from Denver?
+2	meet	Yeah, I know him from the gym
+3	meet	Young couple bought the corner house, did you hear?
+2	out	You want to grab dinner after?
+2	out	Your turn to pick the movie
+2	out	Yesterday’s game went into overtime
+2	out	Yeah, the trail’s muddy, wear boots
+2	out	You think it’ll rain later?
+2	out	Yes, we have a reservation for four
+2	out	Your bag’s on the seat behind you
+2	out	Years since I’ve been to a concert
+2	out	You’re going to love this beach
+2	out	Yellow cab or the train? Your call
+2	out	You drive there, I’ll drive back
+2	out	Yikes, look at that line
+2	out	Your team’s losing by ten
+2	out	Yeah, the museum’s free on Fridays
+2	out	You packed sunscreen, right?
+2	out	Yes, the ferry leaves every hour
+2	out	You can see the whole city from here
+2	out	Yard games after the barbecue, who’s in?
+2	out	You were right, this place is amazing
+2	out	Young kids get in free, under five
+2	work	You have a minute before the meeting?
+2	work	Your report was really clear, thanks
+2	work	Yes, I can take that on
+2	work	Yeah, the client pushed the date again
+2	work	You’re presenting first, then me
+2	work	Yesterday’s call went better than expected
+2	work	Your numbers don’t match mine, let’s compare
+2	work	Year end reviews start next week
+2	work	You can share your screen now
+2	work	Yes, I’ll send the deck tonight
+2	work	You’re still on mute, Jen
+2	work	Yeah, I disagree, but I’ll go along
+2	work	Your idea’s better, let’s use it
+2	work	You mind if I record this?
+2	work	Yep, the budget’s approved
+2	work	You’ll get the access tomorrow
+2	work	Yesterday the server went down twice
+2	work	Your feedback really helped the draft
+2	work	You could lead the kickoff, if you want
+2	work	Yes, but not this week, sorry
+2	work	Years of data, and nobody looked at it
+2	shop	You have this in a medium?
+2	shop	Your sign says twenty percent off
+2	shop	Yes, I’d like to return these
+2	shop	Yeah, I’m only looking, thanks
+2	shop	You take cards here?
+2	shop	Your other store had it cheaper
+2	shop	Yellow ones are out, any in green?
+2	shop	Yes, I have a rewards account
+2	shop	You know where the batteries are?
+2	shop	Your fitting rooms are open?
+2	shop	Yeah, that fits, I’ll take it
+2	shop	You restock on Mondays, right?
+2	shop	Yarn’s on sale, buy one get one
+2	shop	Yogurt’s two for five this week
+2	order	Yes, we’re ready to order
+2	order	Your burger, can it be well done?
+2	order	Yeah, no onions, please
+2	order	You have anything gluten free?
+2	order	Yes, a side of fries, too
+2	order	Your fish tacos are the best
+2	order	You can bring the check now
+2	order	Yellow curry with chicken, medium spicy
+2	order	Yeah, that’s for here
+2	order	Yes, oat milk, if you have it
+2	order	You recommend the soup or the salad?
+2	order	Your coffee’s strong, I like it
+2	order	Yogurt parfait and a black coffee, please
+2	order	You forgot the fries, I think
+2	phone	Yes, this is she
+2	phone	You’re breaking up, call me back
+2	phone	Your appointment’s confirmed for Thursday
+2	phone	Yeah, I’m on my way now
+2	phone	You called about the apartment?
+2	phone	Yes, I’ll hold, thanks
+2	phone	Your package is out for delivery
+2	phone	You have the wrong number, sorry
+2	phone	Yeah, I’ll text you the address
+2	phone	You got my message, right?
+2	phone	Yesterday I left you a voicemail
+2	phone	Your account number, please?
+2	phone	Yes, Friday at ten works
+2	phone	You’re on speaker, the kids are here
+2	phone	Yeah, I can hear you now
+2	help	You can sit here, I’m getting off
+2	help	Your shoelace is untied
+2	help	Yes, the bathroom’s down the hall
+2	help	You need help with that bag?
+2	help	Yeah, the elevator’s out, stairs only
+2	help	You’re looking for gate twelve?
+2	help	Your train leaves from track four
+2	help	Yes, you can park here after six
+2	help	You dropped your gloves back there
+2	help	Yeah, this line’s for tickets
+2	help	You want me to take the picture?
+2	help	Your card didn’t go through, try again
+2	doctor	Yes, it started about a week ago
+2	doctor	Your blood pressure looks good today
+2	doctor	Yeah, it hurts when I bend it
+2	doctor	You can get dressed now
+2	doctor	Yes, I take it every morning
+2	doctor	Your results came back normal
+2	doctor	You’ll feel a little pinch
+2	doctor	Yeah, my back’s been stiff
+2	doctor	You should rest it for a week
+2	doctor	Yesterday it was swollen, today it’s better
+2	doctor	Your next visit’s in six months
+2	doctor	Yes, I’m allergic to penicillin
+2	doctor	You’re due for a tetanus shot
+2	doctor	Yeah, mostly at night
+2	home	Yellow or blue for the baby’s room?
+2	home	You’re in charge of the grill tonight
+2	home	Your phone’s been buzzing all morning
+2	home	Yeah, the faucet’s dripping again
+2	home	You put the milk back, right?
+2	home	Your cousins are staying over Friday
+2	home	Yogurt’s gone, did somebody eat my yogurt?
+2	home	You can pick the paint color this time
+2	home	Years of junk in that basement
+2	home	Yard looks great since you mowed
+2	home	Yikes, the gas bill doubled
+2	home	You’ve been on that game for hours
+2	home	Your turn to read the bedtime story
+2	home	Yep, I locked the back door
+2	home	You remember where the spare key is?
+2	meet	You run the bakery on Elm, don’t you?
+2	meet	Yeah, we’ve been here about two years
+2	meet	You still play in the Tuesday league?
+2	meet	Yesterday at the park, that was you, right?
+2	meet	Your brother told me all about you
+2	meet	Yes, we met at the barbecue in June
+2	meet	You should come to book club sometime
+2	meet	Young people moved in upstairs, they’re nice
+2	meet	Years ago I lived on this street too
+2	meet	You’re new to the office, right?
+2	meet	Your dress is so pretty, where’s it from?
+2	out	You think we’ll beat the traffic?
+2	out	Yesterday it was sunny, today it’s pouring
+2	out	Your parking spot’s right by the door
+2	out	Yeah, let’s sit near the back
+2	out	You want to split an appetizer?
+2	out	Years since I’ve been skating, be patient
+2	out	Yellow jackets everywhere at this picnic
+2	out	You brought the frisbee, right?
+2	out	Your hotel’s right across from the beach
+2	out	Yes, we can walk from here
+2	out	You’ve got to try the lemonade here
+2	out	Yard games are set up out back
+2	work	You okay to take the client call?
+2	work	Your calendar shows you free at two
+2	work	Yes, I can stay late Thursday
+2	work	Yeah, the printer’s jammed again
+2	work	You were right about the timeline
+2	work	Yesterday’s update had a typo, sorry
+2	work	Your team did great on the launch
+2	work	You can expense the train ticket
+2	work	Year end party is on the twentieth
+2	work	You know who has the conference room?
+2	work	Your login should work by noon
+2	work	Yep, I’ll loop in finance
+2	work	You mind covering my shift Saturday?
+2	shop	You have a fitting room open?
+2	shop	Your website says it’s in stock here
+2	shop	Yes, I’ll take both
+2	shop	Yeah, the receipt’s in my email
+2	shop	You sell gift cards?
+2	shop	Your returns line is so long today
+2	shop	Yellow onions, about three pounds
+2	shop	You have any reusable bags?
+2	order	You can make it a salad instead?
+2	order	Your house dressing, what’s in it?
+2	order	Yes, two waters and a lemonade
+2	order	Yeah, we’ll take dessert menus
+2	order	You have anything for kids?
+2	order	Your pasta’s amazing, compliments to the chef
+2	order	Yes, it’s my birthday, how’d you know?
+2	order	You make your own bread here?
+2	phone	You caught me at a bad time
+2	phone	Your order shipped this morning
+2	phone	Yeah, I’m in the parking lot
+2	phone	Yes, I’d like to make a reservation
+2	phone	You’re calling from the pharmacy?
+2	phone	Your mom says hi, by the way
+2	phone	Yeah, the meeting’s moved to three
+2	phone	Yes, I can be there by noon
+2	phone	You want me to pick up dinner?
+2	help	Yes, this bus goes downtown
+2	help	Your umbrella, you left it on the chair
+2	help	You need the pharmacy, it’s in the back
+2	help	Yeah, the machine only takes cards
+2	help	You can charge your phone over there
+2	help	Your stop’s after this one
+2	help	Yes, I’ll hold the door
+2	help	You want to go ahead of me?
+2	doctor	Your throat looks a little red
+2	doctor	Yes, I’ve had this cough for weeks
+2	doctor	You can take it with food
+2	doctor	Yeah, I feel dizzy when I stand
+2	doctor	Your knee’s healing nicely
+2	doctor	Yes, I sleep about six hours
+2	doctor	You’ll need to fast before the test
+2	doctor	Yesterday I had a fever, now it’s gone
+2	doctor	Your prescription’s ready at the front
+2	meet	Yeah, I love your dog’s sweater
+2	out	Your seats are in row twelve
+2	home	You can have the last slice
+2	work	You’re welcome to join the call
+2	shop	Yes, bag them separately, please
+2	order	Yeah, extra napkins would be great
+2	phone	You still want to meet tomorrow?
+2	help	You look lost, can I help?
+2	doctor	Your weight’s down a few pounds
+2	home	Yes, you have to wear a coat
+2	meet	You and your wife should come Saturday
+2	out	Yoga in the park starts at nine
+2	work	Yesterday’s numbers look a little off
+2	order	Yogurt with granola and berries, please
+2	home	You left your keys in the door
+2	meet	Yes, I remember, you had a red bike
+2	out	Yikes, this hill is steep

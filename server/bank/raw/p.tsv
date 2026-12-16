@@ -279,7 +279,6 @@
 1	shop	Paint samples
 1	shop	Pots and pans
 1	shop	Pillows on sale
-1	shop	Pocket size
 1	shop	Pack of batteries
 1	shop	Paper towels
 1	shop	Pickup at four
@@ -1003,7 +1002,6 @@
 1	home	Peel me one?
 1	home	Probably the cat
 1	home	Pajamas on, please
-1	home	Pick a book
 1	home	Pizza’s here, guys
 1	home	Pushing it, buddy
 1	home	Pour the cereal?
@@ -1069,7 +1067,6 @@
 1	work	Pairing with Priya
 1	work	Payday’s Friday
 1	work	Pretty slow morning
-1	work	Parking lot that
 1	work	Posted the slides
 1	work	Pending your review
 1	work	Pausing on that
@@ -1206,7 +1203,6 @@
 1	out	Pretty steep hike
 1	out	Pinecones everywhere
 1	out	Plane’s delayed
-1	out	Port side, please
 1	meet	Pretty much retired
 1	meet	Pleasant surprise
 1	meet	Pictures, later?
@@ -1420,24 +1416,18 @@
 2	out	Party starts at eight, but pop in whenever
 2	out	Pick a place on the map, I’ll drive
 1	home	Pick one, quick
-2	out	Packed the car, ready when you are
 2	out	Plane was packed, but we got upgraded
-2	out	Pilot says we’re landing a bit early
 2	out	Passport photo looks pretty rough, honestly
-2	out	Probably taking the late train back
 2	out	Planning to rent a place by the beach
 2	out	Pack light, the plane is pretty small
 2	out	Prices at the airport are pretty wild
 2	out	Paid way too much for that parking
 2	out	Pretty rainy all week, perfect for museums
-2	out	Puddles on every corner after that storm
 2	out	Pouring rain, so the picnic moved inside
 2	out	Pretty humid out, pack a spare shirt
 2	out	Partly sunny, probably the nicest day all week
 2	out	Pitcher threw a perfect inning, finally
 2	out	Playoffs start Tuesday, pick your team
-2	out	Points were close until the last quarter
-2	out	Played tennis with my sister and lost
 2	out	Pickup soccer at the park, want in?
 2	out	Pool opens Memorial Day, probably packed
 2	out	Pretty good seats for the price
@@ -1452,90 +1442,48 @@
 2	out	Pier was pretty quiet this morning
 2	out	Painted pottery with the kids, total mess
 2	out	Parking garage closes at midnight, plan ahead
-2	out	Picked the wrong line, as usual
 2	out	Patio heaters are on, perfect
-2	out	Pretty great first date, honestly
 2	out	Picked a place with live music
-2	out	Pay for mine and I’ll get the next
-2	home	Pass the remote, the game’s on
 2	home	Pop the popcorn, the movie’s starting
-2	home	Puppy learned to sit in two days
-2	home	Peanut keeps stealing the other dog’s bed
 2	home	Pet food’s on the porch, by the door
-2	home	Parakeet woke the whole house up again
-2	home	Pretty sure the hamster escaped, check the pantry
 2	home	Pack your backpack the night before, please
 2	home	Permission slip needs a parent signature
 2	home	Picture day is Thursday, pick a nice shirt
-2	home	Parent teacher night is next Tuesday
 2	home	Pop quiz in math, he passed
 2	home	Project on planets is due Monday
 2	home	Poster board and glue for the project
 2	home	Pick up the kids at three, please
-2	home	Playground after school, then homework
-2	home	Packed lunches are in the fridge
-2	home	Please put your plate in the dishwasher
-2	home	Pretty sure she grew an inch overnight
 2	home	Promise me you’ll put the phone down
-2	home	Pick a chore, any chore
-2	home	Pancakes on Saturday, it’s tradition
 2	home	Peel, chop, and put them in the pot
 2	home	Pinch of pepper, then taste it
 2	home	Pan’s hot, put the onions in
 2	home	Pasta water needs a pinch of salt
 2	home	Pie crust came out pretty flaky
 2	home	Pour the batter into the pan slowly
-2	home	Pot roast has been in since noon
-2	home	Plenty of leftovers if you’re hungry
-2	home	Pickled the cucumbers from the garden
 2	home	Preheat the oven to four hundred, please
 2	home	Peppers from the garden are pretty spicy
 2	home	Patched the drywall, painting it tomorrow
 2	home	Put up the new shelves in the pantry
-2	home	Pulled out the old carpet, found wood floors
 2	home	Pressure washed the patio this weekend
 2	home	Plumbing under the sink is a puzzle
 2	home	Picked up a new drill, pretty excited
 2	home	Painted the bedroom a pale green
-2	home	Paid off the car this month
 2	home	Paycheck came in, paying bills tonight
 2	home	Put a little away every payday
 2	home	Price of eggs is pretty ridiculous
 2	home	Pretty tight month, so pizza at home
-2	home	Pool our money for the gift?
-2	home	Plants on the balcony finally bloomed
 2	home	Puzzle on the table, pick a corner
 2	home	Picked up knitting, pretty relaxing so far
-2	home	Plays guitar every night after dinner
 2	home	Painting again, mostly landscapes and pets
-2	home	Pottery class is my one night off
-2	home	Pickleball on Sundays with the neighbors
 2	home	Podcast I like put out a new episode
 2	home	Playlist for the party is pretty much done
 2	home	Party’s at our place, people come at seven
 2	home	Put out chips, plates, and napkins
 2	home	Plenty of parking on our street
-2	home	Pretty sure the neighbors are having a party
 2	home	Packages keep going to the wrong porch
 2	home	People next door painted their fence purple
-2	home	Pass along our thanks to the neighbors
-2	home	Picked up the neighbor’s mail while they’re away
-2	home	Please knock first, roommate rule
-2	home	Paper towels are on you this week
-2	home	Pay me back for the internet when you can
-2	home	Parking spot is yours on weekdays
-2	home	Pretty loud music last night, roomie
-2	home	Probably my turn to do the dishes
-2	phone	Playing it on speaker, go ahead
-2	phone	Picture’s frozen, can you see me?
-2	phone	Pretty sure you’re on mute
-2	phone	Please unmute, we can’t hear you
-2	phone	Pausing my video, the wifi’s bad
-2	phone	Put the camera on, Grandpa
 2	phone	Pan over, I want to see the puppy
-2	phone	Pretty laggy on my end, sorry
 2	phone	Picking up from the parking garage, bad signal
-2	phone	Text from Pam says park on the left
 2	phone	Paul texted, he’s parking now
 2	phone	Priya says, pick up bread on the way
 2	phone	Pedro wrote, party moved to his place
@@ -1543,111 +1491,545 @@
 2	phone	Patricia here, please call me about Saturday
 2	phone	Pete again, I’m parked out front
 2	phone	Paula calling, the package came to my place
-2	phone	Please return my call when it’s convenient
-2	phone	Probably caught you at a bad time
 2	phone	Pressed every button, still no person
-2	phone	Placed on hold for twenty minutes, again
-2	phone	Payment went through, you should see it now
-2	phone	Pin number didn’t work, can you reset it?
 2	phone	Perfect, put me down for Thursday
-2	phone	Pick a time and text me
-2	meet	Pleasure, I’ve heard plenty about you
-2	meet	Pretty much grew up on this block
-2	meet	Picked up the guitar during lockdown, of all things
 2	meet	Plays pickleball? Perfect, we need a fourth
 2	meet	Pet sitter by day, painter by night
 2	meet	Put your name on the list, please
-2	meet	Pretty sure this elevator hates me
 2	meet	Packed in here pretty tight, sorry
-2	meet	Pressing four for you?
-2	meet	Pretty slow line today, huh?
-2	meet	Parking lot was a zoo this morning
-2	meet	Perfect weather for once, isn’t it?
-2	meet	Pollen’s brutal this year, my car’s yellow
-2	meet	Pretty sure we were on the same flight
-2	meet	Practically neighbors, I’m two doors down
-2	meet	Pull up the photos from the trip
 2	meet	People call me Pat, by the way
-2	meet	Plan on staying for dinner?
-2	meet	Party was great, thanks for having us
-2	meet	Pleasure hosting you, come back anytime
 2	meet	Pizza’s on the counter, help yourself, people
 2	work	Presentation’s at ten, I’m presenting second
 2	work	Put the key points on one slide
-2	work	Pause me if I’m going too fast
 2	work	Pass the clicker, please
-2	work	Pulling up the chart now, one sec
-2	work	Pretty sure that slide has a typo
 2	work	Participation was pretty low this quarter
 2	work	Project timeline is on page two
 2	work	Pushing back a little on that point
-2	work	Polite no from me on Friday’s meeting
 2	work	Pass for now, but please ask again
 2	work	Prefer to keep it in person, honestly
-2	work	Probably can’t take that on, sorry
 2	work	Pencil me in, but it’s not promised
-2	work	Plan changed, we’re going with the other vendor
-2	work	Proposal’s out, fingers crossed
 2	work	Pricing page goes live at noon
-2	work	Payment terms are thirty days, as usual
-2	work	Purchase order came through this morning
 2	work	Pretty good feedback on the pilot program
 2	work	People loved the new process, mostly
 2	work	Planning to take Friday off, any problem?
-2	work	Paid time off request is in
-2	work	Parental leave starts in April
-2	work	Pizza in the break room, first come
 2	work	Potluck on Friday, put your name down
 2	work	Picture for the team page, please smile
-2	work	Personal call, give me five minutes
 2	shop	Point me toward the paint section?
-2	shop	Pet store has the food we like
-2	shop	Picked up dog treats and a new leash
 2	shop	Plant food and a bigger pot
-2	shop	Pack of lightbulbs, the soft white ones
-2	shop	Pair of running shoes, size ten
 2	shop	Pockets on these are pretty deep, nice
 2	shop	Price drops after the holidays, probably
 2	shop	Paying half now, half at pickup
 2	shop	Put the rest on my card, please
-2	shop	Pretty good deal, I’ll take two
 2	shop	Pass, it’s a little pricey for me
 2	shop	Plain one, no logo, please
-2	shop	Picked the wrong size, can I swap it?
 2	shop	Packaging was pretty beat up, look
 2	order	Pretty full, I’ll pass on dessert
 2	order	Pan seared salmon and a side of peas
 2	order	Pass the bread basket, please
 2	order	Pepper on mine, plenty
-2	order	Pumpkin soup, if it’s still on the menu
 2	order	Portions are pretty big, want to split?
 2	order	Pay separately, if that’s possible
 2	order	Pickup order for Pearl, should be ready
 2	order	Probably two coffees and a pastry
-2	order	Pistachio gelato, the small cup
 2	order	Popcorn chicken for the kids, please
 2	order	Parmesan fries, extra parmesan
-2	order	Plate of nachos for the table
 2	order	Pinch more salt on those, please
 2	help	Pardon me, is this the line for passports?
 2	help	Pump won’t print a receipt, can you help?
 2	help	Pin pad isn’t working at this register
-2	help	Password’s right, but it won’t let me in
 2	help	Printer says paper jam, but there’s no paper
-2	help	Pretty sure the tire is low, can you check?
-2	help	Pulled into the wrong lot, where do I park?
-2	help	Pick a hand, I’ll lift the other side
-2	help	Pass me the wrench, the big one
 2	help	Paint’s dripping, put a towel down
 2	help	Patch kit is in the trunk, probably
 2	help	Puppy got out, please keep an eye out
 2	help	Pretty lost, which way is the park?
 2	doctor	Prescription’s ready for pickup, they said
-2	doctor	Pain started after the soccer game
-2	doctor	Pretty sore since I started running again
 2	doctor	Puffy eyes every morning, probably allergies
-2	doctor	Pills for the trip, in case of motion sickness
 2	doctor	Pediatrician says she’s perfectly healthy
 2	doctor	Patient portal won’t take my password
-2	doctor	Paperwork from my last doctor, here you go
-2	doctor	Please sit up on the table for me
+2	out	Packed the car, pick you up at ten?
+2	out	Pilot says we’re landing a bit early, perfect
+2	out	Probably taking the late train, pick me up?
+2	out	Puddles on every corner, pack your boots
+2	out	Points were pretty close until the last quarter
+2	out	Played tennis with my sister, lost pretty badly
+2	out	Picked the slowest line in the place
+2	out	Pretty great first date, the place was perfect
+2	out	Pay for mine, I’ll pick up the next
+2	home	Pass the remote, the playoffs are on
+2	home	Peanut keeps stealing the puppy’s bed
+2	home	Parakeet woke up the whole place again
+2	home	Parent teacher night is Tuesday, please come
+2	home	Playground after school, then pizza
+2	home	Packed lunches, please, they’re in the fridge
+2	home	Pick a chore, please, any chore
+2	home	Pancakes every Saturday, it’s a family policy
+2	home	Plenty of leftovers if you want a plate
+2	home	Pickled the peppers from the garden
+2	home	Paid off the car, pretty proud of that
+2	home	Pool our money for the present?
+2	home	Plants on the balcony finally popped
+2	home	Plays piano every night after dinner
+2	home	Pottery class is pretty much my night off
+2	home	Pickleball on Sundays with the people next door
+3	home	Picked up your mail, put it on your porch
+2	home	Please knock first, roommate policy
+2	home	Paper towels and plates are on you
+2	home	Pay me back whenever, no problem
+2	home	Parking spot is yours on weekdays, promise
+2	home	Pretty loud party last night, roomie
+2	home	Probably my turn to put the dishes away
+2	phone	Playing it on speaker, the parents are here
+2	phone	Picture’s frozen, can you see me, Paul?
+2	phone	Please unmute, Pablo, we can’t hear you
+2	phone	Pausing my video, the wifi’s pretty bad
+2	phone	Put the camera on, Grandpa, point it up
+2	phone	Pretty laggy on my end, pardon me
+2	phone	Pam texted, park on the left
+2	phone	Please return my call, it’s about the payment
+2	phone	Probably picked a bad time, sorry
+2	phone	Placed on hold for twenty minutes, pretty typical
+2	phone	Payment went through, please check your account
+2	phone	Pin number didn’t work, please reset it?
+2	phone	Pick a time and text me, please
+3	meet	Pretty much grew up on this block, past the park
+2	meet	Picked up piano during the pandemic
+2	meet	Pretty slow elevator, most people take the stairs
+2	meet	Pretty slow line, plenty of people today
+2	meet	Parking lot was packed this morning
+2	meet	Perfect weather for once, pretty rare
+2	meet	Pollen’s brutal, my car’s pretty much yellow
+2	meet	Pretty sure we were on the same plane
+2	meet	Plan on staying for dinner, it’s pasta
+2	meet	Party was perfect, thanks for having us
+2	meet	Pleasure hosting you, please come back anytime
+2	work	Pause me, please, if I’m going too fast
+2	work	Pulling up the chart now, page three
+2	work	Pretty sure page two has a typo
+2	work	Polite pass from me on Friday’s meeting
+2	work	Probably can’t take that project on, sorry
+2	work	Plan changed, we picked the other vendor
+2	work	Proposal’s out, now we wait, probably a week
+2	work	Payment terms are thirty days, per usual
+2	work	Purchase order came through, so we can proceed
+2	work	Paid time off request is pending
+2	work	Parental leave starts in April, planning ahead
+2	work	Pizza in the break room, plenty left
+2	work	Personal call, please give me five minutes
+2	shop	Pet store has the food Peanut likes
+2	shop	Picked up puppy treats and a leash
+2	shop	Pack of lightbulbs, please, the soft white ones
+2	shop	Pair of running shoes, size ten, please
+2	shop	Pretty good price, I’ll take two
+2	shop	Picked the wrong size, possible to swap?
+2	order	Pumpkin soup, please, if it’s still on
+2	order	Pistachio gelato, please, the small cup
+2	order	Plate of nachos to pass around
+2	help	Password’s right, but the page won’t load
+2	help	Probably a low tire, could you peek?
+2	help	Pulled into the wrong lot, where’s parking?
+2	help	Pick a side, please, I’ll lift this one
+2	doctor	Pain started after the pickup game
+2	doctor	Pretty sore since I picked up running again
+2	doctor	Pills for the plane ride, please
+2	doctor	Paperwork from my previous doctor, here you go
+2	doctor	Please sit up on the table, perfect
+2	out	Picked a park halfway between our places
+2	out	Plenty of snow up top, pack the sled
+2	out	Pretty icy on the bridge, pump the brakes
+2	out	Power’s out downtown, the parade’s postponed
+2	out	Pink sky tonight, probably nice tomorrow
+2	out	Pitch was pretty muddy after all that rain
+2	out	Players are warming up, pick a seat
+2	out	Pitcher’s up to ninety pitches already
+2	out	Perfect night for the patio, honestly
+2	out	Popped into that new place on Pine
+2	out	People watching from the porch is the best
+2	out	Plans to visit Peru next spring, possibly
+2	out	Pyramids were packed, but worth every penny
+2	out	Passport expires in May, put in a renewal
+2	out	Pricey hotel, but the pool was perfect
+2	out	Pretty bumpy flight, the pilot apologized twice
+2	out	Picnic tables by the pond are open
+2	out	Paddled around the lake, pretty peaceful
+2	out	Pitched the tent in the pouring rain
+2	out	Pancakes at the diner before the parade?
+2	out	Party bus? Pass, I’ll drive myself
+2	out	Pleasant evening for a walk by the pier
+3	home	Probably going to pour tonight, bring the plants in
+2	home	Put the space heater in the playroom
+2	home	Pretty warm in here, open the patio door
+2	home	Pollen everywhere, put the windows up
+2	home	Pick up your toys, then pick a snack
+2	home	Pigtails or a ponytail today?
+2	home	Potty training is going pretty well, mostly
+2	home	Penny lost her first tooth at the park
+2	home	Pizza Fridays are pretty much a rule here
+2	home	Pesto pasta, but I’m out of pine nuts
+2	home	Pour a little oil in the pan first
+2	home	Plates are warming in the oven, perfect
+2	home	Peach pie for dessert, if people want it
+2	home	Paid the plumber, he was pretty reasonable
+2	home	Paying for the trip in two parts
+2	home	Put twenty in the jar for the pizza
+2	phone	Parent group text is pretty out of control
+2	phone	Pinged the group, people are running late
+2	phone	Pressed one for billing, got a person
+2	phone	Promised Mom a call before her party
+2	phone	Pretty sure that number’s from Pittsburgh
+2	meet	Pull up a chair, plenty of room
+2	meet	Pretty sure I know you from pickleball
+2	meet	Pablo, right? Priya’s brother?
+2	meet	Pets? Two cats and a parrot
+2	meet	Pretty much a homebody, honestly, plus a dog
+2	meet	Picked this neighborhood for the parks, mostly
+2	meet	Pleasure meeting your parents, finally
+2	meet	Pretty fun party, who do you know here?
+2	work	Pull the chair over, let’s pair on this
+2	work	Pretty busy morning, can we push to two?
+2	work	Pitched the idea, people seemed into it
+2	work	Push back politely, they’ll understand
+2	work	Prefer the first option, personally
+2	work	Personally, I’d pick the cheaper plan
+2	work	Point well taken, let’s pause on that
+2	work	Presenting to the partners on Thursday
+2	work	Paste the link in the chat, please
+2	shop	Pet bed in a bigger size, please
+2	shop	Paint chips in a pale yellow?
+2	shop	Pumpkins are two for one, pick two
+2	shop	Pizza stone and a pizza cutter
+2	order	Peach smoothie, please, no protein
+2	order	Pumpkin pancakes, are they still on the menu?
+2	order	Plain croissant, warmed up, please
+2	order	Pickup at six, the name is Pat
+2	help	Please point me to the pet aisle
+2	doctor	Please put on the gown, opening in back
+2	doctor	Prefer a female doctor, if possible
+3	home	Probably time to put the kids to bed, they’re pretty wiped out
+3	home	Peanut needs a walk, but it’s pouring, so maybe a quick lap around the porch
+3	home	Please don’t leave your plate on the couch, people sit there
+3	home	Parents are coming Sunday, so let’s plan something simple, like pasta and a salad
+3	home	Paid the power bill and the phone bill, so we’re pretty set this month
+3	home	Pipes are making that popping noise again, should we call the plumber?
+3	home	Pie came out of the oven a bit pale, but it tastes perfect
+3	home	Picked up a used bike for Priya, it needs new pedals but runs fine
+3	home	Plants are taking over the porch, we need a bigger place or fewer plants
+3	home	Pick up some paper plates on your way, we’re having people over
+3	home	Party starts at seven, so please put your stuff away before then
+3	home	Playlist is ready, the pizza is ordered, and the plates are out
+3	home	Please text me when you get to Paula’s place so I know you made it
+3	home	Picture day is tomorrow, so please pick out a shirt without stains
+3	home	Project on the planets is due Monday, and we still need poster board
+3	home	Penny wants a puppy for her birthday, and I’m pretty close to saying yes
+3	home	Pots and pans are piling up, can we please take turns with dishes?
+3	home	Paolo from next door offered to plow our driveway, which was pretty nice
+3	home	Peel the peaches first, then slice them pretty thin for the pie
+3	phone	Priya says the plane is delayed, so pick her up around nine instead
+3	phone	Pedro texted that the pizza place is closed, so plan B is tacos
+3	phone	Pick a day next week and I’ll put it in my planner
+3	phone	Promise I’ll call you back tonight, I’m pulling into the parking garage
+3	phone	Pinging you the address now, the place is right past the post office
+3	meet	Parents moved here from Poland when I was six, so this is pretty much home
+3	meet	Plenty of good places to eat around here, but the pho place is my pick
+3	meet	Picked this neighborhood for the park and the schools, mostly the park
+3	meet	People here are pretty friendly, the neighbors brought us a pie on day one
+3	meet	Play any sports? We’re putting together a pickup basketball game on Sundays
+3	meet	Pets? We have two cats and a very loud parrot named Pepper
+3	meet	Prefer to sit inside or out on the patio? Pick whichever you like
+3	meet	Party’s winding down, but please stay, there’s plenty of pie left
+3	meet	Parking lot was packed, so I parked on the street past the bank
+3	work	Push the review to Monday, please, Patrick is out until then
+3	work	Presentation is at ten, so please have your slides posted by nine
+3	work	Pretty tight deadline, but if we split the parts it’s possible
+3	work	Probably need one more person on the project to hit the date
+3	work	Put the key points up front, people stop reading after the first page
+3	work	Personally, I’d pick the simpler plan and see how people respond
+3	work	Polite no from me on the Saturday event, I have plans with my parents
+3	work	Pencil me in for Thursday, but it’s possible I’ll have to push it
+3	work	Payment from the client posted this morning, so the project is a go
+3	work	Pairing up with Pooja this afternoon on the pricing page
+3	work	Pizza in the break room for the team, please take a plate or two
+3	work	Printer’s out of paper again, I put in a request with the office
+3	work	Patrick’s promotion was posted this morning, we should take him to lunch
+3	work	Pretty slow week, so I finally caught up on the paperwork pile
+3	shop	Pretty sure this was priced lower yesterday, could you please check?
+3	shop	Put it on hold until Saturday, please, I get paid Friday
+3	shop	Pack the glasses in paper, please, they have a long trip ahead
+3	shop	Pick whichever color you prefer, they’re all the same price
+3	shop	Plenty of parking around the back, past the loading dock
+3	shop	Picking up a present for my mom, she’s pretty hard to shop for
+3	shop	Pet store on Pine has the food the puppy likes, and it’s cheaper
+3	shop	Prices here have gone up, but the produce is still pretty good
+3	shop	Paint chips in pale gray, please, I’m painting the bedroom next week
+3	shop	Points on my card should cover part of it, can you please check?
+3	shop	Paying half now and half at pickup, is that possible?
+3	shop	Plastic plates, paper cups, and a pack of napkins for the party
+3	shop	Pumpkins are two for one this week, pick a big one for the porch
+3	order	Pickles on the side, please, and could I get the potato salad instead of fries?
+3	order	Pancakes for the kids, plain coffee for me, and a plate of bacon to share
+3	order	Put the dressing on the side, please, and no peppers on mine
+3	order	Pretty full already, so I’ll pass on dessert, but please bring the check
+3	order	Pizza for pickup under Pearl, it should be ready by now
+3	order	Plenty of ice, please, and could you put a lemon in it?
+3	order	Pistachio gelato in a cup, please, and a sample of the peach
+3	order	Plates for the table, please, we’re going to pass everything around
+3	order	Pour it over ice and add a pump of vanilla, please
+3	help	Point me toward the parking garage, please, I think I’m on the wrong level
+3	help	Plug it back in, wait ten seconds, then press the power button
+3	help	Pump number six won’t take my payment, can you please turn it on?
+3	help	Prop the door open, please, I’ve got a pile of boxes to bring in
+3	help	Pilot light keeps going out, and the place is getting pretty cold
+3	help	Puppy slipped her leash by the park, please keep an eye out for her
+3	help	Printer says paper jam, but I’ve pulled every tray and there’s no paper
+3	help	Pardon me, could you please tell me which platform goes downtown?
+3	help	Probably a low tire, could you please check the pressure for me?
+3	doctor	Prescription ran out on Monday, please send a refill to the pharmacy on Pine
+3	doctor	Pulled something in my back packing boxes on Saturday, it’s still pretty stiff
+3	doctor	Please roll up your sleeve, you’ll feel a quick pinch and then pressure
+3	doctor	Probably allergies, the pollen has been pretty bad all week
+3	doctor	Patient portal won’t let me log in, can you please reset my password?
+3	doctor	Prefer the early appointment, please, I have to pick up the kids at three
+3	out	Plane lands at nine, so please pick me up at the arrivals level
+3	out	Passport’s in my bag, the front pocket, along with the boarding pass
+3	out	Parade starts at noon, so let’s park past the bridge and walk in
+3	out	Pretty packed tonight, want to try the place across the street?
+3	out	Pumpkin patch is packed every October, so let’s go early on a weekday
+3	out	Pitcher’s been perfect all game, but they’re probably pulling him soon
+3	out	Pretty great first date, she picked the place and it was perfect
+3	out	Pier is perfect around sunset, and the pretzel cart is still open
+3	out	Planning a trip to Portland in April, any places we should see?
+3	out	Pancakes at the diner before the parade? They open pretty early
+3	out	Prices at the airport are pretty wild, I paid nine dollars for a pretzel
+3	out	People were dancing on the patio until past midnight, it was a great party
+3	out	Pickup soccer at the park on Sundays, people of every level show up
+3	out	Postcards from every place we visit, they’re all pinned on the fridge
+3	out	Popped into that new place on Pine, the pastries are pretty amazing
+3	out	Pink sky tonight, so tomorrow should be pretty nice for the picnic
+3	out	Power’s out downtown, so the parade got postponed until next weekend
+3	out	Players are warming up now, so pick a seat and I’ll grab popcorn
+3	out	Pricey hotel, but the pool was perfect and the people were so friendly
+3	out	Pretty sure we passed the exit, pull over and let me look at the map
+3	out	Party at Paolo’s on Saturday, bring a plate of something to share
+3	home	Pick a movie for tonight, and I’ll make a big pot of popcorn
+3	home	Pass me the pan on the top shelf, please, I can’t reach it
+3	home	Put the chicken in at six and it’ll be perfect by seven, promise
+3	home	Pinch of salt, a little pepper, then put the lid on for twenty minutes
+3	home	Put a towel under the sink, please, the pipe is still dripping a little
+3	home	Pretty much every penny this month went to the car repair, plus the parking ticket
+3	home	Probably should put a little money aside for presents, starting now
+3	home	Permission slip for the field trip needs a parent signature, please, by Friday
+3	home	Pop quiz on fractions today, and she said it was pretty painless
+3	home	Pay me back for the groceries whenever, I put it on my card, no problem
+3	home	People upstairs are moving furniture past midnight again, it’s pretty loud
+3	home	Package from Grandma came today, she sent pajamas and a puzzle for the kids
+3	home	Pretty cold tonight, so please put an extra blanket on the kids’ beds
+3	home	Pancakes or waffles, pick one, please, because I’m not making both
+3	home	Probably overcooked the pasta, but with plenty of sauce nobody will notice
+3	phone	Please call me back when you get a chance, it’s about the party plans
+3	phone	Pablo, it’s me, I’m parked outside, come down when you’re ready, please
+3	phone	Put Grandpa on, please, I want to show him the puppy before she falls asleep
+3	phone	Pressed zero about ten times and finally got a real person, pretty amazing
+3	phone	Please hold while I pull up your account, this part might take a minute
+3	phone	Payment didn’t go through, so please try a different card or pay in person
+3	phone	Parents want a video call Sunday, so please be home by noon, promise?
+3	phone	Packing up now, so I’ll probably be there in about twenty minutes, depending on parking
+3	meet	Pleased to meet you, Priya talks about you all the time, all good, promise
+3	meet	Pretty new in town, so any tips on places to go would be perfect
+3	meet	Pleasure to finally put a face to the name after all those emails, Pat
+3	meet	Pretty nice weather for once, people are actually outside in the park
+3	meet	Perfect timing, we were about to order, pull up a chair, please
+3	meet	Plans for the long weekend? We’re probably heading to the lake, plus a party Sunday
+3	work	Pulled the numbers from last quarter, and they’re pretty encouraging, especially on pricing
+3	work	Proposal’s out the door, and now we wait to hear from the partners, probably Friday
+3	work	Pretty sure that chart is upside down, can you pull it up again, please?
+3	work	Pause me if anything’s unclear, I’m going to move pretty fast through the first part
+3	work	Points from the meeting are in your inbox, plus the next steps and the plan
+3	work	Potluck on Friday, please put your name next to what you’re bringing
+3	work	Pushed back on the price, and they agreed to split the difference, pretty good outcome
+3	work	Picked up two new clients this week, which is pretty great news for the pipeline
+3	work	Prefer to keep this meeting in person, it’s easier to plan things on paper
+3	work	Plan changed overnight, we’re going with the other vendor after all, per the partners
+3	work	Probably best to wait until Monday and then ping them again, politely
+3	work	Purchase orders over a thousand need a second person to approve, per policy
+3	work	People loved the new process, apart from one or two small complaints about the paperwork
+3	shop	Probably returning these, they pinch my toes after an hour, pretty painful
+3	shop	Pretty good deal on the patio set, but I’m not positive it’ll fit
+3	shop	Picked the wrong size again, can I please swap these for a medium pair?
+3	shop	Pool noodles and sunscreen, please, we’re heading to the beach tomorrow with the pups
+3	order	Probably the special, but what’s in it? Is it pretty spicy, like peppers?
+3	order	Party of eight, we called ahead, the name is Pablo, a patio table please
+3	order	Pay separately, if possible, we’re splitting it four ways, please and thanks
+3	help	Password reset link never came, and I’ve checked my spam twice, please help, pretty stuck
+3	help	Pipe under the sink is leaking, and the puddle is getting bigger, please hurry
+3	help	Pass me the flashlight, please, I can’t see a thing under this pipe
+3	doctor	Pain comes and goes, but it’s pretty bad at night, especially lying on my pillow
+3	doctor	Pressure’s up a bit since last time, probably all the coffee, plus work
+3	doctor	Pediatrician wants to see her again in two weeks, probably on a Tuesday, please
+3	doctor	Pills are making me pretty sleepy, is there something I can take that’s less powerful?
+3	doctor	Pretty sore since I picked up running again, mostly in my knees, plus my hips
+3	out	Probably raining later, so pack a jacket and maybe a poncho
+3	out	Plans fell through for tonight, want to grab pizza and see a play?
+3	out	Pool’s closed until two, so let’s get lunch first, then a picnic by the pond
+3	out	Picnic’s off, it’s supposed to pour all afternoon, probably next weekend
+3	out	Plenty of seats up top, and the view is pretty good, plus it’s cheaper
+3	out	Pretty long drive, but the place at the end is worth every penny
+3	out	Played nine holes and lost pretty much every ball I packed
+3	out	Pick a table outside, I’ll grab the drinks and pay at the counter, perfect
+3	out	Parking downtown is a pain on weekends, so let’s take the train, probably faster
+3	out	Party starts at eight, but people usually pop in closer to nine
+3	out	Puddles everywhere after that storm, so please put on your rain boots
+3	out	Points were pretty close until the last quarter, then it fell apart, poor guys
+3	out	Paddled around the lake for an hour, it was so peaceful, pretty much perfect
+3	out	Pitched the tent in the pouring rain, then the rain stopped, perfect timing
+3	out	Pretty chilly for May, so pack a sweater for the ballgame, please
+3	out	Pottery class was a disaster, but the teacher said my bowl had potential, pretty generous
+3	out	Pretty icy on the bridge this morning, so please plan on extra time
+3	out	Perfect night for the patio, should we eat outside for once, maybe pizza?
+3	home	Put the pasta water on, and I’ll start chopping the peppers
+3	home	Pick up after yourself, please, this place is not a hotel
+3	home	Planning to make pancakes in the morning, so please don’t eat all the eggs
+3	home	Plenty of people told me not to get a puppy, and they were right
+3	home	Promised the neighbors we’d keep the music down past ten, so please
+3	home	Problem is the faucet still drips, even after I put in the new part
+3	home	People keep parking in front of our driveway, should I put up a sign?
+3	home	Pretty sure I paid that bill twice, can you pull up the account?
+3	home	Pumpkin bread is in the oven, and the whole place smells perfect
+3	home	Put on a podcast while you fold, it makes the pile go faster
+3	home	Plan for Saturday is the park in the morning and the pool after lunch
+3	phone	Picked up the cake, it’s perfect, see you at the party in ten
+3	phone	Probably can’t make it, the babysitter cancelled, please tell people I’m sorry
+3	phone	Press pound to skip, and then pick option two for appointments
+3	phone	Pop over whenever, the place is a mess but the pizza’s hot
+3	phone	Patrick wants to push the call, probably to after lunch, is that okay with you?
+3	meet	People say this place has the best pie in town, have you tried it?
+3	meet	Perfect, so you know Pablo too, what a small place this is
+3	meet	Plenty of room in the car, please come with us to the parade
+3	work	Probably a no from me on the weekend shift, I promised my parents a visit
+3	work	Put the pricing on the first page, that’s what people ask about
+3	work	Part of the problem is that nobody owns the process, so it slips
+3	work	Point taken, but I’d still prefer we test it with a few people first
+3	work	Presentation’s ready, but please read page three, I’m not sure about the numbers
+3	work	Please pick a time for the review, my calendar is pretty open Thursday
+3	shop	Pretty sure I’ll regret it, but put the purple one in the bag too
+3	shop	Pick a pair you like, and I’ll pay for it as an early birthday present
+3	shop	Prices on paper towels went up again, so I picked up the store brand
+3	shop	Probably need a bigger pot for this plant, the roots are poking out
+3	shop	Picked up paint, brushes, and tape, so we can start the porch tomorrow
+3	order	Pretty hungry, so the pasta, please, and could we get the bread first?
+3	order	Probably the pork tacos, but put the peppers on the side, please
+3	order	Pizza for the table, please, half plain and half pepperoni
+3	help	Pardon me, I think I parked in a permit spot, is that a problem?
+3	help	Please point me to the pet food, I’m looking for the puppy kind
+3	doctor	Pretty sure I pulled something at pickleball, it hurts when I put weight on it
+3	doctor	Probably nothing, but the pain in my side keeps popping up after meals
+3	out	Probably the prettiest park in the city, especially in the spring
+3	out	Plenty of people walk the path by the river, so it’s pretty safe at night
+3	out	Pick a place for dinner, I picked last time and it was a disaster
+3	out	Plane leaves at six, so plan on getting up pretty early
+3	out	Point me to the pier, please, I’m meeting people there at noon
+3	home	Probably the dog, she’s been pacing by the door since the postman came
+3	home	Picked a paint color for the bedroom, but I need a second opinion, pretty please
+3	home	Part of me wants to repaint the porch, and part of me wants a nap
+3	home	Probably my fault, I put the purple sock in with the white towels
+3	home	Pretty quiet in here, where did everybody go, the park or the pool?
+3	home	Point is, if we each pay a little, nobody pays for the whole thing
+3	home	Paul next door lent us his ladder, so please put it back when you’re done
+3	home	Perfect, so you’re picking up the kids and I’m putting dinner on
+3	phone	Pretty sure I heard you say Tuesday, but please put it in a text
+3	phone	Paula, I’m parked by the pet store, which entrance are you at?
+3	phone	Pretty choppy on your end, can you please put it in the chat?
+3	phone	Pause the video for a second, please, I think the puppy is at the door
+3	meet	Picked up the guitar again after twenty years, and my fingers are paying the price
+3	meet	Probably the friendliest neighbors we’ve ever had, they plowed our driveway and brought pie
+3	work	Plan is to post the job on Monday and pick candidates the week after
+3	doctor	Please put your purse in the basket and step on the scale for me
+3	work	Positive the client will push back on price, so let’s prepare an answer
+3	out	Parade passes right by our place, so we can watch from the porch
+3	home	Plenty of pasta left, so please take some home for the kids
+3	work	Plan for the offsite is pretty loose, but we’ll probably do a park lunch
+3	out	Probably going to pour all day, so let’s push the picnic to Sunday
+3	meet	Pleasure running into you, please tell your parents I said hello
+3	phone	Picking the kids up from the pool, so I’ll call you back past four
+3	shop	Pretty steep for a pair of sneakers, I’ll probably wait for a sale
+3	order	Pass the parmesan, please, and could we get a couple more plates?
+3	doctor	Pain in my shoulder picked up again, probably from carrying the baby
+3	home	Puppy’s first bath went pretty well, apart from the puddle on the floor
+3	work	Push the meeting past lunch, please, the printer is printing my whole deck
+3	out	Plenty of parking at the park on weekdays, but Saturdays are packed
+3	home	Pick a night this week for pizza, and please invite your sister
+4	home	Pancakes are on the table. Please put your phone away and pass the syrup to your brother. We’re leaving for the park in twenty minutes, so pick out your shoes now.
+4	home	Pretty big day today. Priya lost her first tooth at lunch and put it in a paper cup to bring home. She wants to know what the tooth fairy is paying these days.
+4	home	Plumber came by this morning and said the pipe under the sink was pretty much rusted through. He put in a new part, and it’s not dripping anymore. The bill was less than I expected, which was a nice surprise.
+4	home	Paid the rent, the power, and the phone. That leaves enough for groceries and maybe pizza on Friday. Probably no big plans this weekend, but the park is free.
+4	home	Puppy update. She pulled a whole roll of paper towels off the counter and shredded it in the living room. Picture confetti everywhere. Probably my fault for leaving it out.
+4	home	People are coming at seven, so please put the plates out and pick a playlist. I’ll finish the pasta. If someone shows up early, put them to work on the salad.
+4	home	Planning to paint the kids’ room this weekend. Penny picked purple, of course, and her brother wants blue, so we might do one wall each. Pretty sure this will end in a compromise nobody loves.
+4	home	Probably should tell you, I promised the neighbors we’d watch their parrot next week. He’s pretty quiet, they say, and he only needs food and water. Please don’t teach him anything.
+4	home	Pot roast is in, potatoes are peeled, and the pie is cooling on the porch. Please keep the dog away from the pie. Dinner should be ready around six, so plan accordingly.
+4	home	Put your homework in your backpack tonight, please, not in the morning. Picture day is tomorrow, so pick a shirt without stains. And please brush your hair before the bus.
+4	home	Party for Paolo is Saturday at our place. Please bring a chair if you have a spare, because we probably don’t have enough. Plenty of food, so don’t bring anything else.
+4	home	Pickleball with the neighbors went pretty well tonight. Paul and I won two games out of three, which is a personal best. Planning to play again Thursday if anyone wants in.
+4	home	Pay me back for the internet when you can, no problem. Also, the people upstairs said the party noise was us, but it was definitely them. Please back me up if they ask.
+4	phone	Pablo, it’s me. Pretty sure I left my passport at your place, probably on the counter by the plants. Please put it somewhere safe, and I’ll pick it up tomorrow before work.
+4	phone	Picked up your message about the party. Perfect timing, we were planning to be in town that weekend anyway. Put us down for two, and please tell me what to bring.
+4	phone	Pretty bad connection, so I’ll keep this quick. The plane is delayed about an hour, so please pick me up at nine instead of eight. Park in the short term lot, it’s easier.
+4	phone	Paula here, calling about the apartment. Please call me back when you get a chance. Pets are fine, parking is included, and the place is available the first of the month.
+4	phone	Pedro texted that the pizza place by the park closed for good. Plan B is the taco spot on Pine. Please let everyone know, and we’ll meet there at seven instead.
+4	phone	Pressed every button on that phone menu and never got a person. Probably going to drive over there in person tomorrow. Please remind me to bring the paperwork.
+4	meet	Pleasure to meet you. Priya told me you’re new to the neighborhood. Plenty of good places to eat around here, but the pie place on the corner is the best, honestly.
+4	meet	Pretty sure we met at Paolo’s party last summer. You had the puppy that ate a whole plate of pretzels. Please tell me she’s doing okay after that.
+4	meet	People always ask how we met. Pottery class, of all places. Paul made the ugliest bowl I’ve ever seen, and I told him so. Probably not the best first impression, but it worked.
+4	meet	Plans for the long weekend? Probably heading to the lake with my parents, if the weather holds. Perfect time of year for it, before the place gets packed with people.
+4	meet	Pull up a chair, please, there’s plenty of room. Pablo is grilling, so there will probably be enough food for the whole block. Plates are on the table by the door.
+4	meet	Pretty slow elevator, huh? I usually take the stairs, but not with these packages. Press six for me, please. Perfect, thanks, and have a good night.
+4	meet	Pets? We have two cats and a parrot named Pepper. Pepper is pretty loud in the mornings, so if you hear yelling from our place, that’s probably him and not us.
+4	meet	Parents moved here from Peru when I was small, so this place is pretty much home. People ask if I miss it, but I mostly miss the food. Plenty of good spots here, though.
+4	work	Presentation is at ten, and I’m presenting second, right after Patrick. Please pull up the deck on the big screen before people arrive. Probably twenty minutes, then questions.
+4	work	Pretty tight deadline on this project, but if we split it into parts, it’s possible. Pooja can take pricing, I’ll take the proposal, and Paul can pull the numbers.
+4	work	Polite no from me on the Saturday event. I promised my parents a visit that weekend. Please put me down for the next one, though, I’d love to help plan it.
+4	work	Pushed back on the price, and they agreed to split the difference. Pretty good outcome, considering where we started. Paperwork should be signed by Friday, and then the project can start.
+4	work	Points from this morning’s meeting are posted in the channel. Please read them before the planning session. Probably the biggest change is the launch date, which moved to the first of April.
+4	work	Personally, I’d pick the simpler plan. People will probably like the bigger one more, but we don’t have the people to pull it off this quarter. Pick your battles, right?
+4	work	Picked up two new clients this week, which is pretty great news for the pipeline. Please welcome them if you see them in the office. Pooja is the point person for both.
+4	work	Potluck is Friday at noon. Please put your name next to what you’re bringing so we don’t end up with six pasta salads. Plates and cups are provided.
+4	work	Paid time off request is in for the week of the fourth. Please approve it when possible. Projects are covered, and Paul agreed to pick up my calls while I’m out.
+4	shop	Picking up a present for my mom’s birthday, but she’s pretty hard to shop for. Probably something for the garden, she loves her plants. Perhaps a nice pot or a pair of gloves?
+4	shop	Pick whichever pair you like. I’ll pay, consider it an early birthday present. Please don’t pick the expensive ones, though, or this will be a pretty short present.
+4	shop	Plastic plates, paper cups, and plenty of napkins for the party. Probably two bags of ice too. Please put it all on one receipt so I can split it with my roommate.
+4	order	Probably the special, but what’s in it? Pretty spicy, you said? Perfect, I’ll have that, with the peppers on the side, please, and a plain iced tea.
+4	order	Party of eight, we called ahead, the name is Pablo. Patio would be perfect, if possible. Please bring menus for the kids, and maybe some paper and crayons too.
+4	order	Pizza for pickup under Pearl. Probably should be ready by now. Pepperoni and plain, both large. Please put the garlic knots in a separate bag so they don’t get squished.
+4	order	Pretty full already, so I’ll pass on dessert. Please pack up the rest of the pasta to go, and could we get the check? Put it all on one card, please.
+4	help	Pardon me, could you please point me to platform four? Pretty sure I’m in the wrong part of the station. Plane to catch at noon, so I’m in a bit of a hurry.
+4	help	Package says delivered, but it’s not on the porch or at the front desk. Probably went to the wrong place. Please check with the driver, and call me if it turns up.
+4	help	Pipe under the sink is leaking pretty badly. Please send someone today if possible. Put a bucket under it for now, but it’s filling up faster than I can empty it.
+4	help	Pump number six won’t take my payment. Probably the card reader. Please turn it on from inside, and I’ll pay at the counter instead. Pretty cold to be standing out here.
+4	help	Puppy slipped her leash by the park about ten minutes ago. Please keep an eye out. Pretty small, brown, with a purple collar. Her name is Penny, and she’ll come if you call.
+4	doctor	Pain comes and goes, but it’s pretty bad at night, especially when I lie on my left side. Probably started after I picked up my nephew. Please tell me it’s not serious.
+4	doctor	Please put on the gown, opening in the back. The doctor will be in shortly to check your pressure and your pulse. Paperwork is on the counter if you haven’t finished it.
+4	out	Plane lands at nine, so please pick me up at the arrivals level. Probably easiest to park in the short term lot. Text me when you’re close, and I’ll be by door four.
+4	out	Pretty great first date. She picked the place, a little pasta spot past the park, and it was perfect. Planning to see her again on Saturday, probably for pickleball.
+4	out	Parade starts at noon, so let’s park past the bridge and walk in. Plenty of food stands on the way. Pack sunscreen and a couple of folding chairs, if we have them.
+4	out	Pumpkin patch is packed every October, so let’s go early on a weekday. Pick a pumpkin each, and then we can get pie at that place by the farm stand.
+4	out	Planning a trip to Portland in April. Probably four days, maybe five. Please send any places you think we should see, especially places to eat. People say the food scene is pretty great.
+4	out	Pool’s closed until two for cleaning. Perfect excuse for lunch first. Plenty of picnic tables by the pond, so let’s grab sandwiches and come back after.
+4	out	Played nine holes with my dad and lost pretty much every ball I packed. Probably time for lessons. He was pretty patient about it, which was nice.
+4	out	Parking downtown is a pain on weekends. Probably easier to take the train and walk from the station. Plenty of places to eat near the park once we’re there.
+4	out	Packed the car last night, so we can pull out as soon as you’re up. Please grab the pillows and the snacks from the pantry. Probably a five hour drive, plus stops.
+3	help	Power’s out on our side, the porch light won’t come on, please check
+4	home	Pipes froze again last night, so please leave the kitchen tap dripping when it gets this cold. I called the landlord, and he promised to put in better insulation. Probably by spring, he said.
+4	home	Pretty wild morning. The power went out, the coffee maker quit halfway, and the puppy ran out the door after a squirrel. Penny caught her by the park, thank goodness.
+4	phone	Patricia from the pediatric office, calling for Priya’s parents. Please call us back to pick a time for her checkup. Our number is the main line, and we’re open until five.
+4	shop	Pretty sure this was priced lower yesterday. Point is, the sign on the shelf says nine, but it rang up at twelve. Please check, and if I’m wrong, no problem, I’ll still pay for it.
+4	doctor	Prescription ran out on Monday. Please send a refill to the pharmacy on Pine Street. Probably the same dose as before, unless the doctor plans to change it.
+4	doctor	Pediatrician wants to see her again in two weeks. Please pick a time that works, preferably after school. Probably a quick visit, mostly to check her ears.
+1	home	Pick a story
+1	work	Park that idea
+1	out	Pretty much always
+1	meet	Pleasure, Priya
+1	home	Pass, I’m stuffed
+1	phone	Probably later, okay?
+1	shop	Pay at pickup?
+1	out	Perfect beach day
+1	home	Put it anywhere
+1	work	Pinging them again
+4	work	Pretty good feedback on the pilot so far. People like the new process, but they want fewer steps on the payment page. Probably an easy change, so let’s plan to push it next week.
