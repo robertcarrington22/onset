@@ -33,7 +33,7 @@ I = dict(
     x='<path d="M6 6l12 12M18 6 6 18"/>', more='<path d="M5 12h.01M12 12h.01M19 12h.01" stroke-width="3.4"/>', go='<path d="m9 6 6 6-6 6"/>',
     plus='<path d="M12 5v14M5 12h14"/>', back='<path d="m14.5 5-7 7 7 7"/>',
     gear='<path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/>',
-    today='<path d="M3 18c6 0 6-11 18-12M3 21h18"/>', wave='<path d="M4 10v4M8 7v10M12 4v16M16 7v10M20 10v4"/>',
+    today='<path d="M3 17.5h18M7 17.5a5 5 0 0 1 10 0M12 8.5v-4M5.2 10.7l1.7 1.7M18.8 10.7l-1.7 1.7M8 21h8"/>', wave='<path d="M4 10v4M8 7v10M12 4v16M16 7v10M20 10v4"/>',
     people='<circle cx="9" cy="8" r="3.4"/><path d="M3 19.5c.4-3.6 2.7-5.6 6-5.6s5.600 2 6 5.600M16 5.200a3.200 3.200 0 0 1 0 5.800M17.600 14.300c2 .7 3.200 2.500 3.400 5.200"/>', dots='<path d="M5.500 12h.01M12 12h.01M18.500 12h.01" stroke-width="3"/>',
     talk='<path d="M4 5h16v11H10l-4 4v-4H4z"/>', bars='<path d="M5 20v-5M12 20V9M19 20V4"/>',
     mic='<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/>',

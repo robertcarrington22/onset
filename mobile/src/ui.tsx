@@ -72,7 +72,7 @@ export function Icon({ name, color, size: s = 24 }: { name: IconName; color: str
 function Drawn({ name, color, size: s }: { name: IconName; color: string; size: number }) {
   const line = { stroke: color, strokeWidth: 1.8, strokeLinecap: "round" as const, strokeLinejoin: "round" as const, fill: "none" };
   const paths: Record<IconName, string[]> = {
-    today: ["M3 18c6 0 6-11 18-12", "M3 21h18"],
+    today: ["M3 17.5h18M7 17.5a5 5 0 0 1 10 0M12 8.5v-4M5.2 10.7l1.7 1.7M18.8 10.7l-1.7 1.7M8 21h8"],
     practice: ["M4 10v4M8 7v10M12 4v16M16 7v10M20 10v4"],
     talk: ["M4 5h16v11H10l-4 4v-4H4z"],
     progress: ["M5 20v-5M12 20V9M19 20V4"],
