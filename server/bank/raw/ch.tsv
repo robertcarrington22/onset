@@ -220,7 +220,6 @@
 1	help	Check the time?
 1	help	Changing table?
 1	help	Cheaper option?
-1	help	Checked bags where?
 1	help	Chip reader’s broken
 1	help	Changed my mind
 1	help	Chin up
@@ -229,7 +228,6 @@
 1	phone	Check your texts
 1	phone	Charlie’s number?
 1	phone	Chat tomorrow
-1	phone	Chen speaking
 1	phone	Cheap flights
 1	phone	Chicken or fish?
 1	phone	Chance to talk?
@@ -259,7 +257,6 @@
 1	doctor	Checking your ears
 1	help	Check my ticket?
 1	help	Change a dollar?
-1	help	Chairs are where?
 1	phone	Changing my reservation
 1	phone	Checked my email
 1	order	Chocolate milk
@@ -469,7 +466,6 @@
 2	phone	Check your texts, I sent the address
 2	phone	Charlie’s number, do you have it?
 2	phone	Chat tomorrow, I’m heading to bed
-2	phone	Chen speaking, how can I help you?
 2	phone	Checking on my order from last week
 2	phone	Chicken or fish for the wedding dinner?
 2	phone	Chance to talk later today?
@@ -592,7 +588,6 @@
 3	help	Check my ticket, please, is this the right gate for the flight to Chattanooga
 3	help	Charging station, is there one nearby? I can check the map if you’re not sure
 3	phone	Chelsea calling about the party Saturday, can you bring chips and a dessert
-3	phone	Chen speaking, how can I help you? Yes, I can check on that order
 3	phone	Checking on my order from last week, it was a chair and a small table
 3	phone	Charges on my bill look wrong, can you check the last two months for me
 3	phone	Chinese food tonight? I’ll order, you pick up, and we’ll split the check
@@ -684,7 +679,6 @@
 4	doctor	Chewing has been hard on the left side for about a week. My cheek is a little swollen, and it’s worse with anything cold. Could it be a tooth? I haven’t had a checkup in a while.
 4	help	Change for the parking meter, by any chance? I only have a twenty, and the machine doesn’t take cards. Thanks so much. I’ll be back in an hour, so I’ll check it then.
 4	phone	Checking in to see how you’re feeling. Chelsea said you were sick most of the week. Do you need anything? I could bring by some chicken soup tomorrow after work.
-4	phone	Chen speaking. Yes, I can check on that order for you. It looks like the chair shipped yesterday, so it should arrive by Thursday. I’ll send the tracking number to your email.
 4	phone	Change of plans for tonight. The restaurant called and said our table won’t be ready until eight. Want to meet at the bar across the street first? Charlie and Chad are already there.
 4	order	Chips and salsa to start, please. Then two orders of the chicken tacos, and one cheese quesadilla for the kids. Could we get the check with the food? We’re in a bit of a hurry tonight.
 4	shop	Chocolate for my coworker’s birthday, something nice but not too expensive. Which would you choose? She loves dark chocolate. Could you gift wrap it for me? It’s for tomorrow.
@@ -698,3 +692,713 @@
 4	home	Cheese is gone, the chips are gone, and somebody finished the chocolate. Who keeps doing this? Next time, put it on the list. I’ll check the store on the way home.
 4	doctor	Chest X ray came back clear, which is good news. The cough should pass in a week or two. Check in with us if the chills come back, or if you have trouble sleeping.
 4	phone	Chelsea here. I’m checking on the chairs we rented for Saturday. Can we change the order from forty to fifty? We have more guests coming than we thought. Call me back when you can.
+1	meet	Cheers, thanks
+1	meet	Charlie’s mom?
+1	meet	Chad, long time
+1	meet	Chatting with Mira
+1	meet	Cheering for who?
+1	meet	Chelsea, right?
+1	meet	Chen’s birthday
+1	meet	Child’s name?
+1	meet	Chilly tonight, huh?
+2	meet	Chip off the block
+1	meet	Chess on Thursdays?
+1	meet	Chester’s owner
+1	meet	Children are inside
+2	meet	Chased by the dog
+1	out	Chairlift’s closed
+1	out	Cheering section’s full
+2	out	Chilly on the water
+1	out	Chances are slim
+1	out	Check the forecast
+1	out	Chased a cab
+1	out	Checking the score
+1	out	Champions again
+1	out	Chalk drawings everywhere
+1	out	Cheap tickets?
+1	out	Chipmunks everywhere
+1	out	Chili cookoff tonight
+1	out	Chinatown for dumplings
+1	out	Charter bus
+1	out	Chili dogs?
+1	out	Choose a trail
+1	out	Chilly but sunny
+1	out	Checking in early
+1	home	Chores before screens
+2	home	Chicken’s in the oven
+1	home	Check the laundry
+1	home	Charge the tablet
+1	home	Chair’s broken
+1	home	Chop the garlic
+1	home	Chill the dough
+1	home	Cheese grater?
+1	home	Chicken coop’s open
+1	home	Children, dinner
+2	home	Check on the baby
+1	home	Changed the sheets
+1	home	Chimney needs cleaning
+1	home	Chocolate everywhere
+1	home	Chipped mug
+1	home	Choosing paint colors
+1	home	Change the filter
+2	home	Chilly in the basement
+1	home	Chewed my slipper
+1	home	Cheesy noodles tonight
+1	home	Chopping board
+1	home	Check the stove
+1	work	Check your inbox
+1	work	Chat after lunch?
+1	work	Changes look good
+1	work	Charts are updated
+1	work	Check with legal
+1	work	Chasing approvals
+1	work	Chief wants numbers
+1	work	Cheaper vendor?
+1	work	Change request
+1	work	Channel’s muted
+1	work	Checking the draft
+1	work	Chapter three edits
+2	work	Charged to the client
+1	work	Chime in anytime
+1	work	Checklist first
+1	work	Challenge, sure
+1	work	Chairs for twelve
+1	work	Check in Monday
+1	work	Changed the date
+1	shop	Cheaper size?
+1	shop	Checkout’s open
+1	shop	Chargers on sale?
+2	shop	Change for a twenty?
+1	shop	Cheese counter
+1	shop	Cheapest flight
+1	shop	Chocolate bars
+2	shop	Chairs for the patio
+1	shop	Check the price?
+1	shop	Chopsticks, please
+1	shop	Charcoal briquettes
+2	shop	Chain for the bike
+1	shop	Chewing gum
+1	shop	Chalkboard paint
+1	shop	Children’s sizes?
+1	shop	Checked the back?
+1	order	Chicken, no skin
+2	order	Chips on the side
+1	order	Chili, a bowl
+1	order	Cheese fries
+1	order	Chocolate cake
+1	order	Chai, oat milk
+1	order	Chicken tenders
+1	order	Cheesesteak, onions
+1	order	Chopped cheese
+1	order	Cherry tomatoes, extra
+1	order	Chowder, a bowl
+1	order	Chickpea salad
+1	order	Chicken curry
+1	order	Check, separate
+1	order	Chicken, extra crispy
+1	order	Cheese on everything
+1	order	Chocolate milkshake
+1	phone	Check your voicemail
+1	phone	Chat tonight?
+1	phone	Charging, call later
+1	phone	Changed my number
+1	phone	Checking my calendar
+1	phone	Chen here, hi
+1	phone	Chelsea’s phone
+1	phone	Charlie, it’s me
+1	phone	Check the text
+1	phone	Choppy signal
+2	phone	Chance of a callback?
+1	phone	Changed plans, sorry
+1	phone	Checking in, Mom
+1	help	Check this bag?
+1	help	Charging station?
+1	help	Chair, please?
+1	help	Checkout lane?
+1	help	Child’s seat?
+1	help	Changing room?
+1	help	Check the ticket?
+1	help	Chain’s off, help?
+1	help	Chips stuck inside
+1	help	Charger to borrow?
+1	doctor	Chest pain, mild
+1	doctor	Check my ears?
+1	doctor	Chewing’s painful
+1	doctor	Chills last night
+1	doctor	Checkup’s due
+1	doctor	Children’s Tylenol?
+1	doctor	Cheek’s swollen
+2	doctor	Chickenpox as a kid
+1	doctor	Change the bandage?
+2	doctor	Check my blood pressure?
+1	doctor	Chin rash
+1	doctor	Chipped tooth
+1	meet	Cheers to Chen
+1	out	Chasing the sunset
+1	home	Chop the carrots
+1	work	Check the chart
+1	order	Chicken soup, please
+1	phone	Chat soon
+1	help	Check my change?
+1	doctor	Chewing gum helps?
+1	meet	Chen, hi
+1	meet	Cheering for Ohio?
+1	meet	Chatty kid
+1	out	Chilly, bring layers
+2	out	Chairs by the pool
+1	home	Chicken’s done
+1	home	Chips are gone
+1	home	Chilly morning
+1	work	Check the deck
+1	work	Chat now?
+1	work	Charts look off
+1	shop	Cheaper elsewhere
+1	shop	Chocolate, dark
+1	shop	Chips, family size
+1	order	Chili, mild
+1	order	Chicken, grilled
+1	order	Cherry pie, warm
+1	phone	Check in later?
+1	phone	Charlie, call me
+1	help	Chair for her?
+1	help	Check this, please?
+1	doctor	Chest cold
+1	doctor	Check again Friday?
+2	home	Chores first, then you can go out
+2	home	Chicken needs another ten minutes
+2	home	Chop the onions small, the kids notice
+2	home	Children, shoes off at the door
+2	home	Chilly in here, is a window open?
+2	home	Change the baby, I’ll start the bottle
+2	home	Checked on the kids, they’re both asleep
+2	home	Chocolate on the couch again, who did this?
+2	home	Chewed through the cable, that puppy
+2	home	Charge your tablet before the road trip
+2	home	Chimney guy comes Thursday morning
+2	home	Chicken soup’s on the stove if you’re hungry
+2	home	Chipmunks dug up the bulbs again
+2	home	Changed the sheets in the guest room
+2	home	Choose a movie, any movie, I’m exhausted
+2	home	Chunks of ice keep falling off the roof
+2	home	Chalk’s all over the driveway, it looks great
+2	home	Cherry tree finally bloomed this week
+2	home	Cheap paint, so we’ll need two coats
+2	home	Chill the dough overnight, then roll it out
+2	home	Check if the back door’s locked
+2	home	Chances are the landlord won’t answer till Monday
+2	home	Charlie’s staying over Friday, is that okay?
+2	home	Chopped all the vegetables, now what?
+2	home	Chili for dinner, cornbread on the side
+2	home	Chewing gum in your hair? How?
+2	home	Chair in the hall is wobbly, careful
+2	meet	Chen and I went to college together
+2	meet	Chelsea’s husband, right? We met at the picnic
+2	meet	Chatted with your mom at the school pickup
+2	meet	Cheers, it’s great to finally meet you
+2	meet	Chad’s the one who throws the summer barbecue
+2	meet	Children are about the same age, aren’t they?
+2	meet	Chess club meets Tuesdays, you should come
+2	meet	Changed jobs this spring, so it’s been busy
+2	meet	Chilly out, want to come inside?
+2	meet	Checking out the neighborhood? It’s a good one
+2	meet	Cheesecake’s amazing, did you make it?
+2	out	Chance of rain is pretty high tonight
+2	out	Chairlift line is huge, let’s grab lunch first
+2	out	Check the score, are we still ahead?
+2	out	Cheering so loud I can’t hear you
+2	out	Chilly on the boat, bring a jacket
+2	out	Chinatown for dumplings, then a movie?
+2	out	Cheap seats, but the view’s not bad
+2	out	Changed our flight, we land at nine now
+2	out	Chasing the kids around the zoo all day
+2	out	Checking into the hotel around four
+2	out	Champions again, three years in a row
+2	out	Chili cookoff starts at noon in the park
+2	out	Chose the long trail, my legs are done
+2	out	Chalk festival’s downtown this weekend
+2	out	Check out the view from up here
+2	out	Chilly morning, but it’s going to warm up
+2	out	Chicken and waffles at that place on Fifth?
+2	out	Cheaper to drive than to fly, honestly
+2	work	Check your email, the client replied
+2	work	Changed the meeting to Thursday at ten
+2	work	Chat after the standup? Five minutes
+2	work	Charts are in the appendix
+2	work	Chen’s leading the kickoff call
+2	work	Chapter two needs another round of edits
+2	work	Chime in if I miss anything
+2	work	Change of plans, the demo’s tomorrow
+2	work	Checklist is pinned in the channel
+2	work	Charged the wrong account, can you reverse it?
+2	work	Chances are we’ll push the launch
+2	work	Chairs in room six are all gone
+2	work	Chief wants a summary by Friday
+2	work	Channel’s getting noisy, let’s take it offline
+2	work	Challenge is the timeline, not the budget
+2	work	Chatted with the team, they’re on board
+2	work	Changes are tracked, accept what you like
+2	work	Checking in on the proposal, any update?
+2	work	Choose one priority, we can’t do all five
+2	shop	Cheaper one does the same thing, honestly
+2	shop	Check if you have it in a large?
+2	shop	Chargers are behind the counter
+2	shop	Children’s shoes are upstairs
+2	shop	Chocolate’s buy one get one this week
+2	shop	Chips are on sale, grab two bags
+2	shop	Checkout line’s shorter on the left
+2	shop	Charged me twice for the same thing
+2	shop	Chairs come in three colors
+2	shop	Checking the back for your size
+2	shop	Chopsticks are by the soy sauce
+2	shop	Chain’s too short, do you have longer?
+2	shop	Choose any two for ten dollars
+2	order	Chicken sandwich, no mayo, extra pickles
+2	order	Chocolate cake for dessert, two forks
+2	order	Chai latte, oat milk, extra hot
+2	order	Change my side to a salad?
+2	order	Chips and guac to start
+2	order	Cheesesteak with peppers and onions
+2	order	Cherry pie, warmed up, with ice cream
+2	order	Chickpea curry, mild, with naan
+2	order	Chicken tenders for my son, with fries
+2	order	Chocolate chip pancakes, a short stack
+2	phone	Checking in, how was the trip?
+2	phone	Charlie, call me when you get this
+2	phone	Changed my mind, let’s do Saturday
+2	phone	Chen from the leasing office, returning your call
+1	phone	Cheers, talk soon
+2	phone	Chat later? I’m in the car
+2	phone	Charging my phone, it’s at two percent
+2	phone	Chelsea wants to know if you’re coming
+2	phone	Chances are I’ll be late, sorry
+2	phone	Changing the reservation to seven, okay?
+2	help	Check this bag for me? It’s too big
+2	help	Change machine’s broken, any quarters?
+2	help	Chair for my mom, please?
+2	help	Checkout’s down, which register works?
+2	help	Chain came off my bike, could you help?
+2	help	Changing table in the restroom?
+2	help	Check my ticket? I think it’s wrong
+2	help	Chips are stuck in the machine
+2	doctor	Chills and a fever since Tuesday
+2	doctor	Checkup’s overdue, can I book one?
+2	doctor	Cheek’s swollen around the tooth
+2	doctor	Children’s dose, how much do I give?
+2	doctor	Changed my diet, but nothing’s different
+2	doctor	Check my ears? They feel blocked
+2	doctor	Chipped my tooth on a popcorn kernel
+2	doctor	Chest X ray came back clear
+2	doctor	Chin rash won’t go away
+2	doctor	Change the bandage once a day
+2	home	Checked the fridge, we’re out of eggs
+2	home	Children’s museum on Saturday, if it rains
+2	home	Chilly night, grab the extra blanket
+2	home	Chicken thighs or breasts for the stir fry?
+3	home	Chores chart is on the fridge, find your name
+2	home	Chewing on the remote again, that dog
+2	home	Cheese sandwiches for lunch, no complaints, please
+2	home	Chalkboard by the door has the grocery list
+2	home	Changing the furnace filter is on my list
+2	home	Charger’s in the kitchen drawer, the messy one
+2	home	Choose your outfit tonight, so the morning’s easier
+2	home	Chubby little hamster won’t leave his wheel
+2	home	Chocolate chip or oatmeal raisin, your call
+2	home	Chicken coop needs cleaning before the weekend
+2	home	Chances are the pipes froze last night
+2	meet	Cheers to the newlyweds, everyone
+2	meet	Chatting with your neighbor, she’s lovely
+2	meet	Children love your dog, what’s his name?
+2	meet	Charlie’s been talking about you all week
+2	meet	Chili was delicious, what’s in it?
+2	meet	Chess on the porch Sunday, you in?
+2	out	Cheap tickets for Tuesday, want to go?
+2	out	Chairs are set up by the lake
+2	out	Checked the trail map, we’re halfway there
+2	out	Chasing the sunset on the drive home
+2	out	Chilly at the top, but what a view
+2	out	Changed hotels, the first one was awful
+2	out	Cheering for the home team, obviously
+2	out	Check the schedule, is there a later ferry?
+2	out	Chicken wings at the game, a whole bucket
+2	out	Choppy water today, the boat ride was rough
+2	out	Chinatown parade starts at eleven
+2	work	Check the shared drive, the file’s there
+2	work	Changed the template, so use the new one
+2	work	Chat with Chen about the budget first
+2	work	Chances are slim, but let’s ask anyway
+2	work	Cheaper option is fine, quality’s the same
+2	work	Charts need labels before the client sees them
+2	work	Checking with IT about the login issue
+2	work	Challenge for this week, zero missed deadlines
+2	work	Changes from legal are in red
+2	work	Chief of staff wants a quick update
+2	work	Check your calendar, I sent an invite
+2	work	Chatting with the new hire later today
+2	work	Chapter summaries are due Monday
+2	shop	Checking out, can I use this coupon?
+2	shop	Chocolate bars by the register, grab one
+2	shop	Children’s jackets are on the back wall
+2	shop	Charger for this phone, the newer model
+2	shop	Chairs, do you deliver?
+2	shop	Chips, salsa, and paper plates for the party
+2	shop	Change room’s free, go ahead
+2	shop	Charcoal or propane for the grill?
+2	shop	Chewing gum, the big pack, please
+2	order	Chicken salad on wheat, please
+2	order	Chili cheese dog, and a soda
+2	order	Cheesecake slice to go, please
+2	order	Chai, iced, with a little honey
+2	order	Chicken quesadilla with sour cream
+2	order	Change the fries to sweet potato fries?
+2	order	Cherry tomatoes on the side, please
+2	order	Chicken soup, a large, to go
+2	order	Chowder or the chili? What do you recommend?
+2	phone	Chen’s out today, can I take a message?
+2	phone	Chat tomorrow? I’m wiped tonight
+2	phone	Changed the date, it’s Saturday now
+2	phone	Charlie’s on his way, he’ll be there soon
+2	phone	Check the group chat, everyone’s in
+2	phone	Chelsea, it’s me, call me back
+2	phone	Charge my card, the one on file
+2	help	Chair’s broken, can I switch seats?
+2	help	Check the lost and found for a scarf?
+2	help	Charging cable, can I borrow one?
+2	help	Checking in for the four o’clock tour
+2	doctor	Chest congestion, mostly in the mornings
+2	doctor	Chills at night, then I’m sweating
+2	doctor	Checkup in six months, then?
+2	doctor	Changing the dressing hurts a lot
+2	doctor	Cheek’s numb from the shot, how long?
+2	home	Changed my mind, the rug goes back
+2	home	Cheaper to cook, but I’m so tired
+2	home	Chopped firewood, it’s by the shed
+2	home	Chipped the counter moving the stove
+2	home	Chicken’s thawing in the sink
+2	home	Check the kids’ backpacks for notes
+2	home	Chilly enough for soup tonight
+2	home	Chores are done, can I go out now?
+2	home	Cheese and crackers before dinner? Fine
+2	home	Chair cushions blew into the neighbor’s yard
+2	home	Charlie spilled juice on the new rug
+2	home	Chicken nuggets again? Okay, fine
+2	meet	Chen, meet my sister from Ohio
+2	meet	Chad and Priya are hosting this year
+2	meet	Cheering at every game, that’s my kid
+2	meet	Chilly for a cookout, but fun
+2	meet	Checked out your bakery, loved it
+2	meet	Chelsea says you paint, is that right?
+2	meet	Changed careers last year, best decision I’ve made
+2	out	Champions of the bowling league, seriously
+2	out	Chose the window, I want the mountains
+2	out	Checking out early, the weather turned
+2	out	Cheap eats near the hotel?
+2	out	Chilly wind off the lake tonight
+2	out	Check the gate number again, please
+2	out	Chasing the kids at the aquarium all morning
+2	work	Chairs for the training, order twenty?
+2	work	Changed the deadline to next Friday
+2	work	Check your spelling on slide four
+2	work	Chat with HR about the new policy?
+2	work	Chicken or veggie for the team lunch?
+2	work	Cheaper to hire a contractor, probably
+2	work	Chen covered the call, it went fine
+2	work	Charts look great, nice work
+2	shop	Cheaper at the other store, match it?
+2	shop	Check came out wrong, two drinks only
+2	shop	Children’s room is down the hall
+2	shop	Chair cushions, do you have navy?
+2	shop	Checkout lane four is open
+2	shop	Chocolate milk, the small cartons
+2	shop	Change of address, do I do that here?
+2	order	Chewable vitamins for the kids, too
+2	order	Chicken parm, side of pasta
+2	order	Chocolate shake, extra thick
+2	order	Cheese pizza for the kids, pepperoni for us
+2	order	Chicken fried rice and an egg roll
+2	order	Chai for her, black coffee for me
+2	order	Chips are stale, could we get fresh ones?
+2	order	Check’s on me tonight, no arguing
+2	phone	Checking if you’re free Thursday
+2	phone	Changed flights, I land at noon
+2	phone	Chen says the meeting’s off
+2	phone	Check in when you get there, okay?
+2	help	Change the channel? It’s on the news
+2	help	Check the other room for my coat?
+2	help	Chairs by the window, are those taken?
+2	help	Chin strap on this helmet is stuck
+2	help	Checking a bag, which line is it?
+2	doctor	Checked my temperature, it was high
+2	doctor	Chewable ones for my son, please
+2	doctor	Chest hurts when I cough
+2	doctor	Chills come and go all day
+2	doctor	Checking in for a ten o’clock appointment
+2	doctor	Changing my pharmacy, can you send it there?
+2	home	Chili’s better the next day, honestly
+2	out	Cheers from the beach, wish you were here
+2	work	Checking out early today, dentist at four
+2	meet	Chess was my dad’s game, now it’s mine
+2	shop	Cheapest flights are on Tuesdays, apparently
+2	order	Chopped salad with chicken, no croutons
+2	phone	Charging stations at the airport are all taken
+2	help	Charger’s not working, is this outlet live?
+2	doctor	Chest feels better since the inhaler
+2	home	Children’s books go on the bottom shelf
+2	out	Chairlift ride was scary but beautiful
+2	work	Chapter one is ready for your review
+2	meet	Changed my number, here’s the new one
+3	home	Chores aren’t done, so no screens until your room is checked
+3	home	Chicken’s in the oven, can you check it in twenty minutes?
+3	home	Children, please stop chasing the cat around the kitchen
+3	home	Changed the sheets, but the cheap ones, the good set is in the wash
+3	home	Chocolate cake for the party, or should we get cheesecake this time?
+3	home	Check the chimney before we light a fire, it’s been a year
+3	home	Chilly in the house, check if the heat’s actually on
+3	home	Cheese is cheaper in the big block, so grab that one
+2	home	Charger’s missing again, check the couch cushions
+3	home	Chipmunks chewed through the garden fence, can you believe it?
+3	home	Chairs on the porch are cheap, but they’ve lasted ten years
+3	home	Chances are the kids will want chicken nuggets again, check the freezer
+3	home	Changing the baby, can you check on the chili?
+3	home	Chew your food, and no more cheese until you finish the broccoli
+3	home	Cherry tree needs pruning, maybe we can find a cheap guy this spring
+3	home	Children are asleep, finally, want to watch something and eat chocolate?
+3	home	Checked the mail, there’s a check from Grandma for your birthday
+3	home	Chose the blue paint for the hall, then changed my mind at the store
+3	meet	Chen and I used to play chess every Thursday after work
+3	meet	Cheers to Chad and his new job, he really earned it
+3	meet	Children are playing in the yard, so we can actually chat
+3	meet	Chelsea and her children moved in across the street last month
+3	meet	Charlie says you make the best chili in the neighborhood, is that true?
+3	meet	Checking out the new café? The chocolate croissants are amazing
+3	meet	Chess club’s looking for players, you should check it out
+3	meet	Chad’s children go to the same school as ours, small world
+3	out	Chance of rain tonight, so check the forecast before we leave
+3	out	Chairs by the pool are all taken, let’s check the other side
+3	out	Cheap tickets, but the seats are behind a pole, check the chart
+3	out	Chilly on the water, bring a jacket and check the ferry times
+3	out	Chinatown’s packed, but the dumpling place has a cheap lunch special
+3	out	Chili cookoff was great, Chen’s chili won second place
+3	work	Check with Chen before you change the template, he built it
+3	work	Changes are in the doc, check the comments and let me know
+3	work	Chances are the client will want changes, so leave some room
+3	work	Chat with the team first, then check in with me Friday
+3	work	Charts on slide six don’t match the numbers, can you check them?
+3	work	Cheaper vendor wants a longer contract, which changes the math
+3	work	Chief wants the summary by noon, so check your inbox
+3	work	Chelsea’s changing teams, so we need someone to take her accounts
+3	work	Chairs in the big room are all broken, can we change rooms?
+3	work	Change request came in late, so we’ll need to check the budget
+3	work	Checklist’s in the channel, so check off your items as you go
+3	shop	Check if you have this charger in white, the black one’s sold out
+3	shop	Children’s shoes are buy one get one, so check the sizes
+3	shop	Changing rooms are full, can I check the mirror by the register?
+3	shop	Cheese counter’s closed, but the cheddar’s in the cooler by the door
+3	shop	Charged twice, can you check the receipt and refund one?
+3	order	Chicken sandwich, but change the fries to a side salad, please
+3	order	Cheese fries and chicken wings for the table, to start
+3	order	Check, please, and could we get the chocolate cake to go?
+3	order	Chili, a cup, not a bowl, and extra cheese on top
+3	order	Chai latte and a cheese danish, please, for here
+3	order	Chicken curry, and can I change the rice to naan?
+3	order	Chocolate shake for my son, and a cherry soda for me
+3	order	Cheesesteak for me, and my friend will have the chicken one
+3	phone	Checking in to see if the check cleared, I mailed it Monday
+3	phone	Chen called, he said to check your email about the change
+3	phone	Chat tomorrow? The children are finally asleep and I’m exhausted
+3	phone	Charlie wants to know if he can bring his children to the party
+3	phone	Check your texts, I sent the address and the cheaper parking option
+3	phone	Chelsea, it’s me, the plans changed, call me when you can
+3	help	Change machine’s empty, can you check if you have quarters?
+3	help	Chain’s jammed on my bike, could you check it with me?
+3	doctor	Chest feels tight, and the cough changes from dry to wet
+3	doctor	Checkup went fine, but check my blood pressure one more time?
+3	doctor	Chewing on the right side hurts, and my cheek is swollen
+3	doctor	Children’s dose, can you check how much for a four year old?
+3	doctor	Changing the bandage every day, but it still looks red, can you check?
+3	doctor	Chipped tooth from a cherry pit, can I get it checked today?
+3	doctor	Chest X ray looked clear, so check back if the cough doesn’t change
+3	home	Chickens are laying again, so check the coop before breakfast
+3	home	Chili’s on the stove, and there’s cheese and chips on the counter
+3	home	Charlie, check your homework folder, your teacher sent a note
+3	home	Chocolate milk or regular? Choose fast, the bus is coming
+3	home	Chairs need cushions, the cheap ones from last year fell apart
+3	home	Change the lightbulb in the hall, the cheap one burned out already
+3	home	Check the children’s rain boots, I think they’re too small now
+2	home	Chances are the chicken’s done, check the thermometer
+3	home	Chewed up shoes, chewed up couch, this puppy is a menace
+3	home	Choose two chores from the chart, and the rest of the day is yours
+3	meet	Changed jobs this spring, so I finally have time to chat on weekends
+3	meet	Chance meeting, honestly, I was going to check in with you this week
+3	meet	Chilly night, but your fire pit is perfect, cheers to the hosts
+3	meet	Charlie, you remember Chelsea? She ran the chili cookoff last year
+3	meet	Check out the cheesecake, Chad made it, and it’s honestly perfect
+3	out	Checked into the hotel, and the room has a balcony, come check it out
+3	out	Chasing two children through the airport is my cardio now
+3	out	Change of plans, the beach is too chilly, let’s check out the aquarium
+3	out	Chairlift stopped halfway up, so we sat there chatting for twenty minutes
+3	out	Check the trail map, I think we chose the wrong fork
+3	out	Chilly but clear, perfect for a walk, check the sunset at six
+3	out	Chinatown for lunch, then we can check out the market by the river
+3	out	Champions again, the children are thrilled, the parents are exhausted
+3	work	Checking my calendar, Thursday after lunch could work, if that changes nothing for you
+3	work	Challenge for next quarter is cutting costs, so check every charge
+3	work	Charges on the card look off, can you check them against the receipts?
+3	work	Change the date on the invite, and check that everyone got it
+3	work	Chen and Chelsea are out, so we’ll check in again Monday
+3	work	Chat after this? I want to check a few changes with you
+3	work	Chances are good we hit the target, but check the numbers again
+3	work	Chief asked for the charts by Friday, so let’s check them tomorrow
+3	work	Checklist for the launch is long, so choose your top three
+3	shop	Cheaper online, but I need the charger today, so I’ll take it
+3	shop	Chocolate’s on sale, so I’m stocking up, check out this cart
+3	shop	Chairs come assembled? Check with the manager, I’m not sure
+3	shop	Check this bag for me, the cheese is leaking on everything
+3	shop	Children’s section has the cheapest backpacks, check there first
+3	shop	Charged me for two, but I only have one, can you check?
+3	shop	Changed my mind on the chairs, can I exchange them for the bench?
+3	order	Check came wrong, we had the chicken, not the steak, can you change it?
+3	order	Chicken tacos, and could you check if the chips come with them?
+3	order	Chocolate cake or cheesecake? Choose for me, I can’t decide
+3	order	Chili fries for the table, and a chocolate shake for my son
+3	order	Chai with oat milk, and a cheese scone if you still have them
+3	order	Chicken soup is perfect on a chilly day like this, a large, please
+3	order	Change my side to the chips, and the check can come with dessert
+3	phone	Changed my mind about Saturday, can we chat Sunday instead?
+3	phone	Charging in the car, so I might cut out, check your texts too
+3	phone	Checking in on the order, the charge went through but nothing’s shipped
+3	phone	Chelsea said you’d check on the dog, are you still okay with that?
+3	phone	Chen from the bank, calling about a charge on your card
+3	help	Check this bag? It’s too big, and the chain on my suitcase broke
+3	help	Children’s room is on which floor? My kids want to check out books
+3	help	Charging station’s broken, can you check if there’s another one?
+3	help	Checking out, but can I leave my bags here until two? Cheers
+3	help	Change for a ten? The machine only takes coins, and I have no change
+3	doctor	Chest hurts when I cough, and the chills come back every night
+3	doctor	Checkup in six months, or should I check in sooner if it changes?
+3	doctor	Chickenpox when I was a child, so do I need the shingles shot?
+3	doctor	Changed my diet like you said, so check my cholesterol, please
+3	doctor	Cheek is swollen and my chin is numb, is that from the tooth?
+3	home	Charlie and Chen are coming over to play chess after school
+3	meet	Cheers, it was great to finally chat, let’s grab lunch soon
+3	work	Check your email, the client changed the date again, of course
+3	shop	Cheese plates and chips for the party, can you check what we have?
+3	out	Chicken and waffles before the game, then we cheer until we’re hoarse
+3	phone	Chance you can pick up the children today? I’m stuck in a meeting
+3	doctor	Check my left ear? It’s been ringing, and my chewing makes it worse
+3	home	Chen’s kids are coming over after school, so we need more cheese sticks
+3	home	Chilly out, so the chickens are staying in the coop today
+3	meet	Cheerful crowd tonight, I like your friends, cheers to you for hosting
+3	meet	Charlie’s new puppy chewed my shoelace, but I forgive him, look at that face
+3	out	Cheap pizza and a movie, honestly my favorite kind of night, your choice of film
+3	out	Chilly morning on the trail, but the view at the top changes everything
+3	out	Checked the weather, it changes every hour here, so pack a raincoat
+3	work	Chen’s presenting the charts, and I’ll take the questions at the end
+3	work	Chair the meeting for me? I have a conflict, check the agenda in the channel
+3	work	Changing the vendor would save money, but check the contract first
+3	shop	Chair for my grandmother? The checkout line is huge, and she can’t stand that long
+3	shop	Chips are cheaper in the big bag, so let’s get two of those
+3	shop	Charcoal’s by the door, and the cheap lighters are at the checkout
+3	order	Chicken pot pie for him, and the chowder for me, with extra crackers
+3	order	Cheese plate to start, and could we change the bread to gluten free?
+3	order	Chocolate chip cookies for the kids, and the check whenever it’s ready
+3	phone	Chat later, the children are arguing over the last cheese stick
+3	phone	Checking whether you got my message about the change to Friday’s dinner
+3	help	Checking in, but the chip on my card won’t read, can you try it?
+3	help	Change the setting on this thermostat? It’s freezing, and the children are cold
+3	doctor	Chewing gum helps my ears on flights, is that okay with the chipped tooth?
+3	doctor	Chest feels better, but check my lungs again before I travel next week?
+3	doctor	Children’s vitamins, are the chewable ones as good as the regular ones?
+3	home	Choose a chapter book for tonight, then teeth, then bed, no more chances
+3	meet	Chess in the park on Sundays, Chad and I play, you should join us
+3	out	Chasing waterfalls all weekend, my legs are done, check out these pictures
+3	work	Check the change log before the meeting, the chart changed overnight
+3	shop	Cheapest chairs are online, but these feel much better, honestly
+3	order	Chicken and rice soup, the large, and change the roll to crackers
+3	help	Children’s menu, could you check if there’s anything without cheese?
+3	doctor	Checked my blood sugar this morning, and it changes a lot after lunch
+3	home	Chalk art on the driveway, the children want you to come check it out
+4	home	Chores chart is on the fridge. Each of you picks two this week, and if they’re all checked off by Friday, you choose the movie. Charlie, that means you too.
+4	home	Chicken’s in the oven, and the chili for tomorrow is in the slow cooker. Could you check both around six? I’ll be home late, the meeting got changed again.
+4	home	Chilly in here tonight. I checked the thermostat and it says seventy, but it feels like sixty. Can you check the vents in the kids’ rooms? Maybe one of them is closed.
+4	home	Children are finally asleep. I cleaned the kitchen, changed the sheets, and found three missing socks under the couch. Want to sit down and share the last of the chocolate?
+4	home	Changed my mind about the paint. The gray looked great on the chip, but on the wall it’s way too dark. Can we check the lighter one at the store this weekend?
+4	home	Chipmunks got into the garage again and chewed through a bag of birdseed. There’s a mess everywhere. I’ll clean it up, but we need to check for holes in the wall.
+4	home	Charlie asked if he can have a sleepover with Chen’s kids Saturday. I said I’d check with you. They’d be here by six, and I’d make pizza and cheese bread.
+4	home	Cheese, crackers, chips, and the good chocolate are all in the pantry. The children can have a snack after homework, not before. I’ll be home by six, call if anything comes up.
+4	meet	Cheers, everyone, thanks for coming. Chad and I wanted to celebrate the new house with all of you. The chili’s on the stove, the chips are on the table, and the drinks are in the cooler.
+4	meet	Chen, great to see you again. How are the children? Last time we talked, your oldest was starting high school. Check in with me later, I want to hear everything.
+4	meet	Changed jobs this spring, so things have been busy. I’m at a small company downtown now, much shorter commute. Check out their website sometime, we make children’s books.
+4	meet	Chelsea told me you play chess. I’ve been looking for a partner for months. We meet at the café on Fifth on Thursdays. You should come check it out, it’s very casual.
+4	out	Change of plans. The beach is way too chilly today, so let’s check out the aquarium instead. The children have been asking to go, and it’s cheaper on weekdays anyway.
+4	out	Checked into the hotel around four. The room is small but charming, and there’s a little balcony with two chairs. We’re going to walk to Chinatown for dinner. Wish you were here.
+4	out	Chairlift broke down halfway up the mountain, and we sat there for twenty minutes. It was chilly, but the view was amazing. The children thought it was the best part of the trip.
+4	out	Cheering section at the game was loud tonight. We won by three, and Charlie scored twice. Check your messages, I sent you a video of the last goal. He’s thrilled.
+4	out	Chili cookoff is Saturday at the park, starting at noon. Chen’s entering again, and he’s determined to win this year. Bring chairs and a blanket, it can get chilly by evening.
+4	work	Checking in on the proposal. Have you had a chance to look at the changes? The client wants an answer by Friday, so I’d love to chat tomorrow if you have time.
+4	work	Changes are in the shared doc, highlighted in yellow. Check the charts on slides four and six, those changed the most. Chen did the numbers, so ask him if anything looks off.
+4	work	Chances are we’ll need to push the launch a week. The cheaper vendor is behind, and the charges keep changing. I’d rather tell the client now than surprise them later. Thoughts?
+4	work	Chief wants a summary of the project by Thursday. I can draft it if you check the numbers. Chat after lunch? It shouldn’t take long, we have most of it already.
+4	work	Challenge for the team this quarter is cutting costs without cutting corners. Check your budgets, look for cheaper options, and bring ideas to the meeting Monday. Every change counts.
+4	shop	Check if you have this in a medium? The one on the rack is a small, and the large is way too big. I’d also like to try the chunky sweater in the window, the charcoal one.
+4	shop	Charged me twice for the same chair. Here’s the receipt, you can see it right there. Could you check and refund one of the charges? I’d rather not wait for the bank.
+4	shop	Cheaper at the store across the street, but I’d rather buy it here. Can you check if you price match? It’s the same charger, same model, about ten dollars less.
+4	shop	Children’s shoes are buy one get one this weekend. Check the sizes in the back, my son needs a two and my daughter needs a twelve. They change sizes every month, I swear.
+4	order	Chicken sandwich for me, no mayo, extra pickles. My friend will have the chili, a bowl, with cheese and onions. Could we get chips for the table too? And check, please, when you have a second.
+4	order	Chocolate cake or the cheesecake? I can’t choose, so you choose for me. Actually, can we get both and share? Two forks, please, and two coffees, one with cream.
+4	order	Change my side to a salad, please, and could the chicken come grilled instead of fried? I’m trying to eat a little better this month. Cheese on the salad is fine.
+4	phone	Checking in to see how you’re feeling. Chen said you had the flu. Do you need anything? I can drop off chicken soup tonight, it’s no trouble at all. Call me back.
+4	phone	Changed my flight, so I land at noon instead of nine. Can you still pick me up? If not, I’ll check the train. Text me either way, my phone’s almost out of charge.
+4	phone	Charlie, it’s me. The children want to know if you’re coming to the recital Thursday. It starts at six. Check your calendar and let me know, I’ll save you a chair.
+4	phone	Chelsea, quick question. Did you check the restaurant for Saturday? I think they changed their hours. If it’s closed, we can do the cheap Thai place by your apartment.
+4	help	Change machine is empty, and I need quarters for the parking meter. Could you check if you have any change behind the counter? I can give you a five for whatever you have.
+4	help	Children’s room is on which floor? My kids want to check out some books, and I can’t find the elevator. Is there a chair somewhere I could sit while they look?
+4	doctor	Chest has been tight for about a week, mostly at night. I have chills off and on, and my cough changes from dry to wet. Should I get a chest X ray, or wait it out?
+4	doctor	Chewing on the left side hurts, and my cheek is a little swollen. I think I chipped a tooth on a cherry pit last weekend. Can you check it today, or do I need the dentist?
+4	doctor	Checkup went well. Your blood pressure is lower than last time, so the changes are working. Keep cutting back on salt and cheese. Check in again in six months.
+4	doctor	Children’s dose is on the box, but it changes by weight, not age. Check how much your son weighs, then use the chart. Call us if the fever doesn’t come down by tomorrow.
+4	home	Chess board is set up in the living room. Charlie wants a rematch after dinner. Check the clock, though, he has school tomorrow, and last time the game lasted two hours.
+4	meet	Cheers to Chen and Chelsea, married ten years today. When they told us they met at a chili cookoff, we didn’t believe them. Now they cook together every Sunday. To many more.
+4	out	Chasing the kids around the zoo all morning wore me out. We saw the cheetahs, the chimpanzees, and a very cranky camel. Now we’re having cheese sandwiches on a bench in the shade.
+4	work	Check your inbox when you get a chance. The client sent changes to the contract, and they want to cut the price. Chat with legal before you reply, please, and copy me.
+4	shop	Chairs come in three colors, but the charcoal is cheapest this week. Check the floor model, it’s right by the window. If you like it, we can deliver Thursday.
+4	phone	Chen from the bank here, calling about a charge on your card. It looks like a duplicate. Check your statement, and call us back so we can change it for you.
+4	help	Chain came off my bike in the middle of the trail. Could you check it with me? I’ve never put one back on. The children are waiting at the bottom of the hill.
+0	out	Cheetah
+0	out	Chimpanzee
+0	order	Chunk
+0	order	Chorizo
+0	order	Chimichurri
+0	order	Chard
+0	order	Chalupa
+0	order	Chilaquiles
+0	home	Chessboard
+0	out	Champ
+0	out	Championship
+0	out	Chant
+0	meet	Charm
+0	meet	Cheat
+0	out	Cheerleader
+0	order	Cheesy
+0	order	Chewy
+0	home	Chick
+0	out	Chickadee
+0	home	Chime
+0	home	China
+0	home	Chip
+0	home	Chisel
+0	out	Choppy
+0	home	Chore
+0	order	Chow
+0	home	Chunks
+0	meet	Chaz
+0	meet	Chioma
+0	meet	Chun
+0	meet	Cheng
+0	meet	Chung
+0	meet	Chuy
+0	out	Chino
+0	out	Chillicothe
+0	out	Chesterfield
+0	out	Chatham
+4	work	Check the calendar before you book the room. Chen has it Tuesday and Thursday mornings, and the chairs are already set up for his training. Chat with him if you really need it.
+4	home	Changed the batteries in the smoke alarm, checked the windows, and locked the back door. The children are in bed, the chicken is in the fridge for tomorrow. I think we’re finally done for the day.

@@ -6,7 +6,7 @@ import OnsetMic from "../../modules/onset-mic";
 import type { FaceRows } from "../../modules/onset-face";
 import { getState, update } from "@/store";
 import { addTurn, logTurn } from "@/tracking";
-import { judge, learnFace, learnFrom, type Analysis } from "./analysis";
+import { judge, learnFace, learnFrom, type Analysis, type Word } from "./analysis";
 import { cancelFace, faceWanted, nextFace, startFace, stopFace } from "./face";
 import { drop, micReady, stopMic, understand } from "./listen";
 import { swaps, type Swap } from "./script";
@@ -15,7 +15,7 @@ import { swaps, type Swap } from "./script";
 export type RunPhase = "idle" | "opening" | "listening" | "off";
 
 // One line, said and worked out. Text is empty when it couldn't be made into words.
-export type Result = { id: number; uri: string; line: string | null; text: string; analysis: Analysis | null; swaps: Swap[]; stretching: boolean; again: boolean };
+export type Result = { id: number; uri: string; line: string | null; text: string; analysis: Analysis | null; swaps: Swap[]; stretching: boolean; again: boolean; shape: number[]; seconds: number; words: Word[] };
 
 type Take = { id: number; uri: string; line: string | null; stretching: boolean; again: boolean; measure: boolean; face: FaceRows | null };
 
@@ -98,7 +98,7 @@ export function useRun(onResult?: (r: Result) => void) {
         }));
       }
       const { id, uri, stretching, again } = take;
-      const next: Result = { id, uri, line: take.line, text: heard.text, analysis, swaps: take.line && heard.words.length ? swaps(take.line, heard.words) : [], stretching, again };
+      const next: Result = { id, uri, line: take.line, text: heard.text, analysis, swaps: take.line && heard.words.length ? swaps(take.line, heard.words) : [], stretching, again, shape: heard.shape, seconds: heard.seconds, words: heard.words };
       setResults((r) => [...r, next].sort((a, b) => a.id - b.id));
       tell.current?.(next);
     } finally {
@@ -137,7 +137,7 @@ export function useRun(onResult?: (r: Result) => void) {
 
   // Ends the line being said. `more` keeps the mic open for the next one.
   const busy = useRef(false);
-  const said = async (text: string | null, opts: { stretching: boolean; more: boolean; again?: boolean; skip?: boolean }) => {
+  const said = async (text: string | null, opts: { stretching: boolean; more: boolean; again?: boolean; skip?: boolean; quiet?: boolean }) => {
     if (!open.current || busy.current) return;
     busy.current = true;
     try {
@@ -160,7 +160,7 @@ export function useRun(onResult?: (r: Result) => void) {
       if (!uri) return;
       if (!alive.current || opts.skip) return drop(uri);
       files.current.add(uri);
-      send({ id: ids.current++, uri, line: text, stretching: opts.stretching, again: Boolean(opts.again), measure: !getState().offRecord, face });
+      send({ id: ids.current++, uri, line: text, stretching: opts.stretching, again: Boolean(opts.again), measure: !getState().offRecord && !opts.quiet, face });
     } finally {
       busy.current = false;
     }

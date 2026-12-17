@@ -17,4 +17,8 @@ for (const name of ["analyze.mjs", "targets.mjs", "profile.mjs", "copy-rules.mjs
     "utf-8",
   );
 }
+// The practice bank, and what picks from it.
+const pick = fs.readFileSync(path.join(from, "bank", "pick.mjs"), "utf-8").replace('"../analyze.mjs"', '"./analyze.mjs"');
+fs.writeFileSync(path.join(to, "pick.mjs"), `// Copied from server/bank/pick.mjs by scripts/sync-engine.mjs. Edit it there.\n${pick}`, "utf-8");
+fs.copyFileSync(path.join(from, "bank", "bank.json"), path.join(to, "bank.json"));
 console.log("synced");

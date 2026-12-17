@@ -1,41 +1,44 @@
 // Practice, as one stretch of water. The mic opens once, lines pass through, and
-// nothing is judged on the way. What was heard waits downstream, where one or two
-// words stand in the current to go back to, or not.
+// nothing is judged on the way. At the end they get their own voice back, line by
+// line, with the place something happened lit up, and one line to use today.
 import { useLocalSearchParams, useRouter } from "expo-router";
 import { StatusBar } from "expo-status-bar";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { Linking, Pressable, Text, View } from "react-native";
+import { Linking, ScrollView, Text, View } from "react-native";
+import { useSafeAreaInsets } from "react-native-safe-area-context";
 import Animated, { FadeIn, FadeOut } from "react-native-reanimated";
 import Svg, { Path } from "react-native-svg";
 import { snapshot, type Coach } from "@/engine/analysis";
 import { coach } from "@/engine/api";
 import { faceWanted } from "@/engine/face";
 import { useRun, type Result } from "@/engine/run";
-import { face, useCalm, useFlow, useFrame, useScene, waterSize, type Place } from "@/flow";
-import { Big, lineSize, Orb, Primary, Quiet, Say, Soft } from "@/flow-ui";
+import { useCalm, useFlow, useFrame, useScene, type Place } from "@/flow";
+import { Floor, Big, lineSize, Orb, Primary, Quiet, Say, Soft } from "@/flow-ui";
 import { clampLength, DEFAULT_LENGTH, LENGTHS } from "@/lines";
 import { markSaid, topUp } from "@/made-lines";
 import { dayKey, todaysLines, withMine } from "@/plan";
 import { moment, say } from "@/praise";
 import { picks, sessionSummary, type Pick } from "@/picks";
-import { markChanged, saveRead, unmarkChanged, withChanged } from "@/reads";
+import { markSaidOnce } from "@/bank";
+import { Arrive, T } from "@/glass";
+import { practiceSet, type SetKey } from "@/sets";
+import { headline, lineToUse, takeOf } from "@/takes";
+import { TakeRow, UseLine } from "@/take-row";
+import { addWin } from "@/wins";
+import { markChanged, reclaim, saveRead, withChanged } from "@/reads";
 import { countSession } from "@/reminders";
 import { Review } from "@/review";
-import { getState, update, useStore, type Feel } from "@/store";
+import { getState, update, useStore } from "@/store";
 import { space, strongFace } from "@/theme";
 import { Btn, H, H2, Lede, LinkText, Screen, Sheet, Stepper, Toggle, Top } from "@/ui";
 import { VoiceLine } from "@/voice-line-view";
 import { Water } from "@/water/water";
 
-type Stage = "run" | "river" | "word" | "review" | "swap" | "feel" | "widened" | "close";
+type Stage = "run" | "takes" | "word" | "review";
 
-// Where the two stones stand, on the 390 by 844 design.
-const SPOTS = [{ x: 126, y: 318, r: 66 }, { x: 276, y: 506, r: 52 }];
-const PLACE: Record<Exclude<Stage, "review">, Place> = { run: "run", river: "river", word: "word", swap: "close", feel: "feel", widened: "widened", close: "close" };
+const PLACE: Record<Exclude<Stage, "review">, Place> = { run: "run", takes: "sea", word: "word" };
 // The long curve of an eased start, drawn over a hard one for comparison.
 const EASED = "M60 200 " + Array.from({ length: 28 }, (_, i) => { const u = Math.min(1, (i * 10) / 250); return `L${60 + i * 10} ${(200 - 180 * u * u * (3 - 2 * u)).toFixed(1)}`; }).join(" ");
-
-const lines0 = () => Math.max(getState().totals?.lines ?? 0, 0);
 
 export default function Practice() {
   const router = useRouter();
@@ -44,13 +47,15 @@ export default function Practice() {
   const f = useFrame();
   const calm = useCalm();
   const s = useStore((x) => x);
-  const params = useLocalSearchParams<{ free?: string; mine?: string; say?: string }>();
+  const params = useLocalSearchParams<{ free?: string; mine?: string; say?: string; set?: SetKey }>();
   const free = params.free === "1";
   // Their own words: every saved line, or the one line from "Something coming up?".
-  const own = params.mine === "1" || Boolean(params.say);
+  const own = params.mine === "1" || Boolean(params.say) || Boolean(params.set);
+  const [set] = useState(() => (params.set ? practiceSet(getState(), params.set) : null));
   const [lines, setLines] = useState(() => {
     const st = getState();
     if (params.say) return [params.say];
+    if (set?.lines.length) return set.lines;
     if (free) return ["Say anything you like"];
     if (params.mine === "1" && st.myLines?.length) return st.myLines.slice(0, 16).map((l) => l.text);
     return withMine(st, withChanged(st, todaysLines(st)));
@@ -63,14 +68,11 @@ export default function Practice() {
   const [again, setAgain] = useState<Pick | null>(null); // going back for one word's line
   const [praise, setPraise] = useState<{ text: string; n: number } | null>(null);
   const [rings, setRings] = useState(0);
-  const [good, setGood] = useState("");
-  const [hardLine, setHardLine] = useState("");
   const [note, setNote] = useState<Coach | null>(null);
 
   const length = s.lineLength ?? DEFAULT_LENGTH;
   const line = again?.line ?? lines[index] ?? null;
   const last = again !== null || index >= lines.length - 1;
-  const [sizeBefore] = useState(() => waterSize(lines0()));
   const kept = useRef<string[]>([]);
   const changed = useRef<string[]>([]);
   // Lines here because their word was changed on an earlier day.
@@ -91,7 +93,7 @@ export default function Practice() {
       // A line that came back is settled once it's been said as written.
       kept.current = [...kept.current, back];
       cameBack.delete(r.line);
-      unmarkChanged(r.line);
+      reclaim(r.line, back);
     }
     if (stageNow.current !== "run" || r.again || r.id - praisedAt.current < 3) return;
     const did = moment(r, back);
@@ -140,27 +142,30 @@ export default function Practice() {
 
   // ---- moving through ----
   const counted = useRef(false);
-  const toRiver = () => {
+  const toTakes = () => {
     setPraise(null);
     setAgain(null);
     setMenu(false);
-    setStage("river");
+    setStage("takes");
     if (counted.current) return;
     counted.current = true;
-    countSession();
+    countSession(set?.win ?? "You practiced");
   };
 
   const next = () => {
     if (phase !== "listening") return;
-    void run.said(free ? null : line, { stretching, more: !last, again: Boolean(again) });
-    if (line && !free) markSaid(line);
-    if (last) return toRiver();
+    void run.said(free || set?.own ? null : line, { stretching, more: !last, again: Boolean(again), quiet: set?.unmeasured });
+    if (line && !free) {
+      markSaid(line);
+      markSaidOnce(line);
+    }
+    if (last) return toTakes();
     setIndex(index + 1);
   };
 
   const stop = () => {
     run.close();
-    if (again || results.length || waiting) return toRiver();
+    if (again || results.length || waiting) return toTakes();
     leave();
   };
 
@@ -200,19 +205,29 @@ export default function Practice() {
   const most = s.noteEvery === 0 ? 0 : s.noteEvery === 3 ? 1 : 2;
   const settled = waiting === 0;
   const found = useMemo(() => (settled ? picks(results, most) : []), [results, most, settled]);
-  const stones = useMemo(() => found.map((_, i) => SPOTS[i]), [found]);
 
-  // One true thing about the whole run, once every line is in.
-  const goodFor = useRef(-1);
+  // What each line gets beside it, and the one measured thing at the top.
+  const firsts = useMemo(() => results.filter((r) => !r.again), [results]);
+  const went = again ?? (results.some((r) => r.again) ? word : null);
+  const head = !settled ? "Listening back" : set?.unmeasured ? "You stuttered\non purpose" : headline(results, went?.word ?? "");
+  const carry = useMemo(() => (free || set?.own ? "" : lineToUse(firsts)), [firsts, free, set]);
+
+  // Counted once the lines are in: staying with a word, and the voice for Progress.
+  const tallied = useRef(0);
   useEffect(() => {
-    if (stage !== "river" || !settled || goodFor.current === results.length) return;
-    goodFor.current = results.length;
-    const back = results.findLast((r) => r.again);
-    // Easing into a word isn't praised while the same word stands in the water.
-    const did = results.map((r) => moment(r)).filter((m) => m !== null).filter((m) => m.what !== "eased" || !found.some((p) => p.word.toLowerCase() === m.word.toLowerCase()));
-    const best = back ? { what: "back" as const, word: word?.word ?? "" } : kept.current.length ? { what: "kept" as const, word: kept.current[0] } : (did.find((m) => m.what === "stayed") ?? did[0]);
-    setGood(best ? say(best.what, best.word) : results.length ? `${results.length} ${results.length === 1 ? "line" : "lines"} out loud` : "");
-  }, [stage, settled, results, word, found]);
+    if (stage !== "takes" || !settled || tallied.current === results.length) return;
+    const fresh = results.slice(tallied.current);
+    tallied.current = results.length;
+    const stuck = fresh.map((r) => takeOf(r)).filter((t) => t.stuck);
+    const shape = results.findLast((r) => r.shape.length)?.shape;
+    update((x) => ({
+      stayed: (x.stayed ?? 0) + stuck.length,
+      wentBack: (x.wentBack ?? 0) + fresh.filter((r) => r.again).length,
+      ...(shape ? { lastShape: shape.map((v) => Math.round(v * 100) / 100) } : {}),
+    }));
+    if (stuck.length) addWin(`You stayed with “${stuck[0].word}”`, "practice");
+    if (fresh.some((r) => r.again) && word) addWin(`You went back for “${word.word}”`, "practice");
+  }, [stage, settled, results, word]);
 
   // One note on the whole run, written while they look at the water. It also
   // picks tomorrow's lines. One call a session.
@@ -231,58 +246,42 @@ export default function Practice() {
       .catch(() => {}); // the lines are still there to look at
   }, [stage, settled, results]);
 
-  // A word the line had and they didn't say. Asked about once, and only then.
-  const swap = useMemo(() => {
-    for (const r of results) {
-      const x = r.swaps.find((y) => y.planned.split(" ").length <= 3); // longer is another sentence, not a swap
-      if (x && r.line) return { line: r.line, ...x };
-    }
-    return null;
-  }, [results]);
-  const [answered, setAnswered] = useState(false);
-  const answer = (yes: boolean) => {
-    if (!swap) return;
-    setAnswered(true);
-    if (yes) {
-      changed.current = [...changed.current, swap.planned];
-      markChanged(swap.line, swap.planned);
-    }
-    saveRead({ from: "practice", meant: yes ? "swap" : "yes" });
-    setStage("feel");
+  // A word the line had and they didn't say. It's asked on the line itself, and only
+  // they know. "I changed it" brings that line back on another day.
+  const [owned, setOwned] = useState<number[]>([]);
+  const swapOf = (r: Result) => (r.line ? r.swaps.find((y) => y.planned.split(" ").length <= 3) : undefined); // longer is another sentence, not a swap
+  const changedIt = (r: Result) => {
+    const x = swapOf(r);
+    if (!x || !r.line) return;
+    setOwned((o) => [...o, r.id]);
+    changed.current = [...changed.current, x.planned];
+    markChanged(r.line, x.planned);
+    saveRead({ from: "practice", meant: "swap" });
   };
 
-  const leaveRiver = () => setStage(swap && !answered ? "swap" : "feel");
-
-  const felt = useRef(false);
-  const feel = (was: Feel["was"]) => {
-    if (felt.current) return;
-    felt.current = true;
-    const step = was === "easy" ? 1 : was === "hard" ? -1 : 0;
-    update((x) => ({
-      feels: [...(x.feels ?? []), { on: dayKey(), was }].slice(-200),
-      ...(step && !own && !free ? { lineLength: clampLength((x.lineLength ?? DEFAULT_LENGTH) + step) } : {}),
-    }));
-    if (waterSize(lines0()) !== sizeBefore) return setStage("widened");
-    if (was !== "hard") return leave();
-    setHardLine(say("hard"));
-    setStage("close");
+  const look = (r: Result) => {
+    const known = found.find((p) => p.id === r.id);
+    const t = takeOf(r);
+    setWord(known ?? { id: r.id, line: r.line ?? r.text, word: t.word, type: "take", sub: t.note || "Hear it, or say it again", tip: t.stuck ? "Go back to the start and ease in" : "Let air move first" });
+    setStage("word");
   };
 
   // ---- drawing ----
-  const place: Place = stage === "review" ? "river" : stage === "word" && word?.type === "hard_onset" ? "hardword" : PLACE[stage];
+  const place: Place = stage === "review" ? "sea" : stage === "word" && word?.type === "hard_onset" ? "hardword" : PLACE[stage];
   // It opens on Today's water, so going in looks like the level rising.
   const [arrived, setArrived] = useState(false);
   useEffect(() => {
     const go = setTimeout(() => setArrived(true), 60);
     return () => clearTimeout(go);
   }, []);
-  const scene = useScene(arrived ? place : "today", stage === "river" ? stones : undefined);
-  const light = place === "run" || place === "river" || place === "close" || place === "widened";
+  const scene = useScene(arrived ? place : "today");
+  const light = place === "run" || place === "sea";
+  const inset = useSafeAreaInsets();
 
   if (stage === "run" && phase === "off") {
     return (
       <Screen
-        top={<Top close onBack={() => (results.length ? toRiver() : leave())} />}
+        top={<Top close onBack={() => (results.length ? toTakes() : leave())} />}
         foot={
           <>
             <Btn title="No-voice session" onPress={() => router.replace("/quiet")} />
@@ -298,7 +297,7 @@ export default function Practice() {
     );
   }
 
-  if (stage === "review") return <Review results={results} note={note} playing={run.playing} onPlay={(r) => void run.play(r)} onBack={() => setStage("river")} />;
+  if (stage === "review") return <Review results={results} note={note} playing={run.playing} onPlay={(r) => void run.play(r)} onBack={() => setStage("takes")} />;
 
   const shown = (line ?? "").replace(/\.$/, ""); // set this large, a full stop only adds weight
   const heard = word ? results.find((r) => r.id === word.id) : undefined;
@@ -337,52 +336,53 @@ export default function Practice() {
         </>
       ) : null}
 
-      {stage === "river" ? (
+      {stage === "takes" ? (
         <>
-          <Big color={c.on} size={56} top={64} calm={calm}>{"You kept\ngoing"}</Big>
-          <Soft key={settled ? "in" : "wait"} wait={settled ? 500 : 300}>
-            {!settled ? (
-              <Say color={c.on2} top={198}>Listening back</Say>
-            ) : run.problem ? (
-              <>
-                <Say color={c.on} top={198}>{`I couldn't send some of that. ${run.problem} It still counts.`}</Say>
-                <Quiet title="Send it again" onPress={run.resend} top={250} color={c.on} />
-              </>
-            ) : (
-              <Say color={c.on2} top={198}>{good}</Say>
-            )}
-          </Soft>
-          {found.map((p, i) => {
-            const spot = SPOTS[i];
-            return (
-              <Animated.View key={p.word} entering={FadeIn.duration(420).delay(700 + i * 200)} exiting={FadeOut.duration(170)} style={{ position: "absolute", left: f.x(spot.x - spot.r), top: f.y(spot.y) - f.x(spot.r), width: f.x(spot.r * 2), height: f.x(spot.r * 2) }}>
-                <Pressable
-                  accessibilityRole="button"
-                  accessibilityLabel={`${p.word}. Look at it again`}
-                  onPress={() => {
-                    setWord(p);
-                    setStage("word");
-                  }}
-                  style={{ flex: 1, alignItems: "center", justifyContent: "center", paddingHorizontal: 10 }}
-                >
-                  <Text allowFontScaling={false} numberOfLines={1} adjustsFontSizeToFit style={{ fontFamily: face.strong, fontSize: i ? 26 : 30, letterSpacing: -0.5, color: c.stoneInk }}>{p.word}</Text>
-                </Pressable>
-              </Animated.View>
-            );
-          })}
-          {results.length ? (
-            <Soft wait={900}>
-              <Quiet title="See every line" onPress={() => setStage("review")} top={612} color={c.on} />
-            </Soft>
-          ) : null}
-          <Primary title="Done" onPress={leaveRiver} />
+          <ScrollView showsVerticalScrollIndicator={false} contentContainerStyle={{ paddingTop: Math.max(inset.top + 10, f.y(62)), paddingHorizontal: f.x(20), paddingBottom: f.y(150) }}>
+            <Arrive key={settled ? "in" : "wait"}>
+              <View accessible accessibilityRole="header" accessibilityLiveRegion="polite">
+                <T big size={40}>{head}</T>
+              </View>
+              {settled && run.problem ? (
+                <View style={{ marginTop: 10 }}>
+                  <T color={c.on2}>{`Some of that couldn’t be sent. ${run.problem} It still counts.`}</T>
+                  <View style={{ height: 52 }}><Quiet title="Send it again" onPress={run.resend} top={0} color={c.on} /></View>
+                </View>
+              ) : null}
+              <View style={{ marginTop: f.y(18), gap: 8 }}>
+                {firsts.map((r) => {
+                  const x = swapOf(r);
+                  return (
+                    <TakeRow
+                      key={r.id}
+                      result={r}
+                      own={Boolean(free || set?.own)}
+                      playing={run.playing === r.id}
+                      heard={x && !owned.includes(r.id) ? x : null}
+                      back={owned.includes(r.id)}
+                      onPlay={() => void run.play(r)}
+                      onOpen={free || set?.own ? undefined : () => look(r)}
+                      onChanged={() => changedIt(r)}
+                    />
+                  );
+                })}
+                {Array.from({ length: waiting }, (_, i) => <TakeRow key={`w${i}`} />)}
+                {settled && carry ? <UseLine line={carry} /> : null}
+              </View>
+              {settled && note ? (
+                <View style={{ height: 60 }}><Quiet title="See what it heard, word by word" onPress={() => setStage("review")} top={4} color={c.on} /></View>
+              ) : null}
+            </Arrive>
+          </ScrollView>
+          <Floor deep={5} />
+          <Primary title="Done" onPress={leave} top={732} height={64} size={22} />
         </>
       ) : null}
 
       {stage === "word" && word ? (
         <>
           <Soft>
-            <Orb label="Back to the run" icon="close" onPress={() => setStage("river")} left={16} top={60} />
+            <Orb label="Back to your lines" icon="close" onPress={() => setStage("takes")} left={16} top={60} />
             {heard ? <Orb label={run.playing === heard.id ? "Stop" : "Hear yourself"} icon={run.playing === heard.id ? "stop" : "play"} onPress={() => void run.play(heard)} left={310} top={134} size={56} /> : null}
           </Soft>
           <Big color={c.ink} size={Math.min(60, 560 / Math.max(6, word.word.length))} top={128} calm={calm} wait={340}>{word.word}</Big>
@@ -399,49 +399,6 @@ export default function Practice() {
             </Soft>
           ) : null}
           <Primary title="Say it again" onPress={() => goAgain(word)} />
-        </>
-      ) : null}
-
-      {stage === "swap" && swap ? (
-        <>
-          <Big color={c.on} size={52} top={100} calm={calm}>{"Did you change\na word"}</Big>
-          <Soft wait={420}>
-            <Say color={c.on} top={236} size={20}>{`The line said “${swap.planned}”. I heard “${swap.said}”.`}</Say>
-          </Soft>
-          <Soft wait={500}>
-            <Primary title="I changed it" onPress={() => answer(true)} top={590} height={70} size={24} />
-            <Quiet title="You misheard" onPress={() => answer(false)} top={686} color={c.on} />
-          </Soft>
-        </>
-      ) : null}
-
-      {stage === "feel" ? (
-        <>
-          <Big color={c.ink} size={60} top={72} calm={calm}>{"How was\nthat"}</Big>
-          {(([["Easy", "easy", 216, 156, c.dark ? c.on : "#0A2A30"], ["Okay", "okay", 400, 160, c.on], ["Hard", "hard", 600, 170, c.on]]) as [string, Feel["was"], number, number, string][]).map(([title, was, top, tall, color], i) => (
-            <Animated.View key={was} entering={FadeIn.duration(420).delay(380 + i * 90)} style={{ position: "absolute", left: 0, right: 0, top: f.y(top), height: f.y(tall) }}>
-              <Pressable accessibilityRole="button" onPress={() => feel(was)} style={({ pressed }) => ({ flex: 1, justifyContent: "center", alignItems: "flex-end", paddingHorizontal: 32, opacity: pressed ? 0.6 : 1 })}>
-                <Text maxFontSizeMultiplier={1.2} style={{ fontFamily: face.big, fontSize: 48, lineHeight: 56, letterSpacing: -1.2, color }}>{title}</Text>
-              </Pressable>
-            </Animated.View>
-          ))}
-        </>
-      ) : null}
-
-      {stage === "widened" ? (
-        <>
-          <Big color={c.on} size={60} top={456} calm={calm} wait={1400}>{`Your ${sizeBefore}\nis a ${waterSize(lines0())}`}</Big>
-          <Soft wait={1750}>
-            <Say color={c.on} top={596} size={20}>{`${lines0()} times out loud`}</Say>
-          </Soft>
-          <Primary title="Done" onPress={leave} />
-        </>
-      ) : null}
-
-      {stage === "close" ? (
-        <>
-          <Big color={c.on} size={48} top={128} calm={calm}>{hardLine}</Big>
-          <Primary title="Done" onPress={leave} />
         </>
       ) : null}
 

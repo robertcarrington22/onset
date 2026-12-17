@@ -71,7 +71,7 @@ export function linesUserMessage({ sounds, length, count, avoid = [], situations
 const words = (line) => line.trim().split(/\s+/).filter(Boolean);
 const OFF_TOPIC = /\b(stutter\w*|stammer\w*|fluen\w*|speech therap\w*)\b/i;
 // Words the prompt rules out, enforced here because a prompt alone leaks.
-const RULED_OUT = /\b(just|fix\w*|cure\w*|smooth\w*|brave\w*|journey\w*|overcome|fight\w*)\b/i;
+const RULED_OUT = /\b(just|fix\w*|cure\w*|smooth(?!ie)\w*|brave\w*|journey\w*|overcome|fight\w*)\b/i;
 // The fewest words on a chosen sound, by length: the opener alone for one
 // word or a short phrase, more as lines get longer.
 const MIN_LOADED = [1, 1, 2, 3, 5];
@@ -90,8 +90,8 @@ export function lineProblem(line, sounds, length) {
   const [lo, hi] = LENGTH_WORDS[length];
   if (ws.length < lo || ws.length > hi) return "length";
   if (!sounds.includes(initialSound(ws[0]).sound)) return "opener";
-  if (loadedCount(line, sounds) < MIN_LOADED[length]) return "thin";
   if (OFF_TOPIC.test(line) || RULED_OUT.test(line) || breaksCopyRules(line)) return "copy";
+  if (loadedCount(line, sounds) < MIN_LOADED[length]) return "thin";
   return "";
 }
 

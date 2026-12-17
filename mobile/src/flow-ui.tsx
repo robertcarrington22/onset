@@ -95,23 +95,34 @@ export function Orb({ label, icon, onPress, left, top, on, size = 44 }: { label:
 }
 
 // The one button. It stays put while the words behind it change.
-export function Primary({ title, onPress, top = 676, height = 100, size = 32 }: { title: string; onPress: () => void; top?: number; height?: number; size?: number }) {
+// Where a list goes under the button at the bottom, the water closes over it.
+export function Floor({ deep = 2 }: { deep?: number }) {
+  const c = useFlow();
+  const f = useFrame();
+  const to = c.water.layers[deep];
+  return <View pointerEvents="none" style={{ position: "absolute", left: 0, right: 0, bottom: 0, height: f.y(176), experimental_backgroundImage: `linear-gradient(to bottom, ${to}00 0%, ${to}F2 38%, ${to} 100%)` }} />;
+}
+
+export function Primary({ title, onPress, top = 676, height = 100, size = 32, left = 24, width = 342, dim }: { title: string; onPress: () => void; top?: number; height?: number; size?: number; left?: number; width?: number; dim?: boolean }) {
   const c = useFlow();
   const f = useFrame();
   return (
     <Pressable
       accessibilityRole="button"
       accessibilityLabel={title}
+      accessibilityState={{ disabled: Boolean(dim) }}
       onPress={() => {
+        if (dim) return;
         if (IOS) void Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Soft).catch(() => {});
         onPress();
       }}
       style={({ pressed }) => ({
         position: "absolute",
-        left: f.x(24),
-        width: f.x(342),
+        left: f.x(left),
+        width: f.x(width),
         top: f.y(top),
         height: f.y(height),
+        opacity: dim ? 0.5 : 1,
         borderRadius: f.y(height) / 2,
         backgroundColor: c.button,
         alignItems: "center",

@@ -15,14 +15,14 @@ export default function Short() {
         <Btn
           title="I said it"
           onPress={() => {
-            countSession();
+            countSession("You said one line on a low day");
             router.back();
           }}
         />
       }
     >
       <Lab>One minute</Lab>
-      <H>One line. Say it twice.</H>
+      <H>One line, said twice</H>
       <Spoken style={{ marginTop: 18 }}>{line}</Spoken>
       <Muted style={{ marginTop: 10 }}>However it comes out, you're done after that.</Muted>
     </Screen>

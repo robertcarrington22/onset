@@ -31,7 +31,7 @@ export default function RungScreen() {
     >
       <Lab>{rungStatus(rung, s)}</Lab>
       {naming === null ? (
-        <H>{rung.title}.</H>
+        <H>{rung.title.replace(/\.$/, "")}</H>
       ) : (
         <>
           <Field label="Call it" value={naming} onChangeText={setNaming} autoFocus onSubmitEditing={rename} returnKeyType="done" />

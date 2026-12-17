@@ -35,7 +35,7 @@ export default function Stored() {
         </>
       }
     >
-      <H>What's stored.</H>
+      <H>What's stored</H>
       <Row title="Recordings" sub="Onset doesn't keep them. Audio passes through Cloudflare to become text. The file stays on your phone so you can hear it back or send it again, and it's deleted when you move on." />
       <Row title="Who else sees your words" sub="The text goes to Anthropic's Claude to write replies and notes and to play the other person when you rehearse, under Anthropic's API terms. Replies pass through Cloudflare to become the voice. Onset keeps none of it there." />
       <Row title="Lines written for your sounds" sub="The sounds you pick and the names of your situations go to Claude so it can write practice lines. Nothing else about you goes with them." />

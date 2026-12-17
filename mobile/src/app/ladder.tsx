@@ -21,7 +21,7 @@ export default function Ladder() {
 
   return (
     <Screen top={<Top back right={<LinkText title="Move" onPress={() => router.push("/ladder-edit")} />} />}>
-      <H>Out in the world.</H>
+      <H>Out in the world</H>
       <Lede>Hardest at the top. Pick any one, any time.</Lede>
       {s.ladder.map((r) => (
         <Row

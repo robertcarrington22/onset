@@ -14,7 +14,7 @@ export default function Quiet() {
   const hasReadStep = Boolean(kept || s.badWeekNote);
 
   const finish = () => {
-    countSession();
+    countSession("You showed up without your voice");
     router.back();
   };
 
@@ -22,7 +22,7 @@ export default function Quiet() {
     return (
       <Screen top={<Top close step={33} />} foot={<Btn title="Next" onPress={() => setStep(2)} />}>
         <Lab>No-voice session</Lab>
-        <H>Mouth these. No sound.</H>
+        <H>Mouth these, with no sound</H>
         <Lede>Feel where the first sound starts.</Lede>
         {lines.map((l) => (
           <Row key={l} title={l} />
@@ -38,7 +38,7 @@ export default function Quiet() {
         foot={hasReadStep ? <Btn title="Next" onPress={() => setStep(3)} /> : <Btn title="Done. That counts." onPress={finish} />}
       >
         <Lab>Run it through</Lab>
-        <H>{s.real ? `Picture this: ${s.real.what}` : "Picture your next hard moment."}</H>
+        <H>{s.real ? `Picture this: ${s.real.what}` : "Picture your next hard moment"}</H>
         <Lede>Go through it in your head, start to end, with the words you mean to say.</Lede>
         <Block>
           <Muted>This keeps the habit going. It doesn't replace saying it out loud, and that's fine for today.</Muted>
@@ -50,7 +50,7 @@ export default function Quiet() {
   return (
     <Screen top={<Top back onBack={() => setStep(2)} step={100} />} foot={<Btn title="Done. That counts." onPress={finish} />}>
       <Lab>From your notes</Lab>
-      <H>Read this once.</H>
+      <H>Read this once</H>
       <Spoken style={{ marginTop: 14 }}>{kept?.line ?? s.badWeekNote}</Spoken>
       {kept ? <Muted style={{ marginTop: 8 }}>You wrote this on {kept.on}.</Muted> : null}
     </Screen>

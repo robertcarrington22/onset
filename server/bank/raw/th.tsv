@@ -1467,3 +1467,436 @@
 3	out	The leaves are changing, the drive there is beautiful
 3	out	There’s a long wait at the border, they say
 3	out	The cabin has no wifi, though that’s the point
+2	home	They want a dog, the landlord doesn’t
+2	home	Thanks for watering the plants, they look great
+2	home	Thicken the gravy, then turn the heat down
+2	home	The dog ate the cake, the whole thing
+2	home	They patched the roof, though it still drips
+2	home	The field trip form is on the fridge
+2	home	There’s cereal, though the milk’s gone
+2	home	The puppy chewed through the charger cord
+2	home	Then the smoke alarm went off, again
+2	home	Their bedtime is eight, then lights out
+2	home	The cat brought a mouse to the door
+2	home	Those dishes have been there since Thursday
+2	home	The heater clicks on around three
+2	home	That’s the fourth sock with no match
+2	home	The recipe calls for three eggs, though
+2	home	Then sprinkle the cheese over the top
+2	home	The soup is better the second day
+2	home	There goes the power, again
+2	home	They’re visiting for Thanksgiving, all three of them
+2	home	Those curtains let in all the light
+2	phone	The cable guy comes between three and five
+2	phone	There’s a package for you downstairs, then
+2	phone	Then meet me at the theater at seven
+2	phone	That’s my sister on the other line
+2	phone	Their number changed, I’ll send the new one
+2	phone	Three texts, then nothing, is everything okay?
+2	phone	They said the part comes Thursday
+2	phone	The call dropped, then the text came through
+2	phone	Thought that was you calling, sorry
+2	phone	The doorbell camera shows them at the door
+2	phone	That voicemail was three minutes long, though
+2	meet	The elevator is out, take the stairs there
+2	meet	Then I changed my mind, thankfully
+2	meet	Their baby is due in the spring
+2	meet	The new couple upstairs seems nice, though
+2	meet	That band plays here every third Friday
+2	meet	They brought their dog to the party
+2	meet	The theater downtown is showing old movies
+2	meet	The guy with the hat, that’s Theo
+2	meet	Thea and I take the same train
+2	meet	That restaurant they opened is always packed
+2	work	The camera’s off, but I can hear them
+2	work	That idea came from the intern, though
+2	work	The coffee machine on three works again
+2	work	The new system beats the old one
+2	work	The vendor sent the wrong invoice, then another
+2	work	That’s their final offer, they said
+2	work	The thing is, they need it Thursday
+2	work	Those numbers look better than the forecast
+2	work	They loved the demo, then asked for pricing
+2	work	The quarterly review is on the thirtieth
+2	work	There’s a fire drill at three today
+2	work	Thank them for the quick turnaround
+2	work	The schedule is tight, though doable
+2	work	Then we’ll circle back after the holiday
+2	work	That client is thrilled with the results
+2	shop	The shoes came in the wrong size
+2	shop	There’s a coupon, though it expired
+2	shop	The store brand is cheaper than that
+2	shop	The color looked different in the photo
+2	shop	The one in the window, that’s it
+2	shop	Then I’ll come back when they restock
+2	shop	That couch is comfier than it looks
+2	shop	These mugs come in a set of three
+2	shop	The pharmacy closes at nine, then?
+2	shop	They had the same thing online for less
+2	help	The flight was cancelled, then what?
+2	help	The tire’s flat, is there a pump there?
+2	help	The stroller won’t fold, show me the trick?
+2	help	There’s a car blocking the driveway there
+2	help	The power’s out on the third floor
+2	help	This road ends, then which way?
+2	help	The machine ate my card, then beeped
+2	help	The toilet’s clogged, there’s no plunger
+2	doctor	The headache starts at three, then fades
+2	doctor	That spot on my arm got bigger, though
+2	doctor	There’s a sharp pain in the heel
+2	doctor	The baby has a rash on the cheeks
+2	doctor	That shot hurt less than I thought
+2	doctor	The inhaler helps, though not at night
+2	doctor	The cast comes off on Thursday
+2	doctor	Then the itching started, all over
+2	doctor	The stitches dissolve on their own, right?
+2	doctor	They want the blood test by Thursday
+2	order	There’s no dressing on the salad there
+2	order	The coffee’s cold, would you mind, though?
+2	order	This table wobbles, could we move there?
+2	order	The kids want the nuggets, then ice cream
+2	order	The check, then a box for this
+2	order	Thanks, the soup was perfect today
+2	order	That’s the right order, thanks so much
+2	order	The fries are the best thing here
+2	order	They’re out of the special, then?
+2	out	They lost our luggage, so that’s fun
+2	out	The hotel pool beats the beach, though
+2	out	That road’s closed, take the other one
+2	out	The leaves are changing, the drive is gorgeous
+2	out	The wait at the border is three hours
+2	out	Then the sun came out, finally
+2	out	They’re showing the game at the bar downtown
+2	out	The parade route goes right through our street
+2	out	The lifeguard waved them back from the rocks
+2	out	There’s a shortcut through the park there
+2	out	The fog was so thick on the bridge
+2	out	Thirty minutes to the airport, then security
+2	out	The trail ends at the waterfall, though
+2	out	They canceled the race because of the heat
+2	out	Three hours in the car, then the beach
+3	home	That’s the last diaper, put them on the list
+3	work	The team offsite is the third week of June
+3	out	The pool’s closed the third day in a row
+3	out	The tickets for the theater are in the car
+3	out	The view from the top was worth that climb
+2	home	The twins share a room, though not forever
+2	home	The kitchen smells like garlic, that’s fine
+2	home	Those socks are mine, give them back
+2	home	They grow out of their shoes so fast
+2	home	The tub drains slowly, then gurgles
+2	home	The porch light burned out, there’s a spare
+2	home	Then wipe the counters, they’re sticky
+2	home	The basement floods every time there’s rain
+2	home	There’s a bird nest in the gutter
+2	home	They’re finally old enough for the big pool
+2	phone	The doctor wants to see them Thursday
+2	phone	The front desk has your keys, they said
+2	phone	Thea called twice, then texted
+2	phone	The landlord wants to show the place Thursday
+2	phone	They’re boarding now, then they land at three
+2	meet	That costume is amazing, the hat especially
+2	meet	The kids hit it off, thankfully
+2	meet	The host made three kinds of pie
+2	meet	That’s the quietest I’ve seen them all night
+2	meet	There’s room on the couch, sit there
+2	meet	Thursday trivia at the pub, they’re in
+2	meet	The neighbors brought cookies, then stayed an hour
+2	meet	That was the longest elevator ride, honestly
+2	meet	Then the waiter sang to the whole table
+2	work	The website is down, though they’re on it
+2	work	They gave the account to the other team
+2	work	That deadline is the thirtieth, not the twentieth
+2	work	The whiteboard has the plan, take a photo
+2	work	Thanks, though the credit goes to Thea
+2	work	The board meets the third Monday
+2	work	There’s a typo in the title slide
+2	work	The intern’s last day is Thursday, though
+2	work	Their legal team has the contract now
+2	shop	The tag fell off, though it’s new
+2	shop	They’re out of the medium, then the large
+2	shop	The toaster broke after three weeks
+2	shop	That rug would look great in the hall
+2	shop	The garden center opens at nine on Thursdays
+2	shop	These lightbulbs are the warm kind, right?
+2	help	The website won’t take the code there
+2	help	They gave our table away, though we booked
+2	help	The parking meter took the coins, then nothing
+2	help	There’s glass on the floor in aisle three
+2	help	The bathroom door is locked from the inside
+2	doctor	The allergy shots start next Thursday
+2	doctor	The cut looks better than yesterday, though
+2	doctor	They’re checking the results this afternoon
+2	doctor	That cough syrup tastes awful, though it works
+2	order	Their pancakes are the size of the plate
+2	order	The spicy ones, then a side of rice
+2	order	The water’s fine, though, thanks
+2	out	The lake is warmer than the ocean, though
+2	out	They’re resurfacing the tennis courts this week
+2	out	The kids loved the aquarium, the sharks especially
+2	out	The bus was late, then it was full
+2	out	The fair is on through the weekend
+3	meet	Their house is the one with the red door
+3	out	There’s a shuttle from the lot to the gate
+3	home	They finally fell asleep, so let’s eat the leftover cake before they wake up
+3	home	That’s the third time this week the toddler has climbed out of the crib
+3	home	There’s a weird smell coming from the fridge, so I think something went bad
+3	home	The neighbors are getting a new fence, and they asked if we’d split the cost
+3	home	Thanks for picking up the groceries, I forgot the list on the counter again
+3	home	The heat went out last night, and the landlord says they can’t come until Thursday
+3	home	These are the last of the tomatoes from the garden, so let’s make sauce
+3	home	Those boxes in the hallway have been there since we moved, so let’s unpack them
+3	home	Their dog keeps getting into our yard through the gap in the fence
+3	home	The recipe said thirty minutes, but the chicken still looks pink in the middle
+3	home	There’s a mouse in the pantry, and the cat is completely useless about it
+3	home	The rent is due on the third, so send me your half by then
+3	home	That bill is higher than last month, so I think they charged us twice
+3	home	The kids have a half day on Thursday, so they’ll need lunch at home
+3	home	The teacher says they’re reading at a third grade level, which is great
+3	home	Their homework takes longer than mine did, and I think the math is harder
+3	home	They’re building a treehouse in the backyard, so the yard is a mess
+3	home	Thanks for doing the dishes, that was the last thing on my list
+3	home	Then the shelf collapsed, and all the books ended up on the floor
+3	home	There’s a leak in the roof again, right over the bed in the guest room
+3	phone	Thanks for the voicemail, I’ll call them tomorrow, though I doubt they’ll answer
+3	phone	They said the delivery comes between two and three, so I’m staying home
+3	phone	That was the vet, and they said the dog is ready to come home
+3	phone	The flight lands at three, then they’ll take the train into the city
+3	phone	There’s a message from the landlord, and he says the inspection is Thursday
+3	phone	Theo texted that they’re lost, so I sent them the address again
+3	phone	The connection is terrible, so I’ll call you back when I’m through the tunnel
+3	phone	Then she said she’d think about it and call me back on Thursday
+3	phone	The text says the package is at the door, but there’s nothing there
+3	phone	They put me on hold for thirty minutes, then the call dropped
+3	phone	Thought I’d let you know, the meeting moved to Thursday at three
+3	phone	The plumber can come Thursday, though they said it might be the afternoon
+3	phone	That number they gave me is wrong, so could you text me the right one?
+3	meet	They met in college, and they’ve been together through three cities and two dogs
+3	meet	The host is the one in the green sweater, over there by the fireplace
+3	meet	That’s the best story I’ve heard all year, tell them the part about the goat
+3	meet	The party is on the roof this year, so bring a jacket, though it’s warm
+3	meet	They’re bringing their kids, so we should put the breakable things away
+3	meet	The game night is at their place, and they said to bring a snack
+3	meet	That’s my favorite bakery in the city, the croissants are the best thing there
+3	meet	Then the waiter brought out a cake, and the whole restaurant sang to her
+3	meet	The date went well, though he talked about his cat the entire time
+3	meet	They’re getting married in the fall, and the wedding is at the lake house
+3	meet	The elevator broke down again, so I walked up the stairs to the thirteenth floor
+3	meet	The weather this week has been strange, though I’m not complaining about the sun
+3	meet	That’s a fair point, though I still think the other movie was better
+3	meet	The more I think about it, the more I think they’re right about the trip
+3	meet	The best part of the reunion was seeing the teachers, they remembered everyone
+3	work	The client wants three new options by Thursday, so let’s split them up
+3	work	That’s the slide with the numbers they asked about, so walk them through it
+3	work	The draft is in the shared folder, so take a look and leave comments there
+3	work	There are three things we need to decide today, then we can wrap up
+3	work	The video keeps freezing, so I’ll turn off the camera and keep talking through it
+3	work	Thanks for staying late, I know that wasn’t the plan for your Thursday
+3	work	The new hire starts Thursday, so let’s make sure their laptop is ready by then
+3	work	Think about the feedback over the weekend, then we’ll talk through it Monday
+3	work	They agreed to the terms, so the contract goes out to them this afternoon
+3	work	The thing is, they want it faster, and we don’t have the people for that
+3	work	The printer on the third floor jammed again, so I’ll print these on two
+3	work	Their team keeps changing the scope, so let’s get the final version in writing
+3	work	Then I’ll take questions at the end, so hold them until the last slide
+3	work	The interview went well, and they said they’d decide by the end of the week
+3	work	That presentation was great, though the third section ran a little long
+3	shop	The tag says thirty, but it rang up forty, so could you check that?
+3	shop	The return policy is thirty days, so I think I’m still within the window
+3	shop	The sale ends Thursday, so I’ll think about it and come back then
+3	shop	That couch is the one they had in the window, though it’s cheaper online
+3	shop	The thrift store downtown has the best stuff, though you have to dig through it
+3	shop	The color in the photo was brighter than this, so I think I’ll return it
+3	shop	Thanks, though I think I’ll wait until they restock the other color
+3	help	There’s water coming through the ceiling in the bathroom, so could someone come up?
+3	help	The key card doesn’t work, so I think they deactivated it by mistake
+3	help	The elevator is stuck on the third floor, and there are people inside
+3	help	The heat hasn’t worked since Thursday, and the baby is sleeping in three layers
+3	help	Thanks for helping, I would have been there all night trying to figure that out
+3	doctor	There’s a rash on the back of my neck that started on Thursday
+3	doctor	The pain is sharp at first, then it fades into this dull ache
+3	doctor	That medicine made me so sleepy that I slept through the alarm twice
+3	doctor	The swelling went down, though the knee still hurts on the stairs
+3	doctor	They said to take it with food, but the pharmacy label says the opposite
+3	doctor	The test results came back, and they said everything looks normal, thankfully
+3	doctor	Thanks for squeezing me in, the pain got worse through the night
+3	order	The fish tacos, but could they leave off the cabbage? Thanks so much
+3	order	Then we’ll share the chocolate cake, the one with the berries on top
+3	order	That’s not what I ordered, though it looks good, I asked for the chicken
+3	order	The kids will split the mac and cheese, then they’ll want ice cream
+3	order	Thin crust, well done, and could they cut it into squares for the kids?
+3	order	The special sounds great, though is there a way to get it without the mushrooms?
+3	order	They forgot the sauce in the takeout bag, so could you throw in a couple?
+3	order	Three waters, the check, and could we take the rest of this home?
+3	out	The game went into overtime, so we missed the train and took the bus home
+3	out	They scored in the last thirty seconds, and the whole stadium went nuts
+3	out	The trail is muddy after the rain, so wear the boots, not the sneakers
+3	out	That view at the top was worth the climb, though my legs are done
+3	out	The train is delayed by thirty minutes, so let’s grab coffee in the station
+3	out	There’s a rainbow over the bay, so look out the window on the left
+3	out	Then we drove up the coast to the lighthouse and watched the sunset there
+3	out	The forecast says thunderstorms all weekend, so let’s move the picnic to Thursday
+3	out	They closed the bridge for the parade, so the traffic downtown is terrible
+3	out	The flight leaves at six, so we’ll leave the house by three thirty
+3	out	The gate changed, so it’s at the other end of the terminal now, hurry
+3	out	Thunder woke the whole house up at three in the morning, even the dog
+3	out	The concert sold out in ten minutes, though there are tickets on the resale sites
+3	out	They upgraded our seats on the flight, so that was a nice surprise
+3	out	The ferry leaves every thirty minutes, so there’s no point running for this one
+3	out	The leaves are changing, so the drive through the mountains should be beautiful
+3	out	The hotel has a pool on the roof, though it’s too cold to use it
+3	out	Thanks for driving, I know the traffic through the city was awful
+3	home	The dryer ate another sock, so now there are three without a match
+3	home	They’re coming for Thanksgiving, all eleven of them, so we need more chairs
+3	work	The office is closed Thursday, so the meeting moves to the following Tuesday
+3	meet	That restaurant they opened downtown is booked through the end of the month
+3	out	The snow is so deep that they closed the trails on the north side
+3	phone	Their voicemail is full, so I texted them, then emailed, and still nothing
+3	home	Then the dog jumped in the pool, and the cat watched the whole thing
+3	home	They want to paint the living room, though I like the color now
+3	home	Then I realized I’d used the salt instead of the sugar, so they’re ruined
+3	home	The toilet upstairs keeps running, so jiggle the handle when you’re through there
+3	home	Think there’s a way to save for the trip if we skip takeout this month?
+3	phone	The school called, and they said she has a fever, so I’m going there now
+3	meet	Then we found out we grew up three streets apart, which was the wildest thing
+3	meet	Thanks for coming all the way out here, I know the drive is a lot
+3	meet	Then I changed my mind, went to the party, and I’m glad I did that
+3	work	They pushed the launch to the end of the month, so there’s more time
+3	work	The title is the thing I’d change, it doesn’t tell them what the report is
+3	shop	These jeans are too long, so is there a tailor here who can hem them?
+3	shop	There’s a stain on this sleeve, so is there another one in the back?
+3	help	This machine took my money, then gave me nothing, so who handles that?
+3	help	They gave us the wrong room, the one with the twins instead of the king
+3	help	The app says the store is open, but the doors are locked and it’s dark
+3	doctor	The cough gets worse at night, and then I can’t sleep through it
+3	doctor	The baby has had a fever for three days, so they told us to come
+3	order	There’s a hair in my soup, so could they make another one for me, thanks?
+3	out	The beach was packed, so we drove to the lake on the other side
+3	out	That sign says the exit is that way, but the door there is locked
+3	home	Thank you for watching the kids, they said you let them stay up late
+3	home	They broke the lamp playing tag, then hid the pieces behind the couch
+3	home	The cat threw up on the rug again, so that’s my morning
+3	home	Throw the towels in the dryer, then they can go back in the closet
+3	home	There’s pasta in the freezer, so thaw that for dinner if I’m late
+3	home	The neighbors’ party went until three, so the baby was up the whole night
+3	home	Their cousin is staying with us through Sunday, so the couch is taken
+3	home	The thermostat is set too high again, so who keeps touching that?
+3	home	They’re asking for a puppy for their birthday, and I think we’re caving
+3	home	Thaw the turkey in the fridge, not on the counter, that’s the rule
+3	phone	Thanks for calling back, I think the bill they sent me is wrong
+3	phone	They texted that the party is canceled, so the plans are off
+3	phone	The dentist called to move the cleaning to Thursday at three
+3	phone	That text was meant for my sister, so ignore the part about the cake
+3	meet	Those two are dating now, though they haven’t told anybody yet
+3	meet	The movie was too long, though the ending made up for the rest
+3	meet	They invited us to the lake for the weekend, so I think we should go
+3	meet	That’s a no for me, though thank you for thinking of me
+3	meet	They’re running late, so let’s order the drinks and wait for them there
+3	meet	The best man forgot the rings, then found them in the car
+3	work	The thing they want is a demo, not another deck, so let’s build that
+3	work	They need the numbers by Thursday, though Friday morning would work too
+3	work	That meeting could have been an email, though the snacks were good
+3	work	There’s a typo on the third slide, right there in the title
+3	shop	The thermos is on sale, though the lid on this one is cracked
+3	shop	They don’t carry that brand anymore, though there’s a similar one in aisle three
+3	shop	Those sneakers are the last pair, so I think I’ll take them
+3	help	They charged my card three times for the same thing, so can you check?
+3	doctor	The throat feels raw in the morning, then it gets better by lunch
+3	doctor	The therapist said to come back in three weeks, so I booked it
+3	doctor	That shot made my arm sore, though the rest of me feels fine
+3	order	The salmon, then the lemon tart, and they can bring them together
+3	order	Thanks, though I think we’ll wait for the others before we order
+3	order	The burger with no onions, and they can put the sauce on the side
+3	out	The hike took three hours, though the last mile was all uphill
+3	out	The trains are running every thirty minutes this weekend because of the work
+3	out	They found my bag on the plane, so it’s coming on the next flight
+3	out	The hotel lost the booking, then gave us a suite, so that worked out
+3	out	The parade goes right past their apartment, so they’re throwing a party
+3	out	The road through the canyon is closed, so the drive takes an extra hour
+3	out	There’s a farmers market on Thursday mornings, so let’s go there
+3	out	The lifeguard says the water is too rough, so they closed the beach
+4	home	The kids want to sleep in the tent tonight. I told them that’s fine if they bring the flashlight back in. Last time they left it out there and the batteries were gone by morning.
+4	home	There’s a leak under the sink again. I put a bowl there for now, but the cabinet smells like a swamp. Can you call the landlord tomorrow, since they never answer my number?
+4	home	The dog ate one of my socks this morning. Then he threw it up on the rug in the hall. I think that’s the third sock this month, so we need a hamper with a lid.
+4	home	Thanks for making dinner. The soup was the best thing I’ve eaten all week. Could you write down the recipe, though? I want to make it for my parents when they visit.
+4	home	They’re painting the hallway this weekend, so the house will smell for a few days. I think we should stay at your sister’s. She said the guest room is free through Monday.
+4	home	Their bus comes at seven forty, so they need to be up by seven. That gives them time for breakfast. If they dawdle, then they’re eating toast in the car again.
+4	home	The garden is finally doing something. There are three tomatoes on the vine and the basil is out of control. I think we’ll be giving that away to the neighbors by August.
+4	home	The heat went out again last night. I slept in a hoodie and two pairs of socks. They say the repair person can come Thursday, though they said that last week too.
+4	home	There’s a weird noise in the attic at night. I thought it was the wind, but then it started scratching. I think we have a squirrel, so who do we call for that?
+4	home	The twins finally learned to ride their bikes. They went up and down the street for three hours. Then they fell asleep on the couch before dinner, still in their helmets.
+4	home	Thanks for taking the trash out. I forgot that the pickup moved to Thursday this week because of the holiday. The bins were overflowing, so that saved us.
+4	phone	Thanks for the text. I saw it this morning, but then the day got away from me. Are you still free on Thursday? I think the place on the corner has a table for three.
+4	phone	The pharmacy called and said the refill is ready. They close at nine tonight, though. Could you grab it on the way home? It’s under my name at the counter in the back.
+4	phone	They put me on hold for forty minutes. Then the call dropped, and I had to start over. I think I’ll go to the store in person, since that seems faster than this.
+4	phone	This is a reminder that your appointment is Thursday at three. If you need to change the time, then please call the office. Thanks, and we’ll see you then.
+4	meet	They met on a train, if you can believe that. She dropped her book, he picked it up, and then they talked the whole way to Boston. Now they’ve been married thirty years.
+4	meet	Thanks for having us. The house looks great, and the food smells amazing. Where do you want the dessert? I think it needs to go in the fridge until we eat.
+4	meet	The wedding is in the mountains this year. They rented a whole lodge for the weekend. I think the drive is about three hours, so we should leave Friday after lunch.
+4	meet	The date went fine, I guess. He was nice, though he talked about his ex the entire time. Then he asked to split the check, which is fair, but I think I’m done there.
+4	meet	They’re throwing a surprise party for her on Thursday. Don’t say anything, though, she has no idea. We need everyone there by seven, before she gets home from work.
+4	meet	The reunion was strange in the best way. People I haven’t seen in ten years looked exactly the same. Then there were the ones I didn’t recognize at all, which was awkward.
+4	meet	Those are the neighbors I was telling you about. They moved in last month from Texas. Their kids are the same age as ours, so I think we should have them over.
+4	meet	That restaurant is always packed on Thursdays. I think we should try the place across the street instead. Their pasta is better anyway, and there’s never a wait.
+4	work	The client loved the first draft, though they want a few changes. They asked for a shorter intro and more photos in the third section. Can we turn that around by Thursday?
+4	work	Thanks for covering for me yesterday. The thing with my son took longer than I thought. I owe you one, so let me take your shift this weekend if that helps.
+4	work	They moved the deadline up to Thursday. That gives us three days instead of five. I think we cut the extra slides and focus on the numbers they asked for.
+4	work	The new system is supposed to save time. So far it has done the opposite. There are three logins and the search barely works, so I think we should tell them.
+4	work	That was the best presentation I’ve seen from the team this year. The numbers were clear and the story held together. Thanks for the late nights you put into it.
+4	work	The interview went well, I think. They asked about the gap in my resume, and I told them the truth. They said they’d decide by the end of the week, so now I wait.
+4	work	There’s a fire drill at three today. They want everyone out of the building, even the people on calls. Then we meet in the parking lot across the street.
+4	shop	These boots are the right size, but they pinch at the toe. Is there a wider version? I think I saw them in the window in brown, though that might be another brand.
+4	shop	The receipt says thirty dollars, but the tag said twenty. I think the sale price didn’t ring up. Could you check that for me? It’s the blue sweater there on top.
+4	shop	They don’t have the couch in gray anymore. The only one left is the floor model, and there’s a stain on the arm. I think I’ll wait for the next shipment instead.
+4	shop	That’s the third store I’ve tried today. Nobody has the charger for this phone. Is there a place nearby that might carry it, or should I order it online?
+4	shop	Thanks, but I don’t need the extended warranty. The last one I bought never covered anything. I’ll take my chances with this one, though I appreciate you asking.
+4	help	The elevator is stuck between the third and fourth floors. There are two people inside, and they say they’re fine but it’s hot. Is there someone who can come right now?
+4	help	They sent me the wrong package. This is a lamp, and I ordered a rug. Is there a way to swap them without paying for the shipping again? The label is still on the box.
+4	help	There’s a car blocking our driveway. It has been there since this morning, and I need to leave by three. Who do I call about that? I don’t want to get them towed if they’re a neighbor.
+4	help	The room is too cold, and the thermostat doesn’t do anything. I turned it all the way up an hour ago. Could someone take a look? The kids are sleeping in their jackets.
+4	help	Thanks for waiting with me. The tow truck says they’re thirty minutes out. I think I’ll be fine from here, so you should go before the traffic gets worse.
+4	doctor	The rash started on Thursday. At first I thought it was the new soap, but then it spread to my arms. It itches more at night, and I’m not sleeping through it.
+4	doctor	They said the test results would take three days. That was a week ago. Could you check whether they came in? I keep thinking about them, and the waiting is the worst part.
+4	doctor	The knee is better than it was, though the stairs still hurt. I’ve been doing the stretches every morning. Is there anything else I should add, or is that enough for now?
+4	order	The steak was perfect, thank you. Could we see the dessert menu, though? My husband says he’s full, but I think he’ll change his mind when he sees the cake.
+4	order	There’s a mistake on the bill. We had three drinks, not four, and the second pasta was the one with the shrimp. Could you take another look at that for us?
+4	order	Thanks for the recommendation. The soup was the best thing we ordered. Could we get another one to take home? My mother is sick, and I think she’d like that.
+4	out	The trail was closed when we got there. They said a tree came down in the storm. So we drove to the lake instead, and honestly, I think that was the better day.
+4	out	The train was so crowded this morning that I had to wait for the third one. Then it stopped in the tunnel for twenty minutes. I got to work an hour late, again.
+4	out	They lost our bags in Denver. The airline says they’ll send them to the hotel tonight. Until then, I have the clothes I’m wearing and a toothbrush from the front desk.
+4	out	There’s a storm coming through on Thursday, so they moved the game to Friday. That works better for me anyway. Do you still want to go? I can get the tickets tonight.
+4	out	The view from the top was worth every step. You can see the whole city from there, all the way out to the bridge. Next time we should bring lunch and stay longer.
+4	out	The museum is free on Thursday nights. I think we should go after work this week. They have a new show on the third floor, the one with the giant paper birds.
+4	out	Their flight lands at midnight, so I told them to take a cab. Then they reminded me that I picked them up last time at two. Fine, I think I’m driving to the airport.
+4	out	The beach was so crowded that we couldn’t see the sand. We drove up the coast instead and found a tiny cove with nobody there. That’s the spot from now on.
+4	out	The ferry was canceled because of the wind. They said the next one leaves at three, if the weather clears. Should we wait, or find a hotel on this side for the night?
+4	home	Thanksgiving is at our place this year. That means twelve people and one oven. I think we do the turkey the night before, then the sides in the morning.
+4	meet	They asked if we want to split a beach house in July. I think it could be fun, though it’s a lot of money. Let’s look at the dates and the price before we say yes.
+4	work	The printer on the third floor is broken again. They said a repair person comes Thursday. Until then, the one on two works, though you have to stand there and feed it paper.
+4	shop	These are the last two in my size. One has a scuff on the heel, and the other is missing the box. Is there any chance of a discount on either one?
+4	phone	This message is for the front desk. I booked a room for Thursday through Sunday, but I think the dates are wrong in the confirmation. Could someone call me back when they get this?
+4	phone	The flight got delayed, so I won’t land until three. Then there’s the drive, so I think dinner is off. Save me a plate, though, if there’s any left.
+4	phone	Third Street, the apartment with the green door, is that one still available? I saw the listing this morning and I think the price is right for us. When could we see the place?
+4	phone	Thought you should know the party is at their place, not ours. They changed it this afternoon because our oven is broken. Bring the chips, though, that part stays the same.
+4	work	That plan doesn’t work for us, I think. The timeline is too tight and there’s no budget for the extra hires. Could we talk through a smaller version on Thursday instead?
+4	doctor	The cough has gone on for three weeks now. It gets worse at night, and then she can’t sleep. The other doctor said it was a cold, but I think it’s something else.
+4	order	The calamari to start, then the two pastas for the table. Could they bring extra bread with that? The kids will eat the whole basket before the food comes.
+4	order	The special sounds good, the one with the fish and the rice. Are there nuts in the sauce, though? My son has an allergy, so I want to check that first.
+4	phone	That was the shower ringing, sorry, I mean I was in it when you called. Then the kids needed something. Is everything okay? Call me back, I’m home the rest of the night.
+4	home	The babysitter canceled an hour ago, so that means one of us stays home tonight. I went out the last time, so I think it’s your turn, though I’ll trade you for Saturday.
+4	meet	That’s a no from me, though thank you for the invite. The week has been long and I need a night in. Let’s do something next weekend instead, when things there are calmer.
+4	doctor	Thank you for fitting me in. The pain started last night and hasn’t let up since then. It’s here, on the left side, and it gets sharper when I bend over like this.
+4	home	There’s a bird living in the dryer vent. The kids think that’s the best thing that has ever happened. I think we need to get it out before it builds a whole nest in there.
+4	home	They want a sleepover for the birthday, eight kids on the living room floor. I said yes before I thought it through. Then I remembered we have one bathroom.
+4	work	Thanks for the patience with the rollout. The first week was rough, though the team pulled through. There are still a few bugs, so tell me if you see them.
+4	meet	Their engagement party is the same night as the concert. I think we have to go to the party, though I really wanted to see that band. Maybe they’ll tour again next year.
+4	out	The hotel said the pool was open, but there was a sign on the door that said closed for the season. Then the gym was closed too. I think we’ll take the beach, then.
+4	shop	The thrift store had the exact lamp my grandmother used to have. It was three dollars. I think that’s the best thing I’ve bought all year, though it needs a new shade.
+4	help	There’s a smell of gas in the hallway on the third floor. It started this afternoon and it’s getting stronger. Could someone come check that right away, please?
+4	order	Thanks, the food was great, though the dessert took forever. Could we get the check? We have a movie at nine, and the theater is across town.
+3	home	The kids want to camp out back tonight, so they’re hunting for the tent
+3	help	The car won’t start, and they lock the lot at ten, so what now?
+3	out	The tide comes in fast, so keep the kids off those rocks over there
+3	shop	They’re out of my size, so I’ll try the other store across the street there
+3	out	Their street floods when it rains, so park up the hill, then walk down
+3	home	The pipes froze overnight, so there’s no hot water until the thaw

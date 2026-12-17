@@ -1,162 +1,111 @@
+// The check-in. Eight questions, one at a time, and the water is the scale: drag it
+// up for more. Nothing is filled in for them, so an untouched question can't count.
 import { useRouter } from "expo-router";
-import { useMemo, useState } from "react";
-import { Pressable, Share, Text, View } from "react-native";
-import { dayKey, daysThisWeek, suggestNextWeek } from "@/plan";
-import { getState, update } from "@/store";
-import { radius, space, text, useTokens } from "@/theme";
-import { Btn, Chip, Chips, Field, H, Lab, Lede, Muted, Opt, Screen, Stat, Top } from "@/ui";
+import { StatusBar } from "expo-status-bar";
+import { useRef, useState } from "react";
+import { View, type GestureResponderEvent } from "react-native";
+import { half, QUESTIONS } from "@/checks";
+import { askY, useAskScene, useCalm, useFlow, useFrame, useScene } from "@/flow";
+import { Big, Orb, Primary, Quiet } from "@/flow-ui";
+import { Arrive, T } from "@/glass";
+import { dayKey } from "@/plan";
+import { update, useStore } from "@/store";
+import { Icon } from "@/ui";
+import { Water } from "@/water/water";
+import { addWin } from "@/wins";
 
-function Scale({ label, value, onPick, low, high }: { label: string; value: number | null; onPick: (n: number) => void; low: string; high: string }) {
-  const t = useTokens();
-  return (
-    <View style={{ marginTop: space.lg }}>
-      <Text style={[text.strong, { color: t.ink, marginBottom: 8 }]}>{label}</Text>
-      <View style={{ flexDirection: "row", gap: 3 }}>
-        {Array.from({ length: 10 }, (_, n) => (
-          <Pressable
-            key={n}
-            accessibilityRole="radio"
-            accessibilityLabel={`${n}`}
-            accessibilityState={{ selected: value === n }}
-            onPress={() => onPick(n)}
-            style={{
-              flex: 1,
-              height: 44,
-              alignItems: "center",
-              justifyContent: "center",
-              borderRadius: radius.block / 2,
-              borderWidth: value === n ? 2 : 1,
-              borderColor: value === n ? t.accent : t.line,
-              backgroundColor: value === n ? t.accentSoft : t.paper,
-            }}
-          >
-            <Text style={[text.small, { color: t.ink }]}>{n}</Text>
-          </Pressable>
-        ))}
-      </View>
-      <View style={{ flexDirection: "row", justifyContent: "space-between", marginTop: 4 }}>
-        <Muted>{low}</Muted>
-        <Muted>{high}</Muted>
-      </View>
-    </View>
-  );
-}
-
-export default function CheckInScreen() {
+export default function CheckIn() {
   const router = useRouter();
-  const s = getState();
-  const [step, setStep] = useState(1);
-  const [rightNumber, setRightNumber] = useState("");
-  const [heldBack, setHeldBack] = useState<number | null>(null);
-  const [rating, setRating] = useState<number | null>(null);
-  const [unsaid, setUnsaid] = useState<string[]>([]);
-  const [note, setNote] = useState("");
-  const [next, setNext] = useState("");
-  const [line, setLine] = useState("");
+  const c = useFlow();
+  const f = useFrame();
+  const calm = useCalm();
+  const checks = useStore((s) => s.checks);
+  const [answers, setAnswers] = useState<(number | null)[]>([]);
+  const [value, setValue] = useState<number | null>(null);
+  const [done, setDone] = useState(false);
+  const n = answers.length;
+  const q = QUESTIONS[Math.min(n, QUESTIONS.length - 1)];
+  const at = value ?? 5;
+  const ask = useAskScene(at);
+  const result = useScene("result");
 
-  const days = daysThisWeek(s);
-  const word = s.word === "none" ? "get stuck" : s.word || "stutter";
-  const suggestion = useMemo(() => suggestNextWeek(s, heldBack ?? 0), [s, heldBack]);
-  const pick = (name: string) => (suggestion === name ? " (my pick)" : "");
-
-  const save = () => {
-    update((cur) => ({
-      checkIns: [...cur.checkIns, { on: dayKey(), heldBack: heldBack ?? 0, rating: rating ?? 0, days, next }],
-      days: rightNumber === "lower" ? Math.max(1, cur.days - 1) : cur.days,
-    }));
-    setStep(6);
+  const next = (answer: number | null) => {
+    const all = [...answers, answer];
+    setValue(null);
+    if (all.length < QUESTIONS.length) return setAnswers(all);
+    // Two in a day is one check-in: the later answers stand.
+    update((s) => ({ checks: [...s.checks.filter((x) => x.on !== dayKey()), { on: dayKey(), answers: all }] }));
+    if (!checks.some((x) => x.on === dayKey())) addWin("You checked in", "checkin");
+    setDone(true);
   };
+  const box = useRef(0);
+  const drag = (e: GestureResponderEvent) => {
+    const y = ((e.nativeEvent.pageY - box.current) / f.height) * 844;
+    setValue(Math.max(0, Math.min(10, Math.round((566 - y) / 23))));
+  };
+  const leave = () => (router.canGoBack() ? router.back() : router.replace("/progress"));
 
-  if (step === 1) {
+  if (done) {
+    const speech = half(checks, "speech").now, mind = half(checks, "mind").now;
     return (
-      <Screen top={<Top close step={20} />} foot={<Btn title="Next" disabled={!rightNumber} onPress={() => setStep(2)} />}>
-        <Lab>Check-in</Lab>
-        <H>Your week.</H>
-        {s.goal ? <Lede>You're working toward: {s.goal}</Lede> : null}
-        <Stat big={String(days)} label={`${days === 1 ? "day" : "days"} practiced. You said ${s.days}.`} />
-        <Lede>Was {s.days} the right number for this week?</Lede>
-        <Opt title={`Keep it at ${s.days}`} on={rightNumber === "keep"} onPress={() => setRightNumber("keep")} />
-        {s.days > 1 ? <Opt title={`Try ${s.days - 1} for a while`} on={rightNumber === "lower"} onPress={() => setRightNumber("lower")} /> : null}
-        <Opt title="It was an odd week" on={rightNumber === "odd"} onPress={() => setRightNumber("odd")} />
-      </Screen>
-    );
-  }
-
-  if (step === 2) {
-    return (
-      <Screen top={<Top back onBack={() => setStep(1)} step={45} />} foot={<Btn title="Next" disabled={heldBack === null || rating === null} onPress={() => setStep(3)} />}>
-        <H>Two numbers.</H>
-        <Scale label="How much did you hold back from saying things?" value={heldBack} onPick={setHeldBack} low="0 not at all" high="9 a lot" />
-        <Scale label={`How much did you ${word}, overall?`} value={rating} onPick={setRating} low="0 not at all" high="9 a lot" />
-      </Screen>
-    );
-  }
-
-  if (step === 3) {
-    const toggle = (c: string) => setUnsaid(unsaid.includes(c) ? unsaid.filter((u) => u !== c) : [...unsaid, c]);
-    return (
-      <Screen top={<Top back onBack={() => setStep(2)} step={65} />} foot={<Btn title="Next" onPress={() => setStep(4)} />}>
-        <H>Was there anything you didn't say?</H>
-        <Lede>I can't hear what didn't get said.</Lede>
-        <Chips>
-          {["A word I changed", "A call I put off", "A question I kept to myself", "Something I let someone else say"].map((c) => (
-            <Chip key={c} title={c} on={unsaid.includes(c)} onPress={() => toggle(c)} />
+      <View style={{ flex: 1, backgroundColor: c.bg }}>
+        <StatusBar style={c.dark ? "light" : "dark"} />
+        <Water scene={result} palette={c.water} calm={calm} />
+        <Big color={c.ink} size={56} top={64} calm={calm}>{"Where you\nare today"}</Big>
+        <Arrive wait={420}>
+          {([["Speech", speech, 342], ["Mind", mind, 516]] as const).map(([name, r, top]) => (
+            <View key={name} accessible accessibilityLabel={`${name}, ${r?.score ?? "no score"}. ${r?.says ?? ""}`} style={{ position: "absolute", left: f.x(24), width: f.x(342), top: f.y(top) }}>
+              <View style={{ flexDirection: "row", justifyContent: "space-between", alignItems: "center" }}>
+                <T big size={40}>{name}</T>
+                <T big size={58}>{r?.score ?? ""}</T>
+              </View>
+              <T size={19} color={c.on2} style={{ maxWidth: f.x(270) }}>{r?.says ?? "Not enough answers for a score"}</T>
+            </View>
           ))}
-        </Chips>
-        <Field accessibilityLabel="Anything else" multiline value={note} onChangeText={setNote} placeholder="Anything else. Optional." style={{ minHeight: 72 }} />
-      </Screen>
-    );
-  }
-
-  if (step === 4) {
-    return (
-      <Screen top={<Top back onBack={() => setStep(3)} step={82} />} foot={<Btn title="Next" disabled={!next} onPress={() => setStep(5)} />}>
-        <H>Next week.</H>
-        <Lede>
-          {suggestion === "ease"
-            ? "It sounds like a heavy week. I'd keep it lighter, and keep one real thing on. Your call."
-            : suggestion === "stretch"
-              ? "Your last real things happened, so I'd push a little. Your call."
-              : "I'd keep it the same size in a different place. Your call."}
-        </Lede>
-        <Opt title={`Stretch${pick("stretch")}`} sub="A higher rung" on={next === "stretch"} onPress={() => setNext("stretch")} />
-        <Opt title={`Hold${pick("hold")}`} sub="Same days, same size, a different place" on={next === "hold"} onPress={() => setNext("hold")} />
-        <Opt title={`Ease${pick("ease")}`} sub="Shorter sessions and an easier rung for a week" on={next === "ease"} onPress={() => setNext("ease")} />
-      </Screen>
-    );
-  }
-
-  if (step === 5) {
-    return (
-      <Screen
-        top={<Top back onBack={() => setStep(4)} step={100} />}
-        foot={
-          <>
-            <Btn
-              title="Share"
-              disabled={!line.trim()}
-              onPress={async () => {
-                await Share.share({ message: line.trim() }).catch(() => null);
-                save();
-              }}
-            />
-            <Btn title="Not this week" kind="quiet" onPress={save} />
-          </>
-        }
-      >
-        <H>Send your person a line?</H>
-        <Lede>Only you send this, and only if you want to. It never includes numbers unless you type them.</Lede>
-        <Field accessibilityLabel="Your line" multiline value={line} onChangeText={setLine} style={{ minHeight: 88 }} placeholder="This week I gave my real name at the counter." />
-      </Screen>
+        </Arrive>
+        <Primary title="Done" onPress={leave} />
+      </View>
     );
   }
 
   return (
-    <Screen top={<Top />} foot={<Btn title="Done" onPress={() => router.back()} />}>
-      <View style={{ paddingTop: 18 }}>
-        <H>That's the week.</H>
-        <Lede>Your plan for next week is ready.</Lede>
+    <View style={{ flex: 1, backgroundColor: c.bg }} onLayout={(e) => { box.current = e.nativeEvent.layout.y; }}>
+      <StatusBar style={c.dark ? "light" : "dark"} />
+      <Water scene={ask} palette={c.water} calm={calm} />
+      <View accessible accessibilityLabel={`Question ${n + 1} of ${QUESTIONS.length}`} style={{ position: "absolute", left: f.x(24), width: f.x(284), top: f.y(80), flexDirection: "row", gap: 5 }}>
+        {QUESTIONS.map((_, i) => <View key={i} style={{ flex: 1, height: 4, borderRadius: 2, backgroundColor: i <= n ? c.tint : c.dark ? "rgba(255,255,255,0.2)" : "rgba(16,38,43,0.16)" }} />)}
       </View>
-    </Screen>
+      <Arrive key={n} wait={60}>
+        <View style={{ position: "absolute", left: f.x(24), width: f.x(342), top: f.y(112) }}>
+          <View accessible accessibilityRole="header"><T big size={q.ask.length > 44 ? 34 : 40} color={c.ink}>{q.ask}</T></View>
+          <T size={18} color={c.ink2} style={{ marginTop: 8 }}>{`${q.when}. 0 is ${q.low}, 10 is ${q.high}`}</T>
+        </View>
+      </Arrive>
+      <View
+        accessible
+        accessibilityRole="adjustable"
+        accessibilityLabel="Your answer"
+        accessibilityValue={{ min: 0, max: 10, now: value ?? undefined, text: value === null ? "Not answered" : String(value) }}
+        accessibilityActions={[{ name: "increment" }, { name: "decrement" }]}
+        onAccessibilityAction={(e) => setValue(Math.max(0, Math.min(10, at + (e.nativeEvent.actionName === "increment" ? 1 : -1))))}
+        onStartShouldSetResponder={() => true}
+        onMoveShouldSetResponder={() => true}
+        onResponderTerminationRequest={() => false}
+        onResponderGrant={drag}
+        onResponderMove={drag}
+        style={{ position: "absolute", left: 0, right: 0, top: f.y(300), height: f.y(366) }}
+      >
+        <View pointerEvents="none" style={{ position: "absolute", left: 0, right: 0, top: f.y(askY(at) - 300) - 16, alignItems: "center" }}>
+          <View style={{ width: 64, height: 32, borderRadius: 16, backgroundColor: "#FFFFFF", alignItems: "center", justifyContent: "center", boxShadow: "0 4px 14px rgba(4,32,38,0.22)" }}>
+            <View style={{ marginBottom: -7 }}><Icon name="up" color="#0A4A56" size={15} /></View>
+            <Icon name="down" color="#0A4A56" size={15} />
+          </View>
+          <T big size={value === null ? 28 : 62} color="#FFFFFF" style={{ marginTop: 8 }}>{value === null ? "Drag the water" : value}</T>
+        </View>
+      </View>
+      <Primary title="Next" dim={value === null} onPress={() => next(value)} />
+      <Quiet title="Skip this one" onPress={() => next(null)} top={784} color={c.on} />
+      <Orb label="Stop the check-in" icon="close" onPress={leave} left={322} top={60} />
+    </View>
   );
 }

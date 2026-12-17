@@ -9,12 +9,13 @@ iPhone practice app for adults who stutter. Start with README.md for how it runs
 - `server/bank/` the practice text bank. `BRIEF.md` is how lines are written, `rules.mjs` what's allowed, `check.mjs <sound>` the checker, `build.mjs` makes `bank.json`, `pick.mjs` picks unsaid lines first.
 - `server/checkin.mjs` Speech and Mind scores. `server/wins.mjs` the Win count graph.
 
-## State, December 16, 2026
-- App 1.3.0 build 5 is uploaded to App Store Connect. It has the new Today and practice run, and the real voice line.
-- Designed on the board, NOT in the app: little-wins Today, Practice hub and sets, all 26 sounds, the end-of-practice page (`a_takes.py`), Progress with Win count and its graph, the check-in, Community.
-- Text bank: being doubled toward about 45,000 lines. Not wired into the app yet. Replace `focusedLines` in `mobile/src/plan.ts`, keep a said-history, use `pickLines`.
-- The app must store before those ship: a wins list by day (with ones people add), check-in answers, and `how` and `sure` on a Report.
-- App 1.3.0 still says "Your creek is a river" after practice. Never name the water in words.
+## State, December 17, 2026
+- App 1.3.0 build 5 is uploaded to App Store Connect. It has the first flow design and the real voice line.
+- Built in `mobile/` since then, pushed, NOT yet sent to phones: three tabs (Today, Practice, Progress), little wins, Practice hub with all 26 sounds and sets, the end-of-practice page, Win count graph, the check-in and its two scores. It's JavaScript only, so it can go out as an update to runtime 1.3.0. Walked through in the browser, light, dark and small screen. Not yet tried on an iPhone.
+- Talk has no tab. It's under Something easier, and under Everyday > A whole conversation.
+- Text bank: 46,760 lines, done. Single "th" words stop at 163 on purpose. The app picks unsaid lines first (`mobile/src/bank.ts`).
+- Community is on hold. A feed and a small-circle version were both turned down as too much. Next: workshop something much simpler with the owner before drawing or building.
+- The app's saved state is schema 3. Old sessions and reports become wins the first time it opens.
 
 ## Rules
 - Every page must serve a purpose the person can see. If it only collects data or shows a number, cut it or fold it in.

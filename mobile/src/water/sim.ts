@@ -23,6 +23,8 @@ export type Scene = {
   clear: [number, number]; // streaks fade in between these heights, under the words
   rock?: [number, number, number, number] | null; // the button they part round: centre, half width, half height
   steep?: number; // under 1 makes the edge a hard start
+  rise?: number; // how far the edge climbs from left to right, 0 is flat
+  keen?: number; // how strongly streaks show; lower where there are words over them
   down?: boolean; // the current runs down the screen
   stones?: Stone[];
   stream?: { from: number; spread: number; x: number; reach: number; wait: number } | null;
@@ -45,7 +47,7 @@ export type Sea = {
   name: string;
   calm: boolean;
   level: Spring[];
-  one: Record<"steep" | "turn" | "clear" | "soft" | "front" | "wide" | "reach" | "show" | "from" | "spread" | "side" | "bx" | "by" | "brx" | "bry", Spring>;
+  one: Record<"steep" | "keen" | "rise" | "turn" | "clear" | "soft" | "front" | "wide" | "reach" | "show" | "from" | "spread" | "side" | "bx" | "by" | "brx" | "bry", Spring>;
   drops: Drop[];
   reeds: Reed[];
   rocks: Rock[];
@@ -117,7 +119,7 @@ function swell(s: Sea, n: number, x: number) {
 function edge(s: Sea, n: number, x: number) {
   const k = n < 3 ? s.one.steep.x : 1;
   const u = clamp(((x - 60) / k - DX[n]) / 250, 0, 1);
-  return s.level[n].x + 200 - 180 * u * u * (3 - 2 * u) + swell(s, n, x);
+  return s.level[n].x + 20 + s.one.rise.x * (1 - u * u * (3 - 2 * u)) + swell(s, n, x);
 }
 
 // ---- the current ----
@@ -250,6 +252,8 @@ export function setScene(s: Sea, p: Scene) {
     l.w = QUICK[n] * (rising ? 1 : 0.92);
   });
   o.steep.to = p.steep ?? 1;
+  o.keen.to = p.keen ?? 1;
+  o.rise.to = p.rise ?? 180;
   o.turn.to = p.down ? 1 : 0;
   o.clear.to = p.clear[0];
   o.soft.to = p.clear[1] - p.clear[0];
@@ -326,7 +330,7 @@ export function makeSea(h: number, scene: Scene, calm: boolean): Sea {
     h, t: 40, stir: 0, seed: 7, next: DROPS, name: "", calm,
     level: scene.levels.map((x, n) => spring(x, QUICK[n])),
     one: {
-      steep: spring(scene.steep ?? 1, 7), turn: spring(scene.down ? 1 : 0, 6), clear: spring(scene.clear[0], 7), soft: spring(scene.clear[1] - scene.clear[0], 7),
+      steep: spring(scene.steep ?? 1, 7), keen: spring(scene.keen ?? 1, 5), rise: spring(scene.rise ?? 180, 6), turn: spring(scene.down ? 1 : 0, 6), clear: spring(scene.clear[0], 7), soft: spring(scene.clear[1] - scene.clear[0], 7),
       front: spring(0, 3.1), wide: spring(0, 2.6), reach: spring(430, 4), show: spring(0, 7), from: spring(112, 3.6), spread: spring(110, 3.6), side: spring(430, 3.6),
       bx: spring(scene.rock?.[0] ?? 195, 9), by: spring(scene.rock?.[1] ?? h + 260, 9), brx: spring(scene.rock?.[2] ?? 171, 9), bry: spring(scene.rock?.[3] ?? 50, 9),
     },
@@ -505,7 +509,7 @@ export function paint(s: Sea, c: SkCanvas) {
   const open = s.level[2].x + 210 < 0; // no surface on screen, so nothing to keep clear of
   if (top < H) {
     for (const d of s.drops) {
-      const life = Math.min(1, d.age / 1.2, (d.life - d.age) / 1.2) * (d.down ? downOn : acrossOn) * (d.far ? 0.45 : 0.8);
+      const life = Math.min(1, d.age / 1.2, (d.life - d.age) / 1.2) * (d.down ? downOn : acrossOn) * (d.far ? 0.45 : 0.8) * o.keen.x;
       const pts = d.trail;
       const n = pts.length / 2;
       if (life < 0.04 || n < 3 || (d.y < top && pts[1] < top)) continue;

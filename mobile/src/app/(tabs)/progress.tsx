@@ -1,272 +1,111 @@
+// Progress. Little wins first, then what they add up to, then how they're doing by
+// their own answers. Each tile draws the thing it counts, and opens it.
 import { useRouter } from "expo-router";
-import { useState, type ReactNode } from "react";
-import { Pressable, Text, View } from "react-native";
-import { Bars, Columns, Goal, Hero, HeroRow, LineChart, Mark, PlanDots, Share } from "@/charts";
-import { snapshot } from "@/engine/analysis";
-import { ERROR_LABEL } from "@/labels";
-import { best, earned, nextUp } from "@/milestones";
-import { dayKey, daysThisWeek, weekStart } from "@/plan";
-import { meantIt } from "@/reads";
-import { hitsBetter, tried } from "@/report-math";
-import { update, useStore, type CardKey, type State } from "@/store";
-import { space, text, useTokens } from "@/theme";
-import { CARDS, gentleDays, linesSaid, shortDate, targetsThisWeek, tinyDate } from "@/tracking";
-import { Block, Btn, GearButton, H, H2, Lab, Lede, LinkText, Muted, Said, Screen, Sheet, Toggle, Top } from "@/ui";
+import { StatusBar } from "expo-status-bar";
+import { View } from "react-native";
+import Svg, { Circle, Path } from "react-native-svg";
+import { half, trace } from "@/checks";
+import { useCalm, useFlow, useFrame, useScene } from "@/flow";
+import { Big, Orb, Primary } from "@/flow-ui";
+import { Arrive, T, Tile, type Spot } from "@/glass";
+import { dayKey } from "@/plan";
+import { useStore } from "@/store";
+import { Trace } from "@/take-row";
+import { Water } from "@/water/water";
+import { inWords, winsThisWeek } from "@/wins";
 
-// The Progress tab is a stack of cards the person picks. What they did comes
-// first, then how starts are landing, then how it has felt (UX-SPEC, Progress
-// order). Nothing here can show a missed day, and stutter counts never appear.
-
-function Card({ title, children }: { title: string; children: ReactNode }) {
+function Figure({ n, what }: { n: number; what: string }) {
+  const f = useFrame();
   return (
-    <Block>
-      <Lab>{title}</Lab>
-      {children}
-    </Block>
+    <View style={{ position: "absolute", left: 18, top: f.y(10), flexDirection: "row", alignItems: "center", gap: 7 }}>
+      <T big size={42}>{n.toLocaleString()}</T>
+      <T size={14} style={{ lineHeight: 17 }}>{`${what}\nthis month`}</T>
+    </View>
   );
 }
 
-const Empty = ({ children }: { children: string }) => <Muted style={{ marginTop: 6 }}>{children}</Muted>;
-
-function Week({ s }: { s: State }) {
-  const n = daysThisWeek(s);
-  const line = n === 0 ? "A new week." : n >= s.days ? `${n} days. Your plan is ${s.days}.` : `${n} of your ${s.days} days.`;
+// One drop for each day, riding the current. The newest is the brightest, and days
+// off leave no gap, because only days that happened are drawn.
+function Drops({ n }: { n: number }) {
+  const per = n <= 21 ? 7 : 11;
+  const step = 133 / (per - 1);
+  const rows = Math.ceil(n / per);
   return (
-    <Card title="This week">
-      <H2 style={{ marginTop: 6 }}>{line}</H2>
-      <PlanDots done={n} plan={s.days} summary={line} />
-      <Muted style={{ marginTop: 8 }}>Any days count. The week starts fresh on Monday.</Muted>
-    </Card>
+    <Svg width="100%" height="100%" viewBox="0 0 169 150" preserveAspectRatio="xMidYMax meet" style={{ position: "absolute", left: 0, right: 0, bottom: 0 }}>
+      {Array.from({ length: n }, (_, i) => {
+        const row = Math.floor(i / per), x = 18 + (i % per) * step, last = i === n - 1;
+        return <Circle key={i} cx={x} cy={122 - (rows - 1 - row) * Math.min(23, step + 1) + 4 * Math.sin(x / 26 + row * 0.5)} r={Math.min(7.2, step * 0.34) + (last ? 1.6 : 0)} fill="#fff" fillOpacity={last ? 1 : 0.34 + (0.4 * i) / n} />;
+      })}
+    </Svg>
   );
 }
 
-function Milestones({ s }: { s: State }) {
-  const [all, setAll] = useState(false);
-  const got = earned(s);
-  const next = nextUp(s).sort((a, b) => b.share - a.share);
-  const shown = all ? [...got].reverse() : best(s).slice(0, 3);
-  return (
-    <Card title="Milestones">
-      {got.length ? <H2 style={{ marginTop: 6 }}>{got.length === 1 ? "1 reached." : `${got.length} reached.`}</H2> : <Muted style={{ marginTop: 6 }}>The first ones come within a session or two.</Muted>}
-      {next.slice(0, all ? next.length : 3).map((g) => (
-        <Goal key={g.key} title={g.title} value={g.value} step={g.step} from={g.from} />
-      ))}
-      {shown.map((m) => (
-        <Mark key={m.id} title={m.title} />
-      ))}
-      {got.length > 3 || next.length > 3 ? <LinkText title={all ? "Show less" : "Show all"} onPress={() => setAll(!all)} /> : null}
-    </Card>
-  );
-}
-
-function Targets({ s }: { s: State }) {
-  const week = targetsThisWeek(s.log ?? []);
-  const days = gentleDays(s.log ?? []);
-  if (!days.length) return <Card title="Your targets"><Empty>Fills in after a Practice turn on the record.</Empty></Card>;
-  const errorsThisWeek = Object.entries(
-    (s.log ?? [])
-      .filter((d) => d.day >= dayKey(weekStart()))
-      .reduce<Record<string, number>>((all, d) => {
-        for (const [k, n] of Object.entries(d.errors)) all[k] = (all[k] ?? 0) + n;
-        return all;
-      }, {}),
-  ).sort((a, b) => b[1] - a[1]);
-  return (
-    <Card title="Your targets">
-      {week.checked ? (
-        <HeroRow>
-          <Hero big={`${week.gentle} of ${week.checked}`} label="starts were gentle this week" />
-        </HeroRow>
-      ) : (
-        <Empty>No starts checked yet this week.</Empty>
-      )}
-      <Text style={[text.small, { marginTop: space.md }]}>Gentle starts by day</Text>
-      <Columns
-        max={100}
-        data={days.map((d) => ({ key: d.day, label: tinyDate(d.day), value: Math.round(d.share * 100), shown: `${d.gentle}/${d.checked}` }))}
-        summary={`Gentle starts by day: ${days.map((d) => `${shortDate(d.day)}, ${d.gentle} of ${d.checked}`).join("; ")}.`}
-      />
-      {errorsThisWeek.length ? (
-        <>
-          <Text style={[text.small, { marginTop: space.lg }]}>What showed up this week</Text>
-          <Bars
-            rows={errorsThisWeek.slice(0, 4).map(([k, n]) => ({ label: ERROR_LABEL[k] ?? k, value: n, shown: n === 1 ? "once" : `${n} times` }))}
-            summary={`This week: ${errorsThisWeek.map(([k, n]) => `${ERROR_LABEL[k] ?? k} ${n}`).join(", ")}.`}
-          />
-        </>
-      ) : null}
-    </Card>
-  );
-}
-
-// Days practiced, added up week by week. It only climbs.
-function climb(s: State) {
-  const days = [...new Set(s.sessions)].sort();
-  if (!days.length) return [];
-  const out: { label: string; value: number }[] = [];
-  const start = weekStart(new Date(`${days[0]}T12:00:00`));
-  const now = weekStart();
-  for (const w = new Date(start); w <= now; w.setDate(w.getDate() + 7)) {
-    const end = new Date(w);
-    end.setDate(w.getDate() + 6);
-    const until = dayKey(end);
-    out.push({ label: `Week of ${shortDate(dayKey(w))}`, value: days.filter((d) => d <= until).length });
-  }
-  return out.slice(-12);
-}
-
-function Done({ s }: { s: State }) {
-  const days = new Set(s.sessions).size;
-  const lines = Math.max(s.totals?.lines ?? 0, linesSaid(s.log ?? []));
-  const points = climb(s);
-  return (
-    <Card title="What you've done">
-      <HeroRow>
-        <Hero big={String(days)} label={days === 1 ? "day practiced" : "days practiced"} />
-        {lines ? <Hero big={String(lines)} label={lines === 1 ? "line out loud" : "lines out loud"} /> : null}
-        {s.comebacks ? <Hero big={String(s.comebacks)} label={s.comebacks === 1 ? "comeback" : "comebacks"} /> : null}
-      </HeroRow>
-      {points.length > 1 ? (
-        <LineChart
-          climb
-          points={points}
-          min={0}
-          max={Math.max(7, points[points.length - 1].value)}
-          summary={`Days practiced, added up: ${points.map((p) => `${p.label}, ${p.value}`).join("; ")}.`}
-        />
-      ) : null}
-    </Card>
-  );
-}
-
-function Real({ s }: { s: State }) {
-  const n = tried(s.reports);
-  const { better, predicted } = hitsBetter(s.reports);
-  if (!n && !predicted) return <Card title="Real things"><Empty>Fills in when you try one of your situations out in the world.</Empty></Card>;
-  return (
-    <Card title="Real things">
-      <HeroRow>
-        <Hero big={String(n)} label={n === 1 ? "real thing tried" : "real things tried"} />
-        {predicted ? <Hero big={`${better} of ${predicted}`} label="went better than you predicted" /> : null}
-      </HeroRow>
-      {predicted ? <Share part={better} whole={predicted} summary={`${better} of ${predicted} went better than you predicted.`} /> : null}
-    </Card>
-  );
-}
-
-function SaidIt({ s }: { s: State }) {
-  const { asked, meant, waiting } = meantIt(s);
-  if (!asked && !waiting.length) return <Card title="Saying what you meant"><Empty>Fills in from your own answers at the end of a session.</Empty></Card>;
-  return (
-    <Card title="Saying what you meant">
-      {asked ? (
-        <HeroRow>
-          <Hero big={`${meant} of ${asked}`} label="times you said exactly what you meant, last four weeks" />
-        </HeroRow>
-      ) : null}
-      {waiting.length ? <Muted style={{ marginTop: 8 }}>Coming back in your sessions, with the word in: {waiting.slice(-4).map((c) => c.word).join(", ")}.</Muted> : null}
-    </Card>
-  );
-}
-
-function HeldBack({ s }: { s: State }) {
-  const weeks = s.checkIns;
-  if (weeks.length < 2) return <Card title="How much you held back"><Empty>Fills in after two weekly check-ins.</Empty></Card>;
-  const points = weeks.slice(-12).map((c) => ({ label: `Week of ${shortDate(c.on.slice(0, 10))}`, value: c.heldBack }));
-  return (
-    <Card title="How much you held back">
-      <Muted style={{ marginTop: 4 }}>Your own number, 0 to 9. It moves around, and that's normal.</Muted>
-      <LineChart points={points} min={0} max={9} ends={["0", "9"]} summary={`How much you held back, 0 to 9: ${points.map((p) => `${p.label}, ${p.value}`).join("; ")}.`} />
-    </Card>
-  );
-}
-
-function Sounds({ s }: { s: State }) {
+function Gauge({ at, name, which }: { at: Spot; name: string; which: "speech" | "mind" }) {
   const router = useRouter();
-  const hot = snapshot(s.profile).hotSounds.slice(0, 4);
+  const f = useFrame();
+  const checks = useStore((s) => s.checks);
+  const { now, past } = half(checks, which);
+  const t = past.length > 1 ? trace(past, 74, 46, 6) : null;
   return (
-    <Card title="Sounds to aim at">
-      {hot.length ? (
-        <Bars
-          rows={hot.map((h) => ({ label: `"${h.key}" at the start`, value: h.rate, shown: `${h.exposures} tries` }))}
-          summary={`Starts that come up most: ${hot.map((h) => h.key).join(", ")}.`}
-        />
+    <Tile at={at} label={now ? `${name}, ${now.score}. ${now.says}` : `${name}. Check in for your first score`} onPress={() => (now ? router.push({ pathname: "/score", params: { which } }) : router.push("/checkin"))} style={{ paddingHorizontal: 18, paddingVertical: f.y(14), justifyContent: "space-between" }}>
+      <T strong>{name}</T>
+      {now?.score != null ? (
+        <>
+          <T big size={52}>{now.score}</T>
+          <T lines={1}>{now.says.split(".")[0]}</T>
+          {t ? <Svg width={74} height={46} style={{ position: "absolute", right: 14, bottom: f.y(20) }}><Path d={t.d} fill="none" stroke="#fff" strokeWidth={2} strokeLinecap="round" /><Circle cx={68} cy={t.y} r={4.5} fill="#fff" /></Svg> : null}
+        </>
       ) : (
-        <Empty>Fills in after a few Practice turns.</Empty>
+        <T>{which === "speech" ? "Check in for\nyour first score" : "Check in for\nthis one too"}</T>
       )}
-      <LinkText title="How it tends to go for you" onPress={() => router.push("/pattern")} />
-    </Card>
+    </Tile>
   );
 }
-
-function Kept({ s }: { s: State }) {
-  if (!s.kept.length) return <Card title="Things that turned out different"><Empty>Lines you keep after a real thing go here.</Empty></Card>;
-  return (
-    <Card title="Things that turned out different">
-      {s.kept.slice(-5).reverse().map((k, i) => (
-        <View key={i} style={{ marginTop: 8 }}>
-          <Said>{k.line}</Said>
-          <Muted>{k.on}</Muted>
-        </View>
-      ))}
-    </Card>
-  );
-}
-
-const SHOW: Record<CardKey, (p: { s: State }) => ReactNode> = {
-  week: Week,
-  milestones: Milestones,
-  targets: Targets,
-  done: Done,
-  real: Real,
-  said: SaidIt,
-  heldBack: HeldBack,
-  sounds: Sounds,
-  kept: Kept,
-};
 
 export default function Progress() {
   const router = useRouter();
-  const t = useTokens();
+  const c = useFlow();
+  const f = useFrame();
+  const calm = useCalm();
   const s = useStore((x) => x);
-  const [editing, setEditing] = useState(false);
-  const chosen = s.cards ?? ["week", "milestones", "targets", "done", "real", "said", "heldBack"];
-  const shown = CARDS.filter((c) => chosen.includes(c.key));
-  const top = <Top right={<GearButton onPress={() => router.push("/settings")} />} />;
-
-  const toggle = (key: CardKey, on: boolean) => update({ cards: on ? [...chosen, key] : chosen.filter((k) => k !== key) });
-
+  const scene = useScene("sea");
+  const month = dayKey().slice(0, 7);
+  const lines = s.log.filter((d) => d.day.startsWith(month)).reduce((n, d) => n + d.lines, 0);
+  const days = new Set(s.sessions.filter((d) => d.startsWith(month))).size;
+  const week = winsThisWeek(s);
+  const recent = [...s.wins].reverse();
+  const head = !recent.length ? "Your first\nlittle win" : week === 0 ? "Every one\nstill counts" : week === 1 ? "One little win\nthis week" : `${inWords(week)} little\nwins this week`;
   return (
-    <Screen top={top}>
-      <View style={{ flexDirection: "row", alignItems: "center" }}>
-        <View style={{ flex: 1 }}>
-          <H>Your practice.</H>
+    <View style={{ flex: 1, backgroundColor: c.water.layers[2] }}>
+      <StatusBar style="light" />
+      <Water scene={scene} palette={c.water} calm={calm} />
+      <Big color={c.on} size={42} top={62} calm={calm} wait={60} style={{ width: f.x(300) }}>{head}</Big>
+      <Arrive>
+        <Orb label="Add a little win" icon="plus" onPress={() => router.push("/add-win")} left={330} top={60} on />
+        <View style={{ position: "absolute", left: f.x(24), width: f.x(342), top: f.y(156) }}>
+          <T color={c.on2} lines={1}>{recent[0]?.text ?? "It can be as small as saying your name"}</T>
         </View>
-        <Pressable accessibilityRole="button" accessibilityLabel="Choose what shows here" onPress={() => setEditing(true)} hitSlop={8} style={{ minHeight: 44, justifyContent: "center", paddingLeft: 12 }}>
-          <Text style={[text.button, { color: t.accent }]}>Edit</Text>
-        </Pressable>
-      </View>
-      {!s.sessions.length && !s.reports.length ? <Lede>This fills up with what you practice and try out in the world, not with scores.</Lede> : null}
-
-      {shown.map((c) => {
-        const Show = SHOW[c.key];
-        return <Show key={c.key} s={s} />;
-      })}
-      {!shown.length ? (
-        <Block>
-          <Text style={[text.body, { color: t.ink }]}>Nothing is showing.</Text>
-          <Btn title="Choose what shows" kind="secondary" style={{ marginTop: space.md }} onPress={() => setEditing(true)} />
-        </Block>
-      ) : null}
-      {s.goal ? <Muted style={{ marginTop: space.lg }}>What you're working toward: {s.goal}</Muted> : null}
-
-      <Sheet visible={editing} onClose={() => setEditing(false)}>
-        <H2>Show on this page</H2>
-        {CARDS.map((c) => (
-          <Toggle key={c.key} title={c.title} sub={c.sub} on={chosen.includes(c.key)} onChange={(on) => toggle(c.key, on)} />
-        ))}
-        <Btn title="Done" style={{ marginTop: space.lg }} onPress={() => setEditing(false)} />
-      </Sheet>
-    </Screen>
+        <Tile at={{ x: 20, y: 190, w: 169, h: 148 }} label={`${lines} lines out loud this month. See every win`} onPress={() => router.push("/little")}>
+          <View style={{ position: "absolute", left: 0, right: 0, bottom: f.y(18) }}><Trace shape={s.lastShape.length ? s.lastShape : [0.04, 0.04]} height={f.y(64)} /></View>
+          <Figure n={lines} what={lines === 1 ? "line" : "lines"} />
+        </Tile>
+        <Tile at={{ x: 201, y: 190, w: 169, h: 148 }} label={`${days} days practiced this month. See every win`} onPress={() => router.push("/little")}>
+          <Drops n={days} />
+          <Figure n={days} what={days === 1 ? "day" : "days"} />
+        </Tile>
+        <Tile at={{ x: 20, y: 350, w: 350, h: 144 }} bright label={`Win count, ${s.wins.length}. See them over time`} onPress={() => router.push("/wins")} style={{ flexDirection: "row", paddingHorizontal: 18 }}>
+          <View style={{ width: f.x(122), justifyContent: "center" }}>
+            <T strong color={c.stoneInk}>Win count</T>
+            <T big size={s.wins.length > 999 ? 46 : 62} color={c.stoneInk} lines={1}>{s.wins.length.toLocaleString()}</T>
+          </View>
+          <View style={{ flex: 1, justifyContent: "center", gap: 8 }}>
+            {recent.length > 1 ? recent.slice(1, 3).map((w, i) => <T key={i} color={c.stoneInk} lines={2}>{w.text}</T>) : <T color={c.stoneInk}>Add your own with the plus, however small</T>}
+          </View>
+        </Tile>
+        <Gauge at={{ x: 20, y: 506, w: 169, h: 146 }} name="Speech" which="speech" />
+        <Gauge at={{ x: 201, y: 506, w: 169, h: 146 }} name="Mind" which="mind" />
+        <Primary title="Check in" onPress={() => router.push("/checkin")} left={20} width={350} top={664} height={64} size={22} />
+      </Arrive>
+    </View>
   );
 }

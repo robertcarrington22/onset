@@ -101,7 +101,7 @@ export default function SetReal() {
         </>
       }
     >
-      <H>It's set.</H>
+      <H>It's set</H>
       <Block>
         <Lab>After I {when}</Lab>
         <Said style={{ marginTop: 4 }}>{what}</Said>

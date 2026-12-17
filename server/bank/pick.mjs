@@ -32,28 +32,36 @@ const first = (text) => plain(text).split(" ")[0];
  * @param {Record<string, string[][]>} bank  sound, then length, then lines; each line starts with its place letter
  * @param {{ sounds: string[], length: number, count: number, said?: Record<string, number>, place?: string, seed?: number }} want
  *   `said` maps a line's id to when it was last said; any number that grows with time.
- * @returns {{ lines: string[], left: number }}  `left` is how many unsaid lines open on a chosen sound, before this pick
+ * @returns {{ lines: string[], left: number }}  `left` is how many unsaid lines open on a chosen sound, before this pick.
+ *   Only sounds that were needed are counted, so it's exact when it's under `count` and at least `count` otherwise.
  */
 export function pickLines(bank, { sounds, length, count, said = {}, place = "", seed = 0 }) {
   const chosen = new Set(sounds);
-  const pools = sounds.map((sound) => {
+  // Built when a turn reaches it: picking eight lines from all 26 sounds reads eight of them.
+  const built = new Map();
+  const pool = (i) => {
+    if (!built.has(i)) built.set(i, fill(sounds[i]));
+    return built.get(i);
+  };
+  const fill = (sound) => {
     const all = (bank[sound]?.[length] ?? []).filter((l) => !place || l[0] === place).map((l) => ({ text: l.slice(1), id: lineId(l.slice(1)) }));
-    const fresh = all.filter((l) => said[l.id] === undefined).sort((a, b) => mixed(a.id, seed) - mixed(b.id, seed));
+    const fresh = all.filter((l) => said[l.id] === undefined);
+    for (const l of fresh) l.turn = mixed(l.id, seed);
+    fresh.sort((a, b) => a.turn - b.turn);
     // Among the next few, lines that carry more of the chosen sounds go first.
     if (sounds.length > 1) {
       const hits = (l) => l.text.split(/\s+/).filter((w) => chosen.has(initialSound(w).sound)).length;
       const front = fresh.splice(0, count * 2).sort((a, b) => hits(b) - hits(a));
       fresh.unshift(...front);
     }
-    return { fresh, old: all.filter((l) => said[l.id] !== undefined).sort((a, b) => said[a.id] - said[b.id]) };
-  });
-  const left = pools.reduce((n, p) => n + p.fresh.length, 0);
+    return { start: fresh.length, fresh, old: all.filter((l) => said[l.id] !== undefined).sort((a, b) => said[a.id] - said[b.id]) };
+  };
   const out = [], words = new Set();
 
   const take = (kind) => {
-    let stuck = 0, turn = seed % Math.max(1, pools.length);
-    while (out.length < count && stuck < pools.length) {
-      const list = pools[turn++ % pools.length][kind];
+    let stuck = 0, turn = seed % Math.max(1, sounds.length);
+    while (out.length < count && stuck < sounds.length) {
+      const list = pool(turn++ % sounds.length)[kind];
       if (!list.length) { stuck++; continue; }
       stuck = 0;
       const at = Math.max(0, list.slice(0, 40).findIndex((l) => !words.has(first(l.text))));
@@ -63,6 +71,7 @@ export function pickLines(bank, { sounds, length, count, said = {}, place = "", 
     }
   };
   take("fresh");
+  const left = [...built.values()].reduce((n, p) => n + p.start, 0);
   if (out.length < count && length > 0) {
     // Said lines stay out, and so do ones that open on a chosen sound: those are the pools.
     const near = [];

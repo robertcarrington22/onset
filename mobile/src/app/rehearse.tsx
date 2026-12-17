@@ -55,7 +55,7 @@ export default function Rehearse() {
 
   return (
     <Screen top={<Top close />}>
-      <H>Rehearse it.</H>
+      <H>Rehearse it</H>
       <Lede>Your partner plays the other person. Make up any names and dates you like.</Lede>
 
       <Group foot={ABOUT[listener]}>
@@ -81,6 +81,10 @@ export default function Rehearse() {
           ))}
         </Group>
       ) : null}
+
+      <Group title="Nothing in mind">
+        <Row title="Talk about anything" sub="No notes and nothing measured" onPress={() => router.push("/talk")} />
+      </Group>
 
       <Field label="Something else" value={own} onChangeText={setOwn} placeholder="Ask my landlord about the heat" maxLength={160} returnKeyType="go" onSubmitEditing={() => own.trim() && setPick(mine(own.trim()))} />
       {own.trim() ? <Btn title="Start" style={{ marginTop: space.sm }} onPress={() => setPick(mine(own.trim()))} /> : null}
@@ -126,7 +130,7 @@ function After({ pick, again }: { pick: Pick; again: () => void }) {
     setSaved(true);
     saveRead({ from: "rehearsal", meant });
     update((s) => ({ rehearsals: (s.rehearsals ?? 0) + 1 }));
-    countSession();
+    countSession(real ? `You rehearsed: ${real.what}` : "You rehearsed a conversation");
   };
 
   return (

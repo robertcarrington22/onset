@@ -32,7 +32,7 @@ export default function LadderEdit() {
 
   return (
     <Screen top={<Top back />} foot={<Btn title="Done" onPress={() => router.back()} />}>
-      <H>Move anything.</H>
+      <H>Move anything</H>
       <Lede>Your order wins. I'll work with it.</Lede>
       {ladder.map((r, i) => (
         <Row

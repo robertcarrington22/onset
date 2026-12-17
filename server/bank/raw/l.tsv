@@ -210,7 +210,6 @@
 1	phone	Let me know
 1	phone	Late again, sorry
 1	phone	Listen, quick question
-1	phone	Lucy speaking
 1	phone	Leaving now
 1	phone	Lunch tomorrow?
 1	phone	Last chance
@@ -333,7 +332,6 @@
 1	meet	Liked your talk
 1	meet	Lunch next week?
 1	meet	Lisa’s husband
-1	meet	Leo, my son
 1	meet	Lives nearby
 1	meet	Lots of stories
 1	meet	Look at you
@@ -849,7 +847,6 @@
 2	home	Little brother’s asleep, so let’s keep it low
 2	home	Laptop’s charging in the living room, love
 2	out	Lots of leaves on the trail, look out
-2	out	Lunch by the lighthouse, lovely idea
 3	order	Looks like this latte’s a little cold, could I get a new one? Thanks
 3	order	Lamb burger for me, a little pink, and Leah will have the lentil salad
 3	order	Lunch for the office, like twelve people, can you do a large lasagna tray?
@@ -874,7 +871,6 @@
 3	work	Leadership loved the launch plan, so let’s lock it in before Lisa leaves
 3	work	Late night ahead, the launch list is long, so let’s order lunch and dinner in
 3	work	Login keeps locking me out, likely a password thing, let me call IT later
-3	work	Lots of leads came in last week, let’s look at them line by line
 3	work	Leave the slides with Lucas, he’s leading the client lunch on Thursday
 3	shop	Look at these lamps, they’re a lot less than the ones at the mall
 3	shop	Little rug for the living room, something light, like beige or light gray
@@ -898,7 +894,6 @@
 3	home	Lily, lunch is on the table, let’s eat before the lasagna gets cold
 3	out	Let’s walk, it’s lovely, and the lake’s a little way past the light
 3	out	Lots of leaves on the trail, look out, it’s a little slippery lately
-3	out	Lunch by the lighthouse, lovely idea, let’s leave a little after eleven
 3	out	Long weekend coming up, let’s look at the lake house, Lena loved it last year
 3	out	Lexington’s lovely in the fall, let’s plan a little trip, like late October
 4	order	Lunch for the office, like twelve people. Can you do a large lasagna tray? Lots of salad, too, and a little lemon dressing on the side. Let me know how long it would take.
@@ -911,7 +906,6 @@
 4	meet	Loved your toast at the wedding, Lena. Laughed a lot at the last line. Lots of people were talking about it later. Let me know if you’d like to grab lunch sometime. Long overdue.
 4	meet	Lindsey and I lived on the same floor in college. Long time ago. Lots of late nights, and a lot of laughing. Lovely to see her again. Let’s get a photo, all of us, by the lights.
 4	work	Looks good, but let’s launch later in the week. Legal needs a little more time. Last thing we want is a late change. Let me let Lisa know. Lucas can lead the call on Thursday.
-4	work	Lots of leads came in last week. Let’s look at them line by line. Likely a lot are low quality, but let’s list the best ones. Lunch is on me if we finish by noon. Let’s get going.
 4	work	Login keeps locking me out. Likely a password thing. Let me call IT later. Leave any files with Lucas for now. Last time this happened, it took a long time, so let’s plan around it.
 4	shop	Look at these lamps, a lot less than at the mall. Little one for the living room, maybe. Light gray, or linen. Let me look at the larger one, too. Lots of choices, I love it.
 4	shop	Loafers in a larger size, please. These are a little tight on the left foot. Leather ones, if you have them. Last pair I bought here lasted a long time, so I’d like the same brand.
@@ -920,6 +914,1038 @@
 4	doctor	Left knee hurts, mostly when I climb a lot of stairs. Lately my left hip, too. Long walks are fine, but lifting is hard. Let me know if I should see someone. Last visit, it was a lot better.
 4	doctor	Lingering cough, like a month long now. Late at night it’s a lot worse. Lying down makes it last longer. Lots of tea, a little honey, nothing helps. Let me know if I need a lung test.
 4	home	Leaky faucet again. Look at the floor. Let me call the landlord later. Last time he took a long time to come. Lucky the rug is in the living room. Let’s leave a towel down for now.
-4	home	Lily, lunch is on the table. Let’s eat before the lasagna gets cold. Leo, leave the laptop. Lots of time later. Little brother’s asleep, so let’s keep it low. Love you both.
-4	out	Lunch by the lighthouse, lovely idea. Let’s leave a little after eleven. Long drive, but the views are lovely. Lots of parking, I think. Let’s pack lemonade and a little blanket for the lawn.
 4	out	Lexington is lovely in the fall. Let’s plan a little trip, like late October. Lots of little inns, and the leaves are lovely. Let me look at places tonight. Lena might like to come, too.
+0	meet	Luca
+0	meet	Lucas
+0	meet	Linh
+0	meet	Lenny
+0	meet	Lyle
+0	meet	Lacey
+0	meet	Leroy
+0	meet	Lourdes
+0	meet	Lottie
+0	meet	Luz
+0	meet	Lorna
+0	meet	Lamont
+0	meet	Lisa
+0	meet	Leo
+0	meet	Larry
+0	out	Lakeland
+0	out	Laguna
+0	out	Laurel
+0	out	Lima
+0	out	Lodi
+0	out	Lynn
+0	out	Livermore
+0	out	Lewiston
+0	order	Latkes
+0	order	Lychee
+0	order	Lemongrass
+0	order	Loaf
+0	order	Lard
+0	work	Lineman
+0	work	Logger
+0	home	Landlord
+0	home	Lace
+0	out	Lacrosse
+0	out	Lamppost
+0	home	Landline
+0	home	Lap
+0	home	Latch
+0	meet	Laugh
+0	meet	Laughter
+0	home	Layer
+0	home	Leak
+0	home	Lease
+0	shop	Leather
+0	home	Ledge
+0	out	Lion
+0	work	License
+0	home	Lilies
+0	home	Liquid
+0	work	Listing
+0	work	Loan
+0	out	Lodge
+0	out	Loop
+0	home	Lumber
+0	work	Lunchtime
+0	shop	Luxury
+0	out	Lightning
+0	home	Lint
+0	meet	Lifelong
+0	doctor	Lukewarm
+0	out	Leopard
+1	home	Lawn chair
+0	meet	Lyrics
+0	out	Lava
+0	work	Lecture
+0	meet	Legend
+0	home	Length
+1	home	Lights off, kiddo
+1	home	Let go, please
+1	home	Last bite
+1	home	Leave him alone
+1	home	Line up, kids
+1	home	Lift your arms
+1	home	Look at me
+1	home	Lid on tight
+1	home	Lollipop after
+1	home	Lay down now
+1	home	Lost a tooth
+1	home	Legos everywhere
+1	home	Let’s clean up
+1	home	Lukewarm bath
+1	home	Leash, buddy
+1	home	Lie down, boy
+1	home	Leave it
+1	home	Litter’s clean
+1	home	Lazy cat
+1	home	Licked my plate
+1	home	Loves his ball
+1	out	Lovely garden
+1	out	Lawn looks great
+1	out	Leaves are falling
+1	out	Locked out, help
+1	out	Loud last night
+1	home	Lease is up
+1	home	Locked my door?
+1	home	Leftovers are mine
+1	home	Light’s still on
+1	out	Luggage is here
+1	out	Long flight
+1	out	Layover in Lima
+1	out	Lovely hotel
+1	out	Late checkout?
+1	out	Locals only beach
+1	home	Lower the heat
+1	home	Let it simmer
+1	home	Lemon zest
+1	home	Lots of garlic
+1	home	Leave it overnight
+1	home	Lid on, please
+1	home	Lasagna’s ready
+1	out	Last lap
+1	out	Long drive
+1	out	Lost by one
+1	out	Let’s go, team
+1	out	Line drive
+1	out	Lucky shot
+1	out	Leg day
+1	out	Light rain
+1	out	Lightning nearby
+1	out	Low clouds
+1	out	Lovely weather
+1	out	Lots of snow
+1	out	Leaves turning
+1	home	Lend me ten?
+1	home	Loan’s approved
+1	home	Low on cash
+1	home	Lower the bill
+1	home	Live cheaper
+1	home	Lunch money
+1	home	Library books due
+1	home	Late for school
+1	home	Long division
+1	home	Lab report
+1	home	Lost my homework
+1	home	Locker combo
+1	home	Learning guitar
+1	home	Love gardening
+1	home	Leather crafts
+1	out	Long hikes
+1	home	Leaky faucet
+1	home	Loose tile
+1	home	Light switch broke
+1	home	Lock is sticking
+1	home	Level it out
+1	phone	Landed safe
+1	phone	Leaving work
+1	phone	Lunch, maybe?
+1	phone	Love you, bye
+2	phone	Long day, call later
+1	phone	Lucy says hi
+1	phone	Late, sorry, traffic
+1	meet	Laughed so hard
+1	meet	Lame joke
+1	meet	Love that one
+1	meet	Let me finish
+1	meet	Listen, though
+1	meet	Little harsh
+1	meet	Let me pass
+1	meet	Leave me out
+1	meet	Let’s skip it
+1	meet	Let me think
+1	meet	Last minute change
+1	meet	Long story short
+1	meet	Little while later
+1	meet	Lost my shoe
+1	out	Lovely morning
+1	out	Lobby’s busy
+1	out	Lots of folks
+1	out	Lunchtime rush
+1	out	Lift’s here
+1	work	Lost the audio
+1	work	Let’s begin
+1	work	Last question
+1	work	Lower right corner
+1	work	Lunch and learn
+1	work	Let me share
+1	meet	Loved dinner
+1	meet	Let’s dance
+1	meet	Lemonade, anyone?
+1	meet	Lots of food
+1	meet	Like the music?
+1	meet	Leaving so soon?
+1	meet	Last one standing
+1	work	Look into it?
+1	work	Line manager
+1	work	Long meeting
+1	work	Lunch order
+1	work	Leave request
+1	work	Logged off
+1	work	Late shift
+1	shop	Large in this?
+1	shop	Length okay?
+1	shop	Leather belts?
+1	shop	Lighter fabric?
+1	shop	Loose fit
+1	shop	Long enough?
+1	shop	Lay it here
+1	order	Lunch for two
+1	order	Lemon water
+1	order	Light dressing
+1	order	Lo mein, please
+1	order	Lobster bisque
+1	order	Lamb chops
+1	order	Latte, oat milk
+1	order	Little ketchup
+1	order	Lots of napkins
+1	help	Let me through?
+1	help	Lost, which way?
+1	doctor	Lower back again
+1	doctor	Leg swelling
+1	doctor	Lots of sneezing
+1	doctor	Little better
+1	doctor	Last dose
+1	doctor	Lump went down
+1	doctor	Light sleeper
+1	home	Let me sleep
+1	home	Lazy morning
+1	home	Late night
+1	home	Little help, please?
+1	home	Lock the car
+1	out	Line’s long
+1	out	Left lane
+1	out	Lights changed
+1	out	Late bus
+1	out	Lovely view
+1	work	Lunch is here
+1	work	Lead time?
+1	work	Last week’s numbers
+1	meet	Like your shoes
+1	meet	Love your laugh
+1	meet	Leo’s sister
+1	meet	Lars, my husband
+1	meet	Long week?
+1	home	Laundry basket
+1	home	Lunch after nap
+1	out	Last ferry
+1	out	Lift tickets
+1	order	Large fries, please
+1	order	Lime, no salt
+1	help	Lost my glasses
+1	doctor	Left ear hurts
+1	phone	Listen to this
+1	phone	Let’s do lunch
+1	meet	Love that idea
+1	meet	Lucky you
+1	work	Looks right
+1	shop	Last pair?
+1	home	Lots of love
+1	home	Lunch is late
+1	home	Lick the spoon?
+1	home	Little ones asleep
+1	out	Lemonade stand
+1	out	Locked gate
+1	out	Late spring
+1	out	Long weekend
+1	out	Lake’s frozen
+1	work	Logging in now
+1	work	Look it over
+1	work	Last edit
+1	work	Live in five
+1	meet	Last dance
+1	meet	Let’s toast
+1	shop	Lighter one?
+1	shop	Leave it, thanks
+1	order	Lime soda
+1	order	Lemon pie
+1	order	Leave the bones
+1	help	Lift, please
+1	doctor	Lingering cough
+1	doctor	Lightheaded again
+1	phone	Line’s bad
+1	phone	Lost signal
+1	phone	Left early
+1	meet	Like I said
+1	meet	Let’s see
+1	meet	Live and learn
+1	out	Lucky day
+1	home	Lettuce is wilted
+1	home	Lamb tonight?
+1	out	Lefty pitcher
+1	out	Long jump
+1	home	Late fees
+1	home	Locker room
+1	home	Lazy Saturday
+1	home	Leaf blower
+1	phone	Lucky call
+1	meet	Let’s not
+1	meet	Little late now
+1	work	Launch went well
+1	shop	Labels inside?
+1	order	Lunch menu?
+1	help	Lights are out
+1	doctor	Lots better
+1	home	Leave your shoes
+1	home	Lunchbox is empty
+1	out	Lovely tulips
+1	out	Late flight
+1	home	Lemon bars
+1	out	Lap time?
+1	out	Lightning, get inside
+1	home	Lean month
+1	home	Learner’s permit
+1	home	Leaking again
+1	phone	Leaving in five
+1	meet	Love it, really
+1	meet	Let’s compromise
+1	meet	Lovely hosts
+1	work	Lunch at one?
+1	shop	Leather jacket?
+1	order	Lemon tea
+1	help	Light, please?
+1	doctor	Lungs are clear?
+1	home	Let’s nap
+1	out	Lucky break
+2	home	Leave your brother alone, please, let him be
+2	home	Lunch is on the table, let’s eat
+2	home	Lily lost her first tooth last night
+2	home	Let’s leave the park in five minutes
+2	home	Lights out at nine, last warning
+2	home	Leo left his lunchbox in the car again
+2	home	Look what Lucas made at school today
+2	home	Let me tie your laces, hold still
+2	home	Lola likes her eggs a little runny
+2	home	Look how long his legs have gotten
+2	home	Let him sniff, he likes to look around
+2	home	Lucky slept on my lap all afternoon
+2	home	Litter box is in the laundry room now
+2	home	Look, the cat learned to open the cabinet
+3	home	Let the dog in, it’s starting to look like rain
+2	out	Let me know if you need a lift
+3	out	Looks like your lawn guy left the gate open
+2	out	Loud party last night, did you hear it?
+2	out	Love what you did with the landscaping
+2	home	Let’s split the light bill this month
+2	home	Look, I like you, but the dishes
+2	out	Long flight, let’s grab lunch before the hotel
+3	out	Luggage is lost, they think it went to Lima
+2	out	Let’s look for a place near the lake
+2	out	Last time we stayed here, it was lovely
+2	out	Leave early, the lines at security are long
+2	out	Looks like the layover is three hours
+2	home	Let it simmer a little longer
+3	home	Leave the lid on for the last ten minutes
+2	home	Look up the recipe, I lost the card
+2	home	Lots of garlic, light on the oil
+3	out	Let’s go, last quarter, leave it all out there
+2	out	Lost the game, but they looked great
+2	out	Lucas likes to play left field
+2	out	Long run this morning, my legs are done
+2	out	Looks like we’re going to the playoffs
+2	out	Looks like snow later, let’s leave now
+2	out	Light rain all day, lovely for reading
+2	out	Lightning last night, did you lose power?
+2	out	Lots of leaves on the lawn this week
+2	out	Looks like a lovely day for the lake
+2	home	Let’s look at the budget later tonight
+2	home	Lend me a little until Friday?
+2	home	Loan payment is due on the last day
+2	home	Look at how much we spent on lunch
+2	home	Last month was a little tight
+2	home	Let’s talk about the library books, they’re late
+2	home	Lily loves her new teacher, Miss Lopez
+2	home	Leo left his lab report at home
+2	home	Look over my essay later?
+2	home	Lately I’ve been into long walks and podcasts
+3	home	Let me look at the leak under the sink
+2	home	Loose tile in the bathroom, look out
+2	home	Light in the hallway keeps flickering lately
+2	phone	Landed, let me know when you’re outside
+2	phone	Let’s do lunch later this week
+2	phone	Long day, let me call you tomorrow
+2	phone	Look out for my text later
+2	meet	Laughed so hard I nearly lost it
+2	meet	Let me guess, the lawyer joke again?
+2	meet	Let me think about it a little longer
+3	meet	Looks like I was wrong, let’s go with yours
+2	meet	Long story, but we ended up in Lancaster
+2	meet	Little while later, the lights came back on
+2	out	Lovely morning, isn’t it? Looks like spring
+3	out	Lots of people in the lobby, a lunch thing?
+2	out	Lift is taking forever, let’s take the stairs
+2	out	Looks like we’re on the same floor
+2	out	Long week, but at least it’s Friday
+2	work	Let me share my screen, look here
+2	work	Lost your audio there for a little bit
+2	work	Looks like Lena froze, let’s wait
+2	work	Look at the line on the left
+2	work	Let’s start, a lot to cover today
+2	work	Launch is looking good for late June
+2	meet	Lovely to finally meet you, Lena
+2	meet	Love the place, let’s come back
+2	meet	Let’s take a little walk after dinner
+2	meet	Like the music? Liam picked it
+2	meet	Lots of food left, help yourself
+2	meet	Leaving so soon? Let me grab your coat
+2	meet	Look who’s here, it’s Lamar
+2	work	Let’s look at this after lunch
+2	work	Leave request is in, let me know
+2	work	Looks like the client loved it
+2	work	Lena will lead the meeting later
+3	work	Locked out of my laptop again, let me call IT
+2	shop	Looks a little long, have a shorter one?
+3	shop	Leather or the lighter one, which do you like?
+2	shop	Last one on the rack, lucky me
+2	shop	Love these lamps, any in a lighter color?
+2	order	Large latte, light on the foam
+2	order	Lunch special, with a little side salad
+2	order	Let me get the lamb, and a lemonade
+2	order	Lots of lettuce, light on the dressing
+2	order	Leave room for the lemon tart
+2	order	Little more time, we’re still looking
+2	help	Let me help you with that ladder
+3	help	Lost my phone, last had it in the lobby
+2	help	Lend me a hand lifting this?
+2	help	Looks like you’re lost, let me help
+2	help	Lights are out in the whole building, look
+2	doctor	Left knee locks up when I climb stairs
+2	doctor	Lately I’ve been a little lightheaded
+3	doctor	Lost my appetite last week, it’s a little better
+2	home	Let’s not leave the leftovers out all night
+2	home	Lunch boxes are packed, let’s go
+2	out	Long line, let’s come back later
+2	out	Library is closed, let’s try the lake
+2	work	Last week’s numbers look a lot better
+2	meet	Love your laugh, let’s hang out more
+2	home	Let Lola pick the movie tonight
+2	out	Lovely sunset, let’s stay a little longer
+2	order	Less ice, a little lemon
+2	help	Let me get the door, looks heavy
+2	doctor	Little better, but my leg still hurts
+2	meet	Last time I saw you was at Lisa’s
+2	home	Laundry is done, let’s fold it later
+2	out	Let’s take the long way home, it’s lovely
+2	work	Let’s loop Lena in on the next call
+2	shop	Like this lamp, but it’s a little loud
+2	order	Lobster roll, and leave off the lettuce
+2	home	Let’s get your jacket, it looks cold
+2	home	Look both ways, then let’s cross
+2	home	Little Liam wants a lemonade stand
+2	home	Lily, leave the cat alone
+2	home	Lunch first, then you can play later
+2	home	Let’s read one more, then lights off
+2	home	Look, he learned to ride without training wheels
+2	home	Last day of school, let’s celebrate
+2	home	Leftover pizza for lunch again, lucky you
+2	home	Lucas lost his library card, of course
+2	home	Lazy dog, sleeps until lunch
+2	home	Look at his little face, he loves you
+2	home	Let me clip her leash, she’s pulling
+2	home	Lucky knocked over the lamp again
+2	home	Leave the bowl, let him finish
+2	out	Lovely roses, how long have you had them?
+2	home	Leave the light on for Lena, she’s late
+2	home	Last one out locks the door, okay?
+2	out	Let’s land and look for lunch
+2	out	Loved Lisbon, let’s go back next year
+2	out	Lots to see, so let’s leave early
+2	out	Lake view room, lucky us
+2	out	Look at the line for the museum
+2	home	Lower the heat a little, let it cook
+2	home	Leave the onions in a little longer
+2	home	Let’s make lasagna for Lena’s birthday
+2	home	Lemon cake is Lisa’s recipe, she loves it
+2	out	Last minute goal, lucky break
+2	out	Lifting weights lately, my legs are sore
+2	out	Lena’s team lost, but she looked great
+3	out	Looks like a long winter, let’s get the snow tires
+2	out	Lovely and cool this morning, let’s walk
+3	out	Lots of lightning last night, the dog hated it
+2	out	Leaves are late this year, looks like
+2	home	Let’s look at what we spent last month
+2	home	Lucky we had a little saved up
+2	home	Loan is almost paid off, look at that
+2	home	Let’s live a little cheaper for a while
+2	home	Lunch money for Leo, it’s on the counter
+2	home	Late for school again, let’s go
+2	home	Lila got the lead in the school play
+2	home	Leatherwork takes a lot of patience
+2	home	Lately I’ve been learning to play chess
+3	home	Let me look at the breaker, lights went out
+2	home	Leaky roof, let me grab a bucket
+2	home	Lightbulb in the living room burned out
+3	home	Let’s look for a new latch for the gate
+2	home	Level is off, look at the shelf
+2	phone	Let me call you later, I’m in line
+2	phone	Love you, let me know when you’re home
+2	phone	Left the keys under the mat, look there
+3	phone	Looks like I’ll be late, a lot of traffic
+2	phone	Lena, call me back when you land
+2	meet	Laughed until I cried, look at the video
+2	meet	Love a good pun, let me hear it
+3	meet	Last time he told that, Lisa left the room
+3	meet	Look, I like it, but it’s a lot of money
+2	meet	Let’s look at it another way
+2	meet	Looks like I can’t make it, sorry, Liam
+2	meet	Long story, but the llama got loose
+2	out	Looks like rain, did you bring an umbrella?
+2	out	Lots of people heading to lunch early today
+3	work	Let’s give it a little longer for Leo to join
+3	work	Lena, can you hear me? Looks like you’re muted
+2	work	Last quarter was our best, look at this
+2	work	Let’s leave five minutes for questions
+2	meet	Looks like we both like the same books
+2	meet	Love this little place, how’d you find it?
+2	meet	Let’s get dessert, I like the lemon one
+2	meet	Love what you’ve done with the living room
+2	meet	Let’s get Lamar on the dance floor
+2	work	Lunch meeting moved to later, let everyone know
+2	work	Lots of emails, let me catch up
+2	work	Looks like Lena left early today
+2	work	Let’s lock the plan by Friday
+2	shop	Look, the lamps are half off
+2	shop	Let me try the large, this looks small
+2	shop	Leather looks nice, but it’s a lot
+2	shop	Last size left, let me grab it
+2	shop	Love the color, any in a little longer?
+2	order	Let’s get two lattes, large
+2	order	Let me have the lentil soup, please
+2	order	Leave the cheese off, I’m lactose intolerant
+2	help	Let me lift that for you, looks heavy
+2	help	Lost my glasses, look on the floor?
+2	help	Lend me your phone? Mine’s low
+3	help	Looks like your tire is low, let me help
+2	doctor	Left shoulder, a lot of pain lately
+2	doctor	Lungs feel a little tight lately
+3	doctor	Lost a lot of sleep this week, lately worse
+2	home	Look, the baby’s laughing at the dog
+2	out	Let’s take Leo to the lake on Saturday
+2	home	Lemonade for the kids, let’s sit outside
+2	out	Long game, they lost in the last inning
+3	home	Late fee on the light bill, let’s pay it now
+2	home	Lila’s lunch is in the little blue bag
+2	home	Living room light is out again, look
+3	out	Line at the bank is long, let’s go later
+2	meet	Love your little dog, what’s her name?
+3	work	Leave the report on my desk, I’ll look later
+2	shop	Like the look, but it’s too loose
+2	order	Large fries, and let’s get a little ketchup
+2	doctor	Light bothers my eyes lately
+2	home	Let’s let the kids stay up late tonight
+2	home	Lucky loves the lake, look at him swim
+3	out	Lots of leaves to rake, let’s do it later
+2	home	Let’s put the leftovers in little containers
+3	out	Last train leaves at eleven, let’s not miss it
+2	home	Looks like Leo’s learning to read
+2	home	Learning to sew, look at this little pillow
+2	meet	Like I said, it was a long night
+2	meet	Let me know, I’d love to help
+3	out	Looks like the lights are out on the whole block
+2	meet	Loved the movie, Lena hated it
+2	order	Lime and lemon, a little of each
+2	help	Lost, looking for Lincoln Street
+2	doctor	Leg is a lot better, look
+2	home	Let’s look for your other sock
+2	home	Lily, lunch is ready, last call
+2	home	Leave the crayons, let’s go
+2	home	Look, Lucas, a ladybug
+2	home	Lots of bubbles, like you asked
+3	home	Let’s pick up the Legos, look at this floor
+2	home	Lola learned to whistle today
+2	home	Lucky likes the left side of the bed
+2	home	Let’s get the cat a little bed
+2	home	Lab puppies are a lot of work
+2	out	Looks like you’re moving, need a lift?
+2	home	Let’s label our food, it’s getting confusing
+2	home	Leave the window open a little, it’s hot
+3	home	Look, I’ll do the laundry if you do lunch
+2	out	Let’s leave the bags at the hotel
+2	out	Last stop, let’s get off here
+2	out	Loved the little town by the lake
+2	out	Lots of luggage for a long weekend
+2	out	Lima was lovely, I’d love to go back
+2	home	Let me taste it, needs a little lemon
+2	home	Lentils take a lot less time than beans
+2	home	Leave the pan, I’ll wash it later
+2	home	Let the dough rest a little longer
+2	home	Lunch tomorrow is leftover lasagna
+2	out	Lost by a lot, but they had fun
+2	out	Let’s get a little run in before lunch
+2	out	Lena’s learning to ski this winter
+2	out	Long hike, but look at the view
+2	out	Looks lovely out, let’s eat on the porch
+2	out	Little chilly, let me grab a layer
+2	out	Lots of rain lately, the lawn loves it
+2	home	Last paycheck of the year, let’s save some
+2	home	Look at this report card, I love it
+2	home	Love knitting while I listen to the radio
+2	home	Let me show you my latest painting
+2	home	Lots of birds at the feeder lately
+3	home	Let’s look at the leak before it gets worse
+2	home	Lock is broken, let me call the landlord
+2	home	Loose board on the porch, look out
+2	phone	Love you too, talk later
+2	phone	Lucy says she’ll be a little late
+2	meet	Lame, but I laughed anyway
+3	meet	Look, it’s a lovely plan, but it’s a lot
+2	meet	Let’s hear Lisa’s side before we decide
+3	meet	Looks like I can make it after all, let’s go
+2	meet	Let’s change the plan, lunch instead of dinner
+3	meet	Lost my luggage, then lost my passport, lovely trip
+3	meet	Last year I tried to learn to surf, look how that went
+2	out	Long line for coffee, like always
+2	out	Let me squeeze in, I’m late
+2	work	Let’s get started, looks like everyone’s here
+3	work	Look at the second line, that’s a lot of growth
+2	work	Lena’s going to walk us through the launch
+2	work	Let me pull up the latest version
+2	meet	Let’s grab a drink later, like a lemonade
+2	meet	Loved talking with you, let’s do it again
+2	meet	Like the cake? Lisa made it
+2	meet	Look, it’s Liam, let’s say hi
+2	work	Lots of calls today, look at the queue
+2	shop	Let me take the larger one, looks better
+3	shop	Love the lamp, let me look at the price
+2	shop	Little tight, let me try the large
+2	order	Let’s share the lobster, it’s a lot
+2	order	Lemon chicken with a little rice
+2	order	Leave the onions off, looks like a lot
+2	help	Let me hold that, looks like a lot
+3	help	Lost my dog, a little brown lab, have you seen him?
+2	doctor	Left eye has been twitching lately
+3	doctor	Lots of headaches lately, mostly late in the day
+3	home	Let’s clean the living room before Lena gets here
+2	out	Lake was lovely this morning, look
+2	home	Lucas likes his toast a little burnt
+2	out	Long flight, let me stretch my legs
+2	home	Last month the bill was a lot lower
+2	home	Lila’s school play is a lot of fun
+2	home	Let’s look for a locksmith
+2	phone	Let me check with Lisa and call back
+2	meet	Let me finish, then you can laugh
+2	work	Lunch is late, let’s keep going
+2	meet	Love the lights, let’s take a picture
+2	work	Let’s leave it for next week
+2	order	Let’s get a little of everything
+3	home	Let’s let the dog sleep in the living room
+2	home	Little sister wants to tag along, let her
+3	out	Lots of leaves in the gutter, let me get the ladder
+2	out	Lovely ride, let’s go again later
+2	home	Look, the soup is a little salty
+2	out	Let’s leave before the traffic gets bad, look
+2	home	Lucky we live close to the library
+2	phone	Love the picture, let me see more
+2	meet	Long time, let’s catch up soon
+2	out	Let’s lock up the bikes here
+2	work	Last thing, let’s talk about lunch
+2	meet	Lisa loves the lake, let’s invite her
+2	work	Let me loop in Lamar
+2	shop	Looking for a little lamp, like this
+2	order	Let me get a lemonade, large
+2	help	Lift with your legs, let me help
+2	doctor	Leg has been a little numb lately
+2	home	Lights off, let’s get some sleep
+2	home	Leave the door unlocked for Lucas
+2	out	Little rain, let’s wait a bit
+2	home	Love the new rug in the living room
+2	out	Long walk on the beach, lovely
+2	home	Let me make lunch for us
+2	home	Lemon water, a little honey
+2	out	Let’s go left at the light
+3	home	Look at the bill, a lot more than last month
+2	home	Lily’s last day of daycare is Friday
+2	phone	Lunch at the little place on Lake?
+2	meet	Like the idea, love the timing
+2	work	Leave early, it looks like snow
+2	shop	Let me grab a larger bag
+2	order	Little more lemon, please, lovely
+2	help	Let me walk you to the lobby
+2	doctor	Lately my legs feel heavy
+3	home	Little League starts next week, let’s get him a glove
+2	out	Let’s find a lawn chair and sit
+2	home	Let’s try the lemon chicken tonight
+3	home	Look, Leo left his shoes on the stairs again
+2	out	Let’s lay out the blanket here
+2	work	Let’s wrap up, looks like we’re late
+2	meet	Lots of laughs tonight, let’s do this more
+2	home	Late night, let’s sleep in
+2	home	Leftovers are in the fridge, love
+2	home	Let me read you a little more
+2	home	Lights out in ten, last book
+2	home	Look who learned to tie his laces
+2	home	Lucas lost another tooth
+2	home	Lizzie likes the purple cup
+2	home	Lunchboxes are by the door, let’s go
+2	home	Leave the porch light on for me
+2	home	Lawn needs a mow, let’s flip for it
+2	home	Let’s split the light bill evenly
+2	home	Last one up locks the door
+2	home	Lid goes on the left pot
+2	home	Look, the lasagna’s bubbling
+2	home	Let’s make lemon bars for the party
+2	home	Lamb or chicken, what do you like?
+2	home	Lettuce is wilted, let’s toss it
+2	home	Lucky slept on my laundry again
+2	home	Let the cat out, she’s loud
+2	home	Leash is on the hook, let’s walk
+2	out	Lovely weather for a walk, let’s go
+2	out	Lightning, let’s get inside
+2	out	Leaves are turning, love this time of year
+2	out	Lots of snow on the lane today
+2	out	Let’s leave early, the roads look icy
+2	out	Lost the ball in the lights
+2	out	Let’s play one last game
+2	out	Lakers lost again, look at the score
+2	out	Let’s go to the late game
+2	out	Lap two, let’s pick it up
+2	out	Look, a lighthouse, let’s stop
+2	out	Long drive, let’s grab lunch first
+2	out	Let’s land and find the luggage
+2	out	Layover in London, lucky us
+2	out	Lovely little hotel by the lake
+2	phone	Lunch is on me, let’s go Friday
+2	phone	Line was busy, let me try again later
+2	meet	Last time I tried that, I lost
+2	meet	Let me guess, he left early again
+2	meet	Long story, let me start from the beginning
+2	meet	Let’s agree to disagree, lovely
+2	meet	Lisa likes to argue, let her
+2	meet	Look, I changed my mind, let’s stay
+2	meet	Like I said last week, I’m out
+2	meet	Love the story, tell it again later
+2	meet	Last dance, let’s go
+2	meet	Love your laugh, it’s contagious
+2	meet	Let me introduce you to Leah
+2	work	Lots of slides, let’s skim the last few
+2	work	Looks like your mic is muted, Liam
+2	work	Lag on my end, let me rejoin
+2	work	Let’s list the next steps
+2	work	Leadership loved the pitch, let’s celebrate
+2	work	Long meeting, let’s take a little break
+2	work	Late again, let me catch up
+2	shop	Lemons, limes, and a little ginger
+3	shop	Looks a little long, let me try a shorter one
+2	shop	Love these, let me grab two
+2	shop	Leather or linen, which looks better?
+2	order	Large latte with a little caramel
+2	order	Lamb burger, lettuce on the side
+2	order	Lots of ice, light on the syrup
+2	help	Let me lend you my ladder
+2	help	Locked out, let me call a locksmith
+2	doctor	Lump on my left arm, it’s new
+2	doctor	Light makes my headache a lot worse
+2	doctor	Losing sleep lately, a lot
+2	doctor	Let me list what I’m taking
+2	home	Lily lost her library book
+2	home	Let’s plant lilies along the fence
+2	home	Leaky faucet, let me look at it
+2	out	Lovely neighbors, they brought us lemonade
+2	out	Let me help you load the van
+2	home	Loan’s paid off, let’s celebrate a little
+2	home	Lots of bills this month, let’s look
+2	home	Lily lost her lunchbox again
+2	home	Let’s light a fire tonight
+2	home	Leave the leftovers, I’ll eat them
+2	out	Long lines at the airport, leave early
+2	home	Lunch is late, the kids look starving
+2	help	Let me lift the stroller for you
+2	meet	Last night was a lot of fun
+3	home	Lily left her lunch on the counter, can you drop it at school later?
+3	home	Leo learned to ride without training wheels today, and he looked so proud
+3	home	Let’s leave the dishes for later and watch something light tonight
+3	home	Lucas likes to line up his little cars before he goes to sleep
+3	home	Lights are still on in the living room, did someone leave them on?
+3	home	Lola’s been leaving her socks all over the house, it’s a little much
+3	home	Laundry’s done, let me fold it while you load the dishwasher
+3	home	Like I said last night, the landlord is coming to look at the leak
+3	home	Lock the back door before you leave, the latch is a little loose
+3	home	Lots of mail piling up lately, let’s go through it this weekend
+3	home	Little guy finally fell asleep, let’s keep the lights low for a while
+3	home	Lunch for tomorrow is in the fridge, the blue lid is yours, love
+3	home	Let’s try a lighter dinner tonight, I had a large lunch
+3	home	Leave the lid on so it stays warm, I’ll be a little late
+3	home	Look at the dog lying in the sun, he looks so lazy and happy
+3	home	Lucky loves the little squeaky toy you got him last week
+3	home	Let’s take the dog to the lake this weekend, he loves the water
+3	home	Let me know if the new roommate leaves the lights on again
+3	home	Living with Liam is fine, he’s loud but he cleans up a lot
+3	home	Lease is up in the fall, let’s look for a larger place
+3	home	Let’s label the shelves in the fridge so nobody loses their leftovers
+3	home	Last month the electric bill was a lot, let’s leave the heat lower
+3	home	Leah’s learning to read, she sounds out every label in the kitchen
+3	home	Let her stay up a little later, it’s the last night of break
+3	home	Lucas has a lot of homework, let him finish before he plays
+3	home	Let’s look over your science project before you leave for school
+3	home	Little League pictures are Saturday, lay out his uniform tonight
+3	home	Leaky sink again, I’ll call the landlord and let you know
+3	home	Light bulb in the hallway is out, let me grab the ladder
+3	home	Lawn mower won’t start, let me look at it after lunch
+3	out	Lovely to see you out walking, how’s your leg feeling lately?
+3	out	Let me know if you need anything while you’re laid up, love
+3	out	Let me help you carry the lumber, it looks like a lot
+3	out	Lobby looks lovely with the lights up, someone did a lot of work
+3	out	Long day, I’m looking forward to a little peace and quiet tonight
+3	out	Let’s land around noon, grab lunch, and head to the lake after
+3	out	Lost my luggage last trip, so I’m only bringing a little bag
+3	out	Lisbon was lovely, lots of hills, lots of good little restaurants
+3	out	Let’s take the long way, the coast road looks lovely this time of year
+3	out	Lake house is booked, let’s leave Friday after lunch
+3	out	Looks like a lovely day, let’s eat lunch outside on the lawn
+3	out	Lightning last night knocked out the lights on our whole block
+3	out	Let’s go for a long run before it gets too late and too hot
+3	out	Lakers looked lost last night, they need a lot of help on defense
+3	out	Lena’s learning to swim, she loves the little pool at the gym
+3	out	Let’s walk the loop around the lake, it’s only a little over a mile
+3	out	Lots of fish out there today, let me grab a little more bait
+3	phone	Let me call you back later, I’m in line at the bank
+3	phone	Left you a long voicemail, listen when you get a little time
+3	phone	Let me know when you land, I’ll leave the house right away
+3	phone	Lost the signal for a second, say that last part again, love
+3	phone	Lisa called, she’s running a little late, let’s start without her
+3	phone	Looks like we keep missing each other, let’s try later tonight
+3	phone	Let’s do a video call later, the kids would love to see you
+3	phone	Lunch got cancelled, let’s look for another day this week
+3	meet	Let me tell you about the time Lucas locked himself in the laundry room
+3	meet	Look, I love you, but I’m not lending you my car again
+3	meet	Let me think about it, I’m leaning toward no, but let me sleep on it
+3	meet	Lovely idea, but let’s plan it for later in the year
+3	meet	Let’s not argue, we both like the place, let’s pick a time
+3	meet	Lots of people liked the movie, but I thought it was a little long
+3	meet	Let’s get the little table in the back, it’s less loud
+3	meet	Lovely place, how long have you lived in the neighborhood?
+3	meet	Last time I saw you, you were leaving for London, how was it?
+3	meet	Let me guess, you two met in college, you look like old friends
+3	meet	Love what you did with the lights, the whole place looks lovely
+3	meet	Leave room for dessert, Laura made her famous lemon pie
+3	meet	Let’s play a little game, everyone tells one story from last summer
+3	meet	Like the music? Liam picked the playlist, he loves this stuff
+3	meet	Let’s grab a drink later this week, I’d love to catch up
+3	meet	Last date was a little awkward, but I’d like to try again
+3	work	Let’s look at the last slide again, the line goes up a lot
+3	work	Leadership wants the launch moved up, so let’s look at the timeline
+3	work	Lots of good feedback from last week, let’s look at the highlights
+3	work	Let me loop in Lisa, she led the last launch and knows the details
+3	work	Looks like the call dropped, let me send the link again
+3	work	Let’s keep it light today, we have a lot to get through
+3	work	Late again, I’m sorry, the line at the light rail was long
+3	work	Lunch is in the large conference room, leave a little for the late shift
+3	work	Let me look into the late payment and let you know by Friday
+3	work	Long week, let’s leave a little early if the list is done
+3	work	Let’s list what we learned from the launch while it’s still fresh
+3	shop	Looking for a light jacket, something long enough to cover my legs
+3	shop	Let me try the larger one, this looks a little tight on the left
+3	shop	Lamps are lovely, but let me look at the price before I decide
+3	shop	Lots of choices, let me look around a little longer, thanks
+3	order	Large lemonade and a little side of fries for later, please
+3	order	Lunch special looks good, let me get it with a little extra lime
+3	order	Let me get the lamb, and leave the onions off, please
+3	order	Lobster roll for me, and a little salad for my little girl
+3	help	Let me look at your ladder, it looks a little loose at the top
+3	help	Lost my keys somewhere in the lobby, did anyone leave them at the desk?
+3	help	Let me hold the door, you look like you have a lot to carry
+3	help	Locked my keys in the car, can you lend me your phone a little?
+3	doctor	Lately my lower back hurts a lot when I lift anything heavy
+3	doctor	Left knee locks up when I walk a long way, like after a mile
+3	doctor	Little rash on my leg, it looks a lot worse at night
+3	doctor	Let me list the medicines I take, I left the bottles at home
+2	home	Last bite, let me finish it
+2	out	Lovely garden, look at the lilies
+2	meet	Long time no see, Lena
+2	work	Let’s lock the date for launch
+2	shop	Lightbulbs and a little lamp oil
+2	home	Let’s leave the tree up a little longer
+3	home	Laura’s bringing the kids for lunch, let’s clear the living room table
+3	home	Let me lie down a little, I’ve had a long day at the office
+3	home	Lots of laundry this week, let’s each do a load tonight
+3	home	Let’s look for a larger table, ours is too little for the holidays
+3	home	Last winter the pipes froze, let’s leave the taps dripping tonight
+3	home	Lemon chicken again? I love it, but let’s try something else next week
+3	home	Let me lick the spoon, you can have the last little bit of batter
+3	home	Little sister keeps taking my Legos, can you tell her to leave them?
+3	home	Let’s let the kids decorate the cookies, it’ll be a lovely little mess
+3	home	Lunch money is on the ledge by the door, don’t lose it, love
+3	home	Lizzie wants a lizard for her birthday, let’s look at how much they cost
+3	home	Let the paint dry overnight, then we’ll put the second layer on later
+3	home	Like the new curtains? They let in a lot less light in the morning
+3	home	Loud music upstairs again, let me go ask them to turn it down a little
+3	home	Lena locked herself out, let’s leave a key with the neighbor this time
+3	home	Lots of money going to takeout lately, let’s cook a little more at home
+3	home	Let’s look at the budget together, I’d like to save a little each month
+3	home	Last paycheck went fast, let’s list where it all went
+3	home	Little things add up, like coffee out every day, let’s watch that
+3	home	Let’s learn to make bread this winter, it looks like a lot of fun
+3	home	Lately I’ve been learning guitar, I’m slow, but I love it
+3	home	Let me show you the little shelf I built, it’s a little crooked
+3	home	Love the puzzle, let’s leave it on the table and finish it later
+3	home	Let’s plant a little lemon tree in the large pot by the window
+3	home	Leaves need raking, let’s do it Saturday before lunch
+3	home	Lamp in the living room keeps flickering, let me look at the plug
+3	out	Lovely day for the lake, let’s pack a lunch and leave by ten
+3	out	Let’s ask the lifeguard where the lockers are, I left my towel
+3	out	Lena’s learning to ski, let’s stay on the little hill with her
+3	out	Lots of traffic on the loop, let’s take the local roads home
+3	out	Let me load the bikes, you lock up the house
+3	out	Last stop is the lighthouse, let’s look for the little gift shop
+3	out	Long way down, let’s take a little break by the lookout
+3	out	Let’s leave the car at the lot and walk the last little bit
+3	out	Looks like a long line at the museum, let’s look at the park first
+3	out	Lunch at the little Lebanese place on the corner, have you tried it?
+3	out	Library’s open late tonight, let’s go look for a few books
+3	out	Leaving for the lake on Friday, let me know if you want a lift
+3	out	Let me grab your packages while you’re gone, they leave them all over the lobby
+3	out	Lawn looks lovely, what do you use on it? Ours looks a little sad
+3	out	Let’s get the little league team together for a cookout at the lake
+3	out	Lots of kids out on the lawn today, it looks like a little festival
+3	phone	Let me know if you’re still coming, we’re leaving in a little while
+3	phone	Left the party early, let’s talk tomorrow, it was a lot
+3	phone	Let’s plan a long call this weekend, I’d love to hear about Lisbon
+3	phone	Looks like I’ll be late, let them start lunch without me
+3	meet	Lucky me, I lost my wallet and a lady found it at the laundromat
+3	meet	Let me tell you, learning to drive with my dad was a little scary
+3	meet	Let’s look at it another way, maybe we’re both a little right
+3	meet	Long story short, we got lost, laughed a lot, and ate at a gas station
+3	meet	Like the last time we went camping, the tent leaked and we left early
+3	meet	Little secret, I’ve never liked lobster, I only ate it to be polite
+3	meet	Love the dress, the color looks lovely with the lights in here
+3	work	Let’s leave the budget for last, it’ll take a long time
+3	work	Looks like we lost a little ground last month, let’s look at why
+3	work	Let me lead the call today, Lisa’s out until later this week
+3	work	Last client loved the design, let’s use a little of it here too
+3	work	Lots of folks asked about the launch date, let’s land on one today
+3	work	Let me log off a little early, I have a doctor’s appointment
+3	work	Let’s schedule a little time later to look at your goals for the year
+3	work	Like I mentioned last week, the deadline is a lot tighter now
+3	work	Lunch and learn is on Thursday, let me know if you can lead it
+3	shop	Lovely shoes, let me try a little larger size in the black leather
+3	shop	Looking for a little gift, something lovely for my little sister
+3	shop	Let me grab a larger cart, we have a long list today
+3	order	Let me get the lunch combo, large, with a little lemon on the side
+3	order	Last time the latte was a little cold, can you make it extra hot?
+3	order	Let’s get a large pizza, light on the cheese, lots of olives
+3	help	Looks like your tire is low, let me lend you my pump
+3	help	Lost a little gray cat last night, let me know if you see her
+3	doctor	Lately I’ve felt light headed when I stand up, a lot more than last year
+3	doctor	Lower left side hurts a little when I laugh or lift things
+4	home	Lily, it’s late, and you have school tomorrow. Let’s put the Legos away and pick one last book. You can leave the tower up and finish it after lunch.
+4	home	Leo lost his library book again. Let’s look under his bed and in the car before we pay the late fee. Last time it was in the laundry basket.
+4	home	Let’s talk about the light bill. It was a lot higher last month, and I think the space heater is the reason. Can we leave it off when nobody is in the room?
+4	home	Laura, the landlord called about the leak. He’s coming to look at it tomorrow around lunch. Can you let him in if I’m still at work?
+4	home	Lucky needs a long walk tonight. He’s been lying by the door all afternoon looking at me. Let’s take him around the lake before it gets dark.
+4	home	Look, I know we said takeout tonight, but let’s cook. There are lentils, lemons, and a little chicken left. It won’t take long, and it’ll cost a lot less.
+4	home	Lunch for the kids is in the fridge, labeled with their names. Let them have a little snack after school, but not a lot. Dinner is at six.
+4	home	Living room looks so much better with the new lamp. Let’s move the little chair by the window too. Then we can read there in the afternoon light.
+4	home	Let’s look at our budget before the holidays. Last year we spent a lot on little things we didn’t need. I’d like to set a limit this time and stick to it.
+4	home	Lawn mower’s making a loud noise again. Let me look at the blade after lunch. If I can’t sort it out, let’s borrow the one from next door.
+4	home	Let’s plan the trip to see your parents. Leaving Friday after lunch makes the most sense. We’d land in time for dinner, and the kids would love that.
+4	home	Leah wants to learn the piano. Lessons look a little pricey, but let’s try a month and see how she likes it. If she loves it, we’ll keep going.
+4	home	Lucas, look at me. You can’t leave your bike in the driveway. Last time I almost backed over it. Let’s find a spot for it in the garage.
+4	home	Let’s change the plan for Sunday. Lunch at home sounds a lot nicer than going out in the cold. We can invite Liam and Lena if they’re free.
+4	out	Lovely to see you out with the dog again. How’s he doing after the surgery? He looks a lot livelier than last time I saw him.
+4	out	Long time, Linda. How are the kids? Last I heard, Lucas was leaving for college in the fall. Let me know if he needs any tips about the city.
+4	out	Let me help you with those bags. It looks like a lot to carry up three flights. Leave the little one with me, and I’ll bring it to your door.
+4	out	Looks like the elevator is out again. Let’s take the stairs slowly, there’s no reason to race. I’ll let the building manager know when we get to the lobby.
+4	out	Lisbon was lovely, but the hills were a lot. My legs still hurt. Let me show you the pictures later, the little streets were beautiful.
+4	out	Let’s leave the car at the hotel and walk to lunch. It’s only a little over a mile. We can look at the shops along the way.
+4	out	Lost my luggage on the layover in London. They say it’ll land tomorrow, but I’m not hopeful. Luckily I packed a little bag with the basics.
+4	out	Lakers lost again last night. Look, I love them, but the defense is a mess. Let’s hope they play a little better on Thursday.
+4	out	Let’s get a little run in before the heat. Last week I left too late and could barely finish. The loop around the park is about three miles.
+4	out	Lovely weather today, let’s eat lunch on the lawn. I’ll bring the blanket and a little cooler. Let me know if you want me to grab sandwiches.
+4	out	Looks like snow later tonight. Let’s leave work a little early so we don’t get stuck. Last storm it took me two hours to get home.
+4	phone	Lisa, it’s me. Let me know when you land. I’ll leave the house as soon as you text, and I’ll wait in the lot by baggage claim.
+4	phone	Looks like we keep missing each other. Let’s try a video call later this week. The kids would love to see you, and I’d like to catch up too.
+4	phone	Lena, I’m running a little late. Traffic on the loop is terrible. Let them know I’m coming, and save me a seat near the back.
+4	meet	Let me tell you what happened last week. Lucas locked himself in the laundry room, and the handle came off. We laughed about it later, but he was not happy.
+4	meet	Look, I love the idea, but I can’t do it this weekend. Let’s look at next month instead. I’d like to give it the time it deserves.
+4	meet	Let’s agree to disagree on this one. I like the little place by the lake, you like the loft downtown. We can look at both again on Saturday.
+4	meet	Last summer we went camping, and it was a lot. The tent leaked, the dog got loose, and we left a day early. Let’s say I’m not a camper.
+4	meet	Let me think about it a little longer. I was leaning toward yes, but I’ve had a lot going on lately. I’ll let you know by Friday.
+4	meet	Lots of people told me the movie was great. Honestly, I thought it was a little long, and I left halfway through. Let’s pick something lighter next time.
+4	meet	Lucky for me, the lady at the laundromat found my wallet. She left it at the desk with a little note. I’d like to find her and thank her.
+4	meet	Let’s hear from Liam first, then Lena. Both of you have a point, and I’d like to listen before we decide. Let’s keep it calm.
+4	work	Let’s get started, it looks like everyone’s on. Last week we left off with the launch timeline. Lisa, can you walk us through where things stand?
+4	work	Lots of good feedback from the client. They loved the layout but want a little more color. Let me update the slides and send them later today.
+4	work	Let me share my screen. Look at the line on the left, that’s last quarter. We grew a lot, but let’s look at what drove it before we celebrate.
+4	work	Leadership asked us to move the launch up two weeks. It’s a lot, but I think we can do it. Let’s list what has to happen and who owns each piece.
+4	work	Looks like your mic is muted, Liam. Let’s try again. We can hear you now, go ahead with the last update.
+4	work	Last thing before we leave. Lunch on Friday is on the company, so let me know if you have allergies. We’ll order from the little place on Lake Street.
+4	work	Let me look into the late invoice and let you know by Friday. I think it’s a little mix up on our end. Thanks for your patience.
+4	work	Long week, everybody. Let’s wrap up a little early today. Leave your laptops at home this weekend if you can, you earned it.
+4	shop	Let me look at the larger size, this one feels a little tight. Do you have it in the lighter color? I like the look, but I’d like it to last.
+4	shop	Looking for a little lamp for my daughter’s room. Something soft, not too bright. Let me see the ones on the left shelf, please.
+4	order	Let me get the lamb, please, with a little lemon on the side. Leave off the onions if you can. And a large water for the table.
+4	order	Large latte, please, with a little less foam than last time. Let me also get a lemon muffin. I’ll eat it here, thanks.
+4	help	Looks like you’re lost. Let me help. The library is two blocks down on the left, past the little park. You can’t miss the large clock out front.
+4	doctor	Lately my lower back has been hurting a lot. It’s worse when I lift the kids or sit for a long time. Let me know if I should see someone about it.
+4	doctor	Left knee has been locking up when I walk. It started a little after the long hike last month. Lately it’s been happening almost every day.
+3	home	Let’s let the kids sleep in, they were up late at the lake last night
+3	home	Lucas lost his lunch money again, let’s give him a little wallet
+3	home	Lots of little shoes by the door, let’s get a larger rack
+3	home	Let me leave a note for the landlord about the leaky window
+3	home	Lauren’s learning to cook, last night she made a lovely lentil soup
+3	out	Last bus leaves at eleven, let’s not stay too late tonight
+3	out	Long flight, little sleep, let me lie down before we look around
+3	out	Let’s let the dog off the leash at the little park by the library
+3	out	Lots of lovely little shops on this street, let’s look around a bit
+3	phone	Lily lost her phone, so let me know if you need to reach her
+3	phone	Let me check if Laura’s free for lunch later and call you back
+3	meet	Lovely of you to come, I know it’s a long drive from the lake
+3	meet	Like I said, it’s not a lot of money, but let me pay you back
+3	meet	Last weekend we hosted a little game night, it was a lot of fun
+3	meet	Let’s change the plan a little, lunch instead of dinner, closer to home
+3	work	Lots of calls lined up today, let’s keep the meeting a little short
+3	work	Leave the last slide out, it’s a lot of detail for this group
+3	shop	Let me see the leather bag on the left, the little brown one
+3	order	Large salad with a little lemon dressing, and let’s add the lentils
+3	help	Let me help you lift the luggage onto the rack, it looks heavy
+3	doctor	Lately my left eye looks a little red, especially late at night
+3	home	Look at Lucky lying on the laundry again, he loves the warm clothes
+3	meet	Last trip to London, I learned to love tea with a little lemon
+3	home	Late dinner tonight, let’s have a little snack to hold us over
+3	out	Lovely snow last night, let’s take the kids sledding on the little hill
+4	out	Last time we came to the lake, it rained the whole weekend. Let’s hope our luck is better this year. I packed lots of games in case it rains.
+4	meet	Like I said last time, I’m not lending him money again. I love him, but it always turns into a long argument. Let’s talk about it later.
+4	home	Let’s make lasagna for Lena’s birthday. She loves it, and it lasts a few days. I’ll pick up the noodles and a little more cheese on the way home.
+4	home	Lily keeps leaving the fridge open. Let’s put a little sign on it. Last week the milk went bad, and I’d like that not to happen again.
+4	out	Lovely to meet you. We moved in last month, the little white house on the left. Let us know if we ever park in your spot.
+4	phone	Let me know if you want to come to the lake with us. We’re leaving Friday around lunch. There’s lots of room, and the kids would love it.
+4	meet	Let me guess, you two met at the library. Laura told me the story last year. I love that you were both reaching for the same book.
+4	work	Let’s look at last month before we plan the next one. We lost a little ground in the second half. I’d like to understand why before we set new goals.
+4	doctor	Lately I’ve been feeling light headed in the mornings. It lasts a little while, then goes away. Let me know if I should get any labs done.
+4	help	Let me lend you a hand with the lawn. It looks like a lot for one person. I’ll grab my mower, and we can finish before lunch.
+4	home	Look at the little plant on the ledge. Last week it looked almost gone, and now it has new leaves. Let’s keep it in the light by the window.
+4	shop	Let me look at the lamps one more time. I like the large one, but the little one fits our living room better. Can I bring it back if it looks wrong?
+4	out	Long weekend coming up. Let’s leave Thursday night so we beat the traffic. Lena can drive the first leg, and I’ll take over after we stop for lunch.
+4	meet	Love the story, but let me tell you what really happened. Liam lost the keys, not me. I only locked the car with the keys inside.
+3	home	Lena’s lunch is in the large bag, Lucas has the little one
+3	out	Lots of lights on the lawn tonight, the neighbors went all out this year
+3	phone	Lisa says the lunch is at the little place by the library
+3	meet	Last time I tried to lead the toast, I lost my place halfway through
+3	meet	Let’s leave a little early and get a table before the line gets long
+3	work	Lisa’s leaving at lunch, let’s go over the launch plan before then
+3	shop	Looks a little loose on me, let me try the next size down, please
+3	order	Let me get a little lemon cake to go, it looks lovely
+3	doctor	Little lump on my left wrist, it’s been there a long while now
+3	home	Let’s light a little candle at dinner, it makes the table look lovely
+3	out	Lovely little bakery on the left, let’s grab a loaf for later

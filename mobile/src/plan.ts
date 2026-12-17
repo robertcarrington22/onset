@@ -1,9 +1,10 @@
 // The plan is ordinary code, so an SLP can read it and a model can't quietly
 // invent a hard week. Claude only writes the words. See design/UX-SPEC.md, section 6.
 import { initialSound, snapshot } from "@/engine/analysis";
-import { BANKS, DEFAULT_LENGTH, fits, SOUND_GROUPS, type Length } from "@/lines";
+import { fromBank } from "@/bank";
+import { DEFAULT_LENGTH, fits, SOUND_GROUPS, type Length } from "@/lines";
 import { madeFor } from "@/made-lines";
-import type { Report, Rung, Standing, State } from "@/store";
+import type { Rung, Standing, State } from "@/store";
 
 
 export const dayKey = (d = new Date()) =>
@@ -89,44 +90,26 @@ export function withMine(s: State, lines: string[]): string[] {
   return [...lines.slice(0, lines.length - pick.length), ...pick];
 }
 
-// Claude's lines from the last session when they fit the chosen length, then
-// lines of that length that open on this person's hot sounds, then a rotation
-// through the bank by date. Lines in `skip` were already said this session.
+// What to say next, always something they haven't said. Claude's lines from the last
+// session come first when they fit, then the bank: the sounds they picked, or a mix
+// that leans on the ones that show up for them. Written lines wait until the bank
+// runs low. Lines in `skip` were already said or passed over this session.
 export function todaysLines(s: State, count = s.sessionLines ?? 8, length: Length = s.lineLength ?? DEFAULT_LENGTH, skip: string[] = []): string[] {
-  if (s.focus?.length) return focusedLines(s, count, length, skip);
-  const bank = BANKS[length];
-  const out = s.tomorrowLines.filter((l) => fits(l, length) && !skip.includes(l)).slice(0, count);
-  const seed = new Date().getDate() + s.sessions.length;
-  const rotated = [...bank.slice(seed % bank.length), ...bank.slice(0, seed % bank.length)];
-  const hot = hotSounds(s);
-  const opensOnHot = rotated.filter((l) => hot.includes(initialSound(l.split(" ")[0])));
-  for (const line of [...opensOnHot, ...rotated]) {
-    if (out.length >= count) break;
-    if (!out.includes(line) && !skip.includes(line)) out.push(line);
-  }
-  return out;
+  const picked = s.focus?.length ? s.focus : null;
+  const on = new Set(picked ?? []);
+  const opens = (l: string) => !picked || on.has(initialSound(l.split(/\s+/)[0]));
+  const out = s.tomorrowLines.filter((l) => fits(l, length) && opens(l) && !skip.includes(l)).slice(0, Math.min(2, count));
+  const { lines, left } = fromBank(s, { sounds: picked ?? mixFor(s), length, count: count - out.length, skip: [...skip, ...out] });
+  const made = left < count ? madeFor(s, length).filter((l) => !skip.includes(l)).slice(0, count - out.length) : [];
+  return [...out, ...made, ...lines].slice(0, count);
 }
 
-// With sounds chosen: lines that open on one of them, in the day's rotation,
-// then lines where they come up most often, then the rest so a session is
-// never short. Claude's suggestions only make it in if they fit the focus.
-function focusedLines(s: State, count: number, length: Length, skip: string[]): string[] {
-  const focus = new Set(s.focus);
-  const bank = BANKS[length];
-  const seed = new Date().getDate() + s.sessions.length;
-  const rotated = [...bank.slice(seed % bank.length), ...bank.slice(0, seed % bank.length)];
-  // Lines written for exactly these sounds come first; the bank fills in.
-  const pool = [...madeFor(s, length), ...s.tomorrowLines.filter((l) => fits(l, length)), ...rotated].filter((l, i, all) => all.indexOf(l) === i && !skip.includes(l));
-  const share = (line: string) => {
-    const words = line.split(/\s+/).filter(Boolean);
-    return words.filter((w) => focus.has(initialSound(w))).length / words.length;
-  };
-  const opens = pool.filter((l) => focus.has(initialSound(l.split(/\s+/)[0])));
-  const inside = pool
-    .filter((l) => !opens.includes(l) && share(l) > 0)
-    .sort((a, b) => share(b) - share(a));
-  const rest = pool.filter((l) => !opens.includes(l) && !inside.includes(l));
-  return [...opens, ...inside, ...rest].slice(0, count);
+// Six sounds for the day: up to two that show up for them, then whoever's turn it is.
+function mixFor(s: State): string[] {
+  const hot = hotSounds(s);
+  const all = SOUND_GROUPS.flatMap((g) => g.sounds).filter((x) => !hot.includes(x) && x !== "z");
+  const from = (new Date().getDate() * 7 + s.sessions.length * 5) % all.length;
+  return [...hot, ...Array.from({ length: 6 - hot.length }, (_, i) => all[(from + i * 5) % all.length])];
 }
 
 const RANK: Record<Standing, number> = { Avoid: 0, Hard: 1, Fine: 2 };
@@ -159,22 +142,11 @@ export function suggestRung(s: State): Rung | null {
   return easierHalf.find((r) => r.tries === 0 && !(earlyWeeks && r.avoid)) ?? easierHalf[0] ?? null;
 }
 
-const wentLately = (reports: Report[]) => reports.slice(-2).filter((r) => r.went === "yes").length;
-
-// Stretch, Hold, or Ease. The app suggests and the person decides.
-export function suggestNextWeek(s: State, heldBack: number): "stretch" | "hold" | "ease" {
-  const backedOut = s.reports.slice(-2).filter((r) => r.why === "backed").length;
-  const before = s.checkIns[s.checkIns.length - 1]?.heldBack;
-  const rose = before === undefined ? 0 : heldBack - before;
-  if (rose >= 2 || heldBack >= 7 || backedOut >= 2) return "ease";
-  if (wentLately(s.reports) === 2 && rose <= 0) return "stretch";
-  return "hold";
-}
-
+// Due a week after the last one, once they've practiced at all. Never a red dot.
 export function checkInDue(s: State) {
-  const last = s.checkIns[s.checkIns.length - 1];
-  if (last && thisWeek(last.on)) return false;
-  return new Date().getDay() === 0 || (s.sessions.length > 0 && !thisWeek(s.sessions[s.sessions.length - 1]));
+  const last = s.checks[s.checks.length - 1];
+  if (!last) return s.sessions.length >= 3;
+  return Date.now() - new Date(`${last.on}T12:00:00`).getTime() >= 6.5 * 864e5;
 }
 
 // "have my coffee" becomes "Coffee, then five minutes." It's what the lock

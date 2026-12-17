@@ -40,7 +40,7 @@ export default function Pattern() {
     return (
       <Screen top={<Top back />}>
         <View style={{ paddingTop: 12 }}>
-          <H>Too early to say.</H>
+          <H>Too early to say</H>
           <Lede>
             I've heard {snap.turns} {snap.turns === 1 ? "line" : "lines"} so far. Around ten sessions in I'll have something honest to show you. Guessing sooner would mostly be noise.
           </Lede>
@@ -51,7 +51,7 @@ export default function Pattern() {
 
   return (
     <Screen top={<Top back />}>
-      <H>How it tends to go for you.</H>
+      <H>How it tends to go for you</H>
       <Lede>Built from your Practice sessions and what you tell me. Tell me if something's off.</Lede>
       {sentences(snap).map((line) => (
         <Check key={line} line={line} />

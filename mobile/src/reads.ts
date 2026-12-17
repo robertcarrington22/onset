@@ -3,6 +3,7 @@
 // section 1), so a changed word isn't filed away, it comes back to be said.
 import { dayKey } from "@/plan";
 import { update, type Changed, type Read, type State } from "@/store";
+import { addWin } from "@/wins";
 
 const KEEP_READS = 200;
 const KEEP_CHANGED = 20;
@@ -16,6 +17,13 @@ const same = (a: string, b: string) => a.trim().toLowerCase() === b.trim().toLow
 export const markChanged = (line: string, word: string) =>
   update((s) => ({ changed: [...(s.changed ?? []).filter((c) => !same(c.line, line)), { line, word, on: dayKey() }].slice(-KEEP_CHANGED) }));
 export const unmarkChanged = (line: string) => update((s) => ({ changed: (s.changed ?? []).filter((c) => !same(c.line, line)) }));
+
+// Said with the word in it: theirs again. It's kept, and it's a little win.
+export const reclaim = (line: string, word: string) => {
+  unmarkChanged(line);
+  update((s) => ({ reclaimed: [...(s.reclaimed ?? []).filter((w) => !same(w, word)), word] }));
+  addWin(`You said “${word}”, a word you used to swap`, "practice");
+};
 
 export const waitingFor = (s: State, line: string | null): Changed | null => (line ? ((s.changed ?? []).find((c) => same(c.line, line)) ?? null) : null);
 

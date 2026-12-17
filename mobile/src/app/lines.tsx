@@ -27,7 +27,7 @@ export default function Lines() {
       top={<Top back />}
       foot={mine.length ? <Btn title={mine.length === 1 ? "Say it now" : "Say these now"} onPress={() => router.push({ pathname: "/practice", params: { mine: "1" } })} /> : null}
     >
-      <H>Your lines.</H>
+      <H>Your lines</H>
       <Lede>The words you actually say. Your name, your order, how you answer the phone. Sessions end on two of them.</Lede>
 
       <Field label="Add a line" value={draft} onChangeText={setDraft} onSubmitEditing={add} submitBehavior="submit" returnKeyType="done" placeholder="My name is Sam." />

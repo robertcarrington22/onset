@@ -1,8 +1,6 @@
 import "@/engine/polyfill";
 import { useFonts } from "expo-font";
-import { Fraunces_600SemiBold } from "@expo-google-fonts/fraunces";
 import { HankenGrotesk_500Medium, HankenGrotesk_600SemiBold } from "@expo-google-fonts/hanken-grotesk";
-import { IBMPlexMono_500Medium } from "@expo-google-fonts/ibm-plex-mono";
 import { SourceSans3_400Regular, SourceSans3_600SemiBold } from "@expo-google-fonts/source-sans-3";
 import { Stack } from "expo-router";
 import * as SplashScreen from "expo-splash-screen";
@@ -16,14 +14,12 @@ import { useTokens } from "@/theme";
 
 SplashScreen.preventAutoHideAsync();
 
-const TASKS = ["short", "quiet", "soon", "rehearse", "checkin", "real/set", "real/report"];
+const TASKS = ["short", "quiet", "soon", "rehearse", "checkin", "add-win", "real/set", "real/report"];
 
 export default function Layout() {
   const [loaded] = useFonts({
-    Fraunces_600SemiBold,
     HankenGrotesk_500Medium,
     HankenGrotesk_600SemiBold,
-    IBMPlexMono_500Medium,
     SourceSans3_400Regular,
     SourceSans3_600SemiBold,
   });

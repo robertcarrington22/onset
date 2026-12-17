@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { AccessibilityInfo, useColorScheme, useWindowDimensions } from "react-native";
 import { useStore } from "@/store";
-import type { Palette, Scene, Stone } from "@/water/sim";
+import type { Palette, Scene } from "@/water/sim";
 
 const light = {
   bg: "#EEF5F5", ink: "#10262B", ink2: "#43575C", tint: "#0E6E7E",
@@ -48,26 +48,24 @@ export function useCalm() {
 }
 
 const DEEP = [-320, -300, -280, 90, 330, 560];
-const GONE = [900, 900, 900, 900, 900, 900];
 const level = (y: number) => [y - 34, y - 15, y, y + 150, y + 300, y + 620];
 const BUTTON: Scene["rock"] = [195, 726, 171, 50];
 
-export type Place = "today" | "done" | "run" | "river" | "word" | "hardword" | "feel" | "widened" | "close";
+export type Place = "today" | "run" | "sea" | "mind" | "word" | "hardword" | "swap" | "result";
 
 const PLACES: Record<Place, Omit<Scene, "name">> = {
-  today: { levels: level(288), clear: [500, 570], rock: [195, 548, 171, 42] },
-  done: { levels: level(330), clear: [560, 640] },
+  today: { levels: [178, 196, 210, 372, 500, 640], clear: [560, 640], rise: 70, keen: 0.5 },
+  sea: { levels: DEEP, clear: [180, 240], keen: 0.4 },
+  mind: { levels: [-420, -400, -380, -360, -340, -320], clear: [700, 780], keen: 0.4 },
+  result: { levels: [222, 240, 254, 412, 425, 438], clear: [650, 710], rise: 64, rock: BUTTON },
   run: { levels: DEEP, clear: [650, 705], rock: BUTTON },
-  river: { levels: DEEP, clear: [218, 290], down: true },
   word: { levels: level(262), clear: [570, 640], rock: BUTTON },
   hardword: { levels: level(262), clear: [570, 640], rock: BUTTON, steep: 0.184 },
-  feel: { levels: [190, 148, 352, 572, 572, 556], clear: [742, 800] },
-  close: { levels: DEEP, clear: [380, 480], rock: BUTTON },
-  widened: { levels: GONE, clear: [900, 960], stream: { from: 8, spread: 104, x: 345, reach: 360, wait: 0.95 } },
+  swap: { levels: DEEP, clear: [380, 480], rock: BUTTON },
 };
 
 // The same scene on this phone, in the water's own units: 390 wide, any height.
-export function useScene(place: Place, stones?: Stone[]): Scene {
+export function useScene(place: Place): Scene {
   const { width, height } = useWindowDimensions();
   return useMemo(() => {
     const p = PLACES[place];
@@ -78,12 +76,18 @@ export function useScene(place: Place, stones?: Stone[]): Scene {
       levels: p.levels.map((v) => v * f),
       clear: [p.clear[0] * f, p.clear[1] * f],
       rock: p.rock ? [p.rock[0], p.rock[1] * f, p.rock[2], p.rock[3] * f] : null,
-      stones: stones?.map((s) => ({ ...s, y: s.y * f })),
-      stream: p.stream ? { ...p.stream, from: p.stream.from * f, reach: p.stream.reach * f } : null,
+      stream: null,
     };
-  }, [place, stones, width, height]);
+  }, [place, width, height]);
 }
 
-// How much water there is, from everything said out loud. It only widens.
-const SIZES: [number, string][] = [[0, "spring"], [40, "creek"], [120, "river"], [400, "lake"], [1200, "sea"]];
-export const waterSize = (lines: number) => SIZES.filter(([n]) => lines >= n).pop()![1];
+// The check-in's scale is the water itself: flat, and higher for more.
+export const askY = (v: number) => 566 - v * 23;
+export function useAskScene(v: number): Scene {
+  const { width, height } = useWindowDimensions();
+  return useMemo(() => {
+    const f = height / (width / 390) / 844;
+    const y = askY(v);
+    return { name: `ask${v}`, levels: [y - 54, y - 35, y - 20, y + 130, y + 270, y + 420].map((n) => n * f), clear: [600 * f, 670 * f], rise: 0, rock: [195, 726 * f, 171, 50 * f], stones: undefined, stream: null };
+  }, [v, width, height]);
+}

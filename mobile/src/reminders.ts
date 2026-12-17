@@ -5,6 +5,7 @@ import * as Notifications from "expo-notifications";
 import { Platform } from "react-native";
 import { dayKey, sessionPatch } from "@/plan";
 import { getState, update } from "@/store";
+import { addWin } from "@/wins";
 
 const DAYS_AHEAD = { off: 3, less: 10, same: 30 };
 
@@ -39,7 +40,9 @@ export async function layOutReminders() {
 }
 
 // A session counts, and today's reminder, if it hasn't fired yet, is taken back.
-export function countSession() {
+// It always leaves a little win, named for what they did.
+export function countSession(win = "You practiced") {
   update(sessionPatch);
+  addWin(win, "practice");
   void layOutReminders().catch(() => null);
 }

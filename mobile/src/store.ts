@@ -29,6 +29,8 @@ export type Report = {
   meant?: "yes" | "swap" | "other";
   why?: string;
   predicted?: string; // what they thought would happen, from before
+  sure?: string; // how sure they were of it
+  how?: string; // how they meant to do it
 };
 
 export type Kept = { line: string; on: string };
@@ -52,8 +54,6 @@ export type Changed = { line: string; word: string; on: string };
 // from when this was how often a line got a note, so nobody's choice changed.
 export type NoteEvery = 1 | 3 | 0;
 
-// What the Progress tab shows, chosen by the person. Order is fixed.
-export type CardKey = "week" | "milestones" | "targets" | "done" | "real" | "said" | "heldBack" | "sounds" | "kept";
 
 // Lifetime effort counts. They only go up, and none of them count fluency.
 export type Totals = { lines: number; gentle: number; onPurpose: number; lengths: number[] };
@@ -66,7 +66,12 @@ export type AfterKey = "say" | "marked" | "labels" | "tip";
 export type MyLine = { id: string; text: string; on: string };
 
 // How a run was, in their words. It sets how long tomorrow's lines are.
-export type Feel = { on: string; was: "easy" | "okay" | "hard" };
+
+// A little win: something they did, in plain words. Never about how it sounded.
+export type Win = { on: string; text: string; from: "practice" | "added" | "real" | "checkin" };
+
+// One check-in: eight answers from 0 to 10, null for one they skipped (server/checkin.mjs).
+export type Check = { on: string; answers: (number | null)[] };
 
 export type State = {
   schema: number; // bumped when saved data needs bringing up to date, in load()
@@ -90,7 +95,7 @@ export type State = {
   sessions: string[]; // one date per finished session
   comebacks: number;
   kept: Kept[];
-  checkIns: CheckIn[];
+  checkIns: CheckIn[]; // the weekly one from before 1.4, kept but no longer shown
   profile: Profile;
   tomorrowLines: string[];
   deviceId: string;
@@ -101,9 +106,7 @@ export type State = {
   faceOn: boolean; // camera in Practice, off until they turn it on
   log: DayLog[];
   totals: Totals;
-  milestonesSeen: string[]; // milestone ids already shown at a session end
   sessionLines: number; // lines in a planned session, 4 to 16
-  cards: CardKey[];
   hideAfter: AfterKey[]; // parts of the after-line screen turned off
   faceCalib: FaceCalib | null; // what the camera has learned about this face, as numbers
   myLines: MyLine[]; // their own lines, newest first
@@ -119,8 +122,16 @@ export type State = {
   rehearsals: number; // rehearsed conversations finished
   reduceMotion: boolean;
   appearance: "" | "light" | "dark";
-  feels: Feel[];
   praised: Record<string, number>; // how many times each kind of praise has been said, so lines rotate
+  wins: Win[]; // oldest first
+  checks: Check[]; // oldest first
+  said: Record<string, number>; // bank lines already said, by id, and when
+  use: { line: string; on: string } | null; // a line from practice to say for real today
+  reclaimed: string[]; // words they used to swap and then said
+  stayed: number; // times they got stuck and finished it
+  wentBack: number; // times they went back for a word
+  lastShape: number[]; // the last line they said, as their voice drew it
+  name: string; // what they call themselves, for the lines that need it
   voiceUsual: number; // how loud their voice usually reaches the mic, for the scale of the voice line
 };
 
@@ -128,7 +139,7 @@ const KEY = "onset.state";
 const COPY = "onset.state.copy"; // yesterday's document, or the last good one
 const COPY_DAY = "onset.state.copy.day";
 const BROKEN = "onset.state.broken"; // a document that couldn't be read, kept for a fix
-const SCHEMA = 2;
+const SCHEMA = 3;
 
 const blank = (): State => ({
   schema: SCHEMA,
@@ -163,9 +174,7 @@ const blank = (): State => ({
   faceOn: false,
   log: [],
   totals: { lines: 0, gentle: 0, onPurpose: 0, lengths: [0, 0, 0, 0, 0] },
-  milestonesSeen: [],
   sessionLines: 8,
-  cards: ["week", "milestones", "targets", "done", "real", "said", "heldBack"],
   hideAfter: [],
   faceCalib: null,
   myLines: [],
@@ -181,8 +190,16 @@ const blank = (): State => ({
   rehearsals: 0,
   reduceMotion: false,
   appearance: "",
-  feels: [],
   praised: {},
+  wins: [],
+  checks: [],
+  said: {},
+  use: null,
+  reclaimed: [],
+  stayed: 0,
+  wentBack: 0,
+  lastShape: [],
+  name: "",
   voiceUsual: 0,
 });
 
@@ -213,7 +230,13 @@ function read(text: string | null): State | null {
     for (const k of Object.keys(fresh) as (keyof State)[]) {
       if (Array.isArray(fresh[k]) && !Array.isArray(s[k])) Object.assign(s, { [k]: fresh[k] });
     }
-    if ((saved.schema ?? 1) < 2 && !s.cards.includes("said")) s.cards = [...s.cards, "said"];
+    // Win count starts from what they had already done, not from zero.
+    if ((saved.schema ?? 1) < 3 && !s.wins.length) {
+      s.wins = [
+        ...s.sessions.map((on): Win => ({ on, text: "You practiced", from: "practice" })),
+        ...s.reports.filter((r) => r.went !== "no").map((r): Win => ({ on: r.on, text: `You did it: ${r.what}`, from: "real" })),
+      ].sort((a, b) => (a.on < b.on ? -1 : 1));
+    }
     s.schema = SCHEMA;
     return s;
   } catch {

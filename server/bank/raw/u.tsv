@@ -179,7 +179,6 @@
 1	phone	Unavailable right now
 1	phone	Unknown number
 1	phone	Unmute yourself
-1	phone	Ursula speaking
 1	phone	Umar here
 1	phone	Unlimited data?
 1	phone	Unread messages
@@ -188,7 +187,6 @@
 1	shop	Under twenty dollars?
 1	shop	Undershirts, size medium
 1	shop	Umbrella stand
-1	shop	Upscale, but nice
 1	shop	Unboxed, never used
 1	shop	Until when?
 1	help	Unlock it, please
@@ -205,7 +203,6 @@
 1	doctor	Upper back
 1	doctor	Upper arm
 1	doctor	Under my ribs
-1	doctor	Under the tongue
 1	doctor	Upset stomach
 1	doctor	Uncomfortable, mostly
 1	doctor	Until it heals
@@ -251,7 +248,6 @@
 2	order	Us four, and a high chair, please
 2	order	Upsize the drink, keep the fries small
 2	order	Until we decide, could we get water?
-2	order	Under five minutes for the coffee?
 2	order	Unsure, so what’s the most popular?
 2	order	Upgrade to a large for a dollar?
 2	order	Ursula’s picking it up for us
@@ -289,7 +285,6 @@
 2	meet	Unbelievable, we have the same jacket
 2	meet	Up until now, I thought you were Ted
 2	meet	Unlike me, my sister loves crowds
-2	meet	Upbeat people make these parties fun
 2	meet	Ultimately, we moved here for the job
 2	meet	Unfortunately, I have to head out early
 2	meet	Uncle Tony tells that story every year
@@ -343,7 +338,6 @@
 2	shop	Undershirts, do you sell those in packs?
 2	shop	Unfortunately, it doesn’t fit, can I return it?
 2	shop	Us? We’re only looking, thanks
-2	shop	Upscale for a grocery store, but nice
 2	shop	Unboxed, but never used, can I return it?
 2	shop	Understood, so store credit only?
 2	shop	Unless you price match, I’ll order online
@@ -363,7 +357,6 @@
 2	help	Unsure which bus goes downtown, any idea?
 2	help	Umbrella’s broken, do you have a spare?
 2	help	Unable to log in, is it down?
-2	help	Up there, the box on the left
 2	help	Unhook it carefully, it’s heavy
 2	help	Under the seat, I think I dropped it
 2	doctor	Upper back, it’s been sore all week
@@ -382,7 +375,6 @@
 2	doctor	Uncomfortable, but not really painful
 2	doctor	Upper arm, where the shot was
 2	doctor	Unfortunately, I missed my last appointment
-2	doctor	Under the tongue, or swallow it?
 2	doctor	Up to date on all my shots
 2	doctor	Uncle Ray recommended this office
 2	doctor	Until Friday, then come back in?
@@ -443,13 +435,11 @@
 3	order	Upside down cake for the table, and could you bring us four forks?
 3	order	Undercooked, I’m afraid, could you put it back on the grill for us?
 3	order	Unsure what to get, so I’ll go with whatever’s most popular up here
-3	order	Up next, I think, it’s a large coffee and a muffin under Uma
 3	phone	Until Thursday I’m out of the office, so call my cell if it’s urgent
 3	phone	Unless you’ve got a better time, let’s set the call up for two
 3	phone	Ursula, it’s me, I’m stuck in traffic, so I’ll be up there late
 3	phone	Umar is on the other line, can I have him call you up later?
 3	phone	Unmute yourself, we can’t hear you, it’s the button under your name
-3	phone	Unavailable until two, but I’ll pass it along to her as soon as she’s up
 3	phone	Unless it’s an emergency, email us and we’ll get back to you
 3	meet	Until last year I lived upstate, so the city is still new to me
 3	meet	Uncle Ray, this is my friend Dana, she’s up from Virginia this week
@@ -470,7 +460,6 @@
 3	work	Upper management wants a summary by Friday, so let’s divide it up
 3	work	Undo that last change, it broke the upload page for some users
 3	shop	Under twenty dollars, if you have one, it’s a gift for my uncle
-3	shop	Until when are you open tonight, in case I come back up later?
 3	shop	Unfortunately, it doesn’t fit, so could I swap it for a size up?
 3	shop	Ursula said you’d hold one for me under her name, is it here?
 3	help	Unlock the door for me, please, I left my keys up in the office
@@ -487,7 +476,6 @@
 3	home	Unpack your bag before bed, and put the dirty clothes upstairs
 3	home	Unwrap it carefully, it’s fragile, it’s from my uncle in Ohio
 3	home	Upstairs bathroom is out of towels, could you bring some up?
-3	home	Unfortunately, the oven’s broken again, so let’s order something up
 3	out	Up the street, past the bakery, then it’s under the green awning
 3	out	Uptown or downtown for dinner, it’s up to you, I’m easy
 3	out	Under the clock at seven, unless the train is running late
@@ -496,10 +484,7 @@
 3	out	Ursula’s saving us seats up front, so we should hurry
 3	out	Umar knows a great taco place uptown, it’s open until two
 3	out	Unfortunately, the museum’s closed Mondays, so let’s go up on Tuesday
-3	order	Upgrade my drink to a large, and could you bring up some extra napkins?
-3	order	Umar wants his steak well done, so could you cook it until there’s no pink?
 3	order	Unbelievable, this is the best meal we’ve had since we moved up here
-3	phone	Update me when you hear back, even if it’s bad news, until then I’ll wait
 3	phone	Unknown number, so I let it go, but I’ll call them up later
 3	meet	Unlike my brother, I love big parties, so I’ll be up late tonight
 3	meet	Under a year, but I love it up here, the people are so friendly
@@ -513,10 +498,8 @@
 3	doctor	Under my ribs on the right side, it aches until I lie down
 3	doctor	Upset stomach since Sunday night, and I’m up every couple of hours
 3	doctor	Up all night coughing, so I’m worn out, and it’s keeping us both up
-3	doctor	Updated insurance card, here you go, it changed when I upgraded my plan
 3	doctor	Up on the table, like this, or should I lie down until you’re ready?
 3	home	Up already, it’s only six, go back to bed until seven at least
-3	home	Under the sink, behind the cleaner, that’s where we keep the sponges, up front
 3	out	Under the bridge there’s a little market, it’s open until three on Sundays
 3	work	Unless we hear otherwise, the upgrade goes live on Tuesday at noon
 3	meet	Up until last spring, we lived upstate, so we’re still learning the city
@@ -583,7 +566,6 @@
 2	work	Upcoming review is on the twelfth
 2	work	Us and finance, Thursday at ten
 2	shop	Up a size, do you have it?
-2	shop	Under the register, is there a bag?
 2	shop	Upstairs or down, where are the lamps?
 2	shop	Umbrellas, are they still by the door?
 2	shop	Until Sunday, is the sale still on?
@@ -627,7 +609,6 @@
 3	order	Until the rest of us get here, could we start with some bread?
 3	order	Us three will share the nachos, and could you bring up extra plates?
 3	order	Unsweetened iced tea for me, and could you top up my water?
-3	phone	Upstairs the signal drops, so let me call you from under the porch light
 3	phone	Until Monday I’m out, but Ursula can help you with anything urgent
 3	phone	Update on the order, it’s held up at the warehouse until Friday
 3	phone	Uncle Ray called twice, so could you call him back when you’re up?
@@ -641,7 +622,6 @@
 3	work	Until the budget is signed, let’s hold the upgrade and keep the old plan
 3	work	Urgent, the upload page is down, so send us files by email for now
 3	work	Upcoming review is next week, so let’s pull our numbers together until then
-3	work	Upstairs is quieter, so let’s take the call up there at two
 3	work	Understood, I’ll update the tracker and flag anything that’s held up
 3	work	Us and the design team should meet up before the launch on Tuesday
 3	shop	Until Sunday the sale is on, so I’ll come back with my uncle
@@ -654,9 +634,7 @@
 3	help	Upstairs, the hallway light is out, could someone take a look for us?
 3	doctor	Upper back pain, mostly when I get up out of bed in the morning
 3	doctor	Under my left knee, it’s swollen, and it’s worse going up stairs
-3	doctor	Upset stomach on and off, it’s been going on until about yesterday
 3	home	Upstairs, someone left the bath running, can you go up and turn it off?
-3	home	Unpack your lunch box, and put it up by the sink for me
 3	home	Under the stairs there’s a box of my uncle’s old records
 3	home	Until the paint dries, we’re eating out, so pick a place for us
 3	home	Unlock the back door, the dog is out and wants to come up
@@ -758,8 +736,6 @@
 1	meet	Ugh, same here
 1	meet	Until last year
 1	meet	Unless I’m wrong
-1	meet	Up the block
-1	work	Up to date?
 1	work	Up for grabs
 1	work	Up to speed?
 2	work	Up in the air
@@ -779,7 +755,6 @@
 1	work	Unless we hire
 1	work	Ultimately, your call
 1	work	Ultimately, it worked
-1	work	Unclear, still
 1	work	Understood, I’ll adjust
 1	work	Unanimous, then
 1	work	Unpaid, still
@@ -795,7 +770,6 @@
 2	shop	Until when, the sale?
 1	shop	Up a size
 1	shop	Up front, thanks
-1	order	Up next?
 1	order	Upsize the fries
 2	order	Under the name Dana
 1	order	Unsweetened tea, please
@@ -803,7 +777,6 @@
 1	order	Unless it’s spicy
 1	order	Ugh, so good
 1	order	Us two, outside
-1	order	Upside down cake?
 1	order	Undercooked, I think
 1	help	Up the ramp?
 1	help	Up those stairs?
@@ -811,8 +784,6 @@
 1	help	Up one floor
 2	help	Upstairs, on the left?
 1	help	Under the seat
-1	help	Under the hood?
-1	help	Unlock it, please?
 2	help	Unless there’s a ramp
 1	help	Until it stops?
 1	help	Ugh, it’s jammed
@@ -826,7 +797,6 @@
 1	doctor	Under the knee
 1	doctor	Until it’s gone?
 1	doctor	Unless it spreads
-1	doctor	Unless it worsens?
 1	doctor	Ugh, that stings
 2	doctor	Up all night coughing
 2	doctor	Up to date shots
@@ -885,7 +855,6 @@
 1	order	Up for dessert?
 1	order	Under Marcus, please
 1	help	Up this way?
-1	help	Unless you’re busy
 1	help	Ugh, flat tire
 1	doctor	Upper back, mostly
 1	doctor	Ugh, still sore
@@ -911,13 +880,11 @@
 2	home	Unload the dishwasher before you go out
 2	home	Unplug the heater before bed, please
 2	home	Unpack your lunchbox when you get home
-2	home	Us? We’re staying in tonight
 2	home	Unbelievable, he ate the whole pizza
 2	home	Undo the latch, then pull it up
 2	home	Upcoming week is packed, so meal prep Sunday
 2	home	Ultimately, it’s your room, your call
 2	home	Unfortunately, the dryer is broken again
-2	home	Unlock the back door for the dog
 2	home	Up early, so I made pancakes
 2	home	Underneath all that laundry is a chair
 2	home	Ugh, who left the gate open?
@@ -933,8 +900,6 @@
 2	phone	Unknown number again, I’m not answering
 2	phone	Update me once you land
 2	phone	Us? We’re about ten minutes away
-2	phone	Up for a video call tonight?
-2	phone	Unmute, we can’t hear you
 2	phone	Upset? No, I’m only tired
 2	phone	Urgent, call me when you can
 2	phone	Unless it’s an emergency, text me
@@ -945,7 +910,6 @@
 2	meet	Upstairs neighbor, the one with the piano
 2	meet	Uncle of the groom, nice to meet you
 2	meet	Us? We met in college
-2	meet	Until last year, I lived in Denver
 2	meet	Unless I’m mistaken, we’ve met before
 2	meet	Unbelievable, you know Carla too?
 2	meet	Upstate originally, near Buffalo
@@ -967,7 +931,6 @@
 2	work	Upcoming deadlines are on the board
 2	work	Under the new plan, we hire two
 2	work	Under no circumstances do we miss this
-2	work	Until we hear back, let’s hold
 2	work	Until Friday, I’m heads down on this
 2	work	Unless anyone objects, I’ll send it
 2	work	Unless legal signs off, it waits
@@ -996,7 +959,6 @@
 2	shop	Upstairs, next to the kitchen stuff
 2	shop	Under the counter, by the register
 2	shop	Until Sunday, everything is twenty off
-2	shop	Unless it’s on sale, I’ll pass
 2	shop	Unfortunately, we’re out of that size
 2	shop	Ugh, the line is so long
 2	shop	Ugh, I left my list at home
@@ -1006,21 +968,16 @@
 2	shop	Unopened, so I can return it, right?
 2	shop	Unbelievable price for a winter coat
 2	shop	Ultimately I went with the cheaper one
-2	shop	Umbrellas are by the front door
 2	shop	Unlike the last one, this fits
 2	shop	Uptown store has it in stock
 2	order	Up for splitting a dessert?
 2	order	Under Kim, for a party of four
-2	order	Unsweetened iced tea with lemon
 2	order	Unless it’s too spicy, the curry
-2	order	Until what time is the kitchen open?
 2	order	Ugh, everything looks good
 2	order	Ugh, I can’t decide
 2	order	Upgrade to a large fries, please
 2	order	Upside down pineapple cake, one slice
 2	order	Unfortunately, I ordered the other one
-2	order	Undercooked, could you put it back?
-2	order	Us two, by the window if possible
 2	order	Ultimately, I’ll go with the burger
 2	order	Upstairs seating, is that open?
 2	help	Up the stairs and to the right?
@@ -1030,8 +987,6 @@
 2	help	Unless it’s a bother, could you help?
 2	help	Ugh, my tire is flat again
 2	help	Ugh, the door won’t unlock
-2	help	Unlock the gate for me, please?
-2	help	Unplug it and plug it back in
 2	help	Undo the strap first, then lift
 2	help	Us? We’re looking for the ferry
 2	help	Upper shelf, can you reach it?
@@ -1047,15 +1002,11 @@
 2	doctor	Unfortunately, I lost my prescription
 2	doctor	Unsure, maybe a week or so
 2	doctor	Ultimately, it’s whatever you think is best
-2	doctor	Uncomfortable, but not really painful
 2	doctor	Upper arm, where I had the shot
-2	doctor	Urgent care said to follow up here
 2	doctor	Underneath the bandage, it looks red
 2	out	Up the hill, then follow the signs
 2	out	Upstate is gorgeous in October
-2	out	Uptown or downtown for dinner?
 2	out	Under the bridge, there’s a great taco truck
-2	out	Until the rain stops, let’s stay inside
 2	out	Unless it’s sold out, I’m in
 2	out	Ugh, the game went into overtime
 2	out	Ugh, we missed the first inning
@@ -1079,7 +1030,6 @@
 2	home	Up late finishing a puzzle with Mia
 2	home	Upstairs, the light bulb is out
 2	work	Ugh, the coffee machine is broken
-2	work	Up for a quick chat after lunch?
 2	phone	Upstairs with the baby, call back later
 2	meet	Up in Maine for the summer, usually
 2	shop	Upstairs is all the outdoor gear
@@ -1113,12 +1063,10 @@
 2	phone	Upcoming trip, did you book the hotel?
 2	phone	Unless traffic’s bad, I’ll be on time
 2	phone	Ugh, you’re breaking up again
-2	meet	Ugh, I’ve been dying to meet you
 2	meet	Up the hall, apartment four
 2	meet	Under the same roof for a year, finally
 2	meet	Uncle Ray’s told me all about you
 2	meet	Unless you’re busy, join us for dinner
-3	meet	Upstairs, we have a guest room if you need it
 2	meet	Unbelievable, we grew up two towns apart
 2	meet	Ultimately, we came for the food
 2	work	Ugh, my laptop is updating again
@@ -1147,7 +1095,6 @@
 2	order	Unless it has nuts, I’ll try it
 2	order	Unfortunately, we’re out of the soup
 2	order	Upsize my drink, please
-2	order	Us? We’re still deciding
 2	help	Ugh, I locked my keys inside
 2	help	Up two floors, then turn left
 2	help	Under the dashboard, a little light’s on
@@ -1212,7 +1159,6 @@
 3	order	Unless it’s too much trouble, could you bring us some extra napkins?
 3	order	Ugh, everything looks so good, give us a few more minutes
 3	order	Upsize the fries for us, and add a second order of wings
-3	order	Undercooked in the middle, could you put it back on the grill for us?
 3	help	Under the hood, something is smoking, should I pull over up here?
 3	help	Until the tow truck comes, is it safe for us to wait in the car?
 3	help	Unfortunately, the machine took my card, is someone here who can open it up?
@@ -1248,10 +1194,7 @@
 3	out	Unless the game goes long, we should make the last train up to the city
 3	out	Uptown has the best bagels, don’t argue with us, we grew up there
 3	meet	Up for brunch Sunday? A few of us go to the place up the block
-3	home	His brother got the bigger slice, so he’s upset, can you cut another up?
 3	home	Us two should walk the dog, he’s been cooped up all day
-3	home	Ugh, I left the laundry in overnight, now I have to run it again until it’s clean
-3	phone	Up in the attic the signal’s awful, I’ll call you back
 3	phone	Until the landlord calls, I can’t say yes, so hold it for us
 3	phone	Us? We’re fine, the storm passed, it only knocked a few branches under the tree
 3	work	Upload your slides by noon, unless you need more time
@@ -1275,7 +1218,6 @@
 3	out	Ultimately, we picked the beach, and it was perfect for us
 3	home	Upstairs is freezing, so the kids are sleeping down here with us tonight
 3	home	Under the bed is where the cat hides until the vacuum is off
-3	home	Until the paint dries, keep the dog out of the upstairs hallway
 3	home	Unless you’re up for cooking, let’s order from the Thai place
 3	home	Uncle Ray offered to pick the kids up from school on Thursday
 3	home	Unpack the cooler before you go upstairs, the ice cream is melting
@@ -1327,14 +1269,12 @@
 3	home	Us four should do something fun this weekend, maybe drive up to the orchard
 3	meet	Up from Baltimore for the wedding, my cousin’s the one marrying us into this family
 3	meet	Until the kids came along, we went to every concert, now we’re up at six
-3	work	Under the old system this took a week, now we’re done in a day
 3	shop	Under the clearance sign, there’s a bin of these, unless they’re all gone
 3	order	Up for an appetizer, or should we order mains until the others get here?
 3	order	Ugh, I’m so full, but I’m getting dessert, split it with us
 3	order	Until what time is happy hour? A few of us might stay late
 3	help	Up ahead on the right, is that the garage, or is it under the hotel?
 3	doctor	Under the cast it itches like crazy, it’s been driving us all up the wall
-3	doctor	Until the results come back, should I keep the same dose, or cut it?
 3	out	Unless the wind dies down, the ferry won’t run, so we’re stuck up here
 3	home	Up all night with the baby, so if I’m cranky, cut us some slack
 3	work	Ugh, the projector quit again, can someone pull up the deck on their laptop?
@@ -1346,21 +1286,13 @@
 3	help	Unless I’m mistaken, the shuttle picks us up at the north gate
 3	doctor	Up to two of these a day, unless the pain gets worse?
 3	home	Unfortunately the upstairs toilet is clogged again, so use the one down here
-3	order	Unless you’re out of the salmon, I’ll have it, and the kids will share a pizza up front
 4	home	Ugh, the dog got into the trash again. There’s coffee grounds all over the kitchen floor. I cleaned up most of it, but watch your step until I get the mop.
-4	home	Upstairs is a disaster, so let’s keep everyone down here tonight. I’ll put the coats on our bed. If anyone asks for the bathroom, send them to the one by the kitchen.
 4	home	Uncle Ray is coming up on Friday and staying until Sunday. I told him he could have the guest room. Can you clear your stuff off the bed before he gets here?
 4	home	Until the new washer comes, we’re using the laundromat up the street. It’s not so bad. I bring a book, and it’s done in an hour.
-4	home	Unless you have a better idea, I say we stay in tonight. I’m wiped, the kids are wiped, and there’s leftover lasagna. Movie and pajamas?
-4	home	Up at five with the baby again. I’m running on coffee and toast. If I fall asleep on the couch at eight, don’t take it personally.
-4	home	Unfortunately, the landlord says the heat won’t be fixed until Tuesday. I picked up a space heater on the way home. It’s in the bedroom, so we’ll all sleep in there.
 4	phone	Ugh, sorry, I missed your call. I was in the shower. Is everything okay? Call me back when you get this, I’m up for another hour or so.
-4	phone	Up in the mountains the signal comes and goes, so if I cut out, that’s why. We’re fine, having a great time. I’ll call you when we’re back down on Sunday.
 4	phone	Unless I hear otherwise, I’ll pick you up at the airport at six. I’ll be in the gray car by the curb. Text me once you land and grab your bags.
 4	phone	Understood, so the appointment is moved to Thursday at ten. Could you send us a reminder the day before? We have a lot going on this week, and I don’t want to miss it.
-4	phone	Uncle Dave left a voicemail asking about Thanksgiving. He wants to know if we’re hosting or if he is. Can you call him back? You’re better at this than I am.
 4	meet	Up until last spring, we lived in the apartment right under yours. Small world, right? We moved across town, but we still miss the neighborhood.
-4	meet	Us? We met at a friend’s birthday party, of all places. He spilled a drink on my shoes and offered to buy me a new pair. We’ve been together ever since.
 4	meet	Unbelievable, you grew up in Dayton too? Which part? My parents still live up by the river. We probably went to the same pizza place every Friday.
 4	meet	Ugh, I’m so sorry I’m late. Traffic was a nightmare and then I couldn’t find parking. I’m Dana, by the way, I work with Sam. Thanks for having us.
 4	meet	Under all that gruff, my uncle is the sweetest guy you’ll ever meet. He’ll pretend he doesn’t like you for about ten minutes. Then he’ll show you his garden.
@@ -1372,36 +1304,24 @@
 4	work	Ugh, the printer jammed again, and I need these copies for the ten o’clock. Does anyone know how to open it up? Last time I made it worse.
 4	work	Update on the hiring front, we made an offer to the second candidate. She’s thinking it over until Friday. If she says yes, she starts in January.
 4	shop	Up on the top shelf, there’s a blue box with the lamp I want. Could you get it down for us? I can’t reach it, even on my toes.
-4	shop	Unless it’s on sale, I think I’ll wait. The last one I bought here lasted years, so I trust the brand. I’ll check back next week to see if the price comes down.
 4	shop	Unfortunately, I lost the receipt, but it’s unopened and still has the tags. Is there any way I could get store credit? I’d really appreciate it.
 4	shop	Upstairs has the kids’ section, right? My niece is turning six, and I have no idea what six year olds are into. Unicorns? Dinosaurs? I’m lost.
-4	order	Up for splitting a few things? I was thinking the nachos, the wings, and maybe a salad so we feel better about ourselves. Then dessert, obviously.
 4	order	Under the name Rivera, we have a table for five at seven thirty. Two of us are still parking, so we’ll wait at the bar until they get here, if that’s okay.
-4	order	Unsweetened iced tea for me, please. And could I get the chicken sandwich, no tomato? My son will have the kids’ pasta with butter, nothing on it.
 4	order	Ugh, it all looks so good. Give us another minute? We keep changing our minds. Okay, I think we’re ready. Two of the specials, and an order of fries for the table.
-4	help	Up ahead, the road is closed, and my phone keeps sending me back the same way. Is there another route to the stadium? We’re already late for the game.
 4	help	Unless I’m reading this wrong, our gate changed. The screen says twelve, but our ticket says four. Could you tell us which one is right? We don’t want to miss it.
 4	help	Unfortunately, the elevator is out, and my mom can’t do stairs. Is there a service elevator we could use? We’re going up to the fourth floor.
-4	help	Ugh, I locked my keys in the car, and the engine is still running. Is there anyone around who can help? I’ve already called a locksmith, but they said an hour.
-4	doctor	Upper back, right side, mostly. It started after I helped a friend move a couch. It isn’t sharp, but it’s stiff and sore, and it gets worse at night.
-4	doctor	Until last week, I was taking it every morning, but then I ran out. I didn’t realize I needed a new prescription. Could you send one in today, please?
-4	doctor	Unless you think it’s serious, I’d rather wait and see. It’s been a few days, and it’s already a little better. If it gets worse, I’ll come back in.
 4	doctor	Ugh, I’ve had this cough for almost three weeks. I’m sleeping badly, and I keep waking my husband up. Is there anything stronger I can take?
 4	out	Upstate this weekend? My aunt has a cabin on a lake, and she said we could use it. It’s about three hours up. We’d leave Friday after work and come back Sunday.
 4	out	Until the rain stops, let’s hang out in the café. It’s supposed to clear up in an hour. Then we can walk along the water like we planned.
 4	out	Unbelievable, they actually won. They were down by twelve at halftime, and I was ready to leave. I’m so glad we stayed until the end.
-4	out	Under the bridge there’s a little taco stand that’s only open on weekends. It’s cash only, and the line is long, but trust me, it’s worth it.
 4	out	Up for a hike on Sunday? There’s a trail up north with a waterfall at the top. It’s about four miles round trip. I’ll bring snacks if you drive.
 4	out	Ugh, we missed the first half of the show because of parking. The second half was amazing, though. Next time, let’s take the train up and skip the whole mess.
-4	out	Us and the kids are going to the county fair on Saturday. They want to ride everything and eat everything. Want to come with? The more adults, the better.
-4	home	Unless the cat learns to open the fridge, someone in this house is eating my yogurt. I’m not mad. I’m only saying, I see you.
 4	work	Up until today, I thought the launch was in March. Turns out it’s February. So we have less time than I thought, but I think we can still pull it off.
 4	meet	Unless I’m mistaken, you’re the one who helped us when our car broke down last winter. I never got to thank you properly. Can I buy you a coffee?
 4	phone	Ugh, you’re breaking up again. I think I’m under a bridge. Let me pull over up here and call you right back. Don’t go anywhere.
 4	home	Upstairs is a disaster, so let’s keep everyone down here with us tonight. I’ll put the coats on our bed. If anyone needs the bathroom, send them to the one by the kitchen.
 4	home	Unless you have a better idea, I say we stay in tonight. The kids are wiped, and so am I. There’s leftover lasagna, so let’s heat it up and watch a movie.
 4	phone	Up in the mountains the signal comes and goes, so if I cut out, that’s why. We’re having a great time. I’ll call you when we’re back down on Sunday, unless it snows.
-4	phone	Uncle Dave left a voicemail asking about Thanksgiving. He wants to know if it’s at our place or his. Can you call him back? You’re better at talking him out of things than I am, and he listens to you.
 4	meet	Us? We met at a friend’s birthday party, of all places. He spilled a drink on my shoes and offered to buy me a new pair. We’ve been together ever since, and he still owes us those shoes.
 4	shop	Unless it goes on sale, I think I’ll wait. The last one I bought here lasted years, so I trust the brand. I’ll check back next week and see if the price comes down under a hundred.
 4	order	Up for splitting a few things? I was thinking the nachos, the wings, and a salad so we feel better about ourselves. Then dessert, obviously, unless you’re too full.
@@ -1455,3 +1375,29 @@
 0	shop	Unwanted
 0	out	Upriver
 0	work	Upshot
+1	home	Ugh, laundry day
+1	out	Up early, sorry
+1	work	Ugh, Monday again
+3	phone	Unless the meeting runs long, I’ll be up and free by four
+3	work	Under the new schedule, we’re in the office Tuesday through Thursday, unless you’re traveling
+3	shop	Up front by the door, there are baskets, unless you’d like a cart
+3	order	Until the rest of our group shows up, could we have a few minutes?
+3	help	Upstairs, the hallway smells like gas, is someone on call who can come up?
+3	doctor	Under the bandage it’s still red, is it okay to keep it uncovered at night?
+3	meet	Us? We moved in upstairs last month, so we’re still learning names
+3	phone	Uncle Lou called, he’s up for dinner Saturday if we are
+3	work	Unfortunately the upgrade broke the login page, so we’re rolling it back
+3	home	Ugh, the cat threw up under the couch again, I’ll get the paper towels
+2	shop	Under the escalator, the gift wrap station
+2	order	Unless it’s fried, I’ll have the fish
+2	phone	Up at the cabin, so text, don’t call
+3	home	Up before the alarm again, so I’m making us pancakes
+3	out	Up on the roof deck, we can see the fireworks, come up
+3	work	Until the client signs off, let’s keep this under wraps
+3	meet	Unless I’m confusing you with someone, you grew up near my uncle in Tulsa
+3	phone	Ugh, I’m stuck at the dentist, can you pick up the kids?
+3	shop	Unless you need a bag, I’ll put it under my arm, it’s fine
+3	doctor	Up all night with my son, he’s had an upset stomach since dinner
+3	order	Us two would love a booth, unless there’s a long wait
+3	help	Unless I’m lost, the parking garage should be up this street
+3	out	Unbelievable, the kids want to go back up the mountain tomorrow

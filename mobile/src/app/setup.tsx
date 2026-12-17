@@ -103,7 +103,7 @@ export default function Setup() {
             <Path d="M2 21C18 21 20 20 26 13S38 4 50 3" fill="none" stroke={t.accent} strokeWidth={3} strokeLinecap="round" />
           </Svg>
           <Lab style={{ marginTop: 8, marginBottom: 8 }}>Onset</Lab>
-          <H>Practice is the hard part. This is for that.</H>
+          <H>Practice is the hard part, and this is for that</H>
           <Lede>Onset gives you a place to practice out loud, a partner who lets you finish, and a plan built around how you speak.</Lede>
           <Muted style={{ marginTop: 12 }}>You won't need to say anything out loud during setup.</Muted>
           <Muted style={{ marginTop: 12 }}>
@@ -243,7 +243,7 @@ export default function Setup() {
   if (step === 7) {
     return (
       <Screen top={top} foot={next()}>
-        <H>It will slip at some point.</H>
+        <H>It will slip at some point</H>
         <Lede>About 7 in 10 people report some relapse after treatment. It doesn't mean the work didn't count. It's easier to plan for while things are going well.</Lede>
         <Field
           label="What will you want to hear on a bad week?"
@@ -270,7 +270,7 @@ export default function Setup() {
         </>
       }
     >
-      <H>Here's what happens to your voice.</H>
+      <H>Here's what happens to your voice</H>
       <View style={{ marginTop: 8 }}>
         <Row title="It listens when you tap, and stops when you tap." sub="Silence never stops it. A long pause never ends your turn." />
         <Row title="Onset doesn't keep recordings." sub="Your audio passes through Cloudflare to become text, then it's gone. Nothing is saved there." />

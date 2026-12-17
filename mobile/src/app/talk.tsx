@@ -1,7 +1,6 @@
 import { useFocusEffect } from "expo-router";
-import { useCallback, useEffect } from "react";
+import { useCallback } from "react";
 import { View } from "react-native";
-import { hideTabs } from "@/chrome";
 import { Conversation } from "@/conversation";
 import { useTalk } from "@/engine/talk";
 import { update, useStore } from "@/store";
@@ -14,12 +13,6 @@ export default function Talk() {
   const startOver = async () => {
     if (await confirm("Start over?", "This conversation goes away. Nothing from it is kept.", "Start over")) turn.reset();
   };
-
-  // The tab bar goes away during a turn, so nothing competes with Done.
-  useEffect(() => {
-    hideTabs(phase !== "idle");
-    return () => hideTabs(false);
-  }, [phase]);
 
   useFocusEffect(
     useCallback(
@@ -37,6 +30,7 @@ export default function Talk() {
       top={
         <>
           <Top
+            back
             right={
               <View style={{ flexDirection: "row", gap: 18, alignItems: "center" }}>
                 {phase === "idle" && turn.turns.length > 1 ? <LinkText title="Start over" onPress={startOver} /> : null}

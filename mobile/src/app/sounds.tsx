@@ -26,7 +26,7 @@ export default function Sounds() {
 
   return (
     <Screen top={<Top back />}>
-      <H>Your sounds.</H>
+      <H>Your sounds</H>
       <Lede>Every starting sound from your Practice lines, kept for as long as you use Onset. Mark the ones you find hard. Your suggested plan comes from both.</Lede>
       {SOUND_GROUPS.map((g) => (
         <Group key={g.key} title={g.name}>

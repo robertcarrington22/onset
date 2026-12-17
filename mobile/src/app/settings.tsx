@@ -72,10 +72,20 @@ export default function Settings() {
     <Screen top={<Top back />}>
       {/* Press and hold opens the recorder used to tune the detector. It isn't part of the app. */}
       <Pressable accessible={false} delayLongPress={1200} onLongPress={() => router.push("/lab")}>
-        <H>Settings.</H>
+        <H>Settings</H>
       </Pressable>
 
-      <Group title="Practice" foot="Sounds, session length and your own lines are on the Practice tab.">
+      <Group title="Practice">
+        <Segmented
+          label="Lines in a session"
+          options={[["4", "4"], ["8", "8"], ["12", "12"], ["16", "16"]] as const}
+          value={String([4, 8, 12, 16].find((n) => n >= (s.sessionLines ?? 8)) ?? 16) as "4" | "8" | "12" | "16"}
+          onChange={(v) => update({ sessionLines: Number(v) })}
+        />
+        <Row title="Your lines" sub={s.myLines?.length ? `${s.myLines.length} saved` : "Things you say a lot, in your own words"} onPress={() => router.push("/lines")} />
+        {s.myLines?.length ? <Toggle title="End on your own lines" sub="Up to two of them close out a session." on={s.mixMine !== false} onChange={(mixMine) => update({ mixMine })} /> : null}
+        <Row title="Your sounds" sub="How each one has been going, and which are hard for you" onPress={() => router.push("/sounds")} />
+        <Row title="Out in the world" sub="The situations you picked, hardest first" onPress={() => router.push("/ladder")} />
         {faceSupported() ? (
           <Toggle
             title="Camera"
@@ -102,7 +112,7 @@ export default function Settings() {
         ))}
       </Group>
 
-      <Group title="Talk partner" foot="Your partner on the Talk tab.">
+      <Group title="Talk partner" foot="Who you talk to in Talk with a partner.">
         <Segmented
           label="Voice"
           options={VOICES}

@@ -40,7 +40,7 @@ const pickFeel = () => {
   if (IOS) void Haptics.selectionAsync().catch(() => {});
 };
 
-export type IconName = "today" | "practice" | "talk" | "progress" | "settings" | "close" | "chevron" | "back" | "up" | "down" | "check" | "mic" | "more" | "play" | "stop";
+export type IconName = "today" | "practice" | "talk" | "progress" | "settings" | "close" | "chevron" | "back" | "up" | "down" | "check" | "mic" | "more" | "play" | "stop" | "plus" | "minus";
 
 const SF: Record<IconName, SFSymbol> = {
   today: "sunrise",
@@ -58,6 +58,8 @@ const SF: Record<IconName, SFSymbol> = {
   more: "ellipsis",
   play: "play.fill",
   stop: "stop.fill",
+  plus: "plus",
+  minus: "minus",
 };
 
 // SF Symbols on iPhone, the app's own drawn icons everywhere else.
@@ -85,6 +87,8 @@ function Drawn({ name, color, size: s }: { name: IconName; color: string; size: 
     more: ["M5 12h.01M12 12h.01M19 12h.01"],
     play: ["M8 5v14l11-7z"],
     stop: ["M7 7h10v10H7z"],
+    plus: ["M12 5v14M5 12h14"],
+    minus: ["M5 12h14"],
   };
   return (
     <Svg width={s} height={s} viewBox="0 0 24 24">

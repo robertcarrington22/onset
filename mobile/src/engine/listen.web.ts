@@ -5,7 +5,7 @@
 import type { Word } from "./analysis";
 import { removeFile, transcribe } from "./api";
 
-export type Heard = { text: string; words: Word[]; acoustic: unknown };
+export type Heard = { text: string; words: Word[]; acoustic: unknown; shape: number[]; seconds: number };
 
 export const micReady = async () => !globalThis.localStorage?.getItem("nomic");
 export const stopMic = async (): Promise<string | null> => "sample://turn";
@@ -22,5 +22,11 @@ export async function understand(_uri: string, measure: boolean): Promise<Heard>
   const { text, words } = await transcribe(new Uint8Array(0));
   const kind = turn++ % 4;
   const acoustic = { quality: { ok: true, reason: null, snr_db: 40, clipped: 0, speech_s: 4 }, phrases: [phrase(kind !== 1)], gaps: [], repetitions: kind === 2 ? repeat : [], held: [] };
-  return { text, words, acoustic: measure ? acoustic : null };
+  // A made-up voice: one bump for each word, a different one each time.
+  const shape = Array.from({ length: 174 }, (_, i) => {
+    const t = (i / 174) * 5.6;
+    const w = words.find((x) => t >= x.start && t <= x.end);
+    return w ? Math.sin((Math.PI * (t - w.start)) / (w.end - w.start)) * (0.35 + ((w.text.length * 7 + kind * 3) % 10) / 15) : 0.02;
+  });
+  return { text, words, acoustic: measure ? acoustic : null, shape, seconds: 5.6 };
 }

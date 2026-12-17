@@ -295,7 +295,6 @@
 1	phone	Overseas call
 1	phone	Ohio area code
 1	phone	Otis here
-1	phone	Omar speaking
 1	phone	Olivia, hi
 1	shop	On sale?
 1	shop	Only one left
@@ -930,7 +929,6 @@
 1	home	Our neighbor’s here
 1	home	Our kids, sorry
 1	home	Our rent’s due
-1	home	Oven’s preheated
 1	home	Open it up
 1	home	Open the blinds
 1	home	Only one cookie
@@ -950,7 +948,6 @@
 1	home	On the nightstand
 1	home	On the fridge
 1	home	On your bed
-1	home	Out in the yard
 1	home	Odd, it’s working
 1	phone	On my cell
 1	phone	On another call
@@ -963,7 +960,6 @@
 1	phone	Out of signal
 1	phone	Our connection’s bad
 1	phone	Our call froze
-1	phone	Only for a minute
 1	phone	Over the phone?
 1	phone	Oh, it’s Omar
 2	phone	Odd, it rang once
@@ -972,22 +968,16 @@
 1	phone	Online or call?
 1	meet	Oh, you’re Olivia
 1	meet	Oh, hello there
-1	meet	Oh, I love that
 1	meet	Oh, small world
 1	meet	Oh, congratulations
 1	meet	Oh, how fun
 1	meet	Old friends, actually
 1	meet	Old college roommate
-1	meet	Our kids play together
-1	meet	Our dogs are friends
 2	meet	Our moms know each other
 1	meet	Originally from Ohio
 1	meet	Originally, Oregon
-1	meet	On the third floor
-1	meet	On my lunch break
 1	meet	Only sort of
 1	meet	Only a little
-1	meet	Okay, nice meeting you
 1	meet	Owen’s my brother
 1	meet	Oscar’s my son
 1	meet	Over from Oslo
@@ -1022,11 +1012,9 @@
 1	work	Office party Friday
 1	work	Office is freezing
 1	work	Owen’s presenting next
-1	work	Omar has the numbers
 1	work	Order the lunch?
 1	shop	On sale today
 1	shop	On clearance
-1	shop	On the top shelf
 1	shop	On aisle seven
 1	shop	On my card
 1	shop	Only in gray?
@@ -1042,11 +1030,7 @@
 1	shop	Ordered it online
 1	shop	Order’s ready?
 1	shop	Oversized, I think
-1	shop	Okay, I’ll take it
-1	shop	Okay, ring it up
 1	shop	Okay, no bag
-2	order	Onions on the side
-1	order	Onion rings, please
 1	order	Olives, no onions
 1	order	Olive bread, please
 1	order	Omelet with spinach
@@ -1069,7 +1053,6 @@
 1	order	Okay, two coffees
 1	order	Okay, the usual
 1	order	Out of pancakes?
-1	order	Oven roasted chicken
 1	order	Oysters, a dozen
 1	help	Out of order
 1	help	Out of paper
@@ -1080,9 +1063,7 @@
 1	help	Over this way?
 1	help	Off the highway
 1	help	On which floor?
-1	help	On the right side?
 1	help	On this level?
-1	help	Our car broke down
 1	help	Our flight’s canceled
 1	help	Our bag’s missing
 1	help	Our room’s cold
@@ -1091,10 +1072,8 @@
 1	help	Okay, got it
 1	help	Officer, over here
 1	help	Office is upstairs?
-1	doctor	On my left side
 1	doctor	On and off
 1	doctor	Only when walking
-1	doctor	Only in the morning
 1	doctor	Over a week
 1	doctor	Over the weekend
 1	doctor	Out of breath
@@ -1108,11 +1087,8 @@
 1	doctor	Oral or cream?
 1	doctor	Ouch, that spot
 1	out	Out for dinner
-1	out	Out for a walk
 1	out	Out of town
 2	out	Out on the lake
-1	out	Out by the pool
-1	out	Our seats are here
 1	out	Our team’s up
 1	out	Our gate changed
 1	out	Our flight boards
@@ -1124,7 +1100,6 @@
 1	out	On the ferry
 1	out	On the boardwalk
 1	out	Over the hill
-1	out	Over by the bar
 1	out	Ocean’s freezing
 1	out	Ocean breeze
 1	out	Okay, let’s go
@@ -1139,7 +1114,6 @@
 1	out	Offside, obviously
 1	out	Oh, nice shot
 1	out	Oh, so close
-1	out	Oh, what a catch
 1	out	Outfield seats
 1	out	Odds are good
 1	home	Out of foil
@@ -1150,11 +1124,8 @@
 1	home	Owen, bedtime
 1	home	Open your mouth
 1	home	On the stairs
-1	home	Out of towels?
-1	phone	On my way
 1	phone	Okay, see you
 1	phone	Okay, noted, bye
-1	phone	Our call’s at two
 1	phone	Only voicemails, sorry
 1	phone	Officially done
 1	meet	Oh, I’m Omar
@@ -1172,23 +1143,17 @@
 1	work	Office hours, Thursday
 1	work	Overdue, sorry
 1	shop	Only medium left
-1	shop	Open late?
 1	shop	Okay, cash
 1	shop	Our total?
-1	shop	Over there?
 1	order	Oat latte
 1	order	Orange chicken
-1	order	Onion soup
 1	order	Our order?
 1	order	Okay, surprise me
-1	order	One coffee, please
 1	order	Over easy
 1	help	Our tire’s flat
 1	help	On which side?
-1	help	Okay, thanks so much
 1	help	Open the hood
 1	doctor	Off and on
-1	doctor	Only at night
 1	doctor	Okay, I’ll try
 1	doctor	Ointment helped
 1	out	Our stop
@@ -1201,7 +1166,6 @@
 1	out	Over the river
 1	out	Oh, look outside
 2	home	Our dog ate one of my socks
-2	home	Off the couch, you’re covered in mud
 2	home	Only one of you can have dessert
 2	home	Open the window, it smells like onions
 2	home	Out of bed, we’re leaving in ten
@@ -1211,45 +1175,28 @@
 2	home	On Sundays we order pizza, it’s tradition
 2	home	Okay, who left the fridge open?
 2	home	Oh, the cat’s on the counter again
-2	home	Our heater’s making that noise again
 2	home	Only one more episode, then bed
 2	home	Over the weekend I cleaned out the garage
 2	home	Out back, the fence is falling over
 2	home	Our kitchen light is out again
-2	home	Open the front door for the dog
 2	home	Our roommate ate all of the leftovers
 2	home	Okay, everybody out of the bathroom
 2	home	Odd, the lights keep going off
 2	home	Oscar’s been on his phone all night
 2	home	Our toddler figured out the door handle
-2	home	On second thought, let’s stay in tonight
 2	home	Only one load of laundry left
-2	home	Oh no, I left the oven on
 2	home	Our landlord says the repair’s on Monday
 2	home	Outside, the snow is over a foot deep
 2	home	Old photos of us are in that box
 2	home	Our groceries are still out on the porch
 2	home	Okay, I’ll take out the recycling
-2	home	Often the kids are up before us
-2	home	Off with your shoes, the floor’s clean
 2	home	Olga from downstairs dropped off soup
 2	home	Our son wants a dog of his own
-2	home	On my way home, need anything?
-2	home	Obviously the cat broke it, not me
 2	home	Owen, put your plate on the counter
-2	home	Open up, I’ve got my hands full
-2	home	Our baby finally slept through the night
-2	home	Only the bathroom is left to clean
-2	home	Over dinner, let’s talk about the trip
-2	phone	On my end the call keeps freezing
 2	phone	Okay, I’ll call you once I’m out
 2	phone	Oh, hold on, my other line’s ringing
-2	phone	Our call dropped, I’m calling you back
 2	phone	Only one bar of signal out here
-2	phone	Office hours are over, can I leave a message?
 2	phone	Olivia, I’m outside, can you open up?
-2	phone	Our connection is awful, try again later
-2	phone	Okay, so what time are we meeting?
 2	phone	Oh, sorry, I thought you were Omar
 2	phone	On the video call, you’re on mute
 2	phone	Out of nowhere the phone shut off
@@ -1257,101 +1204,62 @@
 2	phone	Old number, I got a new one
 2	phone	Okay, text me the address once you’re there
 2	phone	Our appointment is at one, right?
-2	phone	Oh, you got my voicemail, good
 2	phone	Only call if it’s important, I’m out
 2	phone	Over the phone is fine, or email
-2	phone	Off to a meeting, call you after
-2	phone	Odd, it says you called me
 2	phone	Oscar left you a message on the machine
 2	phone	Our office number changed last month
-2	phone	Open your camera, I want to see the baby
 2	phone	Okay, I’m pulling over, go ahead
-2	phone	Oh, it’s you, I didn’t recognize the number
 2	meet	Oh, you must be Owen’s sister
-2	meet	Our kids are in the same class
 2	meet	Originally I’m from Ohio, outside Columbus
-2	meet	Only a few people here know me
 2	meet	Old friends of the groom, both of us
-2	meet	Oh, I’ve heard so much about you
 2	meet	Our dogs met at the park once
-2	meet	On weekends I volunteer at the shelter
-2	meet	Olivia and I go way back
-2	meet	Okay, I’ll admit, I forgot your name
 2	meet	Oh, we live on the same street
-2	meet	Our moms were roommates in college
-2	meet	Out of everyone here, I know only you
-2	meet	Omar’s told me all about your bakery
 2	meet	On the left is my husband, Otis
-2	meet	Oddly enough, we went to the same school
-2	meet	Over here, we saved you a seat
 2	meet	Oh, the one who makes the pies?
 2	meet	Our building has a rooftop party on Friday
-2	meet	Only moved in last week, still unpacking
-2	meet	Okay, now I know where I’ve seen you
 2	meet	Oscar, come meet our new neighbors
 2	meet	Our book club is open to anyone
 3	meet	On a scale of one to ten, how’s the party?
 2	meet	Oh, you’re the new teacher on our floor
-2	meet	Old habits, I always arrive early
 2	work	On Monday we kick off the project
 2	work	Our client wants it by October
 2	work	Only one of us can go
 2	work	Okay, let’s go over the numbers
 3	work	Out of the three options, I like the second
-2	work	Overall, the launch went pretty well
 2	work	Our team is short one person
 2	work	Off the top of my head, no
 2	work	On second thought, I’m not on board
 2	work	Obviously, we need more time on this
-2	work	Omar’s out on Friday, so plan around it
 2	work	Okay, I’ll own that mistake
 2	work	Our budget is over by a bit
-2	work	Only the last slide needs work
-2	work	Open the shared doc, I’ll walk you through
-2	work	Over the summer we lost two clients
-2	work	Our boss wants an update by noon
-2	work	On the call, let’s keep it short
 2	work	Olivia owns the onboarding plan
 2	work	Out of curiosity, who approved this?
 2	work	Okay, I’m on board with that
 2	work	Our printer is out of toner again
 2	work	Office is closed on the fourth
-2	work	Often the client changes their mind
-2	work	On paper, it looks good to me
-2	work	Our first quarter was better than expected
 2	work	Only two weeks left on the contract
 2	work	Oscar wants the report on his desk
 2	work	Okay, but what’s our plan B?
 2	work	Over email is fine, or a quick call
 2	work	Our new hire starts on Tuesday
 2	work	Open to suggestions on the name
-2	work	Off the record, I think it’s too much
-2	work	On reflection, I was wrong about that
 2	work	Ollie’s taking over the account from today
 2	work	Our servers were down for over an hour
 2	work	Okay, quick show of hands
 2	work	Out sick, but I’m online if needed
-2	work	Our biggest risk is the timeline
 2	work	Overtime is only for the holiday rush
 2	shop	On sale for only one more day
-2	shop	Our total seems a little high
 2	shop	Only one of these is on sale
 2	shop	Out of stock online and in store
-2	shop	Okay, I’ll take the orange one
 2	shop	Open box items are over here
 2	shop	Oh, this is cheaper than online
 2	shop	Organic or regular, what’s the difference?
 2	shop	Olive oil’s on aisle four, on the left
 2	shop	Our store card gets you ten off
-2	shop	Over fifty dollars, shipping is free
-2	shop	Only the floor model is left
-2	shop	Okay, can you hold it for an hour?
 2	shop	Oh, I love this, is it on sale?
 2	shop	Oversized sweaters are on the back wall
-2	shop	Our return policy is thirty days
 2	shop	Older models are on clearance
 2	shop	Orange is out, but there’s olive
-2	shop	On a scale, how comfy are these?
 2	shop	Out of my price range, sadly
 2	shop	Ordered it online, picking it up
 2	shop	Okay, one more lap of the store
@@ -1361,8 +1269,6 @@
 2	order	Our order hasn’t come out yet
 2	order	Only one of us wants dessert
 2	order	Okay, I’ll have the orzo salad
-2	order	Orange juice, and a coffee for him
-2	order	On the side, the dressing, please
 2	order	Oatmeal with honey on top
 2	order	Oh, I ordered the other burger
 2	order	Over easy eggs on wheat toast
@@ -1371,82 +1277,52 @@
 2	order	Out of the fish? Okay, the chicken
 2	order	Order for Oscar, it’s for pickup
 2	order	Okay, we’re ready to order
-2	order	Onion rings on the side, please
-2	order	Oysters for the table, a dozen
 2	order	Our server said it was on special
-2	order	Oh, can I add an order of fries?
-2	order	Only half the sugar, if you can
 2	order	Order number forty one, that’s us
 2	order	Oh, this isn’t what I ordered
 2	order	Okay, two of the soup specials
-2	order	Our check, whenever you get a chance
-2	order	On a bagel, toasted, with cream cheese
 2	order	Open faced sandwich, is that an option?
-2	help	Our car won’t start, can you help?
 2	help	Out of gas, about a mile back
 2	help	On which floor is the office?
 2	help	Only the left door opens, sorry
-2	help	Okay, which button do I press?
 2	help	Oh, could you hold this for one second?
 2	help	Our luggage didn’t come off the plane
-2	help	Open this jar for me, would you?
 2	help	Over there, past the other gate
 2	help	Out of order, both of the machines
-2	help	Our room key stopped working
 2	help	On the map it’s only a block
 2	help	Officer, our car was towed
 2	help	Okay, I’m lost, which way is out?
 2	help	Oh, I think I dropped one of these
-2	help	Our bus never showed up
 2	help	Online it says they’re open till nine
 2	help	Only one elevator works, take the stairs
 2	help	Old lady on the corner needs a hand
-2	help	Our basement is flooding, who do I call?
 2	help	Open the trunk and I’ll lift it out
 2	doctor	On and off for over a week
 2	doctor	Only when I bend over
-2	doctor	Our son has an ear infection
 2	doctor	Okay, so once a day or twice?
 2	doctor	Over the counter, or a prescription?
 2	doctor	Out of breath on the stairs lately
-2	doctor	On my right knee, just above
 2	doctor	Oh, that’s the spot, ouch
-2	doctor	Only my left eye is red
 2	doctor	Ointment or drops, which is better?
 2	doctor	Our pediatrician is out on leave
 2	doctor	Older kids get the other dose
-3	doctor	On a scale of one to ten, a six
-2	doctor	Okay, I’ll come back in October
-2	doctor	Off work since Monday with this cough
-2	doctor	Often it’s worse in the evening
-2	doctor	Our insurance should cover the visit
-2	doctor	Open wide, I’ll take a look
-2	out	Our seats are on the other side
 2	out	On the ferry, it’s only twenty minutes
 2	out	Out on the lake by noon, okay?
 2	out	Off to Orlando on Thursday
 2	out	Okay, one more round of mini golf
-2	out	Over the bridge, then left
 2	out	Our flight is on time, for once
 2	out	Oh, look, the game’s on overtime
 2	out	Only one more stop on this line
-2	out	Ocean was freezing, but we went in anyway
 3	out	Our hotel is on the other side of town
 2	out	Open mic night on Thursdays, want to go?
 2	out	Outdoor concert, bring a blanket or a chair
 2	out	Oscar scored the only goal of the game
 2	out	October is our favorite month to travel
-2	out	Oregon in the fall is gorgeous
 2	out	On our first date we went bowling
-2	out	Okay, you pick the movie, I’ll pick dinner
-2	out	Off the highway, there’s a diner
 2	out	Our team is up by one
 2	out	Olivia’s birthday dinner is on Saturday
-2	out	Out of all the beaches, this one’s best
 2	out	Oh, what a gorgeous view of the ocean
 2	out	Our Uber driver is on the other side
-2	out	Overcast, but no rain, so let’s go
-2	out	Only two tickets left for the show
 2	out	On the trail, watch out for roots
 2	out	Owen caught a fish off the dock
 2	out	Old town is only a short walk
@@ -1456,76 +1332,39 @@
 2	home	On second thought, let’s stay in tonight, okay?
 2	home	Often the kids are up before our alarm
 2	home	Off with your shoes, I only mopped today
-2	home	On my way home, need anything from the store?
 3	home	Obviously the cat broke it, not one of us
-2	home	Open up, I’ve got both hands full
 2	home	Our baby finally slept through the night, once
 2	home	Only the bathroom is left, then we’re off
-2	home	Over dinner, let’s talk about our trip
-2	phone	On my end the call keeps freezing, or is it yours?
 3	phone	Our call dropped, I’m calling you back on the other line
-2	phone	Our connection is awful, okay if I try again?
 2	phone	Okay, so what time are we heading out?
 2	phone	Oh, you got my voicemail, okay, good
 3	phone	Off to a meeting, call you once it’s over
 2	phone	Odd, it says you called me at one
-2	phone	Oh, it’s you, I didn’t recognize your new number
-2	meet	Our kids are in the same class at Oakwood
-2	meet	Only a few people here know me, or my name
 2	meet	Oh, I’ve heard so much about you, Olga
 3	meet	On weekends I volunteer at the shelter on Oak Street
-2	meet	Olivia and I go way back, since our first job
-2	meet	Okay, I’ll admit, I forgot your name, sorry
-2	meet	Our moms were roommates in college, of all things
 3	meet	Omar’s told me all about your bakery on Orchard Street
-2	meet	Oddly enough, we went to the same school in Ohio
 3	meet	Over here, we saved you one of the good seats
-2	meet	Only moved in last week, still unpacking our boxes
-2	meet	Okay, now I know where I’ve seen you, the office
-2	meet	Old habits, I always show up early to these
 3	work	Overall, the launch went pretty well on our end
 3	work	Only the last slide needs work, the other ones are fine
-2	work	Open the shared doc, I’ll walk you through our plan
 3	work	Over the summer we lost two of our clients
-2	work	Our boss wants an update on this by noon
-2	work	On the call, let’s keep it short, only ten minutes
 3	work	Often the client changes their mind once or twice
-2	work	On paper, it looks good, but I’m on the fence
 2	work	Our first quarter was better than our forecast
-2	work	Off the record, I think it’s over the top
 2	work	On reflection, I was wrong about that one
-2	work	Our biggest risk is the timeline, or the budget
-2	shop	Our total seems a little high, can you check the order?
 3	shop	Over fifty dollars, shipping is free on our site
 3	shop	Only the floor model is left, or one in the back
-2	shop	Okay, can you hold it for an hour or so?
-2	shop	Our return policy is thirty days on most items
 3	shop	On a scale of one to ten, how comfy are these?
-2	order	Orange juice for me, and an oat latte for him
 2	order	On the side, the dressing, and no onions
 3	order	Oysters for the table, a dozen of the local ones
 2	order	Only half the sugar, if that’s an option
 2	order	Our check, whenever you get a chance, okay?
-2	order	On a bagel, toasted, with cream cheese and onion
-2	help	Our car won’t start, can you help us out?
 3	help	Okay, which button do I press, this one or the other?
-2	help	Open this jar for me, would you? It’s on tight
 2	help	Our room key stopped working, both of them
-2	help	Our bus never showed up, or it was early
-2	help	Our basement is flooding, who do I call on a Sunday?
-2	doctor	Our son has an ear infection, his other ear is fine
 3	doctor	Only my left eye is red, not the other one
 3	doctor	Off work since Monday with this cough, on and off
-2	doctor	Often it’s worse in the evening, once I lie down
 3	doctor	Our insurance should cover the visit, or most of it
 2	doctor	Open wide, okay, I’ll take a look
-2	out	Over the bridge, then left at the old church
-2	out	Ocean was freezing, but we went in anyway, all of us
-2	out	Oregon in the fall is gorgeous, if you go, go in October
 2	out	Okay, you pick the movie, I’ll order dinner
-2	out	Off the highway, there’s a diner open all night
 2	out	Overcast, but no rain, so let’s head out
-2	out	Only two tickets left for the show, okay to buy?
 2	home	Our pipes froze overnight, of course
 2	home	Open a can of soup, I’m off tonight
 2	home	Our fridge is full of old takeout
@@ -1563,7 +1402,6 @@
 2	meet	Our dog loves your dog, it’s official
 2	meet	Over at the grill, that’s my husband Oscar
 2	meet	Oh, I like your earrings, are they old?
-2	meet	Okay, so how do you know Owen?
 2	meet	Our apartment is the one over the bakery
 2	meet	On Thursdays a few of us play cards
 3	meet	Old college friend of Omar’s, nice to meet you
@@ -1592,12 +1430,10 @@
 2	shop	Our coupon only works on full price
 2	shop	Oops, I grabbed the wrong size of oats
 2	shop	Okay, is that the final price on this?
-2	shop	Out of the two, which one’s warmer?
 2	shop	Only on Sundays, or every day?
 2	order	Our waiter forgot one of our drinks
 2	order	Okay, the omelet, and a side of toast
 2	order	Oh, no onions on mine, please
-2	order	Order up for Olivia, oat latte
 2	order	On tap, what’s the lemonade of the day?
 2	order	Okay, so one fish taco and one chicken
 2	order	Oatmeal’s cold, can I get another one?
@@ -1616,7 +1452,6 @@
 2	help	Our flight was overbooked, are there other options?
 2	help	Online it says open, but the door’s locked
 2	help	Only the back entrance is open on Sundays
-2	help	Oh, thank you, I owe you one
 2	help	Our sink is overflowing, is someone on call?
 2	help	Okay, I’m on the third floor, room two
 2	doctor	On my lower back, mostly on the right
@@ -1626,11 +1461,8 @@
 2	doctor	Oh, it’s much better, only a little sore
 2	doctor	Over a month now, on and off
 2	doctor	Ointment twice a day, or only at night?
-2	doctor	Out of the two, which one is gentler?
-2	doctor	Orthopedic office is on the second floor
 2	out	Okay, our table is ready, come on in
 2	out	Oh, the sunset over the water, look
-2	out	Our tickets are on my phone somewhere
 2	out	Only one lane open on the highway
 2	out	Oscar’s team won the game in overtime
 2	out	Our hike took over four hours, worth it
@@ -1644,7 +1476,6 @@
 2	out	On the boat, Owen got a little seasick
 2	out	Our camping spot is right on the water
 2	out	Oh, that’s our bus, let’s go
-2	out	Orchard picking on Sunday, are you in?
 2	home	Ollie, your room is out of control
 3	home	Okay, the kids are finally asleep, both of them, so I’m off
 2	home	Outside is a mess, our fence is down
@@ -1662,7 +1493,6 @@
 2	home	Our neighbor’s kid is on our roof
 2	home	Open the garage, I’m out front
 2	home	Owen, off the counter, please
-2	home	Only one of the burners works
 2	home	Our hallway smells like onions
 2	home	Okay, who ate my orange?
 2	home	Old pizza is on the top shelf
@@ -1684,7 +1514,6 @@
 2	phone	Okay, I’m on my way out now
 2	phone	Our signal’s bad out on the farm
 2	phone	Olivia’s phone is off, try her office
-2	phone	Our wifi’s out, so call my cell
 2	meet	Owen, this is Olivia, from our building
 2	meet	Oh, we met at Omar’s wedding
 2	meet	Our families went camping once together
@@ -1724,13 +1553,11 @@
 2	order	Okay, the omelet, no onions or peppers
 2	order	Oh, can I get that on the side?
 2	order	Our drinks never came out, I think
-2	order	Only one of the burgers had cheese
 2	order	On second look, I’ll have the orzo
 2	order	Order for Owen, should be two of them
 2	order	Okay, two oat lattes and a croissant
 2	order	Oh, I’d like another one of these
 2	order	Our pizza’s missing the olives
-2	order	Onion rings or fries? Onion rings
 2	order	Open table on the patio, okay?
 2	help	Oh, my phone’s on one percent
 2	help	Our bags are still on the plane
@@ -1741,7 +1568,6 @@
 2	help	Oh, could you open the door for me?
 2	help	Out of tissues, do you have one?
 2	help	Okay, I’ll hold on to the rail
-2	help	Our dog got out, have you seen him?
 2	help	Over the speaker, did they say our gate?
 2	doctor	Okay, so only one pill at night
 2	doctor	On the bottom of my foot, ouch
@@ -1796,16 +1622,13 @@
 3	meet	Oh, you must be Olivia, I’ve heard so much about you from Owen
 3	meet	Only one of us knows how to cook, and it isn’t me
 3	meet	Okay, so how do you two know each other, work or school?
-3	meet	Originally I’m from Ohio, but I’ve been out here for over ten years
 3	meet	On weekends a few of us go out for brunch, you should come
 3	meet	Out of everyone at this party, you’re the only one I know
 3	meet	Old friends from college, we lived on the same floor our first year
 3	meet	Oh, you’re the one who moved in upstairs, welcome to our building
 3	meet	Only here for the weekend, my sister lives over on Oak Street
 3	work	Okay, before we start, does anyone have an update on the other project?
-3	work	Only one of the vendors got back to us, the other one’s quiet
 3	work	On second thought, let’s hold off on sending it until Owen reviews it
-3	work	Out of the three designs, I keep coming back to the orange one
 3	work	Overall, I think the presentation went well, only one question stumped me
 3	work	Olivia’s out on leave, so Oscar is covering her accounts for now
 3	work	Open to ideas on how to make this onboarding process less painful
@@ -1818,7 +1641,6 @@
 3	work	Ownership of the report is on me, so send all questions my way
 3	work	Okay, last thing, the office party is on the fifteenth, so mark it down
 3	shop	Oh, I love this jacket, is it on sale or is that the full price?
-3	shop	Only one of these is the right size, could you look in the back?
 3	shop	Okay, I’ll take the olive one, and can I get a gift receipt?
 3	shop	Out of these two, which one would you get for an older dog?
 3	shop	Oh, you’re out of the small ones? Okay, I’ll come back on Monday
@@ -1828,7 +1650,6 @@
 3	shop	Oh, I think you charged me twice for the olive oil
 3	order	Okay, I’ll have the omelet with onions and a side of toast, please
 3	order	Our order came out wrong, we asked for one with no cheese
-3	order	Only one of us is eating, the other one only wants coffee
 3	order	Order for Oscar, it should be two burgers and an order of fries
 3	order	Our table is still waiting on drinks, could you check on them?
 3	order	Okay, so we’ll share the nachos, and then two orders of tacos
@@ -1846,7 +1667,6 @@
 3	doctor	Off and on for a month, it’s worse when I’m on my feet all day
 3	out	Okay, the game’s on at one, so let’s get there early for parking
 3	out	Oh, look at the view, you can see all the way out to the ocean
-3	out	Only one of us has to drive, so you’re off the hook tonight
 3	out	Our hotel is right on the water, we can walk to the old town
 3	out	Out on the lake it was so calm, we stayed out until sunset
 3	out	Our seats are on the other side, by the scoreboard, follow me
@@ -1877,7 +1697,6 @@
 3	meet	Oh, I recognize you from the coffee shop on the corner of Oak
 3	meet	Our host is in the kitchen, but come on in, grab one of the drinks
 3	work	Our client wants the final draft by Friday, so let’s plan on Thursday or sooner
-3	work	Oh, I think you’re on mute, we can see you but not hear you, okay?
 3	work	Our team is stretched thin, so I’d rather not take on one more project
 3	work	Okay, so the plan is to launch in October, unless something changes on our end
 3	work	Oh, quick thing, the meeting got moved from one to two, in our usual room
@@ -1892,9 +1711,7 @@
 3	shop	Okay, I’ll think about it and come back once I measure our living room
 3	order	Oh, could I get the dressing on the side and an order of fries?
 3	order	On second thought, can I switch my order to the chicken sandwich on rye?
-3	help	Our car broke down on the highway, is there a tow truck open nearby?
 3	help	On the map the office is here, but I only see a parking lot
-3	help	Oh, I think I left my wallet on the counter, did anyone turn one in?
 3	help	Our kid’s soccer ball went over your fence, could we grab it, or could you?
 3	help	Out of nowhere our car started making this noise, is it serious?
 3	doctor	Okay, so one in the morning and one at night, on a full stomach?
@@ -1931,17 +1748,14 @@
 3	phone	Oh, sorry, I was out on a walk, what’s up?
 3	phone	Okay, I owe you one, thanks for picking up the kids from school
 3	phone	Out of all the times to call, you pick the middle of our dinner
-3	phone	Only one of us can make it on Friday, so I’ll go
 3	meet	Oh, so you’re one of Omar’s old roommates, what was he like back then?
 3	meet	Okay, so your son is the one who scored the goal on Saturday?
 3	meet	Our families have been friends for over twenty years, since our parents
-3	meet	Only one of the people here knows how to grill, and it’s Oscar
 3	meet	On a night like this, it’s nice to be out on the porch
 3	meet	Oh, I’ve seen you out running on our street, at like six in the morning
 3	meet	Out of curiosity, how did you end up in our little town?
 3	meet	Oh, you’re a teacher? One of my best friends teaches over at Oak Hill
 3	work	Okay, so our biggest problem is the delay on the vendor’s end
-3	work	Only one of the options fits in our budget, so the choice is easy
 3	work	Our team is out on Friday for the offsite, so no meetings, okay?
 3	work	Out of respect for everyone’s time, let’s keep this one to thirty minutes
 3	work	Okay, I’ll own the slides, and Olivia can take the numbers
@@ -1955,7 +1769,6 @@
 3	shop	Oh, do you have this one in olive or only in orange?
 3	shop	Our dog chewed through his old bed, so I need one that’s tougher
 3	shop	Okay, I’ll take two of the onions and one of the big oranges
-3	shop	Only one of the shoes is in my size, is there another pair out back?
 3	shop	On this side of the store, is everything on sale, or only some of it?
 3	shop	Oh, the price on the tag is off, it rang up higher
 3	shop	Out of these two coats, which one is warmer for our winters?
@@ -1963,7 +1776,6 @@
 3	order	Okay, I’ll have the omelet, but only egg whites, and toast on the side
 3	order	Our food came out cold, could we get it warmed up, or swapped?
 3	order	Oh, one more thing, could we get an order of onion rings?
-3	order	Only one of us wants dessert, so one spoon is fine, or two
 3	order	Okay, so two iced teas, one with lemon and one without
 3	order	Our table’s been waiting a while, could you check on our order?
 3	order	Oh, I’m sorry, I think this one is our neighbors’ order
@@ -1973,7 +1785,6 @@
 3	help	Okay, so I turn it off, wait a minute, and turn it on again?
 3	help	Only the left side of our car got hit, the other side’s okay
 3	help	Our son’s bike got a flat on the way to school, of course
-3	help	Out of the two buses, which one goes over the bridge into town?
 3	help	Okay, I’m in the lobby, but I don’t know which of these doors is ours
 3	doctor	Okay, so I take one of these twice a day, morning and night?
 3	doctor	On the left side of my jaw, only when I chew on that side
@@ -2000,26 +1811,17 @@
 3	work	On the next call, could you walk us through the other offer once more?
 3	work	Oh, I already shared it, check our folder or the email from this morning
 3	work	Okay, I changed my mind, let’s go with the original plan, or close to it
-3	shop	Our grocery list is a mile long, so let’s split up, okay? You take produce
 3	order	On the menu it says it comes with fries, but ours came out without
 3	help	Oh, excuse me, is this the line for the ferry out to the old island?
 3	help	On second thought, could you show me one more time how to open it?
-3	doctor	Over the weekend it got worse, so I came in on Monday morning
 3	out	Oh, look, the ferry is coming in, that’s our boat, over there
-3	out	Our dinner reservation is at eight, so we have an hour or so to walk
 3	out	Okay, so we hike up, have lunch on top, then come back down after one
-3	out	Oh, there’s an open table by the window, let’s grab it before someone else does
-3	home	Our oldest is off to college in the fall, so it’s only the two little ones
-3	phone	Oh, I think our call dropped, I’m on the other phone now
 3	meet	Okay, so how long have you lived over on Orchard? I’m on Olive
 3	work	Our office move is on hold until October, or so I’ve heard
-3	shop	Only one of the outlets works, so I need an extension cord, or two
 3	order	Oh, could we get one more order of bread for our table?
 3	help	Our flight is the only one out tonight, is it still on time?
-3	doctor	Okay, so I ice it on and off for the first two days?
 3	out	Our team scored once in overtime and won, the whole place lost it
 3	out	Okay, so the plan is lunch on the pier, then out on the boat
-3	work	Only one of our printers is online, so print over on the fourth floor
 4	home	Our dryer is making that thumping noise again. I think one of the kids left a shoe in it. Okay, I checked, it was a shoe. Mystery solved, it’s back on.
 4	home	Okay, I’m off to work. The dog’s been out, the dishes are in the sink, and there’s oatmeal on the stove. Only thing left is the trash, so that one’s on you.
 4	home	Our landlord finally called back. He says the plumber can come out on Thursday, but only in the morning. Is one of us around, or should I ask Olga to let him in?
@@ -2049,7 +1851,6 @@
 4	shop	Our old vacuum finally gave out, so I need a new one. Nothing fancy, only something that works on carpet and hardwood. Which one of these would you pick?
 4	shop	Okay, I think the price on the tag is off. It says thirty, but it rang up at forty. Is one of them a mistake, or is the sale over?
 4	shop	On my last visit, someone told me you’d have more of these in on Monday. Is there any chance one came in? I’m happy to wait while you check out back.
-4	order	Okay, I think we’re ready. I’ll have the omelet with onions and peppers, and he’ll have the oatmeal. Could we also get an order of toast for the table?
 4	order	Oh, I’m sorry, could I change my order? I said the burger, but on second thought, I’ll have the salmon. Only if it isn’t too late, of course.
 4	order	On Fridays it’s always busy, so we expected a wait. Is there any chance of an outdoor table? Our kids do better outside, and it’s a nice night for it.
 4	order	Order for Olivia, it should be two of the chicken bowls and one of the soups. I ordered online about half an hour ago. Okay if I wait over here?
@@ -2162,10 +1963,7 @@
 3	shop	Oatmeal’s on aisle five, over by the cereal, on the bottom shelf
 3	order	Our kids will split one of the pizzas, and we’ll each get our own salad
 3	help	Okay, I think I’m on the wrong floor, is the dentist’s office on four?
-3	doctor	Only one of my ears is blocked, and it’s been like that since our flight
 3	out	Ollie wants to go out for pancakes, so we’re off to the diner on Oak
 3	out	Our road trip playlist is over six hours long, so you’re only picking one song
 3	home	Opening the windows only lets in more of the noise from the street
-3	work	Our intern did an amazing job on the outline, so I want to call it out
-3	phone	Okay, so your flight gets in at one, I’ll be out front in our blue car
 3	meet	Oscar’s our oldest, he’s the one on the swing, and Olivia’s over by the slide

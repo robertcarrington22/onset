@@ -23,7 +23,7 @@ export default function Restore() {
 
   return (
     <Screen top={<Top back />} foot={<Btn title="Bring it back" disabled={!copy.trim()} onPress={() => void bring()} />}>
-      <H>Bring back a copy.</H>
+      <H>Bring back a copy</H>
       <Lede>Paste the whole copy you saved from Settings, under What's stored.</Lede>
       <Field
         accessibilityLabel="Your saved copy"

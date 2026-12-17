@@ -4,6 +4,7 @@ import { View } from "react-native";
 import { dayKey } from "@/plan";
 import { hitsBetter } from "@/report-math";
 import { getState, update, type Report } from "@/store";
+import { addWin } from "@/wins";
 import { space } from "@/theme";
 import { Block, Btn, Field, H, Lab, Lede, Opt, Said, Screen, Spoken, Top } from "@/ui";
 
@@ -40,6 +41,8 @@ export default function ReportBack() {
       meant: meant || undefined,
       why: why || undefined,
       predicted: real.predicted.trim() || undefined,
+      sure: real.sure || undefined,
+      how: real.how || undefined,
     };
     update((s) => ({
       reports: [...s.reports, report],
@@ -47,6 +50,7 @@ export default function ReportBack() {
       ladder: s.ladder.map((r) => (r.id === real.rungId && report.went !== "no" ? { ...r, tries: r.tries + 1 } : r)),
       real: clear ? null : s.real,
     }));
+    if (report.went !== "no") addWin(report.went === "yes" ? `You did it: ${real.what}` : `You started it: ${real.what}`, "real");
   };
 
   const leave = () => router.dismissTo("/today");
@@ -95,13 +99,13 @@ export default function ReportBack() {
         top={<Top />}
         foot={
           <>
-            <Btn title="Talk about it" kind="secondary" onPress={() => { log(false, true); router.dismissTo("/talk"); }} />
+            <Btn title="Talk about it" kind="secondary" onPress={() => { log(false, true); router.dismissTo("/today"); router.push("/talk"); }} />
             <Btn title="Leave it here" onPress={() => { log(false, true); leave(); }} />
           </>
         }
       >
         <View style={{ paddingTop: 10 }}>
-          <H>That sounds hard.</H>
+          <H>That sounds hard</H>
           <Lede>You went, and it counts.</Lede>
         </View>
         <Opt title="I got stuck for a long time" on={hardKind === "block"} onPress={() => setHardKind("block")} />
@@ -160,7 +164,7 @@ export default function ReportBack() {
         }
       >
         <View style={{ paddingTop: 8 }}>
-          <H>Logged.</H>
+          <H>Logged</H>
           <Block>
             <Lab>You expected</Lab>
             <Said style={{ marginTop: 2 }}>{real.predicted}</Said>

@@ -110,7 +110,7 @@ export default function LabScreen() {
         />
       }
     >
-      <H>Teach it.</H>
+      <H>Teach it</H>
       <Lede>Ten of each, in the room where you practice, with the camera on if you use it. Recordings stay on this phone until you share the file.</Lede>
       <Group foot="Audio goes to the service for its words, the same as in Practice. The recording itself is only kept here.">
         {KINDS.map((k) => (
