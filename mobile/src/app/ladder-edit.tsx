@@ -2,7 +2,7 @@ import { useRouter } from "expo-router";
 import { Pressable, View } from "react-native";
 import { update, useStore } from "@/store";
 import { size, useTokens } from "@/theme";
-import { Btn, H, Icon, Lede, Row, Screen, Top } from "@/ui";
+import { Btn, Group, H, Icon, Lede, Row, Screen, Top } from "@/ui";
 
 // Buttons rather than drag, for one-handed and screen-reader use.
 export default function LadderEdit() {
@@ -34,6 +34,7 @@ export default function LadderEdit() {
     <Screen top={<Top back />} foot={<Btn title="Done" onPress={() => router.back()} />}>
       <H>Move anything</H>
       <Lede>Your order wins. I'll work with it.</Lede>
+      <Group>
       {ladder.map((r, i) => (
         <Row
           key={r.id}
@@ -46,6 +47,7 @@ export default function LadderEdit() {
           }
         />
       ))}
+      </Group>
     </Screen>
   );
 }

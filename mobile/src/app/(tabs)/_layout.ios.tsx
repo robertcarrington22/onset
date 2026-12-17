@@ -1,6 +1,6 @@
 import { NativeTabs } from "expo-router/unstable-native-tabs";
 import type { SFSymbol } from "sf-symbols-typescript";
-import { useTokens } from "@/theme";
+import { useSheetTokens } from "@/theme";
 
 // The system tab bar: Liquid Glass on iOS 26, the classic bar before that.
 const tab = (name: string, title: string, sf: SFSymbol, selected: SFSymbol = sf) => (
@@ -11,7 +11,7 @@ const tab = (name: string, title: string, sf: SFSymbol, selected: SFSymbol = sf)
 );
 
 export default function TabsLayout() {
-  const t = useTokens();
+  const t = useSheetTokens();
   return (
     <NativeTabs tintColor={t.accent} minimizeBehavior="never">
       {tab("today", "Today", "sunrise", "sunrise.fill")}

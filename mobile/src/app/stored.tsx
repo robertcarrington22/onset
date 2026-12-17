@@ -6,7 +6,7 @@ import { copyOut, eraseEverything } from "@/store";
 import { clearLab } from "@/engine/lab";
 import { removeValue } from "@/kv";
 import { space } from "@/theme";
-import { Btn, H, H2, Lede, Row, Screen, Sheet, Top } from "@/ui";
+import { Btn, Group, H, Lede, Row, Screen, Sheet, Top } from "@/ui";
 
 export default function Stored() {
   const router = useRouter();
@@ -36,6 +36,7 @@ export default function Stored() {
       }
     >
       <H>What's stored</H>
+      <Group>
       <Row title="Recordings" sub="Onset doesn't keep them. Audio passes through Cloudflare to become text. The file stays on your phone so you can hear it back or send it again, and it's deleted when you move on." />
       <Row title="Who else sees your words" sub="The text goes to Anthropic's Claude to write replies and notes and to play the other person when you rehearse, under Anthropic's API terms. Replies pass through Cloudflare to become the voice. Onset keeps none of it there." />
       <Row title="Lines written for your sounds" sub="The sounds you pick and the names of your situations go to Claude so it can write practice lines. Nothing else about you goes with them." />
@@ -44,10 +45,10 @@ export default function Stored() {
       <Row title="How much the service gets used" sub="A daily count for each internet address, so nobody can run up the bill. It's only a number, and it deletes itself a day or two later." />
       <Row title="The camera" sub="Off unless you turn it on, and only in Practice. It reads face movement as numbers and keeps no video. What it learns about your pauses is a short list of numbers on this phone." />
       <Row title="Ads and data sales" sub="None, ever." />
+      </Group>
 
-      <Sheet visible={asking} onClose={() => setAsking(false)}>
-        <H2>Erase everything?</H2>
-        <Lede>Your situations, notes, numbers, and pattern will be gone from Onset, and I can't bring them back.</Lede>
+      <Sheet visible={asking} title="Erase everything?" onClose={() => setAsking(false)}>
+        <Lede style={{ paddingHorizontal: 8 }}>Your situations, notes, numbers, and pattern will be gone from Onset, and I can't bring them back.</Lede>
         <Btn title="Erase everything" style={{ marginTop: space.lg }} onPress={erase} />
         <Btn title="Keep it" kind="quiet" onPress={() => setAsking(false)} />
       </Sheet>

@@ -1,14 +1,17 @@
 import { useLocalSearchParams, useRouter } from "expo-router";
+import { StatusBar } from "expo-status-bar";
 import { useEffect, useState } from "react";
-import { Text, View } from "react-native";
+import { View } from "react-native";
 import { Conversation } from "@/conversation";
 import { SCENES, type Listener, type SceneAsk } from "@/engine/scene";
 import { useTalk } from "@/engine/talk";
-import { saveRead } from "@/reads";
+import { useCalm, useFlow, useFrame, useScene } from "@/flow";
+import { Big, Primary } from "@/flow-ui";
 import { countSession } from "@/reminders";
 import { getState, update, useStore } from "@/store";
-import { space, text, useTokens } from "@/theme";
-import { Btn, Field, Group, H, Lab, Lede, LinkText, Muted, Opt, Row, Screen, Segmented, Top } from "@/ui";
+import { space } from "@/theme";
+import { Btn, Field, Group, H, Lede, LinkText, Row, Screen, Segmented, Top } from "@/ui";
+import { Water } from "@/water/water";
 
 const LISTENERS = [
   ["patient", "Patient"],
@@ -93,65 +96,49 @@ export default function Rehearse() {
 }
 
 function Scene({ pick, leave, end }: { pick: Pick; leave: () => void; end: () => void }) {
-  const voiceOn = useStore((s) => s.voiceOn);
   // Someone new, so not the voice they know from Talk.
   const turn = useTalk({ scene: pick.ask, opener: pick.opener, voice: () => (getState().voice === "thalia" ? "luna" : "thalia") });
-  const said = turn.turns.some((m) => m.role === "user");
-
   useEffect(() => {
     turn.begin();
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
-
-  return (
-    <Conversation
-      turn={turn}
-      top={
-        <>
-          <Top back onBack={leave} right={<LinkText title={voiceOn ? "Voice on" : "Words only"} onPress={() => update({ voiceOn: !voiceOn })} />} />
-          <Lab>{pick.title}</Lab>
-        </>
-      }
-      extra={said ? <Btn title="That's the end" kind="quiet" onPress={end} /> : null}
-    />
-  );
+  return <Conversation turn={turn} onLeave={leave} leave="Leave the rehearsal" end={{ title: "That’s the end", onPress: end }} />;
 }
 
+const DONE: Record<string, string> = { pharmacy: "You called\nthe pharmacy", appointment: "You called\nthe front desk", order: "You ordered\nat the counter", meeting: "You introduced\nyourself", stranger: "You asked\na stranger" };
+
+// Said out loud once already. The next step is the real one, or another go.
 function After({ pick, again }: { pick: Pick; again: () => void }) {
   const router = useRouter();
-  const t = useTokens();
-  const [meant, setMeant] = useState<"" | "yes" | "most" | "swap">("");
-  const [saved, setSaved] = useState(false);
+  const c = useFlow();
+  const f = useFrame();
+  const calm = useCalm();
+  const scene = useScene("run");
   const real = useStore((s) => s.real);
-
-  // Each run counts once, with their answer.
-  const save = () => {
-    if (saved || !meant) return;
-    setSaved(true);
-    saveRead({ from: "rehearsal", meant });
+  const same = Boolean(real) && pick.title === real?.what;
+  useEffect(() => {
     update((s) => ({ rehearsals: (s.rehearsals ?? 0) + 1 }));
-    countSession(real ? `You rehearsed: ${real.what}` : "You rehearsed a conversation");
-  };
-
+    countSession(`You rehearsed: ${pick.title.replace(/\.$/, "")}`);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
   return (
-    <Screen
-      top={<Top />}
-      foot={
-        <>
-          <Btn title="Done" disabled={!meant} onPress={() => { save(); if (router.canGoBack()) router.back(); else router.replace("/today"); }} />
-          <Btn title="Once more" kind="secondary" disabled={!meant} onPress={() => { save(); again(); }} />
-        </>
-      }
-    >
-      <View style={{ paddingTop: 10 }}>
-        <H>How was that, to you?</H>
-        <Text style={[text.strong, { color: t.ink, marginTop: space.lg }]}>Did you say what you meant to say?</Text>
-        <Opt title="Yes" on={meant === "yes"} onPress={() => setMeant("yes")} />
-        <Opt title="Mostly" on={meant === "most"} onPress={() => setMeant("most")} />
-        <Opt title="I changed or skipped a word" on={meant === "swap"} onPress={() => setMeant("swap")} />
-        {meant === "swap" ? <Muted style={{ marginTop: space.sm }}>Once more is there if you want to say it with that word in.</Muted> : null}
-        {!real ? <Muted style={{ marginTop: space.lg }}>When you want to do the real one, set it up from Today.</Muted> : null}
+    <View style={{ flex: 1, backgroundColor: c.water.layers[2] }}>
+      <StatusBar style="light" />
+      <Water scene={scene} palette={c.water} calm={calm} />
+      <Big color={c.on} size={54} top={128} calm={calm}>{DONE[pick.ask.id] ?? "You said it\nout loud"}</Big>
+      {/* Another real thing already waiting isn't this one, so there's nowhere to send them but back. */}
+      <Primary
+        title={real && !same ? "Done" : "Now the real one"}
+        onPress={() => {
+          router.dismissTo("/today");
+          if (same) router.push("/real/open");
+          else if (!real) router.push({ pathname: "/real/set", params: { what: pick.title } });
+        }}
+      />
+      <View style={{ position: "absolute", left: 0, right: 0, top: f.y(782), flexDirection: "row", justifyContent: "center", gap: 26 }}>
+        <LinkText title="Once more" onPress={again} />
+        {real && !same ? null : <LinkText title="Another day" onPress={() => router.dismissTo("/today")} />}
       </View>
-    </Screen>
+    </View>
   );
 }

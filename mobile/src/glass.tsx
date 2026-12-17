@@ -61,11 +61,10 @@ export function Pill({ title, dark }: { title: string; dark?: boolean }) {
 
 // A row in a list of glass: what it is, and a quieter line under it.
 export function GlassRow({ title, sub, onPress, label, tall = 72 }: { title: string; sub?: string; onPress?: () => void; label?: string; tall?: number }) {
-  const c = useFlow();
   return (
     <Tile label={label ?? (sub ? `${title}. ${sub}` : title)} onPress={onPress} round={26} style={{ minHeight: tall, justifyContent: "center", paddingHorizontal: 20, paddingVertical: 12 }}>
       <T size={18} strong>{title}</T>
-      {sub ? <T size={16} color={c.on2}>{sub}</T> : null}
+      {sub ? <T size={16}>{sub}</T> : null}
     </Tile>
   );
 }

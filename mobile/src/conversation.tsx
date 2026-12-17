@@ -1,42 +1,59 @@
-// One spoken conversation on screen: what was said, and the buttons for each
-// state of a turn. Talk and a rehearsal both use it, so a person can finish a
-// sentence in exactly the same way in either.
-import { useEffect, useRef, useState, type ReactNode } from "react";
+// One spoken conversation. Their turn, the water is low and their words stand on the
+// bank; yours, it rises over the whole screen and their words stay put in case they
+// slip. Talk and a rehearsal both use it, so finishing a sentence works the same in both.
+import { StatusBar } from "expo-status-bar";
+import { useState } from "react";
 import { KeyboardAvoidingView, Platform, Pressable, ScrollView, Text, View } from "react-native";
+import Animated, { FadeIn } from "react-native-reanimated";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import type { useTalk } from "@/engine/talk";
-import { space, text, useTokens } from "@/theme";
-import { Block, Btn, Dots, Field, Muted, Orbit, Spoken } from "@/ui";
+import { useCalm, useFlow, useFrame, useScene } from "@/flow";
+import { Orb } from "@/flow-ui";
+import { T } from "@/glass";
+import { update, useStore } from "@/store";
+import { strongFace } from "@/theme";
+import { Btn, Field, Icon } from "@/ui";
+import { Water } from "@/water/water";
 
-// Their words stay folded, so the screen isn't a transcript to read back.
-function Yours({ words }: { words: string }) {
-  const t = useTokens();
-  const [open, setOpen] = useState(false);
+const sizeOf = (words: string) => (words.length <= 60 ? 46 : words.length <= 110 ? 36 : words.length <= 190 ? 29 : 24);
+
+// The one large button, in the same place and size as in practice.
+function Main({ title, onPress }: { title: string; onPress: () => void }) {
+  const c = useFlow();
+  const f = useFrame();
   return (
-    <Pressable
-      accessibilityRole="button"
-      accessibilityLabel={open ? words : "Your turn. Tap to show your words."}
-      onPress={() => setOpen(!open)}
-      style={{ alignSelf: "flex-end", minHeight: 32, justifyContent: "center", maxWidth: "85%" }}
-    >
-      <Text style={[text.small, { color: t.muted, textAlign: "right" }]}>{open ? words : "You"}</Text>
+    <Pressable accessibilityRole="button" onPress={onPress} style={({ pressed }) => ({ height: f.y(100), borderRadius: f.y(50), backgroundColor: c.button, alignItems: "center", justifyContent: "center", transform: [{ scale: pressed ? 0.985 : 1 }] })}>
+      <Animated.Text key={title} entering={FadeIn.duration(300)} maxFontSizeMultiplier={1.2} style={[strongFace, { fontSize: 32, color: c.onButton }]}>{title}</Animated.Text>
     </Pressable>
   );
 }
 
-export function Conversation({ turn, top, extra }: { turn: ReturnType<typeof useTalk>; top: ReactNode; extra?: ReactNode }) {
-  const t = useTokens();
+// The second choice, under the large button.
+function Under({ title, onPress, color }: { title: string; onPress: () => void; color: string }) {
+  return (
+    <Pressable accessibilityRole="button" onPress={onPress} style={({ pressed }) => ({ minHeight: 46, paddingHorizontal: 14, alignItems: "center", justifyContent: "center", opacity: pressed ? 0.6 : 1 })}>
+      <Text maxFontSizeMultiplier={1.3} style={[strongFace, { fontSize: 17, color }]}>{title}</Text>
+    </Pressable>
+  );
+}
+
+export function Conversation({ turn, onLeave, leave, end }: { turn: ReturnType<typeof useTalk>; onLeave: () => void; leave: string; end?: { title: string; onPress: () => void } }) {
+  const c = useFlow();
+  const f = useFrame();
+  const calm = useCalm();
   const inset = useSafeAreaInsets();
+  const voiceOn = useStore((s) => s.voiceOn);
   const [typing, setTyping] = useState(false);
   const [typed, setTyped] = useState("");
-  const scroll = useRef<ScrollView>(null);
   const { phase, held, askedAboutDone } = turn;
+  const yours = phase === "listening";
+  const scene = useScene(yours ? "run" : "them");
   // Before they've said anything there's nothing of theirs to go back to.
   const spoken = turn.turns.some((m) => m.role === "user");
-
-  useEffect(() => {
-    scroll.current?.scrollToEnd({ animated: false });
-  }, [turn.turns, phase]);
+  const asked = turn.turns.findLast((m) => m.role === "assistant")?.content ?? "";
+  const waiting = phase === "hearing" || phase === "thinking";
+  const answered = turn.turns.at(-1)?.role === "assistant";
+  const ink = yours ? c.on : c.ink;
 
   const send = () => {
     const words = typed.trim();
@@ -46,66 +63,69 @@ export function Conversation({ turn, top, extra }: { turn: ReturnType<typeof use
     turn.send(words);
   };
 
+  const under = (...list: ([string, () => void] | null)[]) => (
+    <View style={{ flexDirection: "row", justifyContent: "center", minHeight: 46 }}>
+      {list.map((x) => (x ? <Under key={x[0]} title={x[0]} onPress={x[1]} color={c.on} /> : null))}
+    </View>
+  );
+  const finish: [string, () => void] | null = end && spoken ? [end.title, end.onPress] : null;
+
   let foot = null;
-  if (phase === "idle") {
-    foot = typing ? (
-      <>
-        <Field accessibilityLabel="Type your turn" placeholder="Type it here" value={typed} onChangeText={setTyped} autoFocus onSubmitEditing={send} />
-        <Btn title="Send" onPress={send} />
-        <Btn title="Use the microphone" kind="quiet" onPress={() => setTyping(false)} />
-      </>
-    ) : turn.unsent ? (
-      <>
-        <Btn title="Send it again" onPress={turn.resend} />
-        <Btn title="Add to it" kind="secondary" onPress={turn.start} />
-        {extra}
-      </>
-    ) : (
-      <>
-        <Btn title="Talk" onPress={turn.start} />
-        <Btn title="Type instead" kind="quiet" onPress={() => setTyping(true)} />
-        {extra}
-      </>
-    );
-  } else if (phase === "listening") {
+  if (phase === "idle" && typing) {
     foot = (
       <>
-        <Text accessibilityLiveRegion="polite" style={[text.body, { color: t.ink2, textAlign: "center" }]}>
-          {held ? "Still listening." : "Tap Done when you're done."}
-        </Text>
-        <Btn title="Done" onPress={turn.done} />
-        {held && !askedAboutDone ? (
-          <Muted style={{ textAlign: "center" }}>Tap Done again if that was everything.</Muted>
-        ) : (
-          <Btn title="Let this one go" kind="quiet" onPress={turn.letGo} />
-        )}
+        <Field accessibilityLabel="Type your turn" placeholder="Type it here" value={typed} onChangeText={setTyped} autoFocus returnKeyType="send" onSubmitEditing={send} />
+        <Btn title="Send" disabled={!typed.trim()} onPress={send} style={{ marginTop: 10 }} />
+        {under(["Use the microphone", () => setTyping(false)])}
       </>
     );
+  } else if (phase === "idle" && turn.unsent) {
+    foot = <><Main title="Send it again" onPress={turn.resend} />{under(["Add to it", turn.start], finish)}</>;
+  } else if (phase === "idle") {
+    foot = <><Main title="Talk" onPress={turn.start} />{under(["Type instead", () => setTyping(true)], finish)}</>;
+  } else if (yours) {
+    foot = <><Main title="Done" onPress={() => void turn.done()} />{held && !askedAboutDone ? <View style={{ minHeight: 46, justifyContent: "center" }}><T center>Tap Done again if that was everything</T></View> : under(["Let this one go", turn.letGo])}</>;
   } else if (phase === "speaking") {
-    foot = (
-      <>
-        {spoken ? <Btn title="I wasn't finished" kind="secondary" onPress={turn.notFinished} /> : null}
-        <Btn title="Skip the voice" kind="quiet" onPress={turn.skipVoice} />
-      </>
-    );
+    foot = spoken ? <><Main title="I wasn’t finished" onPress={turn.notFinished} />{under(["Skip the voice", turn.skipVoice])}</> : <><Main title="Skip the voice" onPress={turn.skipVoice} /><View style={{ minHeight: 46 }} /></>;
   } else if (spoken || phase === "hearing") {
-    foot = <Btn title="I wasn't finished" kind="secondary" onPress={turn.notFinished} />;
+    foot = <><Main title="I wasn’t finished" onPress={turn.notFinished} /><View style={{ minHeight: 46 }} /></>;
   }
 
   return (
-    <KeyboardAvoidingView behavior={Platform.OS === "ios" ? "padding" : undefined} style={{ flex: 1, backgroundColor: t.bg, paddingTop: inset.top }}>
-      <View style={{ paddingHorizontal: space.gutter }}>{top}</View>
-      <ScrollView ref={scroll} style={{ flex: 1 }} contentContainerStyle={{ paddingHorizontal: space.gutter, paddingTop: 14, paddingBottom: 12, gap: 14 }}>
-        {turn.turns.map((m, i) => (m.role === "assistant" ? <Spoken key={i}>{m.content}</Spoken> : <Yours key={i} words={m.content} />))}
-        {phase === "hearing" || phase === "thinking" ? <Dots label={spoken || phase === "hearing" ? "Replying" : "Starting"} /> : null}
-        {phase === "listening" ? <Orbit /> : null}
-        {turn.note ? (
-          <Block tone="accent">
-            <Text style={[text.small, { color: t.ink }]}>{turn.note}</Text>
-          </Block>
-        ) : null}
-      </ScrollView>
-      <View style={{ paddingHorizontal: space.gutter, paddingTop: 8, paddingBottom: Math.max(inset.bottom, 12), gap: space.sm }}>{foot}</View>
-    </KeyboardAvoidingView>
+    <View style={{ flex: 1, backgroundColor: c.bg }}>
+      <StatusBar style={yours || c.dark ? "light" : "dark"} />
+      <Water scene={scene} palette={c.water} calm={calm} />
+      <KeyboardAvoidingView behavior={Platform.OS === "ios" ? "padding" : undefined} style={{ flex: 1 }}>
+        <ScrollView
+          style={{ marginTop: f.y(112), flexGrow: 0, flexShrink: 1, maxHeight: f.y(yours ? 500 : 330) }}
+          contentContainerStyle={{ paddingHorizontal: f.x(24), paddingTop: 8, paddingBottom: 16 }}
+          showsVerticalScrollIndicator={false}
+          keyboardShouldPersistTaps="handled"
+        >
+          <View accessible accessibilityRole="header" accessibilityLiveRegion="polite" accessibilityLabel={waiting && !answered ? "They’re about to answer" : asked}>
+            <T big size={sizeOf(asked)} color={ink} style={{ opacity: waiting && !answered ? 0.4 : 1 }}>{asked}</T>
+          </View>
+          {waiting && !answered ? <Animated.View entering={FadeIn.duration(420)}><T size={18} color={c.ink2} style={{ marginTop: 12 }}>{phase === "hearing" ? "Taking that in" : "Answering"}</T></Animated.View> : null}
+          {held && yours ? <T size={18} style={{ marginTop: 12 }}>Still listening</T> : null}
+          {turn.note ? <T size={17} color={yours ? c.on : c.ink2} style={{ marginTop: 12 }}>{turn.note}</T> : null}
+        </ScrollView>
+        <View style={{ flex: 1 }} />
+        <View style={{ paddingHorizontal: f.x(24), paddingBottom: typing ? 8 : Math.max(inset.bottom, f.y(22)) }}>{foot}</View>
+      </KeyboardAvoidingView>
+      {yours ? (
+        <>
+          <View accessible accessibilityLabel="The microphone is on" style={{ position: "absolute", left: f.x(24), top: f.y(60), height: 44, flexDirection: "row", alignItems: "center", gap: 8 }}>
+            <Icon name="mic" color={c.on} />
+            <T size={20} strong>Mic on</T>
+          </View>
+          <Orb label={leave} icon="close" onPress={onLeave} left={322} top={60} on />
+        </>
+      ) : (
+        <>
+          <Orb label={leave} icon="close" onPress={onLeave} left={16} top={60} />
+          <Orb label={voiceOn ? "Their voice is on. Read it instead" : "Their voice is off. Turn it on"} icon={voiceOn ? "sound" : "quiet"} onPress={() => update({ voiceOn: !voiceOn })} left={330} top={60} />
+        </>
+      )}
+    </View>
   );
 }

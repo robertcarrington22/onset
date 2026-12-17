@@ -1,19 +1,19 @@
-import { useFocusEffect } from "expo-router";
+// Talk about anything. No notes, nothing reviewed, and nothing kept.
+import { useFocusEffect, useRouter } from "expo-router";
 import { useCallback } from "react";
-import { View } from "react-native";
 import { Conversation } from "@/conversation";
 import { useTalk } from "@/engine/talk";
-import { update, useStore } from "@/store";
-import { confirm, Lab, LinkText, Top } from "@/ui";
+import { confirm } from "@/ui";
 
 export default function Talk() {
-  const voiceOn = useStore((s) => s.voiceOn);
+  const router = useRouter();
   const turn = useTalk();
-  const { phase } = turn;
-  const startOver = async () => {
-    if (await confirm("Start over?", "This conversation goes away. Nothing from it is kept.", "Start over")) turn.reset();
+  const leave = async () => {
+    const said = turn.turns.some((m) => m.role === "user");
+    if (said && !(await confirm("Leave this talk?", "Nothing from it is kept.", "Leave"))) return;
+    if (router.canGoBack()) router.back();
+    else router.replace("/today");
   };
-
   useFocusEffect(
     useCallback(
       () => () => {
@@ -23,24 +23,5 @@ export default function Talk() {
       [],
     ),
   );
-
-  return (
-    <Conversation
-      turn={turn}
-      top={
-        <>
-          <Top
-            back
-            right={
-              <View style={{ flexDirection: "row", gap: 18, alignItems: "center" }}>
-                {phase === "idle" && turn.turns.length > 1 ? <LinkText title="Start over" onPress={startOver} /> : null}
-                <LinkText title={voiceOn ? "Voice on" : "Words only"} onPress={() => update({ voiceOn: !voiceOn })} />
-              </View>
-            }
-          />
-          <Lab>Talk. No notes, nothing reviewed.</Lab>
-        </>
-      }
-    />
-  );
+  return <Conversation turn={turn} onLeave={() => void leave()} leave="Leave this talk" />;
 }

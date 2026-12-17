@@ -2,7 +2,7 @@ import { useLocalSearchParams, useRouter } from "expo-router";
 import { useState } from "react";
 import { rungStatus } from "@/plan";
 import { update, useStore } from "@/store";
-import { Block, Btn, confirm, Field, H, Lab, Lede, LinkText, Muted, Opt, Said, Screen, Top } from "@/ui";
+import { Block, Btn, confirm, Field, H, Lede, LinkText, Muted, Opt, Said, Screen, Top } from "@/ui";
 
 export default function RungScreen() {
   const router = useRouter();
@@ -29,7 +29,6 @@ export default function RungScreen() {
       top={<Top back />}
       foot={<Btn title="Set this up" onPress={() => router.push({ pathname: "/real/set", params: { rung: rung.id } })} />}
     >
-      <Lab>{rungStatus(rung, s)}</Lab>
       {naming === null ? (
         <H>{rung.title.replace(/\.$/, "")}</H>
       ) : (
@@ -38,6 +37,7 @@ export default function RungScreen() {
           <Btn title="Save" kind="secondary" style={{ marginTop: 8 }} onPress={rename} />
         </>
       )}
+      <Muted style={{ marginTop: 6 }}>{rungStatus(rung, s)}</Muted>
       {notes.length ? (
         notes.slice(-3).reverse().map((n, i) => (
           <Block key={i}>

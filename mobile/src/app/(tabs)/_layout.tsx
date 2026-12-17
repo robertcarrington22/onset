@@ -1,5 +1,5 @@
 import { Tabs } from "expo-router";
-import { useTokens } from "@/theme";
+import { useSheetTokens } from "@/theme";
 import { Icon, type IconName } from "@/ui";
 
 // Web and Android. iPhone gets the system tab bar from _layout.ios.tsx.
@@ -9,7 +9,7 @@ const tab = (title: string, name: IconName) => ({
 });
 
 export default function TabsLayout() {
-  const t = useTokens();
+  const t = useSheetTokens();
   return (
     <Tabs
       screenOptions={{

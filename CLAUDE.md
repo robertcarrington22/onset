@@ -11,7 +11,9 @@ iPhone practice app for adults who stutter. Start with README.md for how it runs
 
 ## State, December 17, 2026
 - App 1.3.0 build 5 is uploaded to App Store Connect. It has the first flow design and the real voice line.
-- Built in `mobile/` since then, pushed, NOT yet sent to phones: three tabs (Today, Practice, Progress), little wins, Practice hub with all 26 sounds and sets, the end-of-practice page, Win count graph, the check-in and its two scores. It's JavaScript only, so it can go out as an update to runtime 1.3.0. Walked through in the browser, light, dark and small screen. Not yet tried on an iPhone.
+- The design board is now the app's UI, everywhere. Sent to phones as an update to runtime 1.3.0 on December 17: three tabs (Today, Practice, Progress), little wins, all 26 sounds and sets, the end-of-practice page, Win count graph, the check-in and its two scores, talking and rehearsing on the water, the real thing before and after, the line menu. Checked in the browser, light, dark and small screen. Waiting on the owner's word from a real iPhone.
+- Every page is glass on deep water. `Screen`, `Group`, `Row`, `Opt` and the rest in `mobile/src/ui.tsx` draw it, so a new page built from them matches. Tokens in `theme.ts`: water by default, `Surface` switches to sheet colours.
+- On the board but not in the app, because they need a new build: Lock Screen, Dynamic Island, widgets.
 - Talk has no tab. It's under Something easier, and under Everyday > A whole conversation.
 - Text bank: 46,760 lines, done. Single "th" words stop at 163 on purpose. The app picks unsaid lines first (`mobile/src/bank.ts`).
 - Community is on hold. A feed and a small-circle version were both turned down as too much. Next: workshop something much simpler with the owner before drawing or building.

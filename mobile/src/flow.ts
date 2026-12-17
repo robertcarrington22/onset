@@ -51,11 +51,13 @@ const DEEP = [-320, -300, -280, 90, 330, 560];
 const level = (y: number) => [y - 34, y - 15, y, y + 150, y + 300, y + 620];
 const BUTTON: Scene["rock"] = [195, 726, 171, 50];
 
-export type Place = "today" | "run" | "sea" | "mind" | "word" | "hardword" | "swap" | "result";
+export type Place = "today" | "run" | "sea" | "deep" | "them" | "mind" | "word" | "hardword" | "swap" | "result";
 
 const PLACES: Record<Place, Omit<Scene, "name">> = {
   today: { levels: [178, 196, 210, 372, 500, 640], clear: [560, 640], rise: 70, keen: 0.5 },
   sea: { levels: DEEP, clear: [180, 240], keen: 0.4 },
+  deep: { levels: [-420, -400, -380, -360, -340, 470], clear: [640, 760], keen: 0.35 },
+  them: { levels: level(470), clear: [700, 770], keen: 0.6, rock: BUTTON },
   mind: { levels: [-420, -400, -380, -360, -340, -320], clear: [700, 780], keen: 0.4 },
   result: { levels: [222, 240, 254, 412, 425, 438], clear: [650, 710], rise: 64, rock: BUTTON },
   run: { levels: DEEP, clear: [650, 705], rock: BUTTON },

@@ -4,7 +4,7 @@ import { Text, View } from "react-native";
 import { dayKey } from "@/plan";
 import { update, useStore } from "@/store";
 import { space, text, useTokens } from "@/theme";
-import { Block, Btn, Chip, Chips, Field, H, Lab, Lede, Muted, Opt, Said, Screen, Top } from "@/ui";
+import { Block, Btn, Chip, Chips, Field, H, Lede, Muted, Opt, Said, Screen, Top } from "@/ui";
 
 const PREDICTIONS = [
   "They'll ask me to repeat it",
@@ -17,12 +17,12 @@ const PREDICTIONS = [
 export default function SetReal() {
   const router = useRouter();
   const t = useTokens();
-  const { rung: rungId } = useLocalSearchParams<{ rung?: string }>();
+  const { rung: rungId, what: start = "" } = useLocalSearchParams<{ rung?: string; what?: string }>();
   const word = useStore((s) => (s.word === "stammer" ? "stammer" : "stutter"));
   const rung = useStore((s) => s.ladder.find((r) => r.id === rungId));
 
   const [step, setStep] = useState(1);
-  const [what, setWhat] = useState("");
+  const [what, setWhat] = useState(start);
   const [where, setWhere] = useState("");
   const [when, setWhen] = useState("");
   const [picked, setPicked] = useState("");
@@ -51,8 +51,7 @@ export default function SetReal() {
   if (step === 1) {
     return (
       <Screen top={<Top back onBack={back} step={25} />} foot={<Btn title="Next" disabled={!what.trim() || !when.trim()} onPress={() => setStep(2)} />}>
-        {rung ? <Lab>{rung.title}</Lab> : null}
-        <H>What's the real thing?</H>
+        <H>{rung ? rung.title.replace(/\.$/, "") : "What’s the real thing"}</H>
         <Lede>Small and specific beats big and vague.</Lede>
         <Field label="What I'll do" multiline value={what} onChangeText={setWhat} placeholder="When they ask for a name, say my real one." style={{ minHeight: 72 }} />
         <Field label="Where" value={where} onChangeText={setWhere} placeholder="The coffee counter near work" />
@@ -64,7 +63,7 @@ export default function SetReal() {
   if (step === 2) {
     return (
       <Screen top={<Top back onBack={back} step={50} />} foot={<Btn title="Next" disabled={!predicted || !sure} onPress={() => setStep(3)} />}>
-        <H>What will the other person do?</H>
+        <H>What will they do</H>
         <Lede>Not how you'll feel. Something you could check afterward.</Lede>
         {PREDICTIONS.map((p) => (
           <Opt key={p} title={p} on={!own.trim() && picked === p} onPress={() => { setOwn(""); setPicked(p); }} />
@@ -83,7 +82,7 @@ export default function SetReal() {
   if (step === 3) {
     return (
       <Screen top={<Top back onBack={back} step={75} />} foot={<Btn title="Next" disabled={!how} onPress={() => setStep(4)} />}>
-        <H>How do you want to say it?</H>
+        <H>How do you want to say it</H>
         <Lede>All of these count.</Lede>
         <Opt title="With my targets" sub="Full breath, gentle onset, whatever you use" on={how === "targets"} onPress={() => setHow("targets")} />
         <Opt title="Stuttering on purpose" sub="Easy and out in the open" on={how === "open"} onPress={() => setHow("open")} />
@@ -103,12 +102,12 @@ export default function SetReal() {
     >
       <H>It's set</H>
       <Block>
-        <Lab>After I {when}</Lab>
-        <Said style={{ marginTop: 4 }}>{what}</Said>
+        <Said>{what}</Said>
+        <Muted style={{ marginTop: 4 }}>{`After I ${when}`}</Muted>
       </Block>
       <View style={{ marginTop: 14 }}>
         <Lede>This counts if you say it. How it comes out doesn't change that.</Lede>
-        <Muted style={{ marginTop: 8 }}>Report back on Today when it's happened. Your prediction stays here until then.</Muted>
+        <Muted style={{ marginTop: 8 }}>It waits on Today. Open it there when it’s happened.</Muted>
       </View>
     </Screen>
   );

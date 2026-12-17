@@ -8,7 +8,7 @@ import { reminderFrom, seedLadder } from "@/plan";
 import { askForReminders } from "@/reminders";
 import { getState, update, useStore, type Standing } from "@/store";
 import { radius, size, space, text, useTokens } from "@/theme";
-import { Btn, Block, Chip, Chips, Field, H, Lab, Lede, Muted, Opt, Row, Screen, Top } from "@/ui";
+import { Btn, Block, Chip, Chips, Field, Group, H, Lab, Lede, Muted, Opt, Row, Screen, Top } from "@/ui";
 
 const LAST = 8;
 
@@ -52,12 +52,12 @@ export function Standing3({ title, value, onPick }: { title: string; value?: Sta
               alignItems: "center",
               justifyContent: "center",
               borderRadius: radius.button,
-              borderWidth: value === l ? 2 : 1,
-              borderColor: value === l ? t.accent : t.line,
-              backgroundColor: value === l ? t.accentSoft : t.paper,
+              borderWidth: 1,
+              borderColor: value === l ? t.picked : t.line,
+              backgroundColor: value === l ? t.picked : t.paper,
             }}
           >
-            <Text style={[text.small, { color: t.ink }]}>{l}</Text>
+            <Text style={[text.small, { color: value === l ? t.onPicked : t.ink }]}>{l}</Text>
           </Pressable>
         ))}
       </View>
@@ -225,6 +225,7 @@ export default function Setup() {
             <DateTimePicker
               mode="time"
               display="compact"
+              themeVariant="dark"
               value={toDate(s.remindMinute)}
               onChange={(_, d) => d && update({ remindMinute: d.getHours() * 60 + d.getMinutes() })}
             />
@@ -271,13 +272,13 @@ export default function Setup() {
       }
     >
       <H>Here's what happens to your voice</H>
-      <View style={{ marginTop: 8 }}>
+      <Group>
         <Row title="It listens when you tap, and stops when you tap." sub="Silence never stops it. A long pause never ends your turn." />
         <Row title="Onset doesn't keep recordings." sub="Your audio passes through Cloudflare to become text, then it's gone. Nothing is saved there." />
         <Row title="Your words go to an AI service." sub="Anthropic's Claude writes replies and notes from the text. Your audio doesn't go with it." />
         <Row title="Talk is never reviewed." sub="Nothing about how a Talk turn sounded is measured, anywhere." />
         <Row title="Everything else stays on this phone." sub="Your situations, notes, numbers, and pattern. One button in Settings erases it all." />
-      </View>
+      </Group>
     </Screen>
   );
 }

@@ -12,7 +12,7 @@ import { Arrive, GlassRow, Pill, T, Tile } from "@/glass";
 import { checkInDue, dayKey, focusLabel, practicedToday, suggestRung, todaysLines, withMine } from "@/plan";
 import { withChanged } from "@/reads";
 import { update, useStore, type State } from "@/store";
-import { Btn, H2, Icon, LinkText, Row, Sheet } from "@/ui";
+import { Group, Icon, Row, Sheet } from "@/ui";
 import { Water } from "@/water/water";
 import { addWin, inWords, whenWas, winsToday } from "@/wins";
 
@@ -36,7 +36,6 @@ export default function Today() {
   const scene = useScene("today");
   const [easier, setEasier] = useState(false);
   const [resting, setResting] = useState(false);
-  const [real, setReal] = useState(false);
   const [rings, setRings] = useState(0);
 
   const done = practicedToday(s);
@@ -54,7 +53,7 @@ export default function Today() {
   const next = use
     ? { title: `“${use}”`, sub: "Say it for real today", action: "I said it", go: () => { addWin(`You said “${use}” for real`, "real"); update({ use: null }); setRings((n) => n + 1); } }
     : s.real
-      ? { title: s.real.what, sub: s.real.when || "This week", action: "Open", go: () => setReal(true) }
+      ? { title: s.real.what, sub: s.real.when ? `After I ${s.real.when.replace(/^(after )?i /i, "")}` : "This week", action: "Open", go: () => router.push("/real/open") }
       : checkInDue(s)
         ? { title: "Check in", sub: "Eight questions, a minute or two", action: "Open", go: () => router.push("/checkin") }
         : suggested
@@ -107,28 +106,16 @@ export default function Today() {
         ) : null}
       </Arrive>
 
-      <Sheet visible={real && Boolean(s.real)} onClose={() => setReal(false)}>
-        <H2>{s.real?.what}</H2>
-        <Row title="Rehearse it" onPress={() => { setReal(false); router.push("/rehearse"); }} />
-        <Row title="Say how it went" onPress={() => { setReal(false); router.push("/real/report"); }} />
-      </Sheet>
-
-      <Sheet visible={easier} onClose={() => { setEasier(false); setResting(false); }}>
-        {resting ? (
-          <>
-            <H2>See you tomorrow</H2>
-            <Btn title="Done" style={{ marginTop: 22 }} onPress={() => { setResting(false); setEasier(false); }} />
-          </>
-        ) : (
-          <>
-            <H2>Something easier</H2>
-            <Row title="One line" onPress={leave(() => router.push("/short"))} />
-            <Row title="Say anything" onPress={leave(() => router.push({ pathname: "/practice", params: { free: "1" } }))} />
-            <Row title="No voice" onPress={leave(() => router.push("/quiet"))} />
-            <Row title="Talk, no notes" onPress={leave(() => router.push("/talk"))} />
-            <Row title="Nothing today" onPress={() => setResting(true)} />
-            <LinkText title="Something coming up?" onPress={leave(() => router.push("/soon"))} />
-          </>
+      <Sheet visible={easier} title={resting ? "See you tomorrow" : "Something easier"} onClose={() => { setEasier(false); setResting(false); }}>
+        {resting ? null : (
+          <Group>
+            <Row title="One line" icon="minus" onPress={leave(() => router.push("/short"))} />
+            <Row title="Say anything" icon="mic" onPress={leave(() => router.push({ pathname: "/practice", params: { free: "1" } }))} />
+            <Row title="No voice" icon="quiet" onPress={leave(() => router.push("/quiet"))} />
+            <Row title="Talk, no notes" icon="talk" onPress={leave(() => router.push("/talk"))} />
+            <Row title="Something coming up" icon="hold" onPress={leave(() => router.push("/soon"))} />
+            <Row title="Nothing today" icon="moon" onPress={() => setResting(true)} />
+          </Group>
         )}
       </Sheet>
     </View>

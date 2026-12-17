@@ -7,7 +7,7 @@ import { ERROR_LABEL, EVENT_LABEL, TRY_THIS } from "@/labels";
 import { useStore } from "@/store";
 import { shows } from "@/tracking";
 import { space, text, useTokens } from "@/theme";
-import { Block, Chip, Chips, H, Lab, Lede, LinkText, Muted, Screen, Top } from "@/ui";
+import { Block, Chip, Chips, H, Lede, LinkText, Muted, Screen, Top } from "@/ui";
 
 // Their words with each finding marked in place. Colour never carries it alone:
 // the chips below name every finding.
@@ -77,8 +77,7 @@ export function Review({ results, note, playing, onPlay, onBack }: { results: Re
       <H>Every line</H>
       {note ? (
         <Block tone="accent">
-          <Lab>One thing</Lab>
-          <Lede style={{ marginTop: 4 }}>{note.noticed}</Lede>
+          <Lede style={{ marginTop: 0 }}>{note.noticed}</Lede>
         </Block>
       ) : null}
       {results.map((r) => (

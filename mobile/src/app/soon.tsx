@@ -1,13 +1,14 @@
 import { useRouter } from "expo-router";
 import { useState } from "react";
 import { addLine } from "@/my-lines";
-import { Btn, Chip, Chips, Field, H, Lab, Lede, Screen, Top } from "@/ui";
+import { Btn, Chip, Chips, Field, H, Lede, Screen, Top } from "@/ui";
+
+const STARTS = [["A phone call", "Hi, I’m calling about "], ["Saying my name", "I’m "], ["A meeting", "I’d like to add "], ["Ordering", "Can I get "]] as const;
 
 export default function Soon() {
   const router = useRouter();
-  const [what, setWhat] = useState("");
   const [line, setLine] = useState("");
-  const said = line.trim();
+  const said = STARTS.some(([, start]) => start === line) ? "" : line.trim();
 
   // Saying it here runs it as a one-line Practice, which counts as a session.
   const sayNow = () => {
@@ -39,11 +40,11 @@ export default function Soon() {
         )
       }
     >
-      <Lab>Two minutes before</Lab>
-      <H>What's coming up?</H>
+      <H>What’s coming up</H>
       <Chips>
-        {["A phone call", "Saying my name", "A meeting", "Something else"].map((c) => (
-          <Chip key={c} title={c} on={what === c} onPress={() => setWhat(c)} />
+        {/* Each one starts the line, so there is less to think up with two minutes to go. */}
+        {STARTS.map(([title, start]) => (
+          <Chip key={title} title={title} on={line.startsWith(start)} onPress={() => setLine(start)} />
         ))}
       </Chips>
       <Field label="Your first line" value={line} onChangeText={setLine} placeholder="Hi, this is me, calling about my refill." />

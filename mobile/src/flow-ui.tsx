@@ -6,7 +6,7 @@ import type { ReactNode } from "react";
 import { Platform, Pressable, Text, View, type StyleProp, type TextStyle, type ViewStyle } from "react-native";
 import Animated, { Easing, FadeIn, FadeInRight, FadeOut, FadeOutLeft, ReduceMotion } from "react-native-reanimated";
 import { face, useFlow, useFrame } from "@/flow";
-import { strongFace } from "@/theme";
+import { strongFace, useSheetTokens } from "@/theme";
 import { Icon, type IconName } from "@/ui";
 
 const IOS = Platform.OS === "ios";
@@ -134,6 +134,29 @@ export function Primary({ title, onPress, top = 676, height = 100, size = 32, le
         {title}
       </Animated.Text>
     </Pressable>
+  );
+}
+
+// The menu under the three dots, where iOS would put it. Tapping anywhere else shuts it.
+export type MenuItem = { title: string; icon: IconName; go: () => void; on?: boolean; off?: boolean };
+export function LineMenu({ items, onClose }: { items: MenuItem[]; onClose: () => void }) {
+  const f = useFrame();
+  const t = useSheetTokens();
+  const look: ViewStyle = { borderRadius: 28, borderCurve: "continuous", overflow: "hidden", paddingVertical: 6 };
+  const list = items.map((x, i) => (
+    <Pressable key={x.title} accessibilityRole="menuitem" accessibilityState={{ disabled: Boolean(x.off), checked: x.on }} disabled={x.off} onPress={x.go} style={({ pressed }) => ({ minHeight: 50, paddingHorizontal: 20, flexDirection: "row", alignItems: "center", gap: 14, opacity: x.off ? 0.35 : pressed ? 0.6 : 1, borderTopWidth: i ? 0.5 : 0, borderTopColor: t.line })}>
+      <Icon name={x.icon} color={t.ink} size={22} />
+      <Text maxFontSizeMultiplier={1.3} style={{ flex: 1, fontFamily: IOS ? "System" : "SourceSans3_400Regular", fontSize: 17, color: t.ink }}>{x.title}</Text>
+      {x.on ? <Icon name="check" color={t.ink} size={20} /> : null}
+    </Pressable>
+  ));
+  return (
+    <View accessibilityViewIsModal style={{ position: "absolute", left: 0, right: 0, top: 0, bottom: 0 }}>
+      <Pressable accessibilityLabel="Close the menu" onPress={onClose} style={{ flex: 1 }} />
+      <Animated.View entering={FadeIn.duration(160)} style={{ position: "absolute", right: f.x(16), top: f.y(60) + 52, width: 244, borderRadius: 28, boxShadow: "0 12px 34px rgba(3, 30, 36, 0.28)" }}>
+        {GLASS ? <GlassView glassEffectStyle="regular" style={look}>{list}</GlassView> : <View style={[look, { backgroundColor: t.paper }]}>{list}</View>}
+      </Animated.View>
+    </View>
   );
 }
 

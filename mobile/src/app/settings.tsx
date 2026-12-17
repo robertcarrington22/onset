@@ -132,7 +132,7 @@ export default function Settings() {
             <View style={{ flexDirection: "row", alignItems: "center", minHeight: 60, borderBottomWidth: StyleSheet.hairlineWidth, borderBottomColor: t.line }}>
               <Text style={[text.strong, { color: t.ink, flex: 1 }]}>Time</Text>
               {Platform.OS === "ios" ? (
-                <DateTimePicker mode="time" display="compact" value={toDate(s.remindMinute)} onChange={(_, d) => d && setTime(d)} accentColor={t.accent} />
+                <DateTimePicker mode="time" display="compact" themeVariant="dark" value={toDate(s.remindMinute)} onChange={(_, d) => d && setTime(d)} />
               ) : Platform.OS === "android" ? (
                 <>
                   <Chip title={clock(s.remindMinute)} onPress={() => setPicking(true)} />

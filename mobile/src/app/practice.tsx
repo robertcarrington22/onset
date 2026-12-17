@@ -13,7 +13,7 @@ import { coach } from "@/engine/api";
 import { faceWanted } from "@/engine/face";
 import { useRun, type Result } from "@/engine/run";
 import { useCalm, useFlow, useFrame, useScene, type Place } from "@/flow";
-import { Floor, Big, lineSize, Orb, Primary, Quiet, Say, Soft } from "@/flow-ui";
+import { Floor, LineMenu, Big, lineSize, Orb, Primary, Quiet, Say, Soft } from "@/flow-ui";
 import { clampLength, DEFAULT_LENGTH, LENGTHS } from "@/lines";
 import { markSaid, topUp } from "@/made-lines";
 import { dayKey, todaysLines, withMine } from "@/plan";
@@ -30,7 +30,7 @@ import { countSession } from "@/reminders";
 import { Review } from "@/review";
 import { getState, update, useStore } from "@/store";
 import { space, strongFace } from "@/theme";
-import { Btn, H, H2, Lede, LinkText, Screen, Sheet, Stepper, Toggle, Top } from "@/ui";
+import { Btn, H, Icon, Lede, Screen, Top } from "@/ui";
 import { VoiceLine } from "@/voice-line-view";
 import { Water } from "@/water/water";
 
@@ -311,6 +311,7 @@ export default function Practice() {
           {phase === "listening" ? (
             <Soft wait={0}>
               <View accessible accessibilityLabel={faceWanted() ? "The microphone and camera are on" : "The microphone is on"} style={{ position: "absolute", left: f.x(24), top: f.y(60), height: 44, flexDirection: "row", alignItems: "center", gap: 8 }}>
+                <Icon name="mic" color={c.on} />
                 <Text maxFontSizeMultiplier={1.2} style={[strongFace, { fontSize: 20, color: c.on }]}>{faceWanted() ? "Mic and camera on" : "Mic on"}</Text>
               </View>
             </Soft>
@@ -402,13 +403,17 @@ export default function Practice() {
         </>
       ) : null}
 
-      <Sheet visible={menu} onClose={() => setMenu(false)}>
-        <H2>This line</H2>
-        <LinkText title="Give me a different line" onPress={swapLine} />
-        <Toggle title="I'm stretching on purpose" on={stretching} onChange={setStretching} />
-        <Stepper label="Line length" names={LENGTHS.map((l) => l.name)} value={length} less="Shorter" more="Longer" onChange={setLength} />
-        <Btn title="Back to it" style={{ marginTop: space.lg }} onPress={() => setMenu(false)} />
-      </Sheet>
+      {menu ? (
+        <LineMenu
+          onClose={() => setMenu(false)}
+          items={[
+            { title: "Different line", icon: "swap", go: swapLine },
+            { title: "Shorter", icon: "shorter", off: length <= 0, go: () => { setLength(length - 1); setMenu(false); } },
+            { title: "Longer", icon: "longer", off: length >= LENGTHS.length - 1, go: () => { setLength(length + 1); setMenu(false); } },
+            { title: "Stretching on purpose", icon: "hold", on: stretching, go: () => { setStretching(!stretching); setMenu(false); } },
+          ]}
+        />
+      ) : null}
     </View>
   );
 }
