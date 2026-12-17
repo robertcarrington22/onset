@@ -1,19 +1,17 @@
 // Today. The largest words are the last little win, so the first thing anyone reads
 // is something they did. Under it: one practice, ready to say, and what's coming up.
 // Once they've practiced, the day's wins take the practice's place.
-import { useIsFocused } from "expo-router/react-navigation";
 import { useRouter } from "expo-router";
-import { StatusBar } from "expo-status-bar";
 import { useMemo, useState } from "react";
 import { View } from "react-native";
-import { useCalm, useFlow, useFrame, useScene } from "@/flow";
-import { Big, Orb, Primary } from "@/flow-ui";
-import { Arrive, GlassRow, Pill, T, Tile } from "@/glass";
+import { useFlow, useFrame } from "@/flow";
+import { Primary } from "@/flow-ui";
+import { GlassRow, Pair, Pill, T, Tile } from "@/glass";
 import { checkInDue, dayKey, focusLabel, practicedToday, suggestRung, todaysLines, withMine } from "@/plan";
 import { withChanged } from "@/reads";
 import { update, useStore, type State } from "@/store";
+import { TabPage } from "@/tab-page";
 import { Group, Icon, Row, Sheet } from "@/ui";
-import { Water } from "@/water/water";
 import { addWin, inWords, whenWas, winsToday } from "@/wins";
 
 function headline(s: State, done: boolean): string {
@@ -30,10 +28,7 @@ export default function Today() {
   const router = useRouter();
   const c = useFlow();
   const f = useFrame();
-  const calm = useCalm();
   const s = useStore((x) => x);
-  const here = useIsFocused();
-  const scene = useScene("today");
   const [easier, setEasier] = useState(false);
   const [resting, setResting] = useState(false);
   const [rings, setRings] = useState(0);
@@ -60,51 +55,47 @@ export default function Today() {
           ? { title: suggested.title, sub: "One real thing this week", action: "Set up", go: () => router.push({ pathname: "/real/set", params: { rung: suggested.id } }) }
           : null;
 
+  const say = lines[0] ? `“${lines[0].replace(/\.$/, "")}”` : "";
+  const half = f.large ? undefined : f.x(169) - 64;
   return (
-    <View style={{ flex: 1, backgroundColor: c.bg }}>
-      <StatusBar style={c.dark ? "light" : "dark"} />
-      <Water scene={scene} palette={c.water} rings={rings} calm={calm} />
-      <Arrive wait={0}>
-        <Orb label="Settings" icon="settings" onPress={() => router.push("/settings")} left={322} top={60} />
-      </Arrive>
-      {here ? <Big color={c.ink} size={head.length > 58 ? 30 : head.length > 40 ? 36 : 44} top={64} calm={calm} style={{ width: f.x(286) }}>{head}</Big> : null}
-
-      {done ? (
-        <Arrive>
-          <View style={{ position: "absolute", left: f.x(20), width: f.x(350), top: f.y(306), gap: 10 }}>
-            {winsToday(s).slice(-3).reverse().map((w, i) => <GlassRow key={i} title={w.text} tall={f.y(74)} />)}
-          </View>
-        </Arrive>
-      ) : (
-        <Arrive>
-          <Tile at={{ x: 20, y: 306, w: 350, h: 222 }} style={{ padding: f.y(18), paddingHorizontal: 20 }}>
-            <View style={{ flexDirection: "row", justifyContent: "space-between", gap: 12 }}>
-              <T strong lines={1} style={{ flexShrink: 1 }}>{focus.length ? `Your sounds: ${focus.length > 5 ? `${focus.length} of them` : focusLabel(focus)}` : "A mix of sounds"}</T>
-              <T color={c.on2}>{`${Math.max(2, Math.round((lines.length * 25) / 60))} minutes`}</T>
+    <>
+      <TabPage shore head={head} size={head.length > 58 ? 30 : head.length > 40 ? 36 : 44} top={64} at={306} across={286} rings={rings} orb={{ label: "Settings", icon: "settings", onPress: () => router.push("/settings") }}>
+        <View style={{ gap: 14 }}>
+          {done ? (
+            <View style={{ gap: 10, minHeight: f.y(222) }}>
+              {winsToday(s).slice(-3).reverse().map((w, i) => <GlassRow key={i} title={w.text} tall={f.y(74)} />)}
             </View>
-            <T big size={(lines[0] ?? "").length > 54 ? 23 : (lines[0] ?? "").length > 34 ? 26 : 30} lines={3} style={{ marginTop: f.y(6) }}>{lines[0] ? `“${lines[0].replace(/\.$/, "")}”` : ""}</T>
-          </Tile>
-          <Primary title="Start" onPress={() => router.push("/practice")} left={34} width={322} top={448} height={66} size={22} />
-        </Arrive>
-      )}
-
-      <Arrive wait={200}>
-        {([[20, done ? "Say more" : "Something easier", done ? "mic" : "minus", () => (done ? router.push("/practice") : setEasier(true))], [201, done ? "Add another" : "Add a little win", "plus", () => router.push("/add-win")]] as const).map(([x, title, icon, go]) => (
-          <Tile key={title} at={{ x, y: 544, w: 169, h: 84 }} label={title} onPress={go} style={{ flexDirection: "row", alignItems: "center", gap: 10, paddingHorizontal: 16 }}>
-            <Icon name={icon} color={c.on} size={22} />
-            <T strong lines={2} style={{ flexShrink: 1 }}>{title}</T>
-          </Tile>
-        ))}
-        {next ? (
-          <Tile at={{ x: 20, y: 642, w: 350, h: 96 }} label={`${next.title}. ${next.sub}. ${next.action}`} onPress={next.go} style={{ flexDirection: "row", alignItems: "center", gap: 12, paddingLeft: 20, paddingRight: 16 }}>
-            <View style={{ flex: 1 }}>
-              <T size={18} strong lines={2}>{next.title}</T>
-              <T size={16} color={c.on2} lines={1}>{next.sub}</T>
-            </View>
-            <Pill title={next.action} />
-          </Tile>
-        ) : null}
-      </Arrive>
+          ) : (
+            <Tile style={{ minHeight: f.y(222), paddingTop: f.y(18), paddingHorizontal: 14, paddingBottom: 14, gap: 14, justifyContent: "space-between" }}>
+              <View style={{ paddingHorizontal: 6 }}>
+                <View style={{ flexDirection: "row", flexWrap: "wrap", justifyContent: "space-between", columnGap: 12 }}>
+                  <T strong style={{ flexShrink: 1 }}>{focus.length ? `Your sounds: ${focus.length > 5 ? `${focus.length} of them` : focusLabel(focus)}` : "A mix of sounds"}</T>
+                  <T color={c.on2}>{`${Math.max(2, Math.round((lines.length * 25) / 60))} minutes`}</T>
+                </View>
+                <T big size={say.length > 56 ? 23 : say.length > 36 ? 26 : 30} style={{ marginTop: f.y(6) }}>{say}</T>
+              </View>
+              <Primary inline title="Start" onPress={() => router.push("/practice")} width={322} height={66} size={22} />
+            </Tile>
+          )}
+          <Pair>
+            {([[done ? "Say more" : "Something easier", done ? "mic" : "minus", () => (done ? router.push("/practice") : setEasier(true))], [done ? "Add another" : "Add a little win", "plus", () => router.push("/add-win")]] as const).map(([title, icon, go]) => (
+              <Tile key={title} label={title} onPress={go} style={{ flexGrow: 1, minHeight: f.y(84), flexDirection: "row", alignItems: "center", gap: 10, paddingHorizontal: 16, paddingVertical: 12 }}>
+                <Icon name={icon} color={c.on} size={22} />
+                <T strong wide={half} style={{ flexShrink: 1 }}>{title}</T>
+              </Tile>
+            ))}
+          </Pair>
+          {next ? (
+            <Tile label={`${next.title}. ${next.sub}. ${next.action}`} onPress={next.go} style={{ minHeight: f.y(96), flexDirection: f.large ? "column" : "row", alignItems: f.large ? "flex-start" : "center", gap: 12, paddingLeft: 20, paddingRight: 16, paddingVertical: 12 }}>
+              <View style={f.large ? null : { flex: 1 }}>
+                <T size={18} strong>{next.title}</T>
+                <T size={16} color={c.on2}>{next.sub}</T>
+              </View>
+              <Pill title={next.action} />
+            </Tile>
+          ) : null}
+        </View>
+      </TabPage>
 
       <Sheet visible={easier} title={resting ? "See you tomorrow" : "Something easier"} onClose={() => { setEasier(false); setResting(false); }}>
         {resting ? null : (
@@ -118,6 +109,6 @@ export default function Today() {
           </Group>
         )}
       </Sheet>
-    </View>
+    </>
   );
 }

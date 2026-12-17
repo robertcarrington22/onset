@@ -25,14 +25,16 @@ export const useFlow = (): Flow => (useColorScheme() === "dark" ? dark : light);
 
 export const face = { big: "HankenGrotesk_500Medium", strong: "HankenGrotesk_600SemiBold" };
 
-// Turns a spot on the 390 by 844 design into one on this phone.
+// Turns a spot on the 390 by 844 design into one on this phone, at its text size.
 export function useFrame() {
-  const { width, height } = useWindowDimensions();
+  const { width, height, fontScale } = useWindowDimensions();
   return useMemo(() => {
     const k = width / 390;
     const y = (v: number) => (v / 844) * height;
-    return { k, y, x: (v: number) => v * k, width, height, tall: height / 844 };
-  }, [width, height]);
+    // With large text, things side by side go one under the other. With the largest,
+    // pages that hold still become pages that scroll.
+    return { k, y, x: (v: number) => v * k, width, height, tall: height / 844, text: fontScale, large: fontScale / k > 1.2, huge: fontScale > 1.5, tight: fontScale > 1.5 || (fontScale / k > 1.2 && height < 760) };
+  }, [width, height, fontScale]);
 }
 
 // Reduced motion, from the phone or from Onset's own setting.
@@ -51,14 +53,14 @@ const DEEP = [-320, -300, -280, 90, 330, 560];
 const level = (y: number) => [y - 34, y - 15, y, y + 150, y + 300, y + 620];
 const BUTTON: Scene["rock"] = [195, 726, 171, 50];
 
-export type Place = "today" | "run" | "sea" | "deep" | "them" | "mind" | "word" | "hardword" | "swap" | "result";
+export type Place = "today" | "run" | "sea" | "them" | "mind" | "word" | "hardword" | "swap" | "result" | "still";
 
 const PLACES: Record<Place, Omit<Scene, "name">> = {
   today: { levels: [178, 196, 210, 372, 500, 640], clear: [560, 640], rise: 70, keen: 0.5 },
   sea: { levels: DEEP, clear: [180, 240], keen: 0.4 },
-  deep: { levels: [-420, -400, -380, -360, -340, 470], clear: [640, 760], keen: 0.35 },
   them: { levels: level(470), clear: [700, 770], keen: 0.6, rock: BUTTON },
   mind: { levels: [-420, -400, -380, -360, -340, -320], clear: [700, 780], keen: 0.4 },
+  still: { levels: [-420, -400, -380, -360, -340, -320], clear: [780, 844], keen: 0.12 }, // behind lists and long text
   result: { levels: [222, 240, 254, 412, 425, 438], clear: [650, 710], rise: 64, rock: BUTTON },
   run: { levels: DEEP, clear: [650, 705], rock: BUTTON },
   word: { levels: level(262), clear: [570, 640], rock: BUTTON },

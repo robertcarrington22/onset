@@ -12,6 +12,7 @@ import { Orb } from "@/flow-ui";
 import { T } from "@/glass";
 import { update, useStore } from "@/store";
 import { strongFace } from "@/theme";
+import { fitLine, grown } from "@/type-size";
 import { Btn, Field, Icon } from "@/ui";
 import { Water } from "@/water/water";
 
@@ -21,9 +22,10 @@ const sizeOf = (words: string) => (words.length <= 60 ? 46 : words.length <= 110
 function Main({ title, onPress }: { title: string; onPress: () => void }) {
   const c = useFlow();
   const f = useFrame();
+  const px = fitLine(title, Math.min(grown(32, f.text), f.y(100) / 1.3), f.x(342) - 40);
   return (
     <Pressable accessibilityRole="button" onPress={onPress} style={({ pressed }) => ({ height: f.y(100), borderRadius: f.y(50), backgroundColor: c.button, alignItems: "center", justifyContent: "center", transform: [{ scale: pressed ? 0.985 : 1 }] })}>
-      <Animated.Text key={title} entering={FadeIn.duration(300)} maxFontSizeMultiplier={1.2} style={[strongFace, { fontSize: 32, color: c.onButton }]}>{title}</Animated.Text>
+      <Animated.Text key={title} entering={FadeIn.duration(300)} allowFontScaling={false} style={[strongFace, { fontSize: px, color: c.onButton }]}>{title}</Animated.Text>
     </Pressable>
   );
 }
@@ -32,7 +34,7 @@ function Main({ title, onPress }: { title: string; onPress: () => void }) {
 function Under({ title, onPress, color }: { title: string; onPress: () => void; color: string }) {
   return (
     <Pressable accessibilityRole="button" onPress={onPress} style={({ pressed }) => ({ minHeight: 46, paddingHorizontal: 14, alignItems: "center", justifyContent: "center", opacity: pressed ? 0.6 : 1 })}>
-      <Text maxFontSizeMultiplier={1.3} style={[strongFace, { fontSize: 17, color }]}>{title}</Text>
+      <Text maxFontSizeMultiplier={1.8} style={[strongFace, { fontSize: 17, color, textAlign: "center" }]}>{title}</Text>
     </Pressable>
   );
 }
@@ -64,7 +66,7 @@ export function Conversation({ turn, onLeave, leave, end }: { turn: ReturnType<t
   };
 
   const under = (...list: ([string, () => void] | null)[]) => (
-    <View style={{ flexDirection: "row", justifyContent: "center", minHeight: 46 }}>
+    <View style={{ flexDirection: "row", flexWrap: "wrap", justifyContent: "center", minHeight: 46 }}>
       {list.map((x) => (x ? <Under key={x[0]} title={x[0]} onPress={x[1]} color={c.on} /> : null))}
     </View>
   );
@@ -84,7 +86,7 @@ export function Conversation({ turn, onLeave, leave, end }: { turn: ReturnType<t
   } else if (phase === "idle") {
     foot = <><Main title="Talk" onPress={turn.start} />{under(["Type instead", () => setTyping(true)], finish)}</>;
   } else if (yours) {
-    foot = <><Main title="Done" onPress={() => void turn.done()} />{held && !askedAboutDone ? <View style={{ minHeight: 46, justifyContent: "center" }}><T center>Tap Done again if that was everything</T></View> : under(["Let this one go", turn.letGo])}</>;
+    foot = <><Main title="Done" onPress={() => void turn.done()} />{held && !askedAboutDone ? <View style={{ minHeight: 46, justifyContent: "center" }}><T center cap={1.8}>Tap Done again if that was everything</T></View> : under(["Let this one go", turn.letGo])}</>;
   } else if (phase === "speaking") {
     foot = spoken ? <><Main title="I wasn’t finished" onPress={turn.notFinished} />{under(["Skip the voice", turn.skipVoice])}</> : <><Main title="Skip the voice" onPress={turn.skipVoice} /><View style={{ minHeight: 46 }} /></>;
   } else if (spoken || phase === "hearing") {
@@ -116,7 +118,7 @@ export function Conversation({ turn, onLeave, leave, end }: { turn: ReturnType<t
         <>
           <View accessible accessibilityLabel="The microphone is on" style={{ position: "absolute", left: f.x(24), top: f.y(60), height: 44, flexDirection: "row", alignItems: "center", gap: 8 }}>
             <Icon name="mic" color={c.on} />
-            <T size={20} strong>Mic on</T>
+            <T size={20} strong cap={1.6}>Mic on</T>
           </View>
           <Orb label={leave} icon="close" onPress={onLeave} left={322} top={60} on />
         </>

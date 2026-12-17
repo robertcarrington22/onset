@@ -68,15 +68,26 @@ export default function ReportBack() {
   }
 
   if (step === "after") {
+    const before = expected ? `“${expected}”` : real.what.replace(/\.$/, "");
+    const keep = () => { log("yes"); leave(); };
+    const more = happened === "hard" ? { title: "Talk about it", onPress: () => { keep(); router.push("/talk"); } } : { title: "Write a line for next time", onPress: () => setStep("keep") };
+    if (f.huge) {
+      return (
+        <Screen top={<Top close />} foot={<><Btn title="Keep it" onPress={keep} /><Btn kind="quiet" {...more} /></>}>
+          <Lede>{before}</Lede>
+          <H>{SAYS[happened].replace("\n", " ")}</H>
+        </Screen>
+      );
+    }
     return (
       <View style={{ flex: 1, backgroundColor: c.bg }}>
         <StatusBar style={c.dark ? "light" : "dark"} />
         <Water scene={scene} palette={c.water} calm={calm} />
-        <Big color={c.ink2} size={expected.length > 44 ? 28 : 36} top={92} calm={calm} wait={60}>{expected ? `“${expected}”` : real.what.replace(/\.$/, "")}</Big>
-        <Big color={c.on} size={happened === "no" || happened === "some" ? 62 : 50} top={476} calm={calm} wait={620}>{SAYS[happened]}</Big>
-        <Primary title="Keep it" onPress={() => { log("yes"); leave(); }} />
+        <Big color={c.ink2} size={expected.length > 44 ? 28 : 36} top={92} room={166} calm={calm} wait={60}>{before}</Big>
+        <Big color={c.on} size={happened === "no" || happened === "some" ? 62 : 50} top={476} room={186} calm={calm} wait={620}>{SAYS[happened]}</Big>
+        <Primary title="Keep it" onPress={keep} />
         <View style={{ position: "absolute", left: 0, right: 0, top: f.y(782), alignItems: "center" }}>
-          {happened === "hard" ? <LinkText title="Talk about it" onPress={() => { log("yes"); leave(); router.push("/talk"); }} /> : <LinkText title="Write a line for next time" onPress={() => setStep("keep")} />}
+          <LinkText {...more} />
         </View>
       </View>
     );

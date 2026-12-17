@@ -121,23 +121,33 @@ function After({ pick, again }: { pick: Pick; again: () => void }) {
     countSession(`You rehearsed: ${pick.title.replace(/\.$/, "")}`);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
+  const said = DONE[pick.ask.id] ?? "You said it\nout loud";
+  const home = () => router.dismissTo("/today");
+  // Another real thing already waiting isn't this one, so there's nowhere to send them but back.
+  const on = {
+    title: real && !same ? "Done" : "Now the real one",
+    onPress: () => {
+      home();
+      if (same) router.push("/real/open");
+      else if (!real) router.push({ pathname: "/real/set", params: { what: pick.title } });
+    },
+  };
+  if (f.huge) {
+    return (
+      <Screen foot={<><Btn {...on} /><Btn title="Once more" kind="quiet" onPress={again} />{real && !same ? null : <Btn title="Another day" kind="quiet" onPress={home} />}</>}>
+        <H>{said.replace("\n", " ")}</H>
+      </Screen>
+    );
+  }
   return (
     <View style={{ flex: 1, backgroundColor: c.water.layers[2] }}>
       <StatusBar style="light" />
       <Water scene={scene} palette={c.water} calm={calm} />
-      <Big color={c.on} size={54} top={128} calm={calm}>{DONE[pick.ask.id] ?? "You said it\nout loud"}</Big>
-      {/* Another real thing already waiting isn't this one, so there's nowhere to send them but back. */}
-      <Primary
-        title={real && !same ? "Done" : "Now the real one"}
-        onPress={() => {
-          router.dismissTo("/today");
-          if (same) router.push("/real/open");
-          else if (!real) router.push({ pathname: "/real/set", params: { what: pick.title } });
-        }}
-      />
+      <Big color={c.on} size={54} top={128} calm={calm}>{said}</Big>
+      <Primary {...on} />
       <View style={{ position: "absolute", left: 0, right: 0, top: f.y(782), flexDirection: "row", justifyContent: "center", gap: 26 }}>
         <LinkText title="Once more" onPress={again} />
-        {real && !same ? null : <LinkText title="Another day" onPress={() => router.dismissTo("/today")} />}
+        {real && !same ? null : <LinkText title="Another day" onPress={home} />}
       </View>
     </View>
   );

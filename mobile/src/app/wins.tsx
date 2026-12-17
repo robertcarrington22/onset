@@ -70,8 +70,8 @@ export default function Wins() {
               <Path d={v.lit || "M0 0"} fill="#fff" />
             </Svg>
           </Animated.View>
-          {v.labels.map(([x, t], i) => <View key={i} style={{ position: "absolute", left: x * k - 20, width: 40, top: H * k + 6 }}><T size={13} center color={c.on2}>{t}</T></View>)}
-          {[[0, v.top], [H / 2, v.top / 2]].map(([y, n]) => <View key={y} style={{ position: "absolute", left: W * k + 7, top: y * k - 8 }}><T size={13} color={c.on2}>{n}</T></View>)}
+          {v.labels.map(([x, t], i) => <View key={i} style={{ position: "absolute", left: x * k - 20, width: 40, top: H * k + 6 }}><T size={13} center cap={1.2} color={c.on2}>{t}</T></View>)}
+          {[[0, v.top], [H / 2, v.top / 2]].map(([y, n]) => <View key={y} style={{ position: "absolute", left: W * k + 7, top: y * k - 8 }}><T size={13} cap={1.2} color={c.on2}>{n}</T></View>)}
         </View>
       </View>
       <View style={{ marginTop: f.y(16), gap: 8 }}>

@@ -1,7 +1,7 @@
 import DateTimePicker from "@react-native-community/datetimepicker";
 import { useRouter } from "expo-router";
 import { useState } from "react";
-import { Platform, Pressable, StyleSheet, Text, View } from "react-native";
+import { Platform, Pressable, StyleSheet, View } from "react-native";
 import { reminderFrom } from "@/plan";
 import { askForReminders, layOutReminders } from "@/reminders";
 import { update, useStore, type AfterKey, type NoteEvery } from "@/store";
@@ -9,6 +9,7 @@ import { AFTER } from "@/tracking";
 import { faceAllowed, faceSupported } from "@/engine/face";
 import { createSpeaker, speakAll } from "@/engine/voice";
 import { space, text, useTokens } from "@/theme";
+import { Words } from "@/type-size";
 import { Btn, Chip, Chips, Field, Group, H, Row, Screen, Segmented, Toggle, Top } from "@/ui";
 
 const VOICES = [
@@ -130,7 +131,7 @@ export default function Settings() {
         {remindersOn ? (
           <>
             <View style={{ flexDirection: "row", alignItems: "center", minHeight: 60, borderBottomWidth: StyleSheet.hairlineWidth, borderBottomColor: t.line }}>
-              <Text style={[text.strong, { color: t.ink, flex: 1 }]}>Time</Text>
+              <Words style={[text.strong, { color: t.ink, flex: 1 }]}>Time</Words>
               {Platform.OS === "ios" ? (
                 <DateTimePicker mode="time" display="compact" themeVariant="dark" value={toDate(s.remindMinute)} onChange={(_, d) => d && setTime(d)} />
               ) : Platform.OS === "android" ? (
@@ -148,7 +149,7 @@ export default function Settings() {
                   ) : null}
                 </>
               ) : (
-                <Text style={[text.body, { color: t.ink2 }]}>{clock(s.remindMinute)}</Text>
+                <Words style={[text.body, { color: t.ink2 }]}>{clock(s.remindMinute)}</Words>
               )}
             </View>
             {editing ? (

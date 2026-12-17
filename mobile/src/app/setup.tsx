@@ -1,13 +1,15 @@
 import DateTimePicker from "@react-native-community/datetimepicker";
 import { useRouter } from "expo-router";
 import { useState } from "react";
-import { Platform, Pressable, Text, View } from "react-native";
+import { Platform, Pressable, View } from "react-native";
 import Svg, { Path } from "react-native-svg";
 import OnsetMic from "../../modules/onset-mic";
 import { reminderFrom, seedLadder } from "@/plan";
 import { askForReminders } from "@/reminders";
 import { getState, update, useStore, type Standing } from "@/store";
+import { useFrame } from "@/flow";
 import { radius, size, space, text, useTokens } from "@/theme";
+import { Words } from "@/type-size";
 import { Btn, Block, Chip, Chips, Field, Group, H, Lab, Lede, Muted, Opt, Row, Screen, Top } from "@/ui";
 
 const LAST = 8;
@@ -35,10 +37,11 @@ const toDate = (minute: number) => new Date(2026, 0, 1, 0, minute);
 
 export function Standing3({ title, value, onPick }: { title: string; value?: Standing; onPick: (v: Standing) => void }) {
   const t = useTokens();
+  const f = useFrame();
   return (
     <View style={{ paddingVertical: 10, gap: 6 }}>
-      <Text style={[text.strong, { color: t.ink }]}>{title}</Text>
-      <View accessibilityLabel={title} style={{ flexDirection: "row", gap: space.sm }}>
+      <Words style={[text.strong, { color: t.ink }]}>{title}</Words>
+      <View accessibilityLabel={title} style={{ flexDirection: f.large ? "column" : "row", gap: space.sm }}>
         {(["Fine", "Hard", "Avoid"] as const).map((l) => (
           <Pressable
             key={l}
@@ -47,8 +50,9 @@ export function Standing3({ title, value, onPick }: { title: string; value?: Sta
             accessibilityState={{ selected: value === l }}
             onPress={() => onPick(l)}
             style={{
-              flex: 1,
+              flex: f.large ? undefined : 1,
               minHeight: size.target,
+              paddingVertical: 6,
               alignItems: "center",
               justifyContent: "center",
               borderRadius: radius.button,
@@ -57,7 +61,7 @@ export function Standing3({ title, value, onPick }: { title: string; value?: Sta
               backgroundColor: value === l ? t.picked : t.paper,
             }}
           >
-            <Text style={[text.small, { color: value === l ? t.onPicked : t.ink }]}>{l}</Text>
+            <Words style={[text.small, { color: value === l ? t.onPicked : t.ink }]}>{l}</Words>
           </Pressable>
         ))}
       </View>
@@ -92,6 +96,7 @@ export default function Setup() {
         top={top}
         foot={
           <>
+            <Lede style={{ marginTop: 0, marginBottom: 6, textAlign: "center" }}>You won't need to say anything out loud during setup.</Lede>
             <Btn title="Set it up" onPress={() => setStep(2)} />
             <Btn title="I have a saved copy" kind="quiet" onPress={() => router.push("/restore")} />
             <Muted style={{ textAlign: "center" }}>About three minutes.</Muted>
@@ -102,10 +107,9 @@ export default function Setup() {
           <Svg width={52} height={24} viewBox="0 0 52 24">
             <Path d="M2 21C18 21 20 20 26 13S38 4 50 3" fill="none" stroke={t.accent} strokeWidth={3} strokeLinecap="round" />
           </Svg>
-          <Lab style={{ marginTop: 8, marginBottom: 8 }}>Onset</Lab>
+          <View style={{ height: 14 }} />
           <H>Practice is the hard part, and this is for that</H>
           <Lede>Onset gives you a place to practice out loud, a partner who lets you finish, and a plan built around how you speak.</Lede>
-          <Muted style={{ marginTop: 12 }}>You won't need to say anything out loud during setup.</Muted>
           <Muted style={{ marginTop: 12 }}>
             It isn't therapy and it doesn't replace a speech-language pathologist. It doesn't promise fluent speech.
           </Muted>
@@ -142,7 +146,7 @@ export default function Setup() {
         </View>
         {s.background.some((b) => b !== "none") ? (
           <>
-            <Text style={[text.strong, { color: t.ink, marginTop: space.lg }]}>When did the most recent one end?</Text>
+            <Words style={[text.strong, { color: t.ink, marginTop: space.lg }]}>When did the most recent one end?</Words>
             <Chips>
               {[
                 ["3", "Under 3 months"],
@@ -212,7 +216,7 @@ export default function Setup() {
         <Lede>People keep this up when it hangs off something they already do. Five minutes.</Lede>
         <Field label="After I" value={s.cue} onChangeText={(cue) => update({ cue })} placeholder="have my coffee" autoCapitalize="none" />
         <Field label="At" value={s.place} onChangeText={(place) => update({ place })} placeholder="the kitchen table" autoCapitalize="none" />
-        <Text style={[text.strong, { color: t.ink, marginTop: space.md }]}>How many days a week?</Text>
+        <Words style={[text.strong, { color: t.ink, marginTop: space.md }]}>How many days a week?</Words>
         <Chips>
           {[3, 4, 5].map((d) => (
             <Chip key={d} title={`${d} days`} on={s.days === d} onPress={() => update({ days: d })} />
@@ -220,7 +224,7 @@ export default function Setup() {
         </Chips>
         <Muted style={{ marginTop: 8 }}>Any days count. If Tuesday goes wrong, the week is still fine.</Muted>
         <View style={{ flexDirection: "row", alignItems: "center", justifyContent: "space-between", marginTop: space.md }}>
-          <Text style={[text.strong, { color: t.ink }]}>Reminder</Text>
+          <Words style={[text.strong, { color: t.ink }]}>Reminder</Words>
           {Platform.OS === "ios" ? (
             <DateTimePicker
               mode="time"
@@ -235,7 +239,7 @@ export default function Setup() {
         </View>
         <Block>
           <Lab>This is all your lock screen shows</Lab>
-          <Text style={[text.body, { color: t.ink, marginTop: 4 }]}>{reminderFrom(s.cue || "have my coffee")}</Text>
+          <Words style={[text.body, { color: t.ink, marginTop: 4 }]}>{reminderFrom(s.cue || "have my coffee")}</Words>
         </Block>
       </Screen>
     );
@@ -253,7 +257,7 @@ export default function Setup() {
           onChangeText={(badWeekNote) => update({ badWeekNote })}
           style={{ minHeight: 88 }}
         />
-        <Text style={[text.strong, { color: t.ink, marginTop: space.md }]}>When you go quiet, I should</Text>
+        <Words style={[text.strong, { color: t.ink, marginTop: space.md }]}>When you go quiet, I should</Words>
         <Opt title="Remind you less, then stop" sub="Most people pick this" on={s.quietPlan === "less"} onPress={() => update({ quietPlan: "less" })} />
         <Opt title="Keep reminding you the same" on={s.quietPlan === "same"} onPress={() => update({ quietPlan: "same" })} />
         <Opt title="Leave you alone right away" on={s.quietPlan === "off"} onPress={() => update({ quietPlan: "off" })} />
