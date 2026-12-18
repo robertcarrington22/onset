@@ -7,6 +7,7 @@ import { GlassRow, glassy, T } from "@/glass";
 import { Page } from "@/page";
 import { practiceSet, type SetKey } from "@/sets";
 import { update, useStore } from "@/store";
+import { READING } from "@/type-size";
 
 export default function OpenSet() {
   const router = useRouter();
@@ -25,6 +26,7 @@ export default function OpenSet() {
     >
       {asking ? (
         <TextInput
+          maxFontSizeMultiplier={READING}
           value={name}
           onChangeText={setName}
           onSubmitEditing={() => name.trim() && save()}

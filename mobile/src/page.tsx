@@ -35,7 +35,7 @@ export function Page({ title, note, middle, right, onBack, foot, gap = 10, place
       </ScrollView>
       <Arrive wait={0} style={{ position: "absolute", left: 0, right: 0, top: 0 }}>
         <Orb label={close ? "Close" : "Back"} icon={close ? "close" : "back"} onPress={back} left={16} top={60} on />
-        {middle ? <View pointerEvents="none" style={{ position: "absolute", left: f.x(70), right: f.x(70), top: f.y(60), height: 44, justifyContent: "center" }}><T strong center>{middle}</T></View> : null}
+        {middle ? <View pointerEvents="none" style={{ position: "absolute", left: f.x(70), right: f.x(70), top: f.y(60), height: 44, justifyContent: "center" }}><T strong center lines={1} cap={1.6}>{middle}</T></View> : null}
         {right}
       </Arrive>
       {foot ? <><Floor deep={5} /><Primary title={foot.title} onPress={foot.onPress} top={732} height={64} size={22} /></> : null}

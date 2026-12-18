@@ -1,9 +1,10 @@
 import { useLocalSearchParams, useRouter } from "expo-router";
 import { useState } from "react";
-import { Text, View } from "react-native";
+import { View } from "react-native";
 import { dayKey } from "@/plan";
 import { update, useStore } from "@/store";
 import { space, text, useTokens } from "@/theme";
+import { Words } from "@/type-size";
 import { Block, Btn, Chip, Chips, Field, H, Lede, Muted, Opt, Said, Screen, Top } from "@/ui";
 
 const PREDICTIONS = [
@@ -69,7 +70,7 @@ export default function SetReal() {
           <Opt key={p} title={p} on={!own.trim() && picked === p} onPress={() => { setOwn(""); setPicked(p); }} />
         ))}
         <Field label="Or in your words" value={own} onChangeText={setOwn} />
-        <Text style={[text.strong, { color: t.ink, marginTop: space.md }]}>How sure are you?</Text>
+        <Words style={[text.strong, { color: t.ink, marginTop: space.md }]}>How sure are you?</Words>
         <Chips>
           {["Probably not", "Either way", "Almost certain"].map((c) => (
             <Chip key={c} title={c} on={sure === c} onPress={() => setSure(c)} />

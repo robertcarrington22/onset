@@ -1,12 +1,13 @@
 // Every line of a run, for anyone who wants the detail: their words, what showed
 // up, and their own voice to listen back to. Nobody has to open it.
-import { Text, View } from "react-native";
+import { View } from "react-native";
 import type { Analysis, Coach } from "@/engine/analysis";
 import type { Result } from "@/engine/run";
 import { ERROR_LABEL, EVENT_LABEL, TRY_THIS } from "@/labels";
 import { useStore } from "@/store";
 import { shows } from "@/tracking";
 import { space, text, useTokens } from "@/theme";
+import { Words } from "@/type-size";
 import { Block, Chip, Chips, H, Lede, LinkText, Muted, Screen, Top } from "@/ui";
 
 // Their words with each finding marked in place. Colour never carries it alone:
@@ -17,14 +18,14 @@ function Marked({ analysis }: { analysis: Analysis }) {
   for (const e of analysis.events) marked.add(e.index);
   for (const e of analysis.targets?.errors ?? []) if (e.index !== null) marked.add(e.index);
   return (
-    <Text selectable style={[text.body, { color: t.ink }]}>
+    <Words selectable style={[text.body, { color: t.ink }]}>
       {analysis.wordInfo.map((w, i) => (
-        <Text key={w.index}>
+        <Words key={w.index}>
           {i > 0 ? " " : ""}
-          <Text style={marked.has(w.index) ? { textDecorationLine: "underline", textDecorationColor: t.warm, color: t.warm } : undefined}>{w.raw}</Text>
-        </Text>
+          <Words style={marked.has(w.index) ? { textDecorationLine: "underline", textDecorationColor: t.warm, color: t.warm } : undefined}>{w.raw}</Words>
+        </Words>
       ))}
-    </Text>
+    </Words>
   );
 }
 
@@ -60,10 +61,10 @@ function Line({ r, playing, onPlay }: { r: Result; playing: boolean; onPlay: () 
   const seen = a?.faceCheck?.seen;
   return (
     <Block>
-      {a && shows(s, "marked") ? <Marked analysis={a} /> : <Text selectable style={[text.body, { color: t.ink }]}>{r.text || r.line}</Text>}
+      {a && shows(s, "marked") ? <Marked analysis={a} /> : <Words selectable style={[text.body, { color: t.ink }]}>{r.text || r.line}</Words>}
       {a?.targets?.say && shows(s, "say") ? <Muted style={{ marginTop: 6 }}>{a.targets.say}</Muted> : null}
       {a && shows(s, "labels") ? <Findings analysis={a} /> : null}
-      {first && shows(s, "tip") ? <Text style={[text.small, { color: t.ink2, marginTop: 8 }]}>{TRY_THIS[first]}</Text> : null}
+      {first && shows(s, "tip") ? <Words style={[text.small, { color: t.ink2, marginTop: 8 }]}>{TRY_THIS[first]}</Words> : null}
       {!r.text ? <Muted style={{ marginTop: 6 }}>I couldn’t turn that one into words. That’s the software. It still counts.</Muted> : !a ? <Muted style={{ marginTop: 6 }}>{s.offRecord ? "Off the record. Nothing was measured." : "I couldn't measure that one. It still counts."}</Muted> : null}
       {typeof seen === "number" && seen < 0.6 ? <Muted style={{ marginTop: 6 }}>{seen === 0 ? "The camera couldn't see your face here, so only the mic was listening." : "The camera lost your face for part of this one."}</Muted> : null}
       <LinkText title={playing ? "Stop" : "Hear yourself"} onPress={onPlay} />

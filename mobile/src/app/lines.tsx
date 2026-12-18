@@ -1,9 +1,10 @@
 import { useRouter } from "expo-router";
 import { useState } from "react";
-import { Pressable, StyleSheet, Text, View } from "react-native";
+import { Pressable, StyleSheet, View } from "react-native";
 import { addLine } from "@/my-lines";
 import { update, useStore } from "@/store";
 import { size, space, text, useTokens } from "@/theme";
+import { Words } from "@/type-size";
 import { Btn, Chip, Chips, Field, Group, H, Icon, Lede, Muted, Screen, Top } from "@/ui";
 
 // Starters, not suggestions of what's hard. Tapping one fills the field to finish.
@@ -45,7 +46,7 @@ export default function Lines() {
         <Group title="Saved">
           {mine.map((l) => (
             <View key={l.id} style={{ flexDirection: "row", alignItems: "center", gap: 8, minHeight: 56, paddingVertical: 8, borderBottomWidth: StyleSheet.hairlineWidth, borderBottomColor: t.line }}>
-              <Text style={[text.body, { color: t.ink, flex: 1 }]}>{l.text}</Text>
+              <Words style={[text.body, { color: t.ink, flex: 1 }]}>{l.text}</Words>
               <Pressable
                 accessibilityRole="button"
                 accessibilityLabel={`Remove ${l.text}`}

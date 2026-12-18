@@ -16,7 +16,6 @@ import {
   ScrollView,
   StyleSheet,
   Switch,
-  Text,
   TextInput,
   View,
   type StyleProp,
@@ -28,8 +27,9 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 import Svg, { Circle, Path } from "react-native-svg";
 import type { SFSymbol } from "sf-symbols-typescript";
 import { useStore } from "@/store";
-import { useCalm, useFlow, useScene } from "@/flow";
+import { useCalm, useFlow, useFrame, useScene } from "@/flow";
 import { radius, size, space, strongFace, Surface, text, useSheetTokens, useTokens } from "@/theme";
+import { fitWord, grown, growth, READING, Words } from "@/type-size";
 import { Water } from "@/water/water";
 
 const IOS = Platform.OS === "ios";
@@ -128,45 +128,48 @@ function Drawn({ name, color, size: s }: { name: IconName; color: string; size: 
 
 export function H({ children }: { children: ReactNode }) {
   const t = useTokens();
+  const f = useFrame();
+  const words = typeof children === "string" ? children : "";
+  const px = fitWord(words, grown(words.length > 44 ? 32 : 40, f.text), f.width - 2 * space.gutter);
   return (
-    <Text accessibilityRole="header" maxFontSizeMultiplier={1.2} style={[text.heading, typeof children === "string" && children.length > 44 ? { fontSize: 32, lineHeight: 37 } : null, { color: t.ink, marginTop: 6 }]}>
+    <Words accessibilityRole="header" allowFontScaling={false} style={[text.heading, { fontSize: px, lineHeight: px * 1.12, letterSpacing: px * -0.025, color: t.ink, marginTop: 6 }]}>
       {children}
-    </Text>
+    </Words>
   );
 }
 
 export function H2({ children, style }: { children: ReactNode; style?: StyleProp<TextStyle> }) {
   const t = useTokens();
   return (
-    <Text accessibilityRole="header" style={[text.section, { color: t.ink }, style]}>
+    <Words accessibilityRole="header" style={[text.section, { color: t.ink }, style]}>
       {children}
-    </Text>
+    </Words>
   );
 }
 
 export function Lede({ children, style }: { children: ReactNode; style?: StyleProp<TextStyle> }) {
   const t = useTokens();
-  return <Text style={[text.body, { color: t.ink2, marginTop: 8 }, style]}>{children}</Text>;
+  return <Words style={[text.body, { color: t.ink2, marginTop: 8 }, style]}>{children}</Words>;
 }
 
 export function Muted({ children, style }: { children: ReactNode; style?: StyleProp<TextStyle> }) {
   const t = useTokens();
-  return <Text style={[text.small, { color: t.muted }, style]}>{children}</Text>;
+  return <Words style={[text.small, { color: t.muted }, style]}>{children}</Words>;
 }
 
 export function Lab({ children, color, style }: { children: ReactNode; color?: string; style?: StyleProp<TextStyle> }) {
   const t = useTokens();
-  return <Text style={[text.label, { color: color ?? t.muted }, style]}>{children}</Text>;
+  return <Words style={[text.label, { color: color ?? t.muted }, style]}>{children}</Words>;
 }
 
-export function Spoken({ children, style }: { children: ReactNode; style?: StyleProp<TextStyle> }) {
+export function Spoken({ children, allowFontScaling, style }: { children: ReactNode; allowFontScaling?: boolean; style?: StyleProp<TextStyle> }) {
   const t = useTokens();
-  return <Text selectable style={[text.spoken, { color: t.ink }, style]}>{children}</Text>;
+  return <Words selectable allowFontScaling={allowFontScaling} style={[text.spoken, { color: t.ink }, style]}>{children}</Words>;
 }
 
 export function Said({ children, style }: { children: ReactNode; style?: StyleProp<TextStyle> }) {
   const t = useTokens();
-  return <Text selectable style={[text.said, { color: t.ink }, style]}>{children}</Text>;
+  return <Words selectable style={[text.said, { color: t.ink }, style]}>{children}</Words>;
 }
 
 export function Field(props: TextInputProps & { label?: string }) {
@@ -174,8 +177,9 @@ export function Field(props: TextInputProps & { label?: string }) {
   const { label, style, ...rest } = props;
   return (
     <View style={{ marginTop: space.md }}>
-      {label ? <Text style={[text.strong, { color: t.ink, marginBottom: 6 }]}>{label}</Text> : null}
+      {label ? <Words style={[text.strong, { color: t.ink, marginBottom: 6 }]}>{label}</Words> : null}
       <TextInput
+        maxFontSizeMultiplier={READING}
         accessibilityLabel={label ?? props.accessibilityLabel}
         placeholderTextColor={t.muted}
         style={[
@@ -235,6 +239,7 @@ export function Btn({
           alignItems: "center",
           justifyContent: "center",
           paddingHorizontal: 16,
+          paddingVertical: 8,
           backgroundColor: primary ? t.accent : quiet ? "transparent" : t.accentSoft,
           opacity: disabled ? 0.5 : pressed ? 0.85 : 1,
           transform: [{ scale: pressed && primary ? 0.985 : 1 }],
@@ -242,7 +247,7 @@ export function Btn({
         style,
       ]}
     >
-      <Text maxFontSizeMultiplier={1.2} style={[text.button, primary ? { fontSize: 21, lineHeight: 26 } : null, { color: primary ? t.onAccent : quiet ? t.accent : t.ink, textAlign: "center" }]}>{title}</Text>
+      <Words maxFontSizeMultiplier={growth(primary ? 21 : 18) * 0.85} style={[text.button, primary ? { fontSize: 21, lineHeight: 26 } : null, { color: primary ? t.onAccent : quiet ? t.accent : t.ink, textAlign: "center" }]}>{title}</Words>
     </Pressable>
   );
 }
@@ -251,7 +256,7 @@ export function LinkText({ title, onPress }: { title: string; onPress: () => voi
   const t = useTokens();
   return (
     <Pressable accessibilityRole="button" onPress={onPress} style={{ minHeight: size.target, justifyContent: "center" }}>
-      <Text style={[text.small, strongFace, { color: t.accent }]}>{title}</Text>
+      <Words style={[text.small, strongFace, { color: t.accent }]}>{title}</Words>
     </Pressable>
   );
 }
@@ -282,8 +287,8 @@ export function Opt({ title, sub, on, onPress }: { title: string; sub?: string; 
       }}
     >
       <View style={{ flex: 1 }}>
-        <Text style={[text.strong, { color: on ? t.onPicked : t.ink }]}>{title}</Text>
-        {sub ? <Text style={[text.small, { color: on ? t.onPicked : t.muted }]}>{sub}</Text> : null}
+        <Words style={[text.strong, { color: on ? t.onPicked : t.ink }]}>{title}</Words>
+        {sub ? <Words style={[text.small, { color: on ? t.onPicked : t.muted }]}>{sub}</Words> : null}
       </View>
       {on ? <Icon name="check" color={t.onPicked} size={20} /> : null}
     </Pressable>
@@ -308,8 +313,10 @@ export function Chip({ title, on, tone, onPress }: { title: string; on?: boolean
       }
       hitSlop={6}
       style={{
+        maxWidth: "100%",
         minHeight: 40,
         paddingHorizontal: 16,
+        paddingVertical: 4,
         justifyContent: "center",
         borderRadius: radius.chip,
         borderWidth: 1,
@@ -317,7 +324,7 @@ export function Chip({ title, on, tone, onPress }: { title: string; on?: boolean
         backgroundColor: warm ? t.warmSoft : on ? t.picked : t.paper,
       }}
     >
-      <Text style={[text.small, on ? strongFace : null, { color: warm ? t.warm : on ? t.onPicked : t.ink }]}>{title}</Text>
+      <Words style={[text.small, on ? strongFace : null, { color: warm ? t.warm : on ? t.onPicked : t.ink }]}>{title}</Words>
     </Pressable>
   );
 }
@@ -342,8 +349,8 @@ export function Toggle({ title, sub, on, onChange }: { title: string; sub?: stri
       }}
     >
       <View style={{ flex: 1 }} importantForAccessibility="no-hide-descendants" accessibilityElementsHidden>
-        <Text style={[text.strong, { color: t.ink }]}>{title}</Text>
-        {sub ? <Text style={[text.small, { color: t.muted }]}>{sub}</Text> : null}
+        <Words style={[text.strong, { color: t.ink }]}>{title}</Words>
+        {sub ? <Words style={[text.small, { color: t.muted }]}>{sub}</Words> : null}
       </View>
       <Switch
         accessibilityLabel={title}
@@ -374,17 +381,20 @@ export function Row({
   onPress?: () => void;
 }) {
   const t = useTokens();
+  const f = useFrame();
+  const below = Boolean(right) && f.large;
+  const room = f.width - 2 * space.gutter - 36 - (onPress ? 32 : 0) - (icon || n !== undefined ? 40 : 0);
   const body = (
     <>
       {icon ? <Icon name={icon} color={t.accent} /> : null}
       {n !== undefined ? (
         <View style={{ width: 28, height: 28, borderRadius: 14, backgroundColor: t.accentSoft, alignItems: "center", justifyContent: "center" }}>
-          <Text style={[text.small, strongFace, { color: t.accent, fontVariant: ["tabular-nums"] }]}>{n}</Text>
+          <Words style={[text.small, strongFace, { color: t.accent, fontVariant: ["tabular-nums"] }]}>{n}</Words>
         </View>
       ) : null}
-      <View style={{ flex: 1 }}>
-        <Text style={[text.strong, { color: t.ink }]}>{title}</Text>
-        {sub ? <Text style={[text.small, { color: t.muted }]}>{sub}</Text> : null}
+      <View style={below ? { width: "100%" } : { flex: 1 }}>
+        <Words maxFontSizeMultiplier={fitWord(title, 17 * READING, room) / 17} style={[text.strong, { color: t.ink }]}>{title}</Words>
+        {sub ? <Words style={[text.small, { color: t.muted }]}>{sub}</Words> : null}
       </View>
       {right}
       {onPress ? <Icon name="chevron" color={t.muted} size={20} /> : null}
@@ -392,6 +402,7 @@ export function Row({
   );
   const shape: ViewStyle = {
     flexDirection: "row",
+    flexWrap: below ? "wrap" : "nowrap",
     alignItems: "center",
     gap: 12,
     minHeight: 60,
@@ -493,25 +504,27 @@ export function Screen({
 }) {
   const c = useFlow();
   const calm = useCalm();
-  const scene = useScene("deep");
+  const f = useFrame();
+  const scene = useScene("still");
   const inset = useSafeAreaInsets();
+  // With the largest text, or large text on a small phone, the buttons come after the words, so both have the whole screen.
+  const under = foot ? <View style={{ paddingHorizontal: f.tight ? 0 : space.gutter, paddingTop: f.tight ? space.lg : 8, paddingBottom: f.tight ? 0 : Math.max(inset.bottom, 12), gap: space.sm }}>{foot}</View> : null;
   return (
-    <View style={{ flex: 1, backgroundColor: c.water.layers[4] }}>
+    <View style={{ flex: 1, backgroundColor: c.water.layers[5] }}>
     <StatusBar style="light" />
     <Water scene={scene} palette={c.water} calm={calm} />
     <KeyboardAvoidingView behavior={IOS ? "padding" : undefined} style={{ flex: 1, paddingTop: inset.top }}>
       <View style={{ paddingHorizontal: space.gutter }}>{top}</View>
       <ScrollView
         style={{ flex: 1 }}
-        contentContainerStyle={{ paddingHorizontal: space.gutter, paddingTop: 6, paddingBottom: space.lg }}
+        contentContainerStyle={{ paddingHorizontal: space.gutter, paddingTop: 6, paddingBottom: f.tight ? inset.bottom + space.lg : space.lg }}
         keyboardShouldPersistTaps="handled"
         keyboardDismissMode="interactive"
       >
         {children}
+        {f.tight ? under : null}
       </ScrollView>
-      {foot ? (
-        <View style={{ paddingHorizontal: space.gutter, paddingTop: 8, paddingBottom: Math.max(inset.bottom, 12), gap: space.sm }}>{foot}</View>
-      ) : null}
+      {f.tight ? null : under}
     </KeyboardAvoidingView>
     </View>
   );
@@ -555,6 +568,7 @@ export function Orbit() {
 
 export function Sheet({ visible, onClose, title, children }: { visible: boolean; onClose: () => void; title?: string; children: ReactNode }) {
   const t = useSheetTokens();
+  const f = useFrame();
   const inset = useSafeAreaInsets();
   return (
     <Modal visible={visible} transparent animationType="slide" onRequestClose={onClose}>
@@ -564,12 +578,12 @@ export function Sheet({ visible, onClose, title, children }: { visible: boolean;
           <View accessibilityViewIsModal style={{ backgroundColor: t.bg, borderRadius: 38, borderCurve: "continuous", paddingHorizontal: 16, paddingTop: 8, paddingBottom: 20 }}>
             <View style={{ width: 36, height: 5, borderRadius: 3, alignSelf: "center", backgroundColor: t.line }} />
             <View style={{ flexDirection: "row", alignItems: "center", gap: 12, paddingTop: 8, paddingLeft: 8 }}>
-              <Text accessibilityRole="header" maxFontSizeMultiplier={1.2} style={[text.section, { color: t.ink, flex: 1, fontSize: 27, lineHeight: 32 }]}>{title}</Text>
+              <Words accessibilityRole="header" maxFontSizeMultiplier={1.6} style={[text.section, { color: t.ink, flex: 1, fontSize: 27, lineHeight: 32 }]}>{title}</Words>
               <Pressable accessibilityRole="button" accessibilityLabel="Close" onPress={onClose} style={({ pressed }) => ({ width: 44, height: 44, borderRadius: 22, alignItems: "center", justifyContent: "center", backgroundColor: t.line, opacity: pressed ? 0.7 : 1 })}>
                 <Icon name="close" color={t.ink} size={20} />
               </Pressable>
             </View>
-            {children}
+            <ScrollView style={{ maxHeight: f.height * 0.72 }} alwaysBounceVertical={false}>{children}</ScrollView>
           </View>
         </Surface>
       </View>
@@ -588,7 +602,7 @@ export function Group({ title, foot, children }: { title?: string; foot?: string
         {/* The last row's divider tucks under the card's edge. */}
         <View style={{ marginBottom: -StyleSheet.hairlineWidth }}>{children}</View>
       </View>
-      {foot ? <Text style={[text.small, { color: t.muted, marginTop: 6, marginHorizontal: 4 }]}>{foot}</Text> : null}
+      {foot ? <Words style={[text.small, { color: t.muted, marginTop: 6, marginHorizontal: 4 }]}>{foot}</Words> : null}
     </View>
   );
 }
@@ -606,10 +620,13 @@ export function Segmented<T extends string>({
   onChange: (v: T) => void;
 }) {
   const t = useTokens();
+  const f = useFrame();
+  const short = options.every(([, name]) => name.length < 3);
+  const stack = f.large && !short;
   return (
     <View style={{ paddingVertical: 10, borderBottomWidth: StyleSheet.hairlineWidth, borderBottomColor: t.line }}>
-      <Text style={[text.strong, { color: t.ink, marginBottom: 8 }]}>{label}</Text>
-      <View accessibilityRole="radiogroup" accessibilityLabel={label} style={{ flexDirection: "row", backgroundColor: t.accentSoft, borderRadius: 22, borderCurve: "continuous", padding: 3 }}>
+      <Words style={[text.strong, { color: t.ink, marginBottom: 8 }]}>{label}</Words>
+      <View accessibilityRole="radiogroup" accessibilityLabel={label} style={{ flexDirection: stack ? "column" : "row", backgroundColor: t.accentSoft, borderRadius: 22, borderCurve: "continuous", padding: 3 }}>
         {options.map(([v, name]) => {
           const on = v === value;
           return (
@@ -624,8 +641,9 @@ export function Segmented<T extends string>({
                 onChange(v);
               }}
               style={{
-                flex: 1,
-                minHeight: 38,
+                flex: stack ? undefined : 1,
+                minHeight: stack ? 44 : 38,
+                paddingVertical: 4,
                 borderRadius: 19,
                 borderCurve: "continuous",
                 alignItems: "center",
@@ -633,9 +651,9 @@ export function Segmented<T extends string>({
                 backgroundColor: on ? t.picked : "transparent",
               }}
             >
-              <Text numberOfLines={1} style={[text.small, on ? strongFace : null, { color: on ? t.onPicked : t.ink }]}>
+              <Words style={[text.small, on ? strongFace : null, { color: on ? t.onPicked : t.ink }]}>
                 {name}
-              </Text>
+              </Words>
             </Pressable>
           );
         })}

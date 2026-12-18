@@ -4,7 +4,7 @@ import { useSheetTokens } from "@/theme";
 
 // The system tab bar: Liquid Glass on iOS 26, the classic bar before that.
 const tab = (name: string, title: string, sf: SFSymbol, selected: SFSymbol = sf) => (
-  <NativeTabs.Trigger name={name}>
+  <NativeTabs.Trigger name={name} disableAutomaticContentInsets>
     <NativeTabs.Trigger.Icon sf={{ default: sf, selected }} />
     <NativeTabs.Trigger.Label>{title}</NativeTabs.Trigger.Label>
   </NativeTabs.Trigger>

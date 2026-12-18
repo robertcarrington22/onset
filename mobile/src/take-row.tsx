@@ -27,7 +27,8 @@ type Props = { result?: Result; own?: boolean; playing?: boolean; heard?: { plan
 
 export function TakeRow({ result, own, playing, heard, back, onPlay, onOpen, onChanged }: Props) {
   const c = useFlow();
-  if (!result) return <Tile round={26} style={{ height: 92, justifyContent: "center", paddingHorizontal: 20 }}><T color={c.on2}>Listening back</T></Tile>;
+  const f = useFrame();
+  if (!result) return <Tile round={26} style={{ minHeight: 92, justifyContent: "center", paddingHorizontal: 20 }}><T color={c.on2}>Listening back</T></Tile>;
   const t = takeOf(result);
   const words = own ? result.text || "In your own words" : (result.line ?? result.text).replace(/\.$/, "");
   const note = back ? "That line will come back another day" : heard ? `It sounded like “${heard.said}” for “${heard.planned}”` : t.note;
@@ -38,7 +39,7 @@ export function TakeRow({ result, own, playing, heard, back, onPlay, onOpen, onC
           <Icon name={playing ? "stop" : "play"} color={c.dark ? "#0B1E22" : c.stoneInk} size={20} />
         </Pressable>
         <Pressable accessibilityRole={onOpen ? "button" : undefined} accessibilityLabel={`${words}. ${note}${onOpen ? ". Look closer" : ""}`} onPress={onOpen} disabled={!onOpen} style={({ pressed }) => ({ flex: 1, gap: 2, opacity: pressed ? 0.7 : 1 })}>
-          <T strong lines={2}>{words}</T>
+          <T strong lines={f.large ? undefined : 2}>{words}</T>
           <Trace shape={result.shape} from={heard || back ? 0 : t.from} to={heard || back ? 0 : t.to} />
           {note ? <T size={15} color={c.on2}>{note}</T> : null}
         </Pressable>
@@ -60,8 +61,8 @@ export function UseLine({ line }: { line: string }) {
   const on = use?.line === line.replace(/\.$/, "") && use.on === dayKey();
   const clean = line.replace(/\.$/, "");
   return (
-    <Tile bright round={28} label={`${clean}. ${on ? "On Today. Take it off" : "Use it today"}`} onPress={() => update({ use: on ? null : { line: clean, on: dayKey() } })} style={{ minHeight: f.y(92), flexDirection: "row", alignItems: "center", gap: 12, paddingLeft: 20, paddingRight: 16, paddingVertical: 14 }}>
-      <View style={{ flex: 1 }}><T big size={22} color={c.stoneInk} lines={3}>{`“${clean}”`}</T></View>
+    <Tile bright round={28} label={`${clean}. ${on ? "On Today. Take it off" : "Use it today"}`} onPress={() => update({ use: on ? null : { line: clean, on: dayKey() } })} style={{ minHeight: f.y(92), flexDirection: f.large ? "column" : "row", alignItems: f.large ? "flex-start" : "center", gap: 12, paddingLeft: 20, paddingRight: 16, paddingVertical: 14 }}>
+      <View style={f.large ? null : { flex: 1 }}><T big size={22} color={c.stoneInk} lines={f.large ? undefined : 3}>{`“${clean}”`}</T></View>
       <Pill title={on ? "On Today" : "Use it today"} dark />
     </Tile>
   );

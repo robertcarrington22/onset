@@ -30,7 +30,7 @@ import { countSession } from "@/reminders";
 import { Review } from "@/review";
 import { getState, update, useStore } from "@/store";
 import { space, strongFace } from "@/theme";
-import { Btn, H, Icon, Lede, Screen, Top } from "@/ui";
+import { Btn, H, H2, Icon, Lede, LinkText, Screen, Top } from "@/ui";
 import { VoiceLine } from "@/voice-line-view";
 import { Water } from "@/water/water";
 
@@ -301,6 +301,18 @@ export default function Practice() {
 
   const shown = (line ?? "").replace(/\.$/, ""); // set this large, a full stop only adds weight
   const heard = word ? results.find((r) => r.id === word.id) : undefined;
+
+  // The word up close, as a page that scrolls, for the largest text.
+  if (f.huge && stage === "word" && word) {
+    return (
+      <Screen top={<Top close onBack={() => setStage("takes")} />} foot={<Btn title="Say it again" onPress={() => goAgain(word)} />}>
+        <H>{word.word}</H>
+        {(s.hideAfter ?? []).includes("labels") ? null : <Lede>{word.sub}</Lede>}
+        {(s.hideAfter ?? []).includes("tip") ? null : <H2 style={{ marginTop: space.lg }}>{word.tip}</H2>}
+        {heard ? <LinkText title={run.playing === heard.id ? "Stop" : "Hear yourself"} onPress={() => void run.play(heard)} /> : null}
+      </Screen>
+    );
+  }
   return (
     <View style={{ flex: 1, backgroundColor: c.bg }}>
       <StatusBar style={light || c.dark ? "light" : "dark"} />
@@ -312,7 +324,7 @@ export default function Practice() {
             <Soft wait={0}>
               <View accessible accessibilityLabel={faceWanted() ? "The microphone and camera are on" : "The microphone is on"} style={{ position: "absolute", left: f.x(24), top: f.y(60), height: 44, flexDirection: "row", alignItems: "center", gap: 8 }}>
                 <Icon name="mic" color={c.on} />
-                <Text maxFontSizeMultiplier={1.2} style={[strongFace, { fontSize: 20, color: c.on }]}>{faceWanted() ? "Mic and camera on" : "Mic on"}</Text>
+                <Text maxFontSizeMultiplier={faceWanted() ? 1.15 : 1.6} style={[strongFace, { fontSize: 20, color: c.on }]}>{faceWanted() ? "Mic and camera on" : "Mic on"}</Text>
               </View>
             </Soft>
           ) : null}
@@ -320,7 +332,7 @@ export default function Practice() {
             {free || own || again ? null : <Orb label="Change this line" icon="more" onPress={() => setMenu(true)} left={268} top={60} on />}
             <Orb label="Stop here" icon="close" onPress={stop} left={322} top={60} on />
           </Soft>
-          <Big color={c.on} size={lineSize(shown)} top={128} calm={calm} wait={arrived && index ? 120 : 420}>
+          <Big color={c.on} size={lineSize(shown)} top={128} room={326} calm={calm} wait={arrived && index ? 120 : 420}>
             {shown}
           </Big>
           {phase === "listening" && !calm ? (
@@ -330,7 +342,7 @@ export default function Practice() {
           ) : null}
           {praise ? (
             <Animated.View key={praise.n} accessibilityLiveRegion="polite" entering={FadeIn.duration(750).delay(500)} exiting={FadeOut.duration(900)} pointerEvents="none" style={{ position: "absolute", left: 0, right: 0, top: 0 }}>
-              <Say color={c.on2} top={636} align="center">{praise.text}</Say>
+              <Say color={c.on2} foot={660} align="center">{praise.text}</Say>
             </Animated.View>
           ) : null}
           <Primary title={last ? "Done" : "Next"} onPress={next} />
@@ -347,7 +359,7 @@ export default function Practice() {
               {settled && run.problem ? (
                 <View style={{ marginTop: 10 }}>
                   <T color={c.on2}>{`Some of that couldn’t be sent. ${run.problem} It still counts.`}</T>
-                  <View style={{ height: 52 }}><Quiet title="Send it again" onPress={run.resend} top={0} color={c.on} /></View>
+                  <Quiet title="Send it again" onPress={run.resend} color={c.on} />
                 </View>
               ) : null}
               <View style={{ marginTop: f.y(18), gap: 8 }}>
@@ -371,7 +383,7 @@ export default function Practice() {
                 {settled && carry ? <UseLine line={carry} /> : null}
               </View>
               {settled && note ? (
-                <View style={{ height: 60 }}><Quiet title="See what it heard, word by word" onPress={() => setStage("review")} top={4} color={c.on} /></View>
+                <View style={{ marginTop: 6 }}><Quiet title="See what it heard, word by word" onPress={() => setStage("review")} color={c.on} /></View>
               ) : null}
             </Arrive>
           </ScrollView>
@@ -388,15 +400,15 @@ export default function Practice() {
           </Soft>
           <Big color={c.ink} size={Math.min(60, 560 / Math.max(6, word.word.length))} top={128} calm={calm} wait={340}>{word.word}</Big>
           <Soft wait={420}>
-            {(s.hideAfter ?? []).includes("labels") ? null : <Say color={c.ink2} top={198} size={20} width={270}>{word.sub}</Say>}
-            {(s.hideAfter ?? []).includes("tip") ? null : <Say color={c.on} top={512} size={28} strong>{word.tip}</Say>}
+            {(s.hideAfter ?? []).includes("labels") ? null : <Say color={c.ink2} top={198} size={20} width={270} cap={1.35}>{word.sub}</Say>}
+            {(s.hideAfter ?? []).includes("tip") ? null : <Say color={c.on} top={512} size={28} strong cap={1.35}>{word.tip}</Say>}
           </Soft>
           {word.type === "hard_onset" ? (
             <Soft wait={900}>
               <Svg pointerEvents="none" width={f.width} height={f.y(230)} viewBox="0 0 390 230" preserveAspectRatio="none" style={{ position: "absolute", left: 0, top: f.y(262) }}>
                 <Path d={EASED} fill="none" stroke={c.on} strokeWidth={3} strokeLinecap="round" />
               </Svg>
-              <Say color={c.on} top={388} left={236} width={100} size={15} strong>Eased</Say>
+              <Say color={c.on} top={388} left={236} width={100} size={15} strong cap={1.35}>Eased</Say>
             </Soft>
           ) : null}
           <Primary title="Say it again" onPress={() => goAgain(word)} />
