@@ -75,3 +75,31 @@ export function at(l: Line, n: number): number {
   if (n < 0 || n >= l.wrote || n < l.wrote - KEEP) return 0;
   return height(l.pts[n % KEEP] * l.gain);
 }
+
+// Turns raw sound into the pairs `hear` takes: for each bucket, the lowest and
+// highest point in the order they came. The same maths as PeakStore in
+// modules/onset-mic/ios/Waveform.swift, for a microphone that isn't the phone's.
+export type Peaks = { length: number; keep: number; seen: number; lastIn: number; lastOut: number; low: number; high: number; lowAt: number; highAt: number };
+
+export function makePeaks(rate: number): Peaks {
+  // Takes out the slow drift and handling rumble under 60 Hz, below any voice.
+  return { length: Math.max(1, Math.round(rate * BUCKET)), keep: Math.exp((-2 * Math.PI * 60) / rate), seen: 0, lastIn: 0, lastOut: 0, low: 0, high: 0, lowAt: 0, highAt: 0 };
+}
+
+export function peaks(p: Peaks, samples: ArrayLike<number>, from = 0): number[] {
+  const out: number[] = [];
+  for (let i = Math.max(0, from); i < samples.length; i++) {
+    const x = samples[i];
+    const y = p.keep * (p.lastOut + x - p.lastIn);
+    p.lastIn = x;
+    p.lastOut = y;
+    if (p.seen === 0 || y < p.low) { p.low = y; p.lowAt = p.seen; }
+    if (p.seen === 0 || y > p.high) { p.high = y; p.highAt = p.seen; }
+    if (++p.seen >= p.length) {
+      p.seen = 0;
+      if (p.lowAt < p.highAt) out.push(p.low, p.high);
+      else out.push(p.high, p.low);
+    }
+  }
+  return out;
+}

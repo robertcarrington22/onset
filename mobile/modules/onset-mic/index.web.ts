@@ -1,5 +1,6 @@
-// The browser build exists to check screens. It has no microphone, so a turn
-// comes back with the sample transcript in src/engine/api.web.ts.
+// The browser build exists to check screens. Nothing is recorded here, so a turn
+// comes back with the sample transcript in src/engine/api.web.ts. The voice line
+// is the one thing that listens: see src/voice-line-view.web.tsx.
 export type Permission = "granted" | "denied" | "undetermined";
 
 export default {

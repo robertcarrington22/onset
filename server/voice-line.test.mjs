@@ -3,7 +3,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
-import { at, BUCKET, hear, height, makeLine, roll, USUAL_AT } from "../mobile/src/voice-line.ts";
+import { at, BUCKET, hear, height, makeLine, makePeaks, peaks, roll, USUAL_AT } from "../mobile/src/voice-line.ts";
 
 // Seconds of a steady voice at one loudness, as the mic sends it.
 const voice = (line, loud, seconds) => {
@@ -98,4 +98,27 @@ test("real speech: louder words are taller by as much as they were louder", () =
   assert.ok(Math.abs(double() / usual() - 1.8) < 0.15, `${double() / usual()}`);
   assert.ok(Math.abs(half() / usual() - 0.5) < 0.03);
   assert.ok(usual() > 0.35 && usual() < 0.6, `${usual()}`);
+});
+
+test("raw sound becomes one low and one high for each bucket, however it arrives", () => {
+  const rate = 48000;
+  const tone = Float32Array.from({ length: rate }, (_, i) => (i < rate / 2 ? 0.02 : 0.2) * Math.sin((2 * Math.PI * 200 * i) / rate));
+  const whole = peaks(makePeaks(rate), tone);
+  assert.equal(whole.length, 2 * Math.floor(1 / BUCKET));
+  // Quiet half then loud half, ten times the height.
+  const tall = (pair) => Math.max(Math.abs(whole[pair * 2]), Math.abs(whole[pair * 2 + 1]));
+  assert.ok(Math.abs(tall(50) / tall(10) - 10) < 0.3, `${tall(50) / tall(10)}`);
+  assert.ok(Math.abs(tall(50) - 0.2) < 0.02);
+  // The same sound in uneven pieces gives the same points.
+  const state = makePeaks(rate);
+  const pieces = [];
+  for (let i = 0; i < tone.length; ) {
+    const n = 300 + ((i * 7) % 900);
+    pieces.push(...peaks(state, tone.subarray(i, i + n)));
+    i += n;
+  }
+  assert.deepEqual(pieces, whole);
+  // A steady push on the mic with no sound in it draws nothing.
+  const still = peaks(makePeaks(rate), new Float32Array(rate).fill(0.3));
+  assert.ok(Math.abs(still.at(-1)) < 0.001);
 });

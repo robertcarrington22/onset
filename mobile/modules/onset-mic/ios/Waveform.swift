@@ -17,11 +17,13 @@ final class Waveform {
   private var sink: AVAudioSinkNode?
   private var moved: NSObjectProtocol?
   private(set) var on = false
+  private var tries = 0
 
   // On the main thread, after the recorder has set up the audio session.
   func start() {
     guard !on else { return }
     on = true
+    tries = 0
     listen()
     // Headphones in or out stops the engine, so it picks up again on the new mic.
     moved = NotificationCenter.default.addObserver(
@@ -29,6 +31,19 @@ final class Waveform {
     ) { [weak self] _ in
       guard let self, self.on else { return }
       self.unhook()
+      self.tries = 0
+      self.listen()
+    }
+  }
+
+  // The microphone can take a moment to settle after the recorder opens it. Asking
+  // once and giving up left the line flat for the whole run, so it asks again for
+  // about five seconds.
+  private func again() {
+    guard on, sink == nil, tries < 25 else { return }
+    tries += 1
+    DispatchQueue.main.asyncAfter(deadline: .now() + 0.2) { [weak self] in
+      guard let self, self.on, self.sink == nil else { return }
       self.listen()
     }
   }
@@ -58,7 +73,7 @@ final class Waveform {
     // A route that is still settling reports no rate, and connecting to it would crash.
     guard format.sampleRate > 0, format.channelCount > 0,
       format.commonFormat == .pcmFormatFloat32
-    else { return }
+    else { return again() }
     let store = self.store
     store.begin(rate: format.sampleRate, bucket: Waveform.bucket)
     // A sink hands over sound as the hardware delivers it, every 5 to 25 ms. A tap
@@ -83,6 +98,7 @@ final class Waveform {
       try engine.start()
     } catch {
       unhook()
+      again()
     }
   }
 }
