@@ -84,6 +84,9 @@ export function useTalk({ scene, opener = OPENER, voice }: TalkOptions = {}) {
     try {
       if (!(await micReady())) throw new Error("mic off");
       await OnsetMic.start();
+      // The line that follows their voice. It only draws: a Talk turn is still
+      // never measured.
+      void OnsetMic.showLine().catch(() => {});
     } catch {
       setNote("The microphone is off for Onset. Turn it on in your phone's settings, or type this one.");
       setPhase("idle");
