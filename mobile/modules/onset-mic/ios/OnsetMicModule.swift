@@ -18,6 +18,15 @@ public class OnsetMicModule: Module {
   public func definition() -> ModuleDefinition {
     Name("OnsetMic")
 
+    // The voice line falls back on this when its own feed gives nothing.
+    OnCreate {
+      Waveform.shared.level = { [weak self] in
+        guard let recorder = self?.recorder, recorder.isRecording else { return 0 }
+        recorder.updateMeters()
+        return Float(pow(10.0, Double(recorder.peakPower(forChannel: 0)) / 20))
+      }
+    }
+
     AsyncFunction("permission") { () -> String in
       switch AVAudioSession.sharedInstance().recordPermission {
       case .granted: return "granted"
@@ -52,6 +61,16 @@ public class OnsetMicModule: Module {
     // The line in Practice listens only while something is being recorded.
     AsyncFunction("showLine") { () in
       if self.recorder != nil { Waveform.shared.start() }
+    }.runOnQueue(.main)
+
+    // What the voice line followed on its last run, and why if it wasn't the live
+    // feed. For the Lab page.
+    AsyncFunction("lineStatus") { () -> [String: Any] in
+      [
+        "source": Waveform.shared.source,
+        "tries": Waveform.shared.tries,
+        "trouble": Waveform.shared.trouble,
+      ]
     }.runOnQueue(.main)
 
     // Ends one line's file and starts the next without the microphone ever closing,
@@ -141,6 +160,7 @@ public class OnsetMicModule: Module {
       AVLinearPCMIsBigEndianKey: false,
     ]
     let next = try AVAudioRecorder(url: url, settings: settings)
+    next.isMeteringEnabled = true // costs nothing in the file; the voice line may read it
     guard next.record() else {
       throw Exception(name: "RecordFailed", description: "The microphone didn't start.")
     }

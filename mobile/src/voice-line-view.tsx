@@ -3,7 +3,11 @@
 import { requireNativeView } from "expo";
 import { useEffect, useRef, useState, type Ref } from "react";
 import type { StyleProp, ViewProps, ViewStyle } from "react-native";
+import OnsetMic from "../modules/onset-mic";
+import { writeValue } from "@/kv";
 import { getState, update } from "@/store";
+
+export const LINE_KEY = "onset.line.status";
 
 type Native = { measured: () => Promise<number> };
 const NativeLine = requireNativeView<ViewProps & { usual: number; color: string; ref?: Ref<Native> }>("OnsetMic");
@@ -22,7 +26,14 @@ export function VoiceLine({ color, style }: { color: string; style?: StyleProp<V
         })
         .catch(() => {});
     }, 8000);
-    return () => clearInterval(timer);
+    return () => {
+      clearInterval(timer);
+      // What the line followed this time, kept for the Lab page. Builds before 6
+      // can't say.
+      void OnsetMic.lineStatus?.()
+        .then((status) => writeValue(LINE_KEY, JSON.stringify({ ...status, at: Date.now() })))
+        .catch(() => {});
+    };
   }, []);
   return <NativeLine ref={view} usual={usual} color={color} style={style} pointerEvents="none" accessible accessibilityLabel="Your voice" />;
 }
