@@ -7,6 +7,7 @@ import { useEffect, useRef } from "react";
 import { StyleSheet, View, type StyleProp, type ViewStyle } from "react-native";
 import { at, BUCKET, hear, makeLine, makePeaks, peaks, roll } from "@/voice-line";
 
+export const LINE_KEY = "onset.line.status";
 const SPEED = 180;
 const WINDOW = 4096; // samples the browser holds for us, about 85 ms
 

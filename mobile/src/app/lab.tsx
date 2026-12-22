@@ -3,6 +3,7 @@ import { Share, View } from "react-native";
 import { clearLab, dropTake, labFile, saveTake, startTake } from "@/engine/lab";
 import { readValue, writeValue } from "@/kv";
 import { space } from "@/theme";
+import { LINE_KEY } from "@/voice-line-view";
 import { Btn, confirm, Group, H, Lab, Lede, LinkText, Muted, Orbit, Row, Screen, Spoken, Top } from "@/ui";
 
 // For tuning the detector, not for practice. Reached by holding the Settings
@@ -37,6 +38,19 @@ const read = (): Record<string, number> => {
     return JSON.parse(readValue(KEY) ?? "{}") as Record<string, number>;
   } catch {
     return {};
+  }
+};
+
+// How the voice line in Practice got its sound the last time it ran. A flat line
+// is a fault, and this says where to look.
+const lineNote = (): string => {
+  try {
+    const got = JSON.parse(readValue(LINE_KEY) ?? "null") as { source?: string; tries?: number; trouble?: string } | null;
+    if (!got) return "It hasn't reported yet. Say a line in Practice, then come back.";
+    const how = got.source === "wave" ? "It followed the microphone's live feed." : got.source === "meter" ? "It followed the recorder's loudness, because the live feed gave nothing." : "It heard nothing.";
+    return `${how}${got.tries ? ` The feed was rebuilt ${got.tries === 1 ? "once" : `${got.tries} times`}.` : ""}${got.trouble ? ` ${got.trouble}` : ""}`;
+  } catch {
+    return "";
   }
 };
 
@@ -117,6 +131,7 @@ export default function LabScreen() {
           <Row key={k.key} title={k.title} sub={`${counts[k.key] ?? 0} of ${WANTED}`} onPress={() => setKind(k)} />
         ))}
       </Group>
+      <Muted style={{ marginTop: space.lg }}>The voice line in Practice, last time. {lineNote()}</Muted>
       {total ? (
         <View style={{ marginTop: space.md }}>
           <LinkText
