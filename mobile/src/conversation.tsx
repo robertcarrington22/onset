@@ -14,6 +14,7 @@ import { update, useStore } from "@/store";
 import { strongFace } from "@/theme";
 import { fitLine, grown } from "@/type-size";
 import { Btn, Field, Icon } from "@/ui";
+import { VoiceLine } from "@/voice-line-view";
 import { Water } from "@/water/water";
 
 const sizeOf = (words: string) => (words.length <= 60 ? 46 : words.length <= 110 ? 36 : words.length <= 190 ? 29 : 24);
@@ -99,7 +100,7 @@ export function Conversation({ turn, onLeave, leave, end }: { turn: ReturnType<t
       <Water scene={scene} palette={c.water} calm={calm} />
       <KeyboardAvoidingView behavior={Platform.OS === "ios" ? "padding" : undefined} style={{ flex: 1 }}>
         <ScrollView
-          style={{ marginTop: f.y(112), flexGrow: 0, flexShrink: 1, maxHeight: f.y(yours ? 500 : 330) }}
+          style={{ marginTop: f.y(112), flexGrow: 0, flexShrink: 1, maxHeight: f.y(yours ? 400 : 330) }}
           contentContainerStyle={{ paddingHorizontal: f.x(24), paddingTop: 8, paddingBottom: 16 }}
           showsVerticalScrollIndicator={false}
           keyboardShouldPersistTaps="handled"
@@ -111,7 +112,15 @@ export function Conversation({ turn, onLeave, leave, end }: { turn: ReturnType<t
           {held && yours ? <T size={18} style={{ marginTop: 12 }}>Still listening</T> : null}
           {turn.note ? <T size={17} color={yours ? c.on : c.ink2} style={{ marginTop: 12 }}>{turn.note}</T> : null}
         </ScrollView>
-        <View style={{ flex: 1 }} />
+        {/* Their voice, in the room between the words and Done. A still screen while
+            someone is in a block reads as not being heard. */}
+        <View style={{ flex: 1, justifyContent: "flex-end" }}>
+          {yours && !calm ? (
+            <Animated.View entering={FadeIn.duration(700).delay(200)} pointerEvents="none" style={{ height: f.y(168), maxHeight: "100%" }}>
+              <VoiceLine color={c.on} style={{ flex: 1 }} />
+            </Animated.View>
+          ) : null}
+        </View>
         <View style={{ paddingHorizontal: f.x(24), paddingBottom: typing ? 8 : Math.max(inset.bottom, f.y(22)) }}>{foot}</View>
       </KeyboardAvoidingView>
       {yours ? (
